@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from src.observability import setup_observability
+from src.curation_agent.observability import setup_observability
 from src.curation_agent.models import CurationInput
 from src.curation_agent.agent import disambiguate
 

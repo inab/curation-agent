@@ -8,10 +8,12 @@ from src.curation_agent.retrieval.models import (
     SearchResult,
 )
 
+from src.curation_agent.retrieval.cache import cache, CacheMissError
+
 load_dotenv()
 
 
-async def search_web(query: str) -> SearchResult:
+async def _search_web_uncached(query: str) -> SearchResult:
     """
     Search the public web for information about
     scientific software.
@@ -86,4 +88,55 @@ async def search_web(query: str) -> SearchResult:
         return SearchResult(
             query=query,
             error=f"Search failed: {type(exc).__name__}",
+        )
+
+
+async def search_web(query: str) -> SearchResult:
+    """
+    Search the public web for information about
+    scientific software.
+
+    Discover official websites, repositories,
+    publications and documentation.
+
+    Search results may be retrieved from a
+    persistent cache.
+
+    Search results are discovery hints, not verified
+    evidence. Inspect relevant URLs using fetch_url.
+
+    Args:
+        query: A specific search query using public
+            software names or identifying information.
+    """
+
+    query = query.strip()
+
+    if not query or len(query) > 500:
+        return SearchResult(
+            query=query,
+            error="Invalid search query",
+        )
+
+    try:
+        return await cache.get_or_fetch(
+            namespace="search_web",
+            request={
+                "query": query,
+                "provider": "tavily",
+                "search_depth": "basic",
+                "max_results": 5,
+                "include_answer": False,
+                "include_raw_content": False,
+            },
+            model=SearchResult,
+            fetcher=lambda: _search_web_uncached(query),
+        )
+
+    except CacheMissError as exc:
+
+        return SearchResult(
+            query=query,
+            success=False,
+            error=str(exc),
         )
