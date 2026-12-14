@@ -1,21 +1,28 @@
-
 from pathlib import Path
 
-from curation_agent.models import CurationInput
-from curation_agent.agent import disambiguate
+from src.observability import setup_observability
+from src.curation_agent.models import CurationInput
+from src.curation_agent.agent import disambiguate
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+langfuse = setup_observability()
 
-raw_input = (PROJECT_ROOT / "data/example.json").read_text(
-    encoding="utf-8"
-)
+try:
+    raw_input = Path("data/pair_example.json").read_text(
+        encoding="utf-8"
+    )
 
-pair = CurationInput.model_validate_json(raw_input)
+    pair = CurationInput.model_validate_json(
+        raw_input
+    )
 
-print("Record A:", pair.record_a.id)
-print("Record B:", pair.record_b.id)
+    output = disambiguate(
+        pair,
+        mode="web_search",
+    )
 
-output = disambiguate(pair)
+    print(output.model_dump_json(indent=2))
 
-print(output.model_dump_json(indent=2))
+finally:
+    if langfuse is not None:
+        langfuse.flush()
