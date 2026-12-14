@@ -2,7 +2,7 @@
 from pydantic_ai.models.openai import OpenAIChatModel
 from pydantic_ai.providers.openai import OpenAIProvider
 
-from src.config import (
+from config import (
     LLM_BASE_URL,
     LLM_API_KEY,
     LLM_MODEL,
