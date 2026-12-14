@@ -1,8 +1,8 @@
 
 from pathlib import Path
 
-from models import CurationInput
-from agent import disambiguate
+from curation_agent.models import CurationInput
+from curation_agent.agent import disambiguate
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]

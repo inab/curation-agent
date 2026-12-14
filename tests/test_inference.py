@@ -1,6 +1,6 @@
 
 from pydantic_ai import Agent
-from src.provider import get_model
+from curation_agent.provider import get_model
 
 agent = Agent(
     model=get_model(),
