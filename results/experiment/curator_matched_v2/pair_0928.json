@@ -1,0 +1,99 @@
+{
+  "pair_id": "snmf/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A names sNMF (by Olivier François's group, author Eric Frichot) for estimating individual ancestry/admixture coefficients, and record B (\"snmf\", version 2.0.0, \"Fast and efficient program for estimating individual ancestry coefficients\") matches the official sNMF site's own phrasing nearly verbatim; the version 2.0.0 also aligns with the R/LEA sNMF release 2.0 documented on that site. The identity is corroborated by matching name, label, and distinctive functional description.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://membres.timc.fr/Olivier.Francois/snmf/index.htm",
+      "finding": "Official sNMF site describes a program for estimating individual admixture/ancestry coefficients based on sparse non-negative matrix factorization, matching record A's description and web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "finding": "sNMF software page (author Eric Frichot) documents R version 2.0 (May 2017) and command-line versions (up to 1.2), consistent with record B's version 2.0.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B uses name 'snmf' and label 'sNMF' with the description 'Fast and efficient program for estimating individual ancestry coefficients', which matches the sNMF site title/description nearly verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "Record A's author contact (eric.frichot@imag.fr) matches the sNMF software page's listed author, Eric Frichot.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed entry for record B was not directly accessible, so the wrapper-to-sNMF relationship was inferred from matching name, label, description, and version rather than confirmed from the tool' metadata.",
+    "The original link in record A (membres-timc.imag.fr) resolved to a relocated page (membres.timc.fr); the documentation PDF (note.pdf) was inaccessible."
+  ],
+  "seconds": 26.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://membres-timc.imag.fr/Olivier.Francois/snmf/index.htm",
+      "loaded": true,
+      "final": "https://membres.timc.fr/Olivier.Francois/snmf/index.htm",
+      "status": 200
+    },
+    {
+      "requested": "http://membres-timc.imag.fr/Olivier.Francois/snmf/files/note.pdf",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "http://membres-timc.imag.fr/Olivier.Francois/snmf/files/note.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "loaded": true,
+      "final": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://membres-timc.imag.fr/Olivier.Francois/snmf/index.htm",
+      "final": "https://membres.timc.fr/Olivier.Francois/snmf/index.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://membres-timc.imag.fr/Olivier.Francois/snmf/files/note.pdf",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "final": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 6781,
+    "output_tokens": 1526
+  }
+}

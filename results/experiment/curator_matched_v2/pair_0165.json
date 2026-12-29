@@ -1,0 +1,82 @@
+{
+  "pair_id": "clinod/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify a tool named \"clinod\" performing the same distinctive function — prediction of Nucleolar Localization Sequences (NoLSs) in protein sequences — and record B explicitly carries the label \"Nucleolar Localization sequence Detector (NoD)\", matching record A's \"command line NoD predictor\"; this is an inference from corroborating metadata (matching name, alias, and function) rather than a directly documented link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "A identifies 'clinod', a command-line NoD predictor of Nucleolar localization sequences (NoLSs) taking FASTA input, v1.3, hosted at compbio.dundee.ac.uk.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description/labels",
+      "finding": "B identifies a tool named 'clinod' that finds nucleolar localization signals (NoLSs) in protein sequences, labeled 'Nucleolar Localization sequence Detector (NoD)', distributed via Galaxy tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B comparison",
+      "finding": "Identical tool name 'clinod', identical NoD alias, and identical NoLS-prediction function tie the Galaxy-wrapped tool to the Dundee command-line predictor; the differing version numbers (A v1.3 vs B 0.1.x) likely reflect the Galaxy package version.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The documentation URL https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp could not be retrieved (page unavailable).",
+    "No Galaxy toolshed link was available to inspect in record B, so the direct connection between the Galaxy package and the Dundee NoD software is inferred rather than documented.",
+    "Version numbering differences between the records are unexplained."
+  ],
+  "seconds": 48.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp"
+    },
+    {
+      "requested": "https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 5317,
+    "output_tokens": 1445
+  }
+}

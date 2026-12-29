@@ -1,0 +1,87 @@
+{
+  "pair_id": "rnaplex/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records refer to software named \"rnaplex\" whose function is RNA–RNA interaction/target search; record A identifies the original RNAplex tool hosted at the Leipzig bioinf site, and record B's Galaxy-toolshed metadata is consistent with a Galaxy wrapper/distribution of the same RNAplex tool. The match is inferred from corroborating name, label, and functionality rather than a documented cross-link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name and labels",
+      "finding": "Both records use the name 'rnaplex' (label RNAplex), and their descriptions match in function: 'Rapidly search for short interactions between two long RNAs' (A) vs. 'Find targets of a query RNA' (B).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B sources: galaxy_metadata, toolshed",
+      "finding": "B is sourced from Galaxy toolshed metadata, indicating it is a Galaxy toolshed wrapper entry for the underlying RNAplex program, version 2.1.6.0 being the wrapped tool/wrapper version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.bioinf.uni-leipzig.de/Software/RNAplex/",
+      "finding": "The upstream RNAplex homepage referenced by record A could not be retrieved (page content unavailable).",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B provides no homepage, repository, or author fields to verify the connection to the Leipzig RNAplex page.",
+    "The upstream RNAplex website and tutorial PDF are inaccessible, so the A-side project could not be directly confirmed.",
+    "Version numbers (A: 0.2; B: 2.1.6.0) do not align and cannot be reconciled without access to version histories."
+  ],
+  "seconds": 25.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/RNAplex/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/RNAplex/"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/RNAplex/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/RNAplex/RNAplex_tutorial.pdf",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/RNAplex/RNAplex_tutorial.pdf"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/RNAplex/RNAplex_tutorial.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/RNAplex/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/RNAplex/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/RNAplex/RNAplex_tutorial.pdf",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/RNAplex/RNAplex_tutorial.pdf",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 2965,
+    "output_tokens": 1397
+  }
+}

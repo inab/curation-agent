@@ -1,0 +1,77 @@
+{
+  "pair_id": "tnmplot/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe TNMplot.com, a Semmelweis-affiliated gene expression comparison web tool; record A's URL (https://tnmplot.com/analysis/) and record B's URL (http://www.tnmplot.com/) both resolve to the same live TNMplot application with matching description text and authors.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "A describes TNMplot.com, a free web tool comparing gene expression in tumor/normal/metastatic samples from TCGA, GTEx, and GEO, developed at Semmelweis University, at https://tnmplot.com/analysis/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web and author fields",
+      "finding": "B describes the same TNMplot.com tool with nearly identical description text, at http://www.tnmplot.com/, with authors Balázs Győrffy and Áron Bartha.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://tnmplot.com/analysis/ (retrieved)",
+      "finding": "Live page is 'TNMplot V2: differential gene expression analysis in Tumor, Normal, and Metastatic tissues' citing Bartha Á & Győrffy B, matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.tnmplot.com/ (retrieved)",
+      "finding": "The www.tnmplot.com URL redirects to the identical TNMplot application page, confirming both record URLs point to the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks explicit author/version fields and record B's description omits some of A's feature detail, but this does not affect the identity determination."
+  ],
+  "seconds": 38.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://tnmplot.com/analysis/",
+      "loaded": true,
+      "final": "https://tnmplot.com/analysis/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.tnmplot.com/",
+      "loaded": true,
+      "final": "https://tnmplot.com/analysis/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://tnmplot.com/analysis/",
+      "final": "https://tnmplot.com/analysis/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.tnmplot.com/",
+      "final": "https://tnmplot.com/analysis/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4346,
+    "output_tokens": 570
+  }
+}

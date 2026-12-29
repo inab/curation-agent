@@ -1,0 +1,132 @@
+{
+  "pair_id": "soapsv/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify a tool named SOAPsv for detecting structural variation, and the SourceForge project page summary (\"SOAPsv: is a program for detecting the structural variation\") matches record B's bio.tools description verbatim, with A's detailed SourceForge description (homozygous SV detection via de novo assembly of Illumina data) matching the same SOAPsv tool's method. The shared name, identical one-line description, and matching functionality connect the two records, though the SOAP genomics website cited by B is dead and could not be inspected.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/soapsv",
+      "finding": "The SourceForge project is named 'SOAPsv' and is summarized as 'a program for detecting the structural variation', identical to record B's bio.tools description 'A program for detecting structural variation.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/soapsv",
+      "finding": "The SourceForge project carries the full description in record A about homozygous structural variation detection from de novo assembly of Illumina data, identifying the tool behind record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name 'soapsv', web http://soap.genomics.org.cn/index.html, docs http://soap.genomics.org.cn/SOAPsv.html)",
+      "finding": "Record B points to the SOAP suite site's SOAPsv page, the canonical home of the same-named SOAPsv structural variation detector.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://soap.genomics.org.cn/index.html",
+      "finding": "The SOAP genomics site cited by record B is no longer accessible, so its content cannot directly corroborate the identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The soap.genomics.org.cn website (record B's web and documentation links) is offline and could not be inspected.",
+    "No direct cross-reference (e.g., the SourceForge page linking to soap.genomics.org.cn or vice versa) was retrievable."
+  ],
+  "seconds": 56.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://soapsv.sourceforge.net/",
+      "loaded": true,
+      "final": "http://soapsv.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://soapsv.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/soapsv/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/soapsv",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/soapsv",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/soapsv",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/soapsv/",
+      "status": 200
+    },
+    {
+      "requested": "http://soap.genomics.org.cn/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://soap.genomics.org.cn/index.html"
+    },
+    {
+      "requested": "http://soap.genomics.org.cn/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://soap.genomics.org.cn/SOAPsv.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://soap.genomics.org.cn/SOAPsv.html"
+    },
+    {
+      "requested": "http://soap.genomics.org.cn/SOAPsv.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://soapsv.sourceforge.net/",
+      "final": "http://soapsv.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/soapsv",
+      "final": "https://sourceforge.net/projects/soapsv",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://soap.genomics.org.cn/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://soap.genomics.org.cn/index.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://soap.genomics.org.cn/SOAPsv.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://soap.genomics.org.cn/SOAPsv.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 15283,
+    "output_tokens": 1389
+  }
+}

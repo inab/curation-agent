@@ -1,0 +1,90 @@
+{
+  "pair_id": "peptide/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "PepT-IDE (record A) is a Java-based protein analysis tool for multiple sequence alignment, 3D visualization and contact maps, while \"Peptide\" (record B) is an entirely separate project for mass spectrometry analysis of peptides with a different web page and maintainer. Despite the similar-sounding names, they are clearly unrelated projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "PepT-IDE is a protein analysis tool for multiple sequence alignment, 3D visualization and protein contact maps.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description",
+      "finding": "Peptide is a project to develop an integrated software tool for Mass Spectroscopy analysis of peptides.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pept-ide",
+      "finding": "PepT-IDE is a Java/Python 'Protein Tool IDE' developed by jrgreen and km3141, registered 2008, GPL-2.0, for protein sequence alignment and structure visualization.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B repository/homepage",
+      "finding": "Record B points to a different SourceForge project (peptide) and a different homepage (abhishek-tiwari.com), with a different purpose (mass spectrometry of peptides).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge page for the 'peptide' project rendered as a general directory listing rather than the project's own page, so its details beyond the record description were not directly confirmed."
+  ],
+  "criterion": 1,
+  "seconds": 12.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/pept-ide",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/pept-ide",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pept-ide",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pept-ide/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/peptide",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/peptide",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/peptide",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/pept-ide",
+      "final": "https://sourceforge.net/projects/pept-ide",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/peptide",
+      "final": "https://sourceforge.net/projects/peptide",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12117,
+    "output_tokens": 586
+  }
+}

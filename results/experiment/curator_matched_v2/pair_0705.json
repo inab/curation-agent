@@ -1,0 +1,94 @@
+{
+  "pair_id": "picardaddorreplacereadgroups/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify Picard's AddOrReplaceReadGroups tool: record A is the bio.tools entry for the Picard AddOrReplaceReadGroups tool, and record B is the Galaxy toolshed wrapper whose live page explicitly states it wraps picard (Version 2.7.1) and links to the Picard documentation for this exact tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/labels",
+      "finding": "Record A identifies 'picard_addorreplacereadgroups' with label 'picard_AddOrReplaceReadGroups', pointing to the GATK/Picard documentation page for AddOrReplaceReadGroups.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/labels",
+      "finding": "Record B uses the same toolhed identifier ending in 'picard_AddOrReplaceReadGroups' and lists labels 'AddOrReplaceReadGroups, picard_AddOrReplaceReadGroups'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "finding": "The Galaxy tool page's help text explicitly cites 'Picard documentation (http://broadinstitute.github.io/picard/)' and lists requirement 'picard (Version 2.7.1)', confirming the Galaxy tool is a wrapper around the same Picard AddOrReplaceReadGroups tool described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "finding": "The Galaxy tool's parameter help mirrors the read-group fields (ID, SM, LB, PL, PU, etc.) documented for Picard Addorreplacereadgroups, matching record A's description of assigning read groups to BAM/SAM files.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GATK documentation page linked in record A was not retrievable (page content unavailable), so record A's identity was confirmed via its name/label and matching descriptions rather than the upstream page."
+  ],
+  "seconds": 632.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://gatk.broadinstitute.org/hc/en-us/articles/360037226472-AddOrReplaceReadGroups-Picard-",
+      "loaded": true,
+      "final": "https://gatk.broadinstitute.org/hc/en-us/articles/360037226472-AddOrReplaceReadGroups-Picard-",
+      "status": 403
+    },
+    {
+      "requested": "https://gatk.broadinstitute.org/hc/en-us/articles/360037226472-AddOrReplaceReadGroups-Picard-",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gatk.broadinstitute.org/hc/en-us/articles/360037226472-AddOrReplaceReadGroups-Picard-",
+      "final": "https://gatk.broadinstitute.org/hc/en-us/articles/360037226472-AddOrReplaceReadGroups-Picard-",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolsshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolbed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_AddOrReplaceReadGroups%2F2.7.1.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 12105,
+    "output_tokens": 1550
+  }
+}

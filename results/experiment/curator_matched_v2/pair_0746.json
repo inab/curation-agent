@@ -1,0 +1,57 @@
+{
+  "pair_id": "progressivemauve/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify progressiveMauve, the Darling lab multiple genome alignment tool: record A is the bioconda distribution of the mauve snapshot 2015-02-13, and record B's version '2015_02_13.1' (a Galaxy ToolShed wrapper) points to the same underlying mauve snapshot, with matching names, descriptions (multiple genome alignment), and command-line functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "Record A packages progressiveMauve, which computes multiple genome alignments with gene gain, loss and rearrangement, from the Darling lab mauve snapshot 2015-02-13.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description/version",
+      "finding": "Record B is a Galaxy ToolShed entry for progressivemauve, described as constructing multiple genome alignments, with version 2015_02_13.1 matching the mauve snapshot date in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://darlinglab.org/mauve/user-guide/progressivemauve.html",
+      "finding": "The Darling lab user guide confirms progressiveMauve is the command-line multiple genome aligner (aligning genomes, guide trees, backbone files), consistent with both records' descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no direct repository or website link, so the link to the Darling lab tool rests on matching name, description, and the 2015_02_13 version string."
+  ],
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://darlinglab.org/mauve/user-guide/progressivemauve.html",
+      "loaded": true,
+      "final": "https://darlinglab.org/mauve/user-guide/progressivemauve.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://darlinglab.org/mauve/user-guide/progressivemauve.html",
+      "final": "https://darlinglab.org/mauve/user-guide/progressivemauve.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5488,
+    "output_tokens": 824
+  }
+}

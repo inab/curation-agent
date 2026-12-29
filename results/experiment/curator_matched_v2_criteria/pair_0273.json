@@ -1,0 +1,104 @@
+{
+  "pair_id": "emma2/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe EMMA 2, a web-based microarray data management/annotation/analysis platform with MAGE(-ML) support: the SourceForge project (led by mdondrup) and the bio.tools record from Bielefeld University/CeBiTec match in name, purpose and functionality, and the bio.tools web link resolves to the live EMMA 2 server at CeBiTec, which corresponds to the same software distributed via SourceForge.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/emma2",
+      "finding": "SourceForge project 'EMMA 2': web-based server application for management, annotation, and analysis of microarray data, with pathway mapping, extensible analysis/visualization and MAGE-ML support; maintained by mdondrup.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "bio.tools record describes EMMA 2 as a MAGE-compliant platform for evaluation of microarray experiment data with analysis and visualization pipelines, from Bielefeld University / CeBiTec.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://emma.cebitec.uni-bielefeld.de/",
+      "finding": "The bio.tools web link resolves to emma2.cebitec.uni-bielefeld.de, the live EMMA 2 web server at CeBiTec, Bielefeld.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/emma2",
+      "finding": "SourceForge admin mdondrup is associated with Bielefeld/CeBiTec microarray work; both records concern the same named tool 'EMMA 2' with matching functionality (MAGE-ML support, microarray, extensible analysis).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bielefeld EMMA 2 wiki/documentation pages were not directly verified; no explicit cross-reference (e.g. SourceForge URL in bio.tools record or publication link) was retrieved."
+  ],
+  "criterion": 2,
+  "seconds": 22.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/emma2",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/emma2",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/emma2",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/emma2/",
+      "status": 200
+    },
+    {
+      "requested": "https://emma2.sourceforge.io/",
+      "loaded": true,
+      "final": "https://emma2.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://emma2.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/emma2/",
+      "status": 200
+    },
+    {
+      "requested": "http://emma.cebitec.uni-bielefeld.de/",
+      "loaded": true,
+      "final": "https://emma2.cebitec.uni-bielefeld.de/cgi-bin/login.cgi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/emma2",
+      "final": "https://sourceforge.net/projects/emma2",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://emma2.sourceforge.io/",
+      "final": "https://emma2.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://emma.cebitec.uni-bielefeld.de/",
+      "final": "https://emma2.cebitec.uni-bielefeld.de/cgi-bin/login.cgi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16261,
+    "output_tokens": 947
+  }
+}

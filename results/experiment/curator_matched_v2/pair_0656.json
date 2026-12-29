@@ -1,0 +1,92 @@
+{
+  "pair_id": "orthomcl/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe OrthoMCL: record B's bioconda package distributes the official orthomcl.org v2.0.9 tarball, and record A's GitHub repository (stajichlab/OrthoMCL) is a fork of that same v2.0.9 release, containing the unmodified orthomclSoftware-v2.0.9.tar.gz and referencing the orthomcl.org v2.0.9 UserGuide. The shared identity is corroborated by matching name, version lineage, and function (ortholog grouping of protein sequences).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/stajichlab/OrthoMCL",
+      "finding": "The stajichlab/OrthoMCL repository contains 'orthomclSoftware-v2.0.9.tar.gz' described as 'unmodifed v2.0.9', and directories labeled 'Original: v2.0.9 unmodified', tying it directly to the same v2.0.9 release that record B packages.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/stajichlab/OrthoMCL README",
+      "finding": "The README references the OrthoMCL v2.0 UserGuide at http://orthomcl.org/common/downloads/software/v2.0/UserGuide.txt, the same project website record B lists (http://orthomcl.org/orthomcl/).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Bioconda recipe packages orthomcl v2.0.9, downloading from http://orthomcl.org/common/downloads/software/v2.0/orthomclSoftware-v2.0.9.tar.gz, the same software version present in the stajichlab repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the name/label 'orthomcl' and describe the same functionality (grouping proteins into ortholog groups / detection of orthologs).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The stajichlab/OrthoMCL repository is a modified fork (adds SQLite support on top of MySQL/Oracle), so record A's entity is a derivative of the official v2.0.9 release rather than an identical upstream artifact; both nonetheless identify the OrthoMCL software.",
+    "Record A lists no version, preventing direct version-to-version comparison from metadata alone."
+  ],
+  "seconds": 31.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/stajichlab/OrthoMCL",
+      "loaded": true,
+      "final": "https://github.com/stajichlab/OrthoMCL",
+      "status": 200
+    },
+    {
+      "requested": "http://orthomcl.org/orthomcl/",
+      "loaded": true,
+      "final": "https://orthomcl.org/orthomcl/app",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/stajichlab/OrthoMCL",
+      "final": "https://github.com/stajichlab/OrthoMCL",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://orthomcl.org/orthomcl/",
+      "final": "https://orthomcl.org/orthomcl/app",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "final": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16949,
+    "output_tokens": 1530
+  }
+}

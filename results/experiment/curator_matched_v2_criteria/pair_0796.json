@@ -1,0 +1,56 @@
+{
+  "pair_id": "rapid/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a web server from VCU's Kurgan/Biomine lab for predicting protein disorder content, while record B is a SchulzLab tool suite (with Bioconda/GitHub distribution) for alignment and analysis of genomic regions with small RNA clusters — entirely different purposes, authors and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's RAPID is a 'Server providing fast and accurate sequence based prediction of protein disorder content' hosted at biomine.cs.vcu.edu (Kurgan Lab, VCU).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://biomine.cs.vcu.edu/servers/RAPID/",
+      "finding": "The VCU link resolves to the Biomine Kurgan Lab server-handler page at Virginia Commonwealth University, consistent with a protein disorder prediction server.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B's RAPID is 'a set of tools for the alignment, and analysis of genomic regions with small RNA clusters derived from small RNA sequencing data', hosted at github.com/SchulzLab/RAPID by Karunanithi, Simon and Schulz.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://biomine.cs.vcu.edu/servers/RAPID/",
+      "loaded": true,
+      "final": "https://biomine.cs.vcu.edu/server-handler/?type=servers&target=RAPID/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://biomine.cs.vcu.edu/servers/RAPID/",
+      "final": "https://biomine.cs.vcu.edu/server-handler/?type=servers&target=RAPID/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5862,
+    "output_tokens": 467
+  }
+}

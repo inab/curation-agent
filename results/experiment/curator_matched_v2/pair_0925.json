@@ -1,0 +1,78 @@
+{
+  "pair_id": "smtrackr/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SMTrackR, an R/Bioconductor package by Satyanarayan Rao for visualizing protein-DNA binding states on single DNA molecules using NOMe-seq/dSMF/Nanopore data and Galaxy-hosted footprint tracks. The GitHub repo (B) is authored by satyanarayan-rao (Satyanarayan Rao, also an author of record A), uses Bioconductor-style versioning (release tag 0.99.4, adjacent to A's version 0.99.5), MIT license (matching A), and its description matches both records' text.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/satyanarayan-rao/SMtrackR",
+      "finding": "GitHub repository named SMTrackR, described as 'a Bioconductor package to visualize protein-DNA binding states on individual sequenced DNA molecules', querying a single-molecule footprint database hosted on Galaxy — matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/satyanarayan-rao/SMtrackR (contributors)",
+      "finding": "Sole contributor is satyanarayan-rao (Satyanarayan Rao), matching record A's author Satyanarayan Rao, and B's web link points to this author's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/satyanarayan-rao/SMtrackR (releases, LICENSE)",
+      "finding": "GitHub releases use Bioconductor-style version numbering (latest tag 0.99.4, adjacent to A's version 0.99.5) and MIT license, matching record A's license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields and Record B fields",
+      "finding": "Both records share the name SMTrackR (differing only in case: smtrackr/SMtrackR), MIT license, R/Bioconductor packaging, and functional descriptions of single-molecule protein-DNA binding visualization.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor git repository URL (https://git.bioconductor.org/packages/SMtrackR) did not return a readable page (git/gitolite protocol error), so the Bioconductor package record itself could not be directly confirmed.",
+    "Record A's raolab.in web link could not be directly inspected for author confirmation."
+  ],
+  "seconds": 63.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/satyanarayan-rao/SMTrackR",
+      "loaded": true,
+      "final": "https://github.com/satyanarayan-rao/SMTrackR",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/SMTrackR",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/SMTrackR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/satyanarayan-rao/SMTrackR",
+      "final": "https://github.com/satyanarayan-rao/SMTrackR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/SMTrackR",
+      "final": "https://git.bioconductor.org/packages/SMTrackR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7049,
+    "output_tokens": 862
+  }
+}

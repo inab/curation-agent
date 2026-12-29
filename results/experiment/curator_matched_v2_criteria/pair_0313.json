@@ -1,0 +1,42 @@
+{
+  "pair_id": "fcs/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the FCS tool from CNIC, a calculator of conservation and allele frequency for variant pathogenicity prediction, whereas record B is the NCBI Foreign Contamination Screen for removing contaminant sequences from genome assemblies — entirely different purposes, authors and institutions despite the shared \"FCS\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is described as 'A calculator of conservation and allele frequency for variant pathogenic prediction' with author José Luis Cabrera Alarcón (CNIC, jlcabreraa@cnic.es) and homepage http://bioinfo.cnic.es/FCS.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is the NCBI Foreign Contamination Screen (FCS/FCS-GX), a tool suite for identifying and removing contaminant sequences in genome assemblies, developed by NIH/NCBI authors (Tvedte, Strope, Sylla, Sweeney, Holmes).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web/repository fields",
+      "finding": "B is hosted at https://github.com/ncbi/fcs, with no connection to the CNIC homepage in record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (http://bioinfo.cnic.es/FCS) was not opened; however, the metadata alone is sufficient to establish distinct projects."
+  ],
+  "criterion": 1,
+  "seconds": 5.8,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2727,
+    "output_tokens": 415
+  }
+}

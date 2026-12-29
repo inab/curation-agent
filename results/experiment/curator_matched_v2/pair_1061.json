@@ -1,0 +1,78 @@
+{
+  "pair_id": "ucscmaffetch/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the UCSC mafFetch utility (from the kent/src utils, whose README on the linked UCSC repository documents building these command-line tools): A is the Bioconda package/distribution channel, and B is a Galaxy tool metadata wrapper with versions matching UCSC userApps release (482). The Galaxy tool follow the standard \"ucsc_maffetch\" wrapper convention with versions like \"482+galaxy0\" mapping to the same underlying UCSC tool. The bio.tools entry (UCSC_Genome_Browser_Utilities) lists mafFetch among its utilities, and both records reference the same license page. The version alignment (482 in both bioconda and galaxy) strongly suggests they track the same upstream releases cycle.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A - description and download link",
+      "finding": "A describes mafFetch from UCSC userApps, with download pointing to hgdownload.cse.ucsc.edu and userApps archives, license from genome.ucsc.edu",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B - labels and version",
+      "finding": "B labels the tool as 'mafFetch' with Galaxy version 482+galaxy0, matching bioconda ucsc-maffetch version 482-0, and the corresponding UCSC userApps release",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "Bioconda recipes page",
+      "finding": "The bioconda README lists ucsc-maffetch versions including 482-0 and 377-3, confirming the name and version match those referenced in bioconda and galaxy",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "GitHub - ucscGenomeBrowser/kent",
+      "finding": "The kent source repository (upstream for both distributions channels) confirms the UCSC tools (utils) that both mafFetch and Galaxy wrappers are built from",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a description and upstream URLs, so the identity relies on the Galaxy naming/versioning convention rather than direct documentation",
+    "No Galaxy tool website/tool metadata was accessible in this run to directly confirm B's upstream, though the ucsc_maffetch label and version convention are distinctive of Galaxy UCSC tool wrappers"
+  ],
+  "seconds": 132.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-maffetch/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-maffetch/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ucscGenomeBrowser/kent/blob/v482_base/README",
+      "loaded": true,
+      "final": "https://github.com/ucscGenomeBrowser/kent/blob/v482_base/README",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-maffetch/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-maffetch/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ucscGenomeBrowser/kent/blob/v482_base/README",
+      "final": "https://github.com/ucscGenomeBrowser/kent/blob/v482_base/README",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11358,
+    "output_tokens": 1448
+  }
+}

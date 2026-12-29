@@ -1,0 +1,119 @@
+{
+  "pair_id": "swift/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same SWIFT alignment tool: the descriptions are near-verbatim identical (\"fast local alignment search, guaranteeing to find epsilon-matches\"), the author is Kim R. Rasmussen in both, and the BiBiServ SWIFT page (record B) contains exactly the description in record B while the SourceForge page (record A) is from the same author citing the same epsilon-match/q-gram functionality with supplementary files hosted at cebitec.uni-bielefeld.de. These are two distribution channels for the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://swift.sourceforge.net/",
+      "finding": "Record A's page describes SWIFT for epsilon-matched local alignment, authored with Kim R. Rasmussen (preprint at cebitec.uni-bielefeld.de/~kim), ties A to Bielefeld/CeBiTec and Rasmussen, matching record B's authors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/swift.html",
+      "finding": "BiBiServ SWIFT page lists authors K. Rasmussen and W. Gerlach and contains the exact description text from record B: 'SWIFT is a program for fast local alignment search, guaranteeing to find epsilon-matches between two sequences. An epsilon-match is a local alignment above a given length with an error rate of at most epsilon.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Record A's description ('guaranteeing to find so called epsilon-matches... local alignment over a given length with an error rate of at most epsilon') and Record B's description are essentially identical statements of the same functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B is hosted on BiBiServ as part of the 'SWIFT Suit' collection while record A is a standalone SourceForge project; the exact version equivalence between the two distributions is not documented on the inspected pages, though both clearly refer to the same SWIFT alignment software by the same authors."
+  ],
+  "seconds": 30.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://swift.sourceforge.net/",
+      "loaded": true,
+      "final": "http://swift.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://swift.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://swift.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://bibiserv.cebitec.uni-bielefeld.de/swift",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200
+    },
+    {
+      "requested": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "status": 200
+    },
+    {
+      "requested": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/alignment.html",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/alignment.html",
+      "status": 200
+    },
+    {
+      "requested": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/swift.html",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/swift.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://swift.sourceforge.net/",
+      "final": "http://swift.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bibiserv.cebitec.uni-bielefeld.de/swift",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/alignment.html",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/alignment.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/swift.html",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/swift.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 23758,
+    "output_tokens": 1223
+  }
+}

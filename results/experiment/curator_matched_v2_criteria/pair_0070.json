@@ -1,0 +1,113 @@
+{
+  "pair_id": "bbmix/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Elena Vigorito's GitLab/Cran bbmix (GPL-2.0, Bayesian beta-binomial mixture for RNA-seq genotyping), while record B is the StatBiomed (Chen/qiaochen and Yuanhua Huang) Python package BBMix (Apache-2.0, github.com/StatBiomed/BBMix, distributed via bioconda). Different authors, repositories, languages, licenses and codebases with no cross-reference between them; they are independent projects sharing a similar method name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A is authored by Elena Vigorito, hosted on GitLab (evigorito/bbmix), GPL-2.0 license, described as Bayesian beta-binomial mixture model for genotyping from RNA-sequencing.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B is the BBMix Python package by Chen/qiaochen and Yuanhua Huang (StatBiomed), Apache-2.0 license, distributed via Bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/StatBiomed/BBMix",
+      "finding": "The BBMix GitHub repo is entirely Python, maintained by qiaochen and huangyh09 (Yuanhua Huang), with no mention of Vigorito or the GitLab project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bbmix/README.html",
+      "finding": "The Bioconda bbmix recipe links only to StatBiomed/betabinmix and describes the same StatBiomed project; there is no reference to the Vigorito GitLab tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/evigorito/bbmix/-/blob/master/README.md",
+      "finding": "The GitLab README content could not be loaded, so the A project's full documentation is unavailable only via the biotools metadata.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The GitLab README for record A's project could not be displayed, so its exact scope and dependencies could not be verified directly.",
+    "No publication/P DOI was inspected for either record, but the repositories, authors and licenses already point to distinct projects."
+  ],
+  "criterion": 1,
+  "seconds": 28.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/statbiomed/betabinmix",
+      "loaded": true,
+      "final": "https://github.com/StatBiomed/BBMix",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.com/evigorito/bbmix",
+      "loaded": true,
+      "final": "https://gitlab.com/evigorito/bbmix",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.com/evigorito/bbmix/-/blob/master/README.md",
+      "loaded": true,
+      "final": "https://gitlab.com/evigorito/bbmix/-/blob/master/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/bbmix/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bbmix/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/statbiomed/betabinmix",
+      "final": "https://github.com/StatBiomed/BBMix",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.com/evigorito/bbmix",
+      "final": "https://gitlab.com/evigorito/bbmix",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.com/evigorito/bbmix/-/blob/master/README.md",
+      "final": "https://gitlab.com/evigorito/bbmix/-/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bbmix/README.html",
+      "final": "https://bioconda.github.io/recipes/bbmix/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 14838,
+    "output_tokens": 1138
+  }
+}

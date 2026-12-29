@@ -1,0 +1,117 @@
+{
+  "pair_id": "genedb/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the Sanger Institute's GeneDB pathogen curation database: A is the SourceForge project for that software (summary \"curated database resource for multiple pathogen organisms\", Java codebase, maintainers aslett/ativey/mara7/mberriman/parkhill — Sanger pathogen-genomics researchers), and B is the biotools entry for the same resource at genedb.org attributed to the Sanger Institute, describing sequence data and annotation/curation for pathogen sequencing unit organisms. The identity is inferred from the exact name match plus the shared Sanger affiliation and the same curated pathogen-database function.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/genedb",
+      "finding": "SourceForge project 'GeneDB' is a curated database resource for pathogen organisms (record A's source), maintained by Sanger-associated admins (parkhill, mberriman), confirming the Sanger GeneDB project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B (biotools)",
+      "finding": "B identifies genedb.org, the Sanger Institute GeneDB database providing sequence data and curation for pathogens — same name, same organization (Sanger Institute), same curated-pathogen-database function.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "A's description ('curated database resource for multiple pathogen organisms') matches B's biotools description ('sequence data and annotation/curation for organisms sequenced by the Sanger Institute PSU)'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.genedb.org/",
+      "finding": "The genedb.org site referenced by B is no longer reachable ('Page content unavailable'), so the direct website could not confirm the link.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "genedb.org (record B's web link) is inaccessible, so the site itself could not be used to confirm the connection.",
+    "No explicit cross-reference between the SourceForge project page and genedb.org was found; the Sanger affiliation for the SourceForge admins (parkhill, mberriman) is inferred from project context, not a retrieved explicit statement."
+  ],
+  "seconds": 31.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/genedb",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/genedb",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/genedb",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/genedb/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genedb.org/",
+      "loaded": true,
+      "final": "https://www.genedb.org/",
+      "status": 410
+    },
+    {
+      "requested": "http://www.genedb.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://sourceforge.net/projects/genedb/",
+      "loaded": true,
+      "final": "http://sourceforge.net/projects/genedb/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/projects/genedb/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/genedb/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/genedb",
+      "final": "https://sourceforge.net/projects/genedb",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.genedb.org/",
+      "final": "https://www.genedb.org/",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://sourceforge.net/projects/genedb/",
+      "final": "http://sourceforge.net/projects/genedb/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://web.archive.org/web/2015/http://www.genedb.org/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 17721,
+    "output_tokens": 1299
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "pair_id": "fastphylo/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge project (documented at fastphylo.sourceforge.net) and record B's GitHub repository arvestad/FastPhylo describe the same software: the GitHub README explicitly calls fastphylo.sourceforge.net \"our old web site,\" both implement the same algorithms (\"Fast Computation of Distance Estimators\", \"Fast Neighbor Joining\"), cite the same FastPhylo BMC Bioinformatics 2013 paper, and share the MIT license and Lars Arvestad as author.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/arvestad/FastPhylo README",
+      "finding": "The GitHub README (record B's repository) states: 'For the moment, we refer to the docs at our old web site: fastphylo.sourceforge.net' — directly linking record B's project to record A's SourceForge-hosted site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe implementations of the same two algorithms, 'Fast Computation of Distance Estimators' and 'Fast Neighbor Joining'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://fastphylo.sourceforge.net/ Introduction section",
+      "finding": "The SourceForge site states fastphylo is published in BMC Bioinformatics 2013 under the MIT license; the GitHub repo cites the same paper (Khan et al., BMC Bioinformatics 2013) and the same MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arvestad/FastPhylo",
+      "finding": "Contributors include Lars Arvestad, matching the author list in record B and the FastPhylo publication author list on the SourceForge site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://fastphylo.sourceforge.net/ documentation",
+      "finding": "The SourceForge documentation describes the fastdist, fastprot, and fnj tools and building via cmake/gengetopt; the GitHub repo builds the same fastdist, fastprot, and fnj tools via cmake, showing continuity of the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/arvestad/FastPhylo",
+      "loaded": true,
+      "final": "https://github.com/arvestad/FastPhylo",
+      "status": 200
+    },
+    {
+      "requested": "http://fastphylo.sourceforge.net/",
+      "loaded": true,
+      "final": "http://fastphylo.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://fastphylo.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://fastphylo.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/arvestad/FastPhylo",
+      "final": "https://github.com/arvestad/FastPhylo",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://fastphylo.sourceforge.net/",
+      "final": "http://fastphylo.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15644,
+    "output_tokens": 762
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "planttribesassemblypostprocessor/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconda recipe for the PlantTribes AssemblyPostProcessor pipeline, and record B is a Galaxy Tool Shed wrapper with the same name (plant_tribes_assembly_post_processor), same version (1.0.4 vs 1.0.4.0), and matching description (\"Post-processes de novo transcriptome assembly\" vs PlantTribes' \"post-processes de novo assembly transcripts\"). The PlantTribes GitHub repository confirms the AssemblyPostProcessor pipeline and its Bioconda distribution, and Galaxy contributor Greg Von Kuster co-develops the PlantTribes repository, tying the Galaxy wrapper to the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B version fields",
+      "finding": "Versions match (1.0.4 vs 1.0.4.0; Galaxy convention appends .0), and both names are plant_tribes_assembly_post_processor.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes 'Transcriptome assembly post processing pipeline' consistent with B's 'Post-processes de novo transcriptome assembly'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes README",
+      "finding": "The repository documents the AssemblyPostProcessor pipeline, distributed via bioconda as plant_tribes_assembly_post_processor, and post-processes de novo assembly transcripts.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes contributors",
+      "finding": "Greg Von Kuster, a Galaxy Project member, is a contributor to the PlantTribes repository, linking the Galaxy wrapper and PlantTribes development.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (Galaxy toolsshed metadata) provides no repository or homepage link, so the connection relies on matching name, version and functional description plus the PlantTribes repository evidence."
+  ],
+  "criterion": 2,
+  "seconds": 14.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9554,
+    "output_tokens": 807
+  }
+}

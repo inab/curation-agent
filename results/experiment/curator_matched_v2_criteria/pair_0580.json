@@ -1,0 +1,73 @@
+{
+  "pair_id": "mofa/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconductor MOFA package (record A) is distributed from the bioFAM/MOFA GitHub repository, which is exactly the repository underlying record B. The repo's own README confirms \"MOFA is available in Bioconductor\" and that the same authors maintain both the R package and the mofapy Python package in one repository, so these are distribution channels of the same project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/bioFAM/MOFA (README News section)",
+      "finding": "The bioFAM/MOFA repository README announces 'MOFA is available in Bioconductor (only for R>=3.6)', linking the GitHub repo to the Bioconductor MOFA package in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioFAM/MOFA (repository structure)",
+      "finding": "The repository contains both the MOFA R package (R/, man/, vignettes/ folders, install via devtools) and the mofapy Python package (mofapy/ folder and setup.py), i.e., one codebase for both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records describe 'Multi-Omics Factor Analysis', use the LGPL-3 license, and share authors (Britta Velten; Ricard Argelaguet).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A describes only the R packages, whereas record B focuses on the mofapy Python package; however both live in the same bioFAM/MOFA repository and are designed to work together, so they are treated as one project.",
+    "Both records correspond to MOFA v1, which has been deprecated in favour of MOFA v2; this does not affect the A-vs-B identity."
+  ],
+  "criterion": 2,
+  "seconds": 35.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/MOFA",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioFAM/MOFA",
+      "loaded": true,
+      "final": "https://github.com/bioFAM/MOFA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/MOFA",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioFAM/MOFA",
+      "final": "https://github.com/bioFAM/MOFA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 19701,
+    "output_tokens": 1567
+  }
+}

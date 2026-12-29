@@ -1,0 +1,56 @@
+{
+  "pair_id": "amos/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe AMOS, the open-source whole genome assembler hosted at amos.sourceforge.net; record A (biotools) points to the same SourceForge project and wiki page that record B (SourceForge/bioconda) distributes. The Bioconda recipe even cross-links to the biotools record, confirming shared identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Web / B.Web",
+      "finding": "Both records use the same SourceForge AMOS wiki URL (http://amos.sourceforge.net/wiki/index.php/AMOS) as homepage/documentation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/amos/README.html",
+      "finding": "The Bioconda recipe for amos links to the same SourceForge wiki page and to https://bio.tools/amos (the biotools record), connecting the bioconda recipe to record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Identical descriptions: 'A Modular, Open-Source whole genome assembler' (B adds only version 3.1.0 and Artistic License details).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 22.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/amos/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/amos/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/amos/README.html",
+      "final": "https://bioconda.github.io/recipes/amos/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5529,
+    "output_tokens": 429
+  }
+}

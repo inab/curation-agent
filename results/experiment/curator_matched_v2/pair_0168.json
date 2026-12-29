@@ -1,0 +1,83 @@
+{
+  "pair_id": "cnv/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is PennCNV, a Perl/C HMM-based CNV detection tool from the WGLab/PennCNV website, while record B is CNV Workshop, a distinct web-enabled platform for CNV analysis hosted on the \"cnv\" SourceForge project. The names \"cnv\" overlap only as a shared abbreviation; the underlying projects, websites URLs, and functionality are distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://penncnv.openbioinformatics.org/en/latest/",
+      "finding": "PennCNV is a Perl/C hidden Markov model tool for CNV detection from SNP genotyping arrays (Illumina/Affymetrix), published in Genome Research 2007, with related PennCNV2/PennCNVV3 tools; it is not implemented as a web platform.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://cnv.sourceforge.net/",
+      "finding": "The site for record B's URL identifies it as 'CNV Workshop: A web-enabled platform for analyzing genome variation such as copy number variation (CNV)', with a Subversion repository on SourceForge, cluster computation, and a GBrowse/UCSC web interface — a completely different tool from PennCNV.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B points to https://sourceforge.net/projects/cnv, whose homepage (cnv.sourceforge.net) describes CNV Workshop, associated with the BMC Bioinformatics manuscript noted in B's description.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A label and web field",
+      "finding": "Record A is labeled PennCNV and links to the PennCNV project website, tying A to the PennCNV tool rather than CNV Workshop.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's description mentions Snakemake automation, which does not match the official PennCNV site; however, the label and website clearly identify A as PennCNV, so the pair-level verdict is unaffected."
+  ],
+  "seconds": 16.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://cnv.sourceforge.net/",
+      "loaded": true,
+      "final": "http://cnv.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://cnv.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://cnv.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://penncnv.openbioinformatics.org/",
+      "loaded": true,
+      "final": "https://penncnv.openbioinformatics.org/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cnv.sourceforge.net/",
+      "final": "http://cnv.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://penncnv.openbioinformatics.org/",
+      "final": "https://penncnv.openbioinformatics.org/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4901,
+    "output_tokens": 739
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "pair_id": "pash/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Baylor's Pash read-mapping software: the Bioconda recipe for \"pash\" explicitly cross-links to bio.tools/pash, which is exactly record A (same name, description, and authors Norwig-Eastaugh and Milosavljevic), and B's description matches the Pash 3.0 paper (Coarfa et al. 2010) hosted on the Baylor download page in record A. The Bismark homepage URL in record B appears to be an erroneous metadata field, but the biotools cross-link and shared functionality tie both records to the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bio.tools/pash",
+      "finding": "bio.tools/pash is identical to record A: name 'PASH', authors Elke Norwig-Eastaugh and Aleksandar Milosavljevic, same description, and links to the Baylor download page http://www.brl.bcm.tmc.edu/pash/pashDownload.rhtml.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pash/README.html",
+      "finding": "The Bioconda recipe for pash (record B) lists 'biotools: pash' as a cross-reference, directly connecting the Bioconda package to the bio.tools entry described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pash/README.html",
+      "finding": "Record B's description ('A versatile software package for read mapping and integrative analysis of genomic and epigenomic variation using massively parallel DNA sequencing') is the title/abstract of the Pash 3.0 paper (Coarfa et al. 2010, PMID 21092284) cited on the Baylor download page from record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.brl.bcm.tmc.edu/pash/pashDownload.rhtml",
+      "finding": "The Baylor page describes Pash as BCM-licensed positional-hashing sequence-comparison software and links to genboree.org (Baylor-affiliated), the host of record B's download URL genboree.org/pash-supp/pash-3.0.6.2.tar.gz.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'Web' field",
+      "finding": "Record B lists the Bismark project homepage (bioinformatics.bbsrc.ac.uk/projects/bismark), which is a different bisulfite aligner; this appears to be a metadata error and does not correspond to the pash package's own identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The genboree.org download URL could not be directly inspected (binary tarball); its Baylor/Genboree connection is inferred from the Baylor lab pages linking to genboree.org.",
+    "Record B's Bismark homepage URL is likely erroneous metadata and was not confirmed as describing the Bioconda pash package."
+  ],
+  "seconds": 31.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/pash/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pash/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.brl.bcm.tmc.edu/pash/pashDownload.rhtml",
+      "loaded": true,
+      "final": "http://www.brl.bcm.tmc.edu/pash/pashDownload.rhtml",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/pash",
+      "loaded": true,
+      "final": "https://bio.tools/pash",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/pash/README.html",
+      "final": "https://bioconda.github.io/recipes/pash/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.brl.bcm.tmc.edu/pash/pashDownload.rhtml",
+      "final": "http://www.brl.bcm.tmc.edu/pash/pashDownload.rhtml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/pash",
+      "final": "https://bio.tools/pash",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12158,
+    "output_tokens": 1309
+  }
+}

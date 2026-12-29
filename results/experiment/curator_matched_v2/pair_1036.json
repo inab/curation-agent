@@ -1,0 +1,98 @@
+{
+  "pair_id": "transabyss/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (bcgsc.ca Trans-ABySS page) and record B's GitHub/bioconda package both describe Trans-ABySS, the de novo RNA-seq transcriptome assembly pipeline from Canada's Michael Smith Genome Sciences Centre (bcgsc/BirolLab GitHub repo), with matching names, descriptions, and overlapping version histories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.bcgsc.ca/resources/software/trans-abyss (redirect of http://www.bcgsc.ca/platform/bioinfo/software/trans-abyss)",
+      "finding": "Record A's web page is the GSC's Trans-ABySS software page, which links to the same GitHub releases (github.com/bcgsc/transabyss) and describes the transabyss/transabyss-merge applications.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bcgsc/transabyss",
+      "finding": "The GitHub repository linked from B is 'Trans-ABySS — de novo assembly of RNAseq data using ABySS', from Canada's Michael Smith Genome Sciences Centre, matching B's description and version set (releases 2.0.1, 2.0.0, 1.5.x).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/transabyss/README.html",
+      "finding": "The Bioconda recipe 'transabyss' points its homepage to the same GitHub repository (BirolLab/transabyss) and lists the same versions B cites.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and record B description",
+      "finding": "A's 'de novo short-read transcriptome assembly and analyses' and B's 'de novo assembly of RNA-seq data using ABySS' describe the same pipeline (Trans-ABySS).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.bcgsc.ca/resources/software/trans-abyss",
+      "finding": "The GSC release history (2.0.1 in 2018, 1.5.x in 2014-2016) matches B's version list, and the GSC page links directly to the bcgsc/transabyss GitHub releases that B references.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists author Readman Chiu, while record B lists current maintainers (Coombe, Nip, etc.); this reflects Trans-ABySS's history (Chiu was an early developer) rather than a different project, and the bcgsc.ca page ties both to the same software.",
+    "Record A's original bcgsc.ca URL now redirects to a general software page rather than the standalone tool page, but the content clearly describes the same Trans-ABySS pipeline."
+  ],
+  "seconds": 73.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bcgsc/transabyss",
+      "loaded": true,
+      "final": "https://github.com/BirolLab/transabyss",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/transabyss/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/transabyss/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bcgsc.ca/platform/bioinfo/software/trans-abyss",
+      "loaded": true,
+      "final": "https://www.bcgsc.ca/resources/software/trans-abyss",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bcgsc/transabyss",
+      "final": "https://github.com/BirolLab/transabyss",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/transabyss/README.html",
+      "final": "https://bioconda.github.io/recipes/transabyss/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.bcgsc.ca/platform/bioinfo/software/trans-abyss",
+      "final": "https://www.bcgsc.ca/resources/software/trans-abyss",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18935,
+    "output_tokens": 1411
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "pair_id": "discovardenovo/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Broad Institute's DISCOVAR de novo genome assembler: the names differ only by underscores (discovar_de_novo vs discovardenovo), the descriptions match (\"de novo assemblies for both large and small genomes\"), both point to the same Broad Institute project site (broadinstitute.org/software/discovar), and record B's download is the Broad FTP source tarball DiscovarDeNovo/discovardenovo-52488.tar.gz, confirming the bioconda package builds record A's software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A points to http://www.broadinstitute.org/software/discovar/blog/, the DISCOVAR de novo project page at the Broad Institute.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "B points to https://www.broadinstitute.org/software/discovar/, the same Broad Institute DISCOVAR project site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B description fields",
+      "finding": "Both descriptions state the tool performs de novo assembly of large and small genomes; A additionally notes it does not call variants, consistent with DISCOVAR de novo (the assembly-only component of DISCOVAR).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download field",
+      "finding": "B's source tarball is ftp://ftp.broadinstitute.org/pub/crd/DiscovarDeNovo/latest_source_code/discovardenovo-52488.tar.gz, tying the bioconda package directly to the Broad's DISCOVAR de novo source code.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A labels / Record B name",
+      "finding": "Names/labels 'DISCOVAR de novo' (A) and 'discovardenovo' (B) are the same identifier modulo spacing/underscores.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Broad Institute web pages (record A's blog URL and record B's project URL) and the bioconda README page were inaccessible, so corroborating live sources could not be retrieved.",
+    "Record A lists no version or author, so version-level correspondence between A (no version) and B (version 52488) could not be checked directly."
+  ],
+  "seconds": 14.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "status": 404
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.broadinstitute.org/software/discovar/",
+      "loaded": true,
+      "final": "https://www.broadinstitute.org/software/discovar/",
+      "status": 403
+    },
+    {
+      "requested": "https://www.broadinstitute.org/software/discovar/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "final": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.broadinstitute.org/software/discovar/",
+      "final": "https://www.broadinstitute.org/software/discovar/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3295,
+    "output_tokens": 906
+  }
+}

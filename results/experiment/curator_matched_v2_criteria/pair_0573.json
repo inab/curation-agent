@@ -1,0 +1,58 @@
+{
+  "pair_id": "mitohifi/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to MitoHiFi, the PacBio HiFi mitogenome assembly pipeline by Marcela Uliano-Silva: record A is the bio.tools entry for the GitHub project, and record B is the Galaxy toolshed wrapper of the same tool (versions 3.x matching the repository's v3.2.3 release).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools) name/description",
+      "finding": "MitoHiFi: find, circularise and annotate mitogenome from PacBio assemblies, GitHub URL https://github.com/marcelauliano/MitoHiFi",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolshed)",
+      "finding": "Galaxy wrapper named mitohifi, described as 'Assembly mitogenomes from Pacbio HiFi reads', versions 3.2.3+galaxy0 and 3+galaxy0",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marcelauliano/MitoHiFi",
+      "finding": "GitHub README describes MitoHiFi v3.2.2/v3.2.3, a python pipeline that assembles mitogenomes from Pacbio HiFi reads, MIT license, matching both records' descriptions and versions",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B does not explicitly list the GitHub URL, but the matching name, purpose and version scheme (3.x) of the Galaxy wrapper are consistent with the same underlying tool."
+  ],
+  "criterion": 2,
+  "seconds": 11.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marcelauliano/MitoHiFi",
+      "loaded": true,
+      "final": "https://github.com/marcelauliano/MitoHiFi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marcelauliano/MitoHiFi",
+      "final": "https://github.com/marcelauliano/MitoHiFi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10552,
+    "output_tokens": 562
+  }
+}

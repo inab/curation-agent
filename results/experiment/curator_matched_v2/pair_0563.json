@@ -1,0 +1,106 @@
+{
+  "pair_id": "miamexpress/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MIAMExpress, an EBI microarray data submission tool: record A's SourceForge project \"MIAMExpress\" explicitly lists http://www.ebi.ac.uk/miamexpress/ as its web site, which is the same EBI MIAMExpress tool referenced by record B's EBI pages and description, and the descriptions (\"Submission tool for Microarray experiments\" vs \"Compliant microarray data submission tool\") match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/miamexpress",
+      "finding": "The SourceForge project MIAMExpress is a 'Submission tool for Microarray experiments' and its 'MIAMExpress Web Site' (external site) is http://www.ebi.ac.uk/miamexpress/, the exact web URL listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (Name, Web, Repository, Description)",
+      "finding": "Record A names the tool 'miamexpress' with web http://www.ebi.ac.uk/miamexpress/ and a SourceForge repository, described as a microarray experiment submission tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (Name, Web, Description, Labels)",
+      "finding": "Record B names the tool 'MIAMExpress' at EBI (www.ebi.ac.uk/microarray/MIAMExpress/miamexpress.html), described as a compliant microarray data submission tool, matching the same EBI MIAMExpress submission tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.ebi.ac.uk/microarray/MIAMExpress/miamexpress.html",
+      "finding": "The EBI MIAMExpress page now redirects to the ArrayExpress/BioStudies functional genomics collection at EMBL-EBI, consistent with MIAMExpress having been EBI's microarray submission tool feeding ArrayExpress; the live ArrayExpress site no longer describes the retired tool directly.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original EBI MIAMExpress pages are retired/redirected, so the direct link between A's web URL and B's EBI pages is corroborated indirectly via the SourceForge project listing rather than a live cross-reference.",
+    "Both records lack version or publication details that could further corroborate the match."
+  ],
+  "seconds": 18.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/miamexpress",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/miamexpress",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/miamexpress",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/miamexpress/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/miamexpress/",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/miamexpress/",
+      "status": 500
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/miamexpress/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/microarray/MIAMExpress/miamexpress.html",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/miamexpress",
+      "final": "https://sourceforge.net/projects/miamexpress",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/miamexpress/",
+      "final": "https://www.ebi.ac.uk/miamexpress/",
+      "status": 500,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_500",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.ebi.ac.uk/microarray/MIAMExpress/miamexpress.html",
+      "final": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 7495,
+    "output_tokens": 804
+  }
+}

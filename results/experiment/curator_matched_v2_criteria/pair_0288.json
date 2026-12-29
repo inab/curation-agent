@@ -1,0 +1,88 @@
+{
+  "pair_id": "evosim/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records point to distinct SourceForge projects pages: \"evosim\" is a Linux/Python project by soundblaster01 simulating simple creatures, while \"evo-sim\" is a Mac OS X/Objective-C Cocoa application by de-ivo on hand-held evolution — different maintainers, languages, platforms and registration dates.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/evosim",
+      "finding": "evosim: Python, Linux, X11 interface, maintained by soundblaster01, registered 2006-06-19",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/evo-sim",
+      "finding": "evo-sim (display name 'Evolution'): Objective-C, Mac, Cocoa (MacOS X) interface, maintained by de-ivo, registered 2004-12-07",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://evo-sim.sourceforge.io/",
+      "finding": "evo-sim description: 'hand-held evolution' using Mac OS X Cocoa",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "evosim goal: multiprocessor/host simulation of simple life forms in world environments",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 14.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://evosim.sourceforge.io/",
+      "loaded": true,
+      "final": "https://evosim.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://evosim.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/evosim/",
+      "status": 200
+    },
+    {
+      "requested": "https://evo-sim.sourceforge.io/",
+      "loaded": true,
+      "final": "https://evo-sim.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://evo-sim.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/evo-sim/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://evosim.sourceforge.io/",
+      "final": "https://evosim.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://evo-sim.sourceforge.io/",
+      "final": "https://evo-sim.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8676,
+    "output_tokens": 513
+  }
+}

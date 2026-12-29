@@ -1,0 +1,107 @@
+{
+  "pair_id": "sparc/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to the JGI/LBL Spark-based read clustering tool (author Zhong Wang, Unlicense, Bitbucket jgi-sparc), while record B points to Chengxi Ye's Sparc sparsity-based consensus algorithm (github.com/yechengxi/Sparc, MIT, C++). Distinct repositories, authors, licenses, and functionality (clustering vs. consensus) show they are different software that merely share the name \"sparc\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's canonical repository is https://bitbucket.org/berkeleylab/jgi-sparc/, with author Zhong Wang (LBL) and Unlicense; described as an Apache Spark based read clustering tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B's canonical repository is https://github.com/yechengxi/Sparc by Chengxi Ye, MIT-licensed, described as a sparsity-based consensus algorithm for long erroneous sequencing reads.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/yechengxi/Sparc",
+      "finding": "The B repository README confirms it is 'Sparc: a sparsity-based consensus algorithm for long erroneous sequencing reads' by Chengxi Ye, C++ codebase with MIT license, matching record B and sharing nothing with A's clustering tool beyond the name.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, version/author fields",
+      "finding": "A lists version None with author Zhong Wang; B lists version tied to bioconda and author Chengxi Ye — no overlap in authors, versions, or repositories.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket page for record A's repository (jgi-sparc) was inaccessible, so A's tool was characterized only from its record metadata; however, the differing repositories, authors, licenses, and functionality are sufficient to distinguish the records."
+  ],
+  "seconds": 22.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/yechengxi/Sparc",
+      "loaded": true,
+      "final": "https://github.com/yechengxi/Sparc",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/berkeleylab/jgi-sparc/",
+      "loaded": true,
+      "final": "https://id.atlassian.com/login?application=bitbucket&continue=https%3A%2F%2Fbitbucket.org%2Faccount%2Fsignin%2F%3Fnext%3D%252Fberkeleylab%252Fjgi-sparc%252F%26redirectCount%3D1",
+      "status": 202
+    },
+    {
+      "requested": "https://bitbucket.org/berkeleylab/jgi-sparc/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bitbucket.org/berkeleylab/jgi-sparc/src/master/README.md",
+      "loaded": true,
+      "final": "https://bitbucket.org/berkeleylab/jgi-sparc/src/master/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://bitbucket.org/berkeleylab/jgi-sparc/src/master/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/yechengxi/Sparc",
+      "final": "https://github.com/yechengxi/Sparc",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/berkeleylab/jgi-sparc/",
+      "final": "https://id.atlassian.com/login?application=bitbucket&continue=https%3A%2F%2Fbitbucket.org%2Faccount%2Fsignin%2F%3Fnext%3D%252Fberkeleylab%252Fjgi-sparc%252F%26redirectCount%3D1",
+      "status": 202,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bitbucket.org/berkeleylab/jgi-sparc/src/master/README.md",
+      "final": "https://bitbucket.org/berkeleylab/jgi-sparc/src/master/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10093,
+    "output_tokens": 724
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pair_id": "gendb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GenDB, the same Perl-based prokaryotic genome annotation system: the SourceForge project is administered by \"folkermeyer\" (Folker Meyer), who is also listed as an author in the bio.tools record, and both describe the same GPL-licensed framework for annotating prokaryote genomes (originally developed at Bielefeld, later continued at the JLU Giessen service, which also closed after 20 years).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gendb",
+      "finding": "The SourceForge GenDB project is brought to you by user 'folkermeyer' (Folker Meyer), matching the bio.tools author listing Folker Meyer.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gendb",
+      "finding": "SourceForge summary describes a Perl/MySQL/Apache system for annotation of prokaryote genomes, matching the bio.tools description of a genome annotation system for prokaryotic genomes; both GPL-2.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "finding": "The Giessen-hosted GenDB site states the GenDB web service has been discontinued after over 20 years, consistent with the long-running same GenDB project (Bielefeld/Giessen) as in the SourceForge record.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gendb",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gendb",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gendb",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gendb/",
+      "status": 200
+    },
+    {
+      "requested": "http://gendb.computational.bio/",
+      "loaded": true,
+      "final": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gendb",
+      "final": "https://sourceforge.net/projects/gendb",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://gendb.computational.bio/",
+      "final": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7823,
+    "output_tokens": 684
+  }
+}

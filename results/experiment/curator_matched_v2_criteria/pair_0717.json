@@ -1,0 +1,64 @@
+{
+  "pair_id": "plantseg/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PlantSeg, a tool for cell instance segmentation of densely packed 3D volumetric images. Record B's linked repository (https://github.com/hci-unihd/plant-seg) is the same repository referenced in record A, confirming the Galaxy wrapper packages the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A lists the repository https://github.com/hci-unihd/plant-seg for the PlantSeg cell-segmentation tool",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B links array",
+      "finding": "Record B (Galaxy) links to the same GitHub repository https://github.com/hci-unihd/plant-seg",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels",
+      "finding": "Galaxy label 'Perform segmentation in densely packed 3-D volumetric images' matches A's description of PlantSeg's cell instance segmentation in densely packed 3D volumes",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hci-unihd/plant-seg",
+      "finding": "The repository now resolves to kreshuklab/panseg and its README states the project 'started 2020 as PlantSeg' and was renamed PanSeg for the 2.0 release, i.e., the same codebase, not a different project",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record's version (1.8.1+galaxy0) predates the 2.0 PanSeg rename, but version differences do not affect identity (criterion 3)."
+  ],
+  "criterion": 2,
+  "seconds": 12.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hci-unihd/plant-seg",
+      "loaded": true,
+      "final": "https://github.com/kreshuklab/panseg",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hci-unihd/plant-seg",
+      "final": "https://github.com/kreshuklab/panseg",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9782,
+    "output_tokens": 637
+  }
+}

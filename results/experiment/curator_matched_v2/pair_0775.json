@@ -1,0 +1,98 @@
+{
+  "pair_id": "pycogent/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the same PyCogent project: A's SourceForge page explicitly names the PyCogent project, its website www.pycogent.org, and maintainer gavin_huttley, while B (bio.tools) lists pycogent.org as its website, describes the same genomic-biology Python library, and names Gavin Huttley as author — matching the SourceForge maintainers. The shared project website and matching maintainer/author are decisive.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pycogent",
+      "finding": "SourceForge project page for PyCogent states the project's website is http://www.pycogent.org and lists maintainers including gavin_huttley and rob_knight; matches record A's description and web URL.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B lists author Gavin Huttley (gavin.huttley@anu.edu.au) and unimelb.edu.au, matching the SourceForge maintainer gavin_huttley for the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field http://pycogent.org/",
+      "finding": "B's web URL (pycogent.org) is the same site referenced by the SourceForge PyCogent project page (www.pycogent.org).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.pycogent.org/ and http://pycogent.org/install.html",
+      "finding": "The pycogent.org website now redirects to unrelated content, so no live confirmation from the project site itself; identity rests on the SourceForge page's cross-reference and matching authorship.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The original pycogent.org website is no longer accessible (redirects to unrelated content), so its content could not directly confirm either record.",
+    "The GitHub repository http://github.com/pycogent/pycogent was not inspected, but it was not necessary for the verdict."
+  ],
+  "seconds": 19.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.pycogent.org/",
+      "loaded": true,
+      "final": "https://calchannel.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pycogent",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/pycogent",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pycogent",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pycogent/",
+      "status": 200
+    },
+    {
+      "requested": "http://pycogent.org/install.html",
+      "loaded": true,
+      "final": "https://calchannel.com/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.pycogent.org/",
+      "final": "https://calchannel.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/pycogent",
+      "final": "https://sourceforge.net/projects/pycogent",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://pycogent.org/install.html",
+      "final": "https://calchannel.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 13488,
+    "output_tokens": 804
+  }
+}

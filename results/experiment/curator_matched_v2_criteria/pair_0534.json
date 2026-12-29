@@ -1,0 +1,88 @@
+{
+  "pair_id": "medlineranker/web",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the MedlineRanker web server for ranking Medline/PubMed abstracts without expert knowledge, share the same author (Jean Fred Fontaine, fontaine@uni-mainz.de), and point to the same CBDM Mainz group's web server (one under the developer's personal CBDM page and one under the group's cbdm.uni-mainz.de domain).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A / Authors; B / Authors",
+      "finding": "Both records list Jean Fred Fontaine (fontaine@uni-mainz.de) as author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A / Description; B / Description",
+      "finding": "Descriptions are nearly identical: ranking of Medline abstracts / statistical ranking of PubMed abstracts for a topic of interest without expert knowledge (Medline and PubMed abstracts refer to the same corpus).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A / Web; B / Web",
+      "finding": "A points to cbdm-01.zdv.uni-mainz.de/~jfontain and B to cbdm.uni-mainz.de/medlineranker, both within the CBDD/CBDM Uni-Mainz infrastructure, consistent with the same web server listed under different URLs.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Both web server URLs could not be opened to verify they resolve to the same MedlineRanker service; the decision rests on matching name, author, description and institutional domains."
+  ],
+  "criterion": 2,
+  "seconds": 11.8,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://cbdm-01.zdv.uni-mainz.de/~jfontain/cms/?page_id=4",
+      "loaded": true,
+      "final": "https://cbdm-01.zdv.uni-mainz.de/~jfontain/cms/?page_id=4",
+      "status": 404
+    },
+    {
+      "requested": "http://cbdm-01.zdv.uni-mainz.de/~jfontain/cms/?page_id=4",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://cbdm.uni-mainz.de/medlineranker",
+      "loaded": true,
+      "final": "https://cbdm-01.zdv.uni-mainz.de/~jfontain/cms/",
+      "status": 404
+    },
+    {
+      "requested": "http://cbdm.uni-mainz.de/medlineranker",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cbdm-01.zdv.uni-mainz.de/~jfontain/cms/?page_id=4",
+      "final": "https://cbdm-01.zdv.uni-mainz.de/~jfontain/cms/?page_id=4",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://cbdm.uni-mainz.de/medlineranker",
+      "final": "https://cbdm-01.zdv.uni-mainz.de/~jfontain/cms/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4232,
+    "output_tokens": 634
+  }
+}

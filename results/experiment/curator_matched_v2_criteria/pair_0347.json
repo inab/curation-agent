@@ -1,0 +1,70 @@
+{
+  "pair_id": "gdsctools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe packages the PyPI distribution of gdsctools, and the readthedocs documentation confirms it is the same project (version 1.0.1, installable via pip/bioconda, authors Cokelaer, Garnett, Saez-Rodriguez). Both records describe the same GDSC pharmacogenomics analysis tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://gdsctools.readthedocs.io/en/master/",
+      "finding": "GDSCTools docs show current version 1.0.1, install via 'pip install gdsctools' and 'conda install gdsctools', with PyPI link and authors Thomas Cokelaer, Mathew Garnett, Julio Saez-Rodriguez.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gdsctools/README.html",
+      "finding": "Bioconda recipe gdsctools homepage is http://pypi.python.org/pypi/gdsctools with version 1.0.1 and BSD license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / record B name",
+      "finding": "Both records describe the GDSC drug-response analysis tool (ANOVA, IC50, genomic features); descriptions are consistent ('Mining pharmacogenomic interactions in cancer' vs 'tools to analyse gdsc data (cancerrxgene.org)').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/gdsctools/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gdsctools/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://gdsctools.readthedocs.io/en/master/",
+      "loaded": true,
+      "final": "https://gdsctools.readthedocs.io/en/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/gdsctools/README.html",
+      "final": "https://bioconda.github.io/recipes/gdsctools/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://gdsctools.readthedocs.io/en/master/",
+      "final": "https://gdsctools.readthedocs.io/en/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9204,
+    "output_tokens": 575
+  }
+}

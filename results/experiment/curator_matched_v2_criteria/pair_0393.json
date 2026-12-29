@@ -1,0 +1,72 @@
+{
+  "pair_id": "gxformat2/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the GitHub repository galaxyproject/gxformat2 and record B is a Bioconda recipe for the PyPI package gxformat2 (v0.18.0, within A's version). The jmchilton/gxformat2 URL referenced by both is GitHub's redirect/fork of the very same project, and the Bioconda recipe repository installs the identical gxformat2 Python package (same name, purpose, versions, authors).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Repository / B Repository",
+      "finding": "Both records concern 'gxformat2' (Galaxy Workflow Format 2); B's version 0.18.0 is included in A's version list 0.17.0–0.21.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jmchilton/gxformat2",
+      "finding": "The jmchilton/gxformat2 repository resolves to the same project content as galaxyproject/gxformat2 (it is a fork of galaxyproject/gxformat2, 471 commits behind main, with identical README, files, and history).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/gxformat2",
+      "finding": "galaxyproject/gxformat2 README states the project is installable from PyPI as 'gxformat2' via 'pip install gxformat2' — the same package the Bioconda recipe record wraps.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The two records list different license values (MIT in record A, AFL-3.0-only in record B), likely a metadata inconsistency in the Bioconda recipe rather than a real difference; both repositories display an MIT license."
+  ],
+  "criterion": 2,
+  "seconds": 15.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jmchilton/gxformat2",
+      "loaded": true,
+      "final": "https://github.com/jmchilton/gxformat2",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproject/gxformat2",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/gxformat2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jmchilton/gxformat2",
+      "final": "https://github.com/jmchilton/gxformat2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproject/gxformat2",
+      "final": "https://github.com/galaxyproject/gxformat2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15753,
+    "output_tokens": 641
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pair_id": "hgc/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to the GitHub repo XuegongLab/HGC, whose README explicitly states \"HGC has been published on bioconductor\" and links to bioconductor.org/packages/HGC (record B's package), while record B's description likewise points users to the same GitHub repo for an older-R version. Both describe the same hierarchical graph-based clustering tool for scRNA-seq data from the same group (Zou Ziheng, Kui Hua, XGlab).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/XuegongLab/HGC (README)",
+      "finding": "README states 'HGC has been published on bioconductor' with BiocManager::install('HGC') and links to bioconductor.org/packages/HGC/, matching record B's package",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "finding": "Bioconductor HGC description directs users to https://github.com/XuegongLab/HGC/tree/HGC4oldRVersion, the same GitHub repository as record A's Web field",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html and https://github.com/XuegongLab/HGC",
+      "finding": "Both records describe fast hierarchical graph-based clustering for large-scale single-cell RNA-seq data, with overlapping authors (Zou Ziheng, Kui Hua, XGlab)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's version field is None and its author field is only partially populated, but this does not affect the identity decision"
+  ],
+  "criterion": 2,
+  "seconds": 15.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "status": 200
+    },
+    {
+      "requested": "https://www.github.com/XuegongLab/HGC",
+      "loaded": true,
+      "final": "https://github.com/XuegongLab/HGC",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.github.com/XuegongLab/HGC",
+      "final": "https://github.com/XuegongLab/HGC",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11627,
+    "output_tokens": 661
+  }
+}

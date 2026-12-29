@@ -1,0 +1,83 @@
+{
+  "pair_id": "htsinfer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe htsinfer, the Zavolan lab tool that infers RNA-Seq metadata from Illumina HTS data, distributed via Bioconda and documented at htsinfer.readthedocs.io. A's documentation URL and Bioconda package link match B's repository and distribution channel exactly, and the GitHub repo confirms the same functionality, license, and maintainers.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation/web fields",
+      "finding": "A links to https://htsinfer.readthedocs.io/ and https://anaconda.org/bioconda/htsinfer, and describes a Python tool inferring metadata from bulk Illumina RNA-seq under Apache-2.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/web fields",
+      "finding": "B identifies the GitHub repository https://github.com/zavolanlab/htsinfer with documentation at https://htsinfer.readthedocs.io/ and Bioconda distribution, with versions 0.9.0 through 1.0.0-rc.1.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/htsinfer/README.html",
+      "finding": "The Bioconda recipe page describes 'htsinfer' inferring metadata from Illumina HTS data, homepage zavolanlab/htsinfer, versions matching B's list (0.9.0, 0.11.0, 1.0.0_rc.1).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zavolanlab/htsinfer",
+      "finding": "The GitHub repository readme states 'HTSinfer infers RNA-Seq metadata from Illumina high-throughput sequencing (HTS) data,' is Apache-2.0 licensed, available on Bioconda, with documentation at htsinfer.readthedocs.io, copyright Zavolan lab, University of Basel.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zavolanlab/htsinfer contributors",
+      "finding": "Repo contributors include balajtimate, BorisYourich, rohank63 and AngryMaciek, matching B's listed authors (Máté Balajti, Boris Jurič, Rohan Kandhari, Maciek Bąk).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A lists authors Mihaela Zavolan and Alexander Kanitz while B lists active contributors; this is a maintainer/author field difference, not a distinct-software signal."
+  ],
+  "seconds": 23.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/htsinfer/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/htsinfer/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/zavolanlab/htsinfer",
+      "loaded": true,
+      "final": "https://github.com/zavolanlab/htsinfer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/htsinfer/README.html",
+      "final": "https://bioconda.github.io/recipes/htsinfer/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/zavolanlab/htsinfer",
+      "final": "https://github.com/zavolanlab/htsinfer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11769,
+    "output_tokens": 847
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "trex/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A describes TRex, a multi-animal tracking software at trex.run (authors Walter and Couzin), while B describes T-REX, a phylogenetic tree/reticulogram web server at trex.uqam.ca (Makarenkov et al.). Their websites, authors, functions, and publications are entirely unrelated; they only share a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web URL",
+      "finding": "Record A describes animal-tracking software (multi-animal tracking, markerless identification, posture/visual fields) with website trex.run; its homepage confirms TRex tracking software with eLife paper and github.com/mooch443/trex.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://trex.run/",
+      "finding": "trex.run is the TRex tracking tool by Tristan Walter (eLife 2021, doi:10.7554/eLife.64000).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.trex.uqam.ca/",
+      "finding": "trex.uqam.ca is a UQAM phylogenetics web server (Boc, Diallo, Makarenkov 2012 NAR) for tree inference, reticulogram inference, HGT detection — matching record B's description.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and authors",
+      "finding": "Record B is the phylogenetics T-REX web server by Makarenkov (UQAM), unrelated to the tracking TRex of record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 40.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://trex.run/",
+      "loaded": true,
+      "final": "https://trex.run/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.trex.uqam.ca/",
+      "loaded": true,
+      "final": "https://www.trex.uqam.ca/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://trex.run/",
+      "final": "https://trex.run/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.trex.uqam.ca/",
+      "final": "https://www.trex.uqam.ca/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6222,
+    "output_tokens": 594
+  }
+}

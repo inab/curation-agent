@@ -1,0 +1,77 @@
+{
+  "pair_id": "gmwi2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's only web link points to the bioconda GMWI2 package, which the retrieved bioconda recipe page confirms is the distribution of the GitHub repository danielchang2002/GMWI2 that record B documents; the tool descriptions in A and B match nearly verbatim.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Web field",
+      "finding": "A lists https://anaconda.org/bioconda/GMWI2 as its web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://anaconda.org/bioconda/GMWI2",
+      "finding": "The bioconda GMWI2 package's description, home page (https://github.com/danielchang2002/GMWI2), MIT license, and versions (1.6, 1.5) match record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gmwi2/README.html",
+      "finding": "The bioconda recipe for gmwi2 identifies the package homepage as danielchang2002/GMWI2 (same GitHub repository as record B) and its description matches both A's and B's descriptions verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Description fields",
+      "finding": "Both describe GMWI2 as a command-line tool predicting health status from gut microbiome taxonomic profiles via Lasso-penalized logistic regression, with MetaPhlAn3 profiling and binary presence/absence transformation.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists Jaeyun Sung as an author while record B lists Daniel Chang; this discrepancy was not resolved but the bioconda/GitHub evidence linking the two records is decisive."
+  ],
+  "seconds": 18.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://anaconda.org/bioconda/GMWI2",
+      "loaded": true,
+      "final": "https://anaconda.org/channels/bioconda/packages/GMWI2/overview",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/gmwi2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gmwi2/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://anaconda.org/bioconda/GMWI2",
+      "final": "https://anaconda.org/channels/bioconda/packages/GMWI2/overview",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gmwi2/README.html",
+      "final": "https://bioconda.github.io/recipes/gmwi2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7085,
+    "output_tokens": 664
+  }
+}

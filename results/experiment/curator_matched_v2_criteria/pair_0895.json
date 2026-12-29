@@ -1,0 +1,76 @@
+{
+  "pair_id": "seqstats/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to drostlab/seqstats, an R package for biological sequence statistics by Hajk-Georg Drost, while record B is clwgg/seqstats, a C tool for quick fasta/fastq summary statistics by Clemens Weiss — two unrelated projects that merely share the name \"seqstats\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/drostlab/seqstats",
+      "finding": "R-only repository ('R 100%') by Hajk-Georg Drost providing a framework for biological sequence statistics (genomics null hypotheses/random controls design)",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/clwgg/seqstats",
+      "finding": "C tool (single seqstats.c, built on klib) by Clemens Weiss providing quick summary statistics of fasta/fastq(.gz) files, MIT license",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A record authors/licenses",
+      "finding": "A: GPL-3.0, author Hajk-Georg Drost, R package framework for sequence statistics",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B record authors/licenses",
+      "finding": "B: MIT license, author clwgg (Clemens Weiss), version 1.0.0",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/drostlab/seqstats",
+      "loaded": true,
+      "final": "https://github.com/drostlab/seqstats",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/clwgg/seqstats",
+      "loaded": true,
+      "final": "https://github.com/clwgg/seqstats",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/drostlab/seqstats",
+      "final": "https://github.com/drostlab/seqstats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/clwgg/seqstats",
+      "final": "https://github.com/clwgg/seqstats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8829,
+    "output_tokens": 501
+  }
+}

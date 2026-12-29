@@ -1,0 +1,82 @@
+{
+  "pair_id": "primer3/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same PCR primer design tool, Primer3: the SourceForge project (record A) links to primer3.org as its website, and primer3.org explicitly states the project is \"hosted by GitHub\" at github.com/primer3-org — the same repository and organization used by the Bioconda recipe (record B), whose downloads even come from the same SourceForge project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://primer3.org/",
+      "finding": "Primer3 homepage states the code, web interface and documentation are an open-source community-development project 'hosted by GitHub', linking to https://github.com/primer3-org — the exact repository listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/primer3",
+      "finding": "The SourceForge project (record A's repository) lists http://primer3.org/ as its external website, connecting A's SourceForge project and B's homepage/repository chain.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B download URLs",
+      "finding": "The Bioconda recipe's source tarballs (e.g. primer3-2.0.0-alpha.tar.gz) are hosted under the same SourceForge project https://sourceforge.net/projects/primer3 that record A points to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B descriptions",
+      "finding": "Both records describe the same tool for PCR primer design from DNA sequence with near-identical wording (mispriming libraries, sequence quality data, internal oligos).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://primer3.org/",
+      "loaded": true,
+      "final": "https://primer3.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/primer3",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/primer3",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/primer3",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/primer3/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://primer3.org/",
+      "final": "https://primer3.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/primer3",
+      "final": "https://sourceforge.net/projects/primer3",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8089,
+    "output_tokens": 551
+  }
+}

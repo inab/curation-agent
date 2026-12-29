@@ -1,0 +1,83 @@
+{
+  "pair_id": "depicter/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the DEPICTER disorder-prediction server from the Biomine/Kurgan lab at VCU, while record B (GitHub-confirmed) is a promoter-prediction tool using capsule neural networks from Monash; they share only a similar name but differ in function, authors, and hosting institutions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is described as 'Intrinsic disorder and disorder function prediction server' from the Biomine lab, hosted at biomine.cs.vcu.edu",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is described as 'a tool for computational identification of eukaryotic promoters based on cascaded deep capsule neural networks'",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zhuyaner/Depicter",
+      "finding": "The B GitHub repository is about predicting eukaryotic promoters (TATA+/TATA- for Human, Mouse, Arabidopsis, Drosophila), with capsule network code, confirming B's promoter-prediction function",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://biomine.cs.vcu.edu/server-handler/?type=servers&target=DEPICTER/",
+      "finding": "The A website belongs to the Biomine Kurgan Lab at Virginia Commonwealth University, an unrelated lab and institution from B's Monash authors",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B's authors (Jiangning Song, Cangzhi Jia, zhuyaner) are Monash-affiliated and share no overlap with A's VCU Biomine lab",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A server page content was only reachable via a cookie-consent interstitial and did not display the tool description directly; the distinction relies on the record descriptions and the confirmed B repository"
+  ],
+  "seconds": 17.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://biomine.cs.vcu.edu/servers/DEPICTER/",
+      "loaded": true,
+      "final": "https://biomine.cs.vcu.edu/server-handler/?type=servers&target=DEPICTER/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/zhuyaner/Depicter",
+      "loaded": true,
+      "final": "https://github.com/zhuyaner/Depicter",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://biomine.cs.vcu.edu/servers/DEPICTER/",
+      "final": "https://biomine.cs.vcu.edu/server-handler/?type=servers&target=DEPICTER/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/zhuyaner/Depicter",
+      "final": "https://github.com/zhuyaner/Depicter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7131,
+    "output_tokens": 617
+  }
+}

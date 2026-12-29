@@ -1,0 +1,84 @@
+{
+  "pair_id": "seqfold/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes SeqFold from the Ouyang Lab (Jackson Laboratory), which reconstructs RNA secondary structures transcriptome-wide from experimental high-throughput probing data, while record B describes Lattice Automation's seqfold, a Python/Rust tool computing minimum-free-energy nucleic acid folding from sequence alone. The two share only the name: different authors, websites, functionality, and codebases, with no documented relationship.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field: http://ouyanglab.jax.org/seqfold/",
+      "finding": "Record A points to the Ouyang Lab (Jackson Laboratory) SeqFold project; description covers RNA structurome reconstruction from experimental high-throughput data.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository: https://github.com/Lattice-Automation/seqfold",
+      "finding": "Record B identifies Lattice Automation's seqfold, an MFE nucleic acid folding tool (Rust/PyO3, MIT) by Joshua Timmons et al., distributed on PyPI and bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Lattice-Automation/seqfold",
+      "finding": "The GitHub README describes seqfold as an open-source minimalist alternative to mfold/UNAFold for predicting MFE secondary structure from an input sequence; no mention of Ouyang Lab, experimental probing data, or RNA structurome reconstruction.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version fields (0.7.x–0.9.0) and author list",
+      "finding": "Record B's author list (Joshua Timmons, Guzman Vigliecca, Jonas Hagenberg) and version history correspond to the Lattice Automation project, with no connection to the Ouyang Lab SeqFold in record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (http://ouyanglab.jax.org/seqfold/) is unavailable ('Page content unavailable'), so record A's description could not be confirmed directly from the source; the distinction rests on record A's own metadata describing Ouyang Lab's experimental-data SeqFold versus record B's confirmed Lattice Automation folding tool."
+  ],
+  "seconds": 67.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://ouyanglab.jax.org/seqfold/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ouyanglab.jax.org/seqfold/"
+    },
+    {
+      "requested": "http://ouyanglab.jax.org/seqfold/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/Lattice-Automation/seqfold",
+      "loaded": true,
+      "final": "https://github.com/Lattice-Automation/seqfold",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ouyanglab.jax.org/seqfold/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ouyanglab.jax.org/seqfold/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/Lattice-Automation/seqfold",
+      "final": "https://github.com/Lattice-Automation/seqfold",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9338,
+    "output_tokens": 999
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "pair_id": "molgenis/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MOLGENIS, the model-driven life-science database framework of Morris Swertz and colleagues at University Medical Center Groningen. The SourceForge project referenced by record A lists \"mswertz\" as maintainer and links to www.molgenis.org as its official web site, while record B lists the same website and Morris Swertz (m.a.swertz@rug.nl) as author — directly connecting both records to the same project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Repository field",
+      "finding": "Points to the SourceForge project 'MOLGENIS model-driven database platform', whose description matches record A's description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/molgenis",
+      "finding": "SourceForge project page states it is 'brought to you by: mswertz' and lists 'MOLGENIS model-driven database platform Web Site (external site) http://www.molgenis.org/', identifying record A's software as the Swertz/MOLGENIS project at molgenis.org.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Web and Authors fields",
+      "finding": "Record B lists web site https://molgenis.org/ and author Morris Swertz (m.a.swertz@rug.nl), matching the SourceForge maintainer 'mswertz' and the official project website.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://molgenis.org/",
+      "finding": "Current molgenis.org confirms MOLGENIS is hosted by UMCG (University Medical Center Groningen), is open source under LGPLv3, and cites Swertz et al. publications — consistent with both records' authorship and license (record B: LGPL-3.0).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project was last updated in 2013, whereas the current molgenis.org describes the modern EMX2-era platform; the two records may describe the software at different points in its evolution, though the project lineage, name, website, and authorship are identical."
+  ],
+  "seconds": 20.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/molgenis",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/molgenis",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/molgenis",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/molgenis/",
+      "status": 200
+    },
+    {
+      "requested": "https://molgenis.org/",
+      "loaded": true,
+      "final": "https://molgenis.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/molgenis",
+      "final": "https://sourceforge.net/projects/molgenis",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://molgenis.org/",
+      "final": "https://molgenis.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10198,
+    "output_tokens": 1082
+  }
+}

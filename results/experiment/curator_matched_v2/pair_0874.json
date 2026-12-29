@@ -1,0 +1,81 @@
+{
+  "pair_id": "scmerge/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's Web link is the scSEGIndex reference page of the scMerge package documentation (sydneybiox.github.io/scMerge/reference/scSEGIndex.html), and record B identifies the Bioconductor/GitHub package scMerge (SydneyBioX/scMerge) whose documentation site is the same site (sydneybiox.github.io/scMerge). A's description text is drawn verbatim from that scSEGIndex documentation page, so both records describe the same R package, scMerge.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "A's only web link is https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html, a page within the scMerge package documentation site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "finding": "The page is titled 'scMerge 1.19.0' and documents the scSEGIndex function whose text matches A's description verbatim ('Single Cell Stably Express Gene Index', Lin et al. 2019, contact bioinformatics@maths.usyd.edu.au context).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SydneyBioX/scMerge",
+      "finding": "The GitHub repository SydneyBioX/scMerge (record B's repository) has homepage https://sydneybiox.github.io/scMerge/, is the Bioconductor scMerge package ('scMerge is available on Bioconductor'), and describes merging/normalising single-cell RNA-Seq datasets and SEG identification — matching A's functionality and B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Repository and Web fields",
+      "finding": "B lists https://github.com/SydneyBioX/scMerge and https://sydneybiox.github.io/scMerge/, the same documentation site A's link belongs to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Authors field vs. scMerge publications",
+      "finding": "A's authors (Jean Y. H. Yang, Pengyi Yang) are among the scMerge PNAS paper authors (Pengyi Yang, Jean Y. H. Yang, per the repository's References), linking A to the same project's team.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "loaded": true,
+      "final": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/SydneyBioX/scMerge",
+      "loaded": true,
+      "final": "https://github.com/SydneyBioX/scMerge",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "final": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/SydneyBioX/scMerge",
+      "final": "https://github.com/SydneyBioX/scMerge",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12779,
+    "output_tokens": 893
+  }
+}

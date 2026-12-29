@@ -1,0 +1,116 @@
+{
+  "pair_id": "greylag/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify a freely available MS/MS peptide search engine named \"greylag\", a distinctive name shared by no other tool in the retrieved material; record A is confirmed by the SourceForge project page and homepage (tandem mass spectral peptide identification, GPL, written by Mike Coleman), while record B's bio.tools entry describes the same function (\"Free MS/MS search engine\") with SEQUEST-format output that matches greylag's SQT/SEQUEST-style output. The connection is inferred from corroborating distinctive details rather than a direct cross-reference, since greylag.org is unreachable.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://greylag.sourceforge.net/",
+      "finding": "Record A's website describes greylag as Free Software for MS/MS peptide identification by sequence database search, producing SQT (SEQUEST) output, written in Python/C++. This identifies the software in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/greylag",
+      "finding": "SourceForge project page confirms record A: 'Tandem Mass spectral peptide identification and validation software... Written in Python for simplicity, with performance-critical sections in C++', maintained by mkc, GPLv2.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (biotools)",
+      "finding": "Record B describes greylag as a 'Free MS/MS search engine' with SEQUEST .out output for peptide identification, matching the functionality and output format of record A's greylag.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the distinctive name 'greylag' for an MS/MS peptide identification tool; no other software with this name/function was found in the retrieved sources.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "http://greylag.org/ (record B's website) is unreachable ('Page content unavailable'), so the bio.tools web link could not be directly tied to the SourceForge project.",
+    "No explicit cross-reference (e.g., a publication, author, or homepage link) directly connecting the bio.tools record to the SourceForge project was available."
+  ],
+  "seconds": 24.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://greylag.sourceforge.net/",
+      "loaded": true,
+      "final": "http://greylag.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://greylag.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://greylag.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://greylag.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://greylag.org/"
+    },
+    {
+      "requested": "http://greylag.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/greylag",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/greylag",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/greylag",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/greylag/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://greylag.sourceforge.net/",
+      "final": "http://greylag.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://greylag.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://greylag.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/greylag",
+      "final": "https://sourceforge.net/projects/greylag",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://greylag.org/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 17425,
+    "output_tokens": 1215
+  }
+}

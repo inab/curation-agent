@@ -1,0 +1,164 @@
+{
+  "pair_id": "prophane/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the original Perl-based ProPHAnE workflow on SourceForge, while record B is the GitLab/bioconda \"prophane\", a completely separate Python/Snakemake codebase by Stephan Fuchs that annotates metaproteomic search results. The two share only a name, a purpose and a lineage (Fuchs is quoted in A announcing a successor), but the codebases are independent implementations in different languages, so per criterion 6 they are distinct software projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description and SourceForge page",
+      "finding": "A is a Perl-based, BSD-licensed ProPHAnE workflow for annotating Mascot/Scaffold proteomics results, last updated 2016, with an announced successor 'Prophane 2' described as HTML5/PHP/MySQL-based",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B bioconda recipe / meta.yaml",
+      "finding": "B is a Python/Snakemake (biopython, pandas, snakemake deps), MIT-licensed tool 'prophane' by Stephan Fuchs for annotating metaproteomic search results — a different codebase and language from A",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/s.fuchs/prophane",
+      "finding": "The GitLab project is owned by Stephan Fuchs, created 2018 with an independent version history (up to v6.2.6), i.e. a separate repository and codebase from the SourceForge Perl project",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description (quote of Stephan Fuchs)",
+      "finding": "Stephan Fuchs is quoted in record A announcing 'Prophane 2' as a much improved and extended version of Prophane, which links the projects by authorship and purpose",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The GitLab README and changelog could not be retrieved (GitLab file view failed to load), so the project's own account of its relationship to the original ProPHAnE is unavailable",
+    "The announced 'Prophane 2' was described as HTML5/PHP/MySQL-based, which does not match the Python/Snakemake GitLab codebase, so the exact nature of the lineage (rewrite vs successor) is inferred rather than documented"
+  ],
+  "criterion": 6,
+  "seconds": 136.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://prophane.sourceforge.io/",
+      "loaded": true,
+      "final": "https://prophane.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://prophane.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/prophane/",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.com/s.fuchs/prophane/",
+      "loaded": true,
+      "final": "https://gitlab.com/s.fuchs/prophane",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.com/s.fuchs/prophane/-/blob/master/README.md",
+      "loaded": true,
+      "final": "https://gitlab.com/s.fuchs/prophane/-/blob/master/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/prophane/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/prophane/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.com/s.fuchs/prophane/-/blob/master/changelog.md",
+      "loaded": true,
+      "final": "https://gitlab.com/s.fuchs/prophane/-/blob/master/changelog.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/prophane",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/prophane",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/prophane/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/prophane/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://prophane.sourceforge.io/",
+      "final": "https://prophane.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.com/s.fuchs/prophane/",
+      "final": "https://gitlab.com/s.fuchs/prophane",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.com/s.fuchs/prophane/-/blob/master/README.md",
+      "final": "https://gitlab.com/s.fuchs/prophane/-/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/prophane/README.html",
+      "final": "https://bioconda.github.io/recipes/prophane/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.com/s.fuchs/prophane/-/blob/master/changelog.md",
+      "final": "https://gitlab.com/s.fuchs/prophane/-/blob/master/changelog.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/prophane",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/prophane",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/prophane/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/prophane/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://gitlab.com/s.fuchs/prophane/-/raw/master/README.md",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bioconda/bioconda-recipes/master/recipes/prophane/meta.yaml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 9,
+    "tool_calls": 9,
+    "input_tokens": 81248,
+    "output_tokens": 7194
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "pair_id": "trnascanse/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (trna.ucsc.edu/tRNAscan-SE/) and description match the tRNAscan-SE tool from the UCSC Lowe Lab, and the GitHub repository linked in record B explicitly identifies the software as \"tRNAscan-SE\" from Todd Lowe's lab and directs users to trna.ucsc.edu/tRNAscan-SE/ for a copy — the same project as record A's homepage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A describes 'a' tRNAscan-SE tool 'for improved detection of transfer RNA genes' with homepage http://trna.ucsc.edu/tRNAscan-SE/ and contact lowe@soe.ucsc.edu (Lowe Lab, UCSC).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UCSC-LoweLab/tRNAscan-SE (README)",
+      "finding": "The B-side repository is UCSC-LoweLab/tRNAscan-SE, whose README states it is tRNAscan-SE by Patricia Chan, Brian Lin and Todd Lowe (UCSC) and that 'A copy of this software can be obtained at https://trna.ucsc.edu/tRNAscan-SE/' — the same site as record A's homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and name",
+      "finding": "Record B's repository (UCSC-LoweLab/tRNAscan-SE) hosts the same tool (tRNAscan-SE) described in record A, with the authors being from the same Lowe Lab at UC Santa Cruz.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The old homepage http://trna.ucsc.edu/tRNAscan-SE/ was not directly accessible in this session, so the connection was established via the GitHub repository's README instead."
+  ],
+  "criterion": 2,
+  "seconds": 20.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://trna.ucsc.edu/tRNAscan-SE/",
+      "loaded": true,
+      "final": "https://trna.ucsc.edu/tRNAscan-SE/",
+      "status": 403
+    },
+    {
+      "requested": "http://trna.ucsc.edu/tRNAscan-SE/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://lowelab.ucsc.edu/tRNAscan-SE/",
+      "loaded": true,
+      "final": "https://trna.ucsc.edu/tRNAscan-SE/",
+      "status": 403
+    },
+    {
+      "requested": "https://lowelab.ucsc.edu/tRNAscan-SE/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/UCSC-LoweLab/tRNAscan-SE",
+      "loaded": true,
+      "final": "https://github.com/UCSC-LoweLab/tRNAscan-SE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://trna.ucsc.edu/tRNAscan-SE/",
+      "final": "https://trna.ucsc.edu/tRNAscan-SE/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://lowelab.ucsc.edu/tRNAscan-SE/",
+      "final": "https://trna.ucsc.edu/tRNAscan-SE/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/UCSC-LoweLab/tRNAscan-SE",
+      "final": "https://github.com/UCSC-LoweLab/tRNAscan-SE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13065,
+    "output_tokens": 832
+  }
+}

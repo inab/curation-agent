@@ -1,0 +1,99 @@
+{
+  "pair_id": "plink2/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes pLink 2, a proteomics search engine for cross-linked peptides from the pFind group, while record B's bioconda package is PLINK 2.0, a whole-genome association analysis toolset from cog-genomics/plink-ng — different software that shares only a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and website",
+      "finding": "A is 'pLink 2', a high-speed search engine for proteome-scale identification of cross-linked peptides, hosted at pfind.ict.ac.cn (pFind group, Chinese Academy of Sciences).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plink2/README.html",
+      "finding": "B's bioconda package 'plink2' is 'Whole genome association analysis toolset (PLINK 2.0)' with homepage https://www.cog-genomics.com/plink2 and GitHub repo chrchang/plink-ng, handling VCF/dosage data at biobank scale — a genetics tool, unrelated to cross-linked peptide identification.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The pLink website (http://pfind.ict.ac.cn/software/pLink/index.html) and cog-genomics.org were inaccessible, but the bioconda README and record descriptions are sufficient to distinguish the tools."
+  ],
+  "seconds": 17.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://pfind.ict.ac.cn/software/pLink/index.html",
+      "loaded": true,
+      "final": "http://pfind.ict.ac.cn/software/pLink/index.html",
+      "status": 404
+    },
+    {
+      "requested": "http://pfind.ict.ac.cn/software/pLink/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.cog-genomics.org/plink2",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_ABORTED at https://www.cog-genomics.org/plink2"
+    },
+    {
+      "requested": "https://www.cog-genomics.org/plink2",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/plink2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/plink2/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://pfind.ict.ac.cn/software/pLink/index.html",
+      "final": "http://pfind.ict.ac.cn/software/pLink/index.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.cog-genomics.org/plink2",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_ABORTED at https://www.cog-genomics.org/plink2",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/plink2/README.html",
+      "final": "https://bioconda.github.io/recipes/plink2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://www.cog-genomics.org/plinks2",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 6625,
+    "output_tokens": 597
+  }
+}

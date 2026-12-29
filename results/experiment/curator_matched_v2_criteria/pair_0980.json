@@ -1,0 +1,80 @@
+{
+  "pair_id": "strelka/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A describes the original Strelka (v1) somatic SNV/indel caller by Christopher T. Saunders, hosted on the old Google Sites page, whereas record B is Illumina's GitHub repository containing Strelka2, a rewritten codebase with its own publication (Kim, Scheffler et al. 2018, Nature Methods) that also added germline calling. This matches the pattern of a new tool rewritten with new code and released in its own repository, which the criteria treat as distinct software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A, description and web",
+      "finding": "Record A describes Strelka as a somatic SNV/small indel caller for matched tumor-normal samples, authored by Christopher T. Saunders, with homepage at the original Google Sites page — matching the original Strelka (v1).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Illumina/strelka README",
+      "finding": "The GitHub repository is titled 'Strelka2 Small Variant Caller'; its README presents Strelka2 as a germline and somatic caller with a tiered haplotype model, random-forest re-scoring and other methods that 'improve on the original Strelka method', citing a separate 2018 Nature Methods publication — i.e. a rewritten, separately released tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B, versions and repository",
+      "finding": "Record B's versions are all v2.x (v2.7.0–v2.9.10) from the Illumina/strelka repository, i.e. the Strelka2 codebase, not the Strelka1 codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A documentation link",
+      "finding": "Record A's documentation link points to the CRISP software page (bansal-lab.github.io/software/crisp.html), an unrelated tool; this is metadata noise, not evidence of identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A has no version number, so its scope within the Strelka lineage is implicit rather than explicit; if record A were intended to cover the whole Strelka project including Strelka2, a 'same' verdict could be argued.",
+    "The original Strelka1 homepage (Google Sites) is now inaccessible (redirects to a Google sign-in page), preventing confirmation of how its authors present the relationship to Strelka2.",
+    "Strelka2 shares the Strelka name and the original lead author (C. T. Saunders), which weakens a fully unambiguous 'different' call."
+  ],
+  "criterion": 6,
+  "seconds": 46.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Illumina/strelka",
+      "loaded": true,
+      "final": "https://github.com/Illumina/strelka",
+      "status": 200
+    },
+    {
+      "requested": "https://sites.google.com/site/strelkasomaticvariantcaller/",
+      "loaded": true,
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/strelkasomaticvariantcaller/&followup=https://sites.google.com/site/strelkasomaticvariantcaller/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S788845002:1798503715551204",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Illumina/strelka",
+      "final": "https://github.com/Illumina/strelka",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sites.google.com/site/strelkasomaticvariantcaller/",
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/strelkasomaticvariantcaller/&followup=https://sites.google.com/site/strelkasomaticvariantcaller/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S788845002:1798503715551204",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11167,
+    "output_tokens": 2726
+  }
+}

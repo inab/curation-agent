@@ -1,0 +1,75 @@
+{
+  "pair_id": "pxblat/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PxBLAT, a Python binding library for BLAT. Record A's documentation URL (https://pxblat.readthedocs.io/en/latest/) is shared verbatim as record B's docs link, and the retrieved GitHub repository and readthedocs pages (both linked in record B) describe the same software with an identical description to record A's (\"Python binding library for BLAT... overhead associated with server initialization/shutdown\"), with the author Rendong Yang (record A) matching the repo citation (Li, Yangyang and Yang, Rendong) shared by record B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field; Record B documentation field",
+      "finding": "Both records list https://pxblat.readthedocs.io/en/latest/ as documentation, tying them to the same project docs.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. GitHub README (https://github.com/ylab-hi/pxblat)",
+      "finding": "Record A's description of PxBLAT as a Python binding for BLAT addressing server initialization/shutdown overhead matches the retrieved README of the repository listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ylab-hi/pxblat (README citation)",
+      "finding": "The repository citation lists authors 'Li, Yangyang and Yang, Rendong', matching record A's author Rendong Yang and record B's authors Yang Yang Li and Ren Dong Yang.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pxblat.readthedocs.io/en/latest/",
+      "finding": "The readthedocs page (record A's manual URL) is the documentation for the GitHub repository ylab-hi/pxblat listed in record B, confirming the connection.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ylab-hi/pxblat",
+      "loaded": true,
+      "final": "https://github.com/ylab-hi/pxblat",
+      "status": 200
+    },
+    {
+      "requested": "https://pxblat.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://pxblat.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ylab-hi/pxblat",
+      "final": "https://github.com/ylab-hi/pxblat",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pxblat.readthedocs.io/en/latest/",
+      "final": "https://pxblat.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15968,
+    "output_tokens": 600
+  }
+}

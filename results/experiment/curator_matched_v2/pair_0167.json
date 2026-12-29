@@ -1,0 +1,86 @@
+{
+  "pair_id": "clustalw/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify ClustalW, the multiple sequence alignment program from clustal.org: identical name and description, shared version 2.1, and both link to clustal.org as upstream. The bioconda recipe page explicitly cross-links the usegalaxy.eu clustalw tool that record B describes, confirming the Galaxy wrapper is a distribution/interface of the same ClustalW2 software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A vs B name/description fields",
+      "finding": "Both records use name 'clustalw' and describe it as a general purpose multiple sequence alignment program for DNA or proteins.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version / B version fields",
+      "finding": "Version 2.1 appears in both records (B additionally lists 1.8 and 2.1+galaxy1, the latter a Galaxy wrapper build of 2.1).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B labels and web links",
+      "finding": "Record B includes labels 'Clustal 1.8 (Clustal W, Clustal X), ClustalW, clustalw' and points to clustal.org download URLs, identifying the upstream ClustalW software from clustal.org that record A also points to via http://www.clustal.org/clustal2.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/clustalw/README.html",
+      "finding": "The bioconda clustalw recipe page states 'ClustalW2 is a general purpose multiple sequence alignment program for DNA or proteins' and explicitly links to usegalaxy-eu: clustalw (https://usegalaxy.eu/?tool_id=clustalw), the same Galaxy tool record B aggregates.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B aggregates multiple sources and versions (including the older ClustalW 1.8 and the Galaxy wrapper build), so some of B's entries are interfaces/wrappers rather than the core program; this does not change the shared upstream ClustalW identity.",
+    "The clustal.org/clustal2 page itself was inaccessible, so upstream confirmation relied on record metadata and the bioconda recipe page."
+  ],
+  "seconds": 23.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/clustalw/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/clustalw/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.clustal.org/clustal2",
+      "loaded": true,
+      "final": "https://nictusa.com/clustal2",
+      "status": 403
+    },
+    {
+      "requested": "http://www.clustal.org/clustal2",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/clustalw/README.html",
+      "final": "https://bioconda.github.io/recipes/clustalw/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.clustal.org/clustal2",
+      "final": "https://nictusa.com/clustal2",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6280,
+    "output_tokens": 1302
+  }
+}

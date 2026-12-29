@@ -1,0 +1,70 @@
+{
+  "pair_id": "kraken2tax/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's Tool Shed ID (repos/devteam/kraken2tax) matches the .shed.yml in the exact GitHub directory Record A points to (name: kraken2tax, owner: devteam), and both describe the same Galaxy wrapper that converts Kraken output to Galaxy taxonomy representation.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "finding": "The .shed.yml of the tool in the directory referenced by Record A declares name 'kraken2tax' and owner 'devteam', matching Record B's toolshed ID repos/devteam/kraken2tax/Kraken2Tax.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "finding": "The directory contains kraken2tax.xml, the Galaxy tool wrapper that is published to the devteam Tool Shed repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs .shed.yml description",
+      "finding": "Record A's description ('converts data from Kraken to a Galaxy taxonomy representation') matches the .shed.yml description ('Convert Kraken output to Galaxy taxonomy data').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10311,
+    "output_tokens": 693
+  }
+}

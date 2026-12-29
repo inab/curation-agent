@@ -1,0 +1,78 @@
+{
+  "pair_id": "irma/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the Bioconda distribution of CDC's IRMA (Iterative Refinement Meta-Assembler) for RNA virus assembly, and record B's version 1.2.0+galaxy3 follows the standard \"<upstream version>+galaxy<N>\" convention for Galaxy wrappers of IRMA release 1.2.0, which is a real IRMA release (listed among Bioconda's irma versions). The distinctive name match plus the matching upstream version strongly indicates B is the same IRMA software exposed as a Galaxy wrapper rather than a different tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://wonder.cdc.gov/amd/flu/irma/",
+      "finding": "Official CDC page identifies IRMA as the Iterative Refinement Meta-Assembler for RNA viruses (flu, ebolavirus, coronavirus), establishing the identity of the software named in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/irma/README.html",
+      "finding": "Bioconda recipe 'irma' packages the CDC IRMA tool; published versions include 1.0.3-0 (record A's version) and 1.2.0-0 (the upstream version in record B).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Record B's version 1.2.0+galaxy3 uses the conventional '<upstream-version>+galaxy<N>' format of Galaxy tool wrappers, indicating a Galaxy interface over IRMA 1.2.0 rather than an unrelated tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B name/label fields",
+      "finding": "Both records use the distinctive lowercase name 'irma' with the label 'IRMA', matching the CDC software's naming.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains only name, version, and labels with no homepage, repository, or description, so the link to the CDC IRMA rests on the name and the +galaxy version convention rather than a direct citation.",
+    "The Galaxy wrapper source (toolshed/repository) for record B was not retrievable with the permitted tools, so the wrapper's exact upstream is confirmed by inference only."
+  ],
+  "seconds": 40.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://wonder.cdc.gov/amd/flu/irma/",
+      "loaded": true,
+      "final": "https://wonder.cdc.gov/amd/flu/irma/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/irma/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/irma/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://wonder.cdc.gov/amd/flu/irma/",
+      "final": "https://wonder.cdc.gov/amd/flu/irma/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/irma/README.html",
+      "final": "https://bioconda.github.io/recipes/irma/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6695,
+    "output_tokens": 1555
+  }
+}

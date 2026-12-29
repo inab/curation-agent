@@ -1,0 +1,61 @@
+{
+  "pair_id": "hotspot3d/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (biotools: HotSpot3D, web http://niulab.scgrid.cn/HotSpot3D/, author Beifang Niu) and Record B (GitHub ding-lab/hotspot3d) describe the same software: the GitHub README explicitly offers the niulab.scgrid.cn/HotSpot3D/ webservice as the online version of the tool, and the author lists overlap (Beifang Niu).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ding-lab/hotspot3d README",
+      "finding": "The repository README states 'We have developed webservice for HotSpot3D, and you can submit your mutation file to do analysis online here: http://niulab.scgrid.cn/HotSpot3D/' — directly linking B's repository to A's web URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ding-lab/hotspot3d README",
+      "finding": "README author list 'Beifang Niu, John Wallis, Adam D Scott, Sohini Sengupta, & Amila Weerasinghe' overlaps with both records' authors (A: Beifang Niu; B: beifang, Adam_D_Scott, Amila_Weerasinghe, Sohinisengupta).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's description (mutation analysis in protein 3D structures, mutation clusters) matches B's GitHub description ('3D proximity tool... identify mutation hotspots... mutation-mutation and mutation-drug clusters').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository https://github.com/ding-lab/hotspot3d",
+      "finding": "B's release tags (up to v1.8.2) and its HotSpot3D-1.8.2.tar.gz distribution correspond to the versioned software in record B, whose README names the tool HotSpot3D, matching A's name.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ding-lab/hotspot3d",
+      "loaded": true,
+      "final": "https://github.com/ding-lab/hotspot3d",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ding-lab/hotspot3d",
+      "final": "https://github.com/ding-lab/hotspot3d",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9761,
+    "output_tokens": 631
+  }
+}

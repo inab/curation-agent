@@ -1,0 +1,84 @@
+{
+  "pair_id": "twobitinfo/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the UCSC twoBitInfo utility that reports sequence information from .2bit/twoBit files: record A explicitly points to the kent source tree (ucscGenomeBrowser/kent/src/utils/twoBitInfo) and the UCSC hgdownload binaries page, while record B (Galaxy toolshed) carries the same name (twobit_info, label \"twoBitInfo\") and a near-identical description. B's Galaxy tool is the Galaxy packaging of the same UCSC twoBitInfo command-line utility, connected by matching name, function, and version lineage.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "finding": "The kent source tree contains a twoBitInfo utility (twoBitInfo.c) under src/utils, confirming record A identifies the UCSC twoBitInfo tool distributed via hgdownload.cse.ucsc.edu and GitHub.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "finding": "The UCSC binaries page confirms it distributes command-line utilities from the kent source tree under MIT license, matching A's Web and License fields.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/label",
+      "finding": "B's name twobit_info and label twoBitInfo correspond directly to A's name twobitinfo, indicating the same underlying UCSC twoBitInfo utility exposed as a Galaxy toolshed wrapper.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description 'Get sequence information from a twoBit file' matches A's 'Get information about sequences in a .2bit file' — the same function on the same input format.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B sources",
+      "finding": "B is sourced from galaxy_metadata and toolshed, i.e., a Galaxy wrapper distribution of the UCSC twoBitInfo tools, not an independent reimplementation.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no repository URL, author, or upstream link, so the exact provenance of the Galaxy toolshed twobit_info entry could not be verified directly.",
+    "No direct documentation in B explicitly links it to the UCSC kent twoBitInfo source or binaries; the connection is inferred from the matching name, function, and the known Galaxy pattern of wrapping UCSC utilities."
+  ],
+  "seconds": 399.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "loaded": true,
+      "final": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "status": 200
+    },
+    {
+      "requested": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "loaded": true,
+      "final": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "final": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "final": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 12051,
+    "output_tokens": 4039
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pair_id": "sparse/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies SPARSE, the Freiburg RNA structure-based alignment tool (Backofen/Will), while record B identifies Zhemin Zhou's SPARSE, a metagenomic strain-prediction package distributed as meta-sparse on Bioconda/PyPI. Distinct authors, repositories, and functionality distinguish the two despite the shared name and GPL license.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and authors",
+      "finding": "A describes structure-based alignment of RNAs, developed by Milad Miladi, Sebastian Will, and Rolf Backofen at University Freiburg.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web and repository fields",
+      "finding": "B describes 'Strain Prediction and Analysis with Representative SEquence' hosted at github.com/zheminzhou/SPARSE, a metagenomic read-origin prediction tool, with authors Zhemin Zhou, Nina Luhmann and others.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/meta-sparse/README.html",
+      "finding": "The Bioconda recipe page confirms meta-sparse 'indexes reference genomes in public databases into hierarchical clusters and uses it to predict origins of metagenomic reads', a completely different function and codebase from RNA alignment.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The GitHub README for zheminzhou/SPARSE was not directly retrievable, but the Bioconda recipe page and record B's own metadata are sufficient."
+  ],
+  "seconds": 13.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/zheminzhou/SPARSE/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/zheminzhou/SPARSE/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/zheminzhou/SPARSE/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/meta-sparse/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/meta-sparse/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zheminzhou/SPARSE/blob/main/README.md",
+      "final": "https://github.com/zheminzhou/SPARSE/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/meta-sparse/README.html",
+      "final": "https://bioconda.github.io/recipes/meta-sparse/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7773,
+    "output_tokens": 531
+  }
+}

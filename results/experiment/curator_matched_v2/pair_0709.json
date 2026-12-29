@@ -1,0 +1,61 @@
+{
+  "pair_id": "pingpongpro/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge description explicitly states the project was migrated to github.com/suhrig/pingpongpro, which is exactly the repository/web given in record B; the GitHub README repeats A's description verbatim and lists the same author (Sebastian Uhrig, @suhrig). The connection is directly documented.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Description field",
+      "finding": "A notes the project has been migrated to https://github.com/suhrig/pingpongpro and is no longer maintained on SourceForge",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Web/Repository field",
+      "finding": "B's web link is the same GitHub repository https://github.com/suhrig/pingpongpro",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/suhrig/pingpongpro",
+      "finding": "The GitHub repository README contains the same project description as record A (ping-pong cycle, piRNA-Seq, Institute of Molecular Biology Mainz) and is authored by suhrig (Sebastian Uhrig), matching B's author field",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/suhrig/pingpongpro",
+      "finding": "Repository is licensed GPL-3.0, matching B's license field",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 9.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/suhrig/pingpongpro",
+      "loaded": true,
+      "final": "https://github.com/suhrig/pingpongpro",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/suhrig/pingpongpro",
+      "final": "https://github.com/suhrig/pingpongpro",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5284,
+    "output_tokens": 492
+  }
+}

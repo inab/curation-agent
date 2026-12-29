@@ -1,0 +1,72 @@
+{
+  "pair_id": "scds/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools \"scds\") and record B (Bioconductor/Bioconda \"scds\") describe the same tool: A's description \"Computational Annotation of Doublets in Single-Cell RNA Sequencing Data\" matches the Bioconductor scds package title and citation (Bais & Kostka, \"scds: Computational Annotation of Doublets...\"), and both trace to the same lab (kostkalab / Dennis Kostka, kostka@pitt.edu). A's GitHub link is the manuscript-companion repository of the same scds tool, which the README shows uses the same scds methods (bcds, cxds, hybrid).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / https://github.com/kostkalab/scds_manuscript",
+      "finding": "A's description is the README of kostkalab/scds_manuscript, titled 'Computational Annotation of Doublets in Single-Cell RNA Sequencing Data', and the repo's scripts run the scds methods (bcds, cxds, hybrid).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/release/bioc/html/scds.html",
+      "finding": "Bioconductor scds has the same title/purpose ('methods to annotate doublets in scRNA-seq data computationally'), is authored by Dennis Kostka (kostka@pitt.edu), and cites Bais AS, Kostka D (2019) 'scds: Computational Annotation of Doublets in Single Cell RNA Sequencing Data'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kostkalab/scds_manuscript",
+      "finding": "The GitHub repo is under the kostkalab organization, the same lab that maintains the Bioconductor scds package, and its docker image and workflow reproduce the scds manuscript analyses.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's link points to the manuscript-companion repository rather than the Bioconductor source repository, but this is the same underlying scds tool by the same authors."
+  ],
+  "criterion": 2,
+  "seconds": 22.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/kostkalab/scds_manuscript",
+      "loaded": true,
+      "final": "https://github.com/kostkalab/scds_manuscript",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/scds",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/scds.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/kostkalab/scds_manuscript",
+      "final": "https://github.com/kostkalab/scds_manuscript",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/scds",
+      "final": "https://bioconductor.org/packages/release/bioc/html/scds.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12332,
+    "output_tokens": 1125
+  }
+}

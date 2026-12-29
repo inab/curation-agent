@@ -1,0 +1,63 @@
+{
+  "pair_id": "fqtrim/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify fqtrim, the read trimming/filtering utility hosted at ccb.jhu.edu/software/fqtrim, with matching names, project websites, functionality (adapter/poly-A/quality trimming of NGS reads), and author/contact (Geo Pertea, gpertea@jhu.edu); the version difference (0.95 vs 0.9.7) alone does not distinguish entities. The connection is corroborated by the shared upstream project page confirmed via the retrieved ccb.jhu.edu website.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A points to http://ccb.jhu.edu/software/fqtrim/index.shtml, the same project page as Record B's web field (https://ccb.jhu.edu/software/fqtrim/).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccb.jhu.edu/software/fqtrim/",
+      "finding": "The fqtrim project page confirms it is a versatile stand-alone utility for trimming adapters, poly-A tails, Ns and low-quality 3' regions, matching both records' descriptions, and lists contact gpertea@jhu.edu, matching Record A's author Geo Pertea.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccb.jhu.edu/software/fqtrim/",
+      "finding": "The page offers fqtrim-0.9.7.tar.gz for download, matching Record B's version and download link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B license field",
+      "finding": "Record B lists Artistic License 2.0; the project page confirms fqtrim is released under an Artistic License, consistent with the same upstream project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's listed version (0.95) does not correspond to the currently offered 0.9.7 release, but version differences alone do not establish distinct entities."
+  ],
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ccb.jhu.edu/software/fqtrim/",
+      "loaded": true,
+      "final": "https://ccb.jhu.edu/software/fqtrim/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ccb.jhu.edu/software/fqtrim/",
+      "final": "https://ccb.jhu.edu/software/fqtrim/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6423,
+    "output_tokens": 612
+  }
+}

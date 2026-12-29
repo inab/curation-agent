@@ -1,0 +1,52 @@
+{
+  "pair_id": "cosap/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe COSAP, a \"Comparative Sequencing Analysis Platform\", and the bio.tools record's website (https://cosap.bio/) is the same site the bioconda/GitHub record links to (https://cosap.bio/portal), whose homepage links to the GitHub repository listed in record B. These are the same tool registered across different distribution channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cosap.bio/",
+      "finding": "The COSAP site links to GitHub and the portal (https://cosap.bio/portal), matching record B's web links and repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description vs B.Description",
+      "finding": "Both records give the identical description 'Comparative Sequencing Analysis Platform' for cosap.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists a single author while record B lists multiple contributors; this only reflects how each source records metadata and does not indicate a different project."
+  ],
+  "criterion": 2,
+  "seconds": 9.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cosap.bio/",
+      "loaded": true,
+      "final": "https://cosap.bio/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cosap.bio/",
+      "final": "https://cosap.bio/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4885,
+    "output_tokens": 409
+  }
+}

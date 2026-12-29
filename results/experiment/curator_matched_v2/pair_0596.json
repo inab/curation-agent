@@ -1,0 +1,89 @@
+{
+  "pair_id": "msfragger/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MSFragger, the Nesvilab mass-spectrometry peptide-identification database search engine from Alexey Nesvizhskii's lab. Record A's website (nesvilab.org/software) lists MSFragger with the exact fragment-ion-indexing description and links it to msfragger.nesvilab.org and the Nesvilab GitHub — precisely the repository and homepage given in Record B. The shared name, author, lab affiliation, and corroborating descriptions connect the two directly.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.nesvilab.org/software",
+      "finding": "The Nesvilab lab software page linked from Record A lists MSFragger as an 'ultrafast database search tool that uses a fragment ion indexing method' and links it to msfragger.nesvilab.org and the Nesvilab GitHub — the same project URLs given in Record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Nesvilab/MSFragger",
+      "finding": "The GitHub repository in Record B describes MSFragger as the Nesvilab-developed ultrafast database search tool for peptide identification in MS-based proteomics, matching Record A's description of the tool's function and its author (Alexey Nesvizhskii).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/msfragger/README.html",
+      "finding": "The bioconda recipe for msfragger (Record B) references the Nesvilab/MSFragger homepage, uses the same description as the GitHub README, and lists DOIs tied to MSFragger publications by Nesvizhskii.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list Alexey Nesvizhskii (Nesvilab) as author/maintainer, tying both to the same lab's MSFragger project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 23.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Nesvilab/MSFragger",
+      "loaded": true,
+      "final": "https://github.com/Nesvilab/MSFragger",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/msfragger/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/msfragger/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.nesvilab.org/software",
+      "loaded": true,
+      "final": "http://www.nesvilab.org/software",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Nesvilab/MSFragger",
+      "final": "https://github.com/Nesvilab/MSFragger",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/msfragger/README.html",
+      "final": "https://bioconda.github.io/recipes/msfragger/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.nesvilab.org/software",
+      "final": "http://www.nesvilab.org/software",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 25218,
+    "output_tokens": 928
+  }
+}

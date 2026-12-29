@@ -1,0 +1,93 @@
+{
+  "pair_id": "smapdesign/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same SMAP design module: record B (Galaxy Tool Shed metadata) lists exactly the same web page (gitlab.com/ilvo/smap-design), repository (gitlab.com/ilvo/smap), and documentation URLs (ngs-smap.readthedocs.io design pages) that record A (bio.tools) provides, and the shared documentation page describes the same amplicon/gRNA design functionality attributed to A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/ilvo/smap-design",
+      "finding": "The GitLab project 'SMAP Design' under the ILVO group exists, is licensed GNU AGPLv3 (matching A's AGPL-3.0 license), and is now archived.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ngs-smap.readthedocs.io/en/latest/design/index.html",
+      "finding": "The shared documentation page describes SMAP design as the module for designing multiplex PCR amplicons and gRNAs for CRISPR/Cas experiments, matching A's description ('multiplex PCR amplicon and gRNA design tool...').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B links field",
+      "finding": "Record B's listed links are identical to record A's web, repository, and documentation URLs, and its name and label ('SMAP-design') match A's name and label ('SMAP designs').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The gitlab.com/ilvo/smap repository page could not be retrieved (page content unavailable), but both records reference the same URL, so identity comparison is unaffected."
+  ],
+  "seconds": 73.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://gitlab.com/ilvo/smap-design",
+      "loaded": true,
+      "final": "https://gitlab.com/ilvo/smap-design",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.com/ilvo/smap",
+      "loaded": true,
+      "final": "https://gitlab.com/users/sign_in",
+      "status": 403
+    },
+    {
+      "requested": "https://gitlab.com/ilvo/smap",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://ngs-smap.readthedocs.io/en/latest/design/index.html",
+      "loaded": true,
+      "final": "https://ngs-smap.readthedocs.io/en/latest/design/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gitlab.com/ilvo/smap-design",
+      "final": "https://gitlab.com/ilvo/smap-design",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.com/ilvo/smap",
+      "final": "https://gitlab.com/users/sign_in",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://ngs-smap.readthedocs.io/en/latest/design/index.html",
+      "final": "https://ngs-smap.readthedocs.io/en/latest/design/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8387,
+    "output_tokens": 762
+  }
+}

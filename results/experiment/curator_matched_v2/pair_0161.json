@@ -1,0 +1,75 @@
+{
+  "pair_id": "clarity/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe two distinct software projects that merely share the name \"CLARITY\": A's GitHub repo (danjlawson/CLARITY) is an R package for comparing similarity matrices by Daniel Lawson under GPLv3, while B's repo (nmelzer/CLARITY) is a Shiny app for visualizing the bovine physical-genetic map by N. Melzer and D. Wittenburg under GPL-2.0.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/danjlawson/CLARITY (README)",
+      "finding": "Repository confirms Clarity is an R package by Daniel Lawson (dan.lawson@bristol.ac.uk) for comparing similarity matrices, released under GPLv3, tied to the paper 'CLARITY: comparing heterogeneous data using dissimilarity'.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nmelzer/CLARITY (README)",
+      "finding": "Repository confirms CLARITY is a Shiny app by N. Melzer and D. Wittenburg for interactive visualisation of the bovine physical-genetic map, GPL-2.0, with releases v1.0.1–v3.0.0.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (authors, license, web)",
+      "finding": "Record A's author (Daniel J. Lawson), license (GPL-3.0) and repository (danjlawson/CLARITY) match none of record B's authors (Wittenburg, Melzer), license (GPL-2.0), or repository (nmelzer/CLARITY).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B descriptions",
+      "finding": "A compares similarity matrices/heterogeneous data via dissimilarity; B visualises a bovine physical-genetic map — completely different functionality and scientific domain.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://github.com/danjlawson/CLARITY",
+      "loaded": true,
+      "final": "https://github.com/danjlawson/CLARITY",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nmelzer/CLARITY",
+      "loaded": true,
+      "final": "https://github.com/nmelzer/CLARITY",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://github.com/danjlawson/CLARITY",
+      "final": "https://github.com/danjlawson/CLARITY",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nmelzer/CLARITY",
+      "final": "https://github.com/nmelzer/CLARITY",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10308,
+    "output_tokens": 683
+  }
+}

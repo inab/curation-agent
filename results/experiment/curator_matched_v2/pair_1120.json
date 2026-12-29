@@ -1,0 +1,118 @@
+{
+  "pair_id": "xmipp/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same software: the Xmipp image-processing suite for (single-particle) 3D electron microscopy, developed and managed by the Biocomputing Unit at CNB-CSIC in Madrid. The connection is corroborated by matching names, identical functional descriptions, GPL licensing, and the web pages of both records describing the same project — SourceForge's xmipp redirects users to the CNB/I2PC sites, and xmipp.i2pc.es describes the same suite managed by the same Madrid Biocomputing Unit.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Xmipp is an image processing suite for 3D-reconstruction from TEM data, with stable releases at xmipp.cnb.csic.es (CNB-CSIC, Madrid).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://xmipp.i2pc.es/",
+      "finding": "The B-record website describes 'a suite of image processing programs, primarily aimed at single-particle 3D electron microscopy', 'designed and managed by the Biocomputing Unit located in Madrid, Spain', licensed under the GNU GPL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/I2PC/xmipp (via B documentation link)",
+      "finding": "The I2PC Xmipp repository describes the same suite (single-particle 3D EM image processing), GPL-3.0, hosted by I2PC with ties to biocomputingunit.es — the same Biocomputing Unit in Madrid behind both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://xmipp.sourceforge.io/",
+      "finding": "The SourceForge xmipp project shares the identical description ('image processing suite for 3D-reconstruction of biological specimens from TEM data') and redirects to xmipp.cnb.csic.es, the CNB-CSIC site of the same Madrid team.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 120.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://xmipp.i2pc.es/",
+      "loaded": true,
+      "final": "https://xmipp.i2pc.es/",
+      "status": 200
+    },
+    {
+      "requested": "https://xmipp.sourceforge.io/",
+      "loaded": true,
+      "final": "https://xmipp.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://xmipp.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/xmipp/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/I2PC/xmipp-portal/wiki",
+      "loaded": true,
+      "final": "https://github.com/I2PC/xmipp-portal/wiki",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/I2PC/xmipp#xmipp",
+      "loaded": true,
+      "final": "https://github.com/I2PC/xmipp3#xmipp",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://xmipp.i2pc.es/",
+      "final": "https://xmipp.i2pc.es/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://xmipp.sourceforge.io/",
+      "final": "https://xmipp.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/I2PC/xmipp-portal/wiki",
+      "final": "https://github.com/I2PC/xmipp-portal/wiki",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/I2PC/xmipp#xmipp",
+      "final": "https://github.com/I2PC/xmipp3#xmipp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/I2PC/xmipp",
+      "offset": 0
+    },
+    {
+      "url": "http://xmipp.cnb.csic.es",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 41190,
+    "output_tokens": 2066
+  }
+}

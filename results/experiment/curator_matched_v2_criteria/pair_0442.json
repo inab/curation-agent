@@ -1,0 +1,64 @@
+{
+  "pair_id": "immucellaimouse/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is the Bioconda packaging of the lydiaMyr/ImmuCellAI-mouse GitHub repository, whose README cites the same ImmuCellAI-mouse tool and authors (Ya-Ru Miao, Mengxuan Xia, Mei Luo, An-Yuan Guo) as record A, and links to the project homepage (guolab.wchscu.cn/ImmuCellAI-mouse), the same tool web server referenced by A. Criterion 2: same software with different distribution/hosting channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/lydiaMyr/ImmuCellAI-mouse/blob/main/README.md",
+      "finding": "README cites 'Ya-Ru Miao, Mengxuan Xia, Mei Luo, Tao Luo, Mei Yang, An-Yuan Guo, ImmuCellAI-mouse: a tool for comprehensive prediction of mouse immune cell abundance and immune microenvironment depiction, Bioinformatics, 2021', matching record A's title, description and authors",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/lydiaMyr/ImmuCellAI-mouse",
+      "finding": "Repository homepage is https://guolab.wchscu.cn/ImmuCellAI-mouse/, the same tool's web server family as A's link http://bioinfo.life.hust.edu.cn/ImmuCellAI-mouse/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors field",
+      "finding": "B's author Ya-ru Miao (lydiaMyr) is the GitHub account owner and a co-author listed in record A",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B's description matches A's: tool to estimate abundance of mouse immune cells from gene expression (RNA-Seq/microarray)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web link (bioinfo.life.hust.edu.cn) was not directly verified; the connection rests on matching tool name, description, authors and cited publication"
+  ],
+  "criterion": 2,
+  "seconds": 12.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/lydiaMyr/ImmuCellAI-mouse",
+      "loaded": true,
+      "final": "https://github.com/lydiaMyr/ImmuCellAI-mouse",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/lydiaMyr/ImmuCellAI-mouse",
+      "final": "https://github.com/lydiaMyr/ImmuCellAI-mouse",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7595,
+    "output_tokens": 618
+  }
+}

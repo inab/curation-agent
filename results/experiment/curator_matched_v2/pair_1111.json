@@ -1,0 +1,111 @@
+{
+  "pair_id": "wgaviewer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe WGAViewer, a Java suite for annotating/visualizing P values from whole genome association studies, with verbatim-identical descriptions. The SourceForge project page (Record A) and its project website (wgaviewer.sourceforge.net, by Dongliang Ge) confirm the same tool, and Record B's Columbia URL corresponds to the original project home from the same author/team.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and name",
+      "finding": "A's name 'WGAViewer' and its description match the SourceForge project summary exactly",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/wgaviewer",
+      "finding": "SourceForge page for WGAViewer shows the same name and description as both records, hosted by dongliangge, Java-based bioinformatics tool",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://wgaviewer.sourceforge.net/",
+      "finding": "Project website confirms WGAViewer as the Java tool for whole-genome association studies, with documentation and download links — the same tool as described in both records",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/Description",
+      "finding": "B's name and description match A's verbatim, but B's web URL (http://igm.cumc.columbia.edu/WGAViewer/) could not be loaded to confirm it points to the same project",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Columbia URL (http://igm.cumc.columbia.edu/WGAViewer/) referenced by Record B was inaccessible, so direct confirmation of that page could not be retrieved; the match relies on the identical name and description plus the confirmed SourceForge project and their shared identity as the same tool"
+  ],
+  "seconds": 70.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/wgaviewer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/wgaviewer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/wgaviewer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/wgaviewer/",
+      "status": 200
+    },
+    {
+      "requested": "http://igm.cumc.columbia.edu/WGAViewer/",
+      "loaded": true,
+      "final": "https://igm.cumc.columbia.edu/WGAViewer/",
+      "status": 403
+    },
+    {
+      "requested": "http://igm.cumc.columbia.edu/WGAViewer/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://wgaviewer.sourceforge.net/",
+      "loaded": true,
+      "final": "http://wgaviewer.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://wgaviewer.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://wgaviewer.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/wgaviewer",
+      "final": "https://sourceforge.net/projects/wgaviewer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://igm.cumc.columbia.edu/WGAViewer/",
+      "final": "https://igm.cumc.columbia.edu/WGAViewer/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://wgaviewer.sourceforge.net/",
+      "final": "http://wgaviewer.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11703,
+    "output_tokens": 815
+  }
+}

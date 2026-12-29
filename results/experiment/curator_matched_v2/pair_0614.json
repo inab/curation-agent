@@ -1,0 +1,77 @@
+{
+  "pair_id": "mustang/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MUSTANG, the multiple protein structural alignment program by Arun Konagurthu at Monash University: record B's homepage is the same MUSTANG project page (lcb.infotech.monash.edu.au/mustang) that record A lists as documentation, and the Bioconda recipe page cross-links to bio.tools mustang and the Konagurthu et al. 2006 Proteins paper (doi:10.1002/prot.20921).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A documentation / B web",
+      "finding": "Both records reference the same MUSTANG project site at lcb.infotech.monash.edu.au/mustang.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mustang/README.html",
+      "finding": "The Bioconda recipe page for mustang links to bio.tools mustang and DOI 10.1002/prot.20921 (Konagurthu et al., Proteins 2006, the MUSTANG paper), and its homepage is the lcb.infotech.monash.edu.au/mustang project page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://lcb.infotech.monash.edu.au/mustang/",
+      "finding": "The upstream MUSTANG page confirms the software (multiple structural alignment algorithm), author Arun Konagurthu, Monash University, and version 3.2.4/3.2.3 source downloads matching B's version field (3.2.3).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors / A web",
+      "finding": "Record A lists Arun Konagurthu (Monash) as author and the csse.monash.edu.au/~karun mustang page; the upstream site confirms Konagurthu as the MUSTANG author.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Monash csse page in record A (http://www.csse.monash.edu.au/~karun/Site/mustang.html) was not retrieved, but the shared lcb.infotech documentation URL and authorship evidence are sufficient."
+  ],
+  "seconds": 21.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mustang/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mustang/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://lcb.infotech.monash.edu.au/mustang/",
+      "loaded": true,
+      "final": "https://lcb.infotech.monash.edu/mustang/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mustang/README.html",
+      "final": "https://bioconda.github.io/recipes/mustang/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://lcb.infotech.monash.edu.au/mustang/",
+      "final": "https://lcb.infotech.monash.edu/mustang/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6909,
+    "output_tokens": 719
+  }
+}

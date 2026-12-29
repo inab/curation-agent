@@ -1,0 +1,72 @@
+{
+  "pair_id": "hicgan/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records point to distinct repositories by different authors with different purposes, licenses and publications: A (joachimwolff/Hi-cGAN, GPLv3) predicts Hi-C matrices from 1D ChIP-seq chromatin features, while B (kimmo1019/hicGAN, MIT) super-resolves low-resolution Hi-C data and cites Liu et al. Bioinformatics 2019. They are independent projects despite the similar names.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/joachimwolff/Hi-cGAN",
+      "finding": "Hi-cGAN predicts Hi-C contact matrices from 1D chromatin feature data (e.g., ChIP-seq); created 2020/2021 for a master thesis in Freiburg, GPLv3, codebase unrelated to the kimmo1019 repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kimmo1019/hicGAN",
+      "finding": "hicGAN infers super-resolution Hi-C data from low-resolution Hi-C with GANs, MIT license, citing Liu Q, Lv H, Jiang R, Bioinformatics 2019, with a single contributor (Qiao Liu / kimmo1019).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web link",
+      "finding": "Record B lists author Rui Jiang and the Bioinformatics 2019 hicGAN publication, matching the kimmo1019 repository and not the joachimwolff project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools metadata does not list authors or publications, but its GitHub purpose, license and provenance are clearly distinct from B's."
+  ],
+  "criterion": 1,
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/joachimwolff/Hi-cGAN",
+      "loaded": true,
+      "final": "https://github.com/joachimwolff/Hi-cGAN",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/kimmo1019/hicGAN",
+      "loaded": true,
+      "final": "https://github.com/kimmo1019/hicGAN",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/joachimwolff/Hi-cGAN",
+      "final": "https://github.com/joachimwolff/Hi-cGAN",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/kimmo1019/hicGAN",
+      "final": "https://github.com/kimmo1019/hicGAN",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13146,
+    "output_tokens": 647
+  }
+}

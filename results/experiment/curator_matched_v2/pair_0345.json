@@ -1,0 +1,57 @@
+{
+  "pair_id": "gcta/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GCTA (Genome-wide Complex Trait Analysis) by Jian Yang; the bioconda recipe explicitly links to bio.tools/gcta and the GCTA publication (doi:10.1016/j.ajhg.2010.11.011), and its homepage is Yang Lab's current GCTA page (the project moved from cnsgenomics.com to yanglab.westlake.edu.cn), connecting the two records directly.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gcta/README.html",
+      "finding": "The bioconda gcta recipe (record B's source) lists Links: biotools: gcta (https://bio.tools/gcta) and doi 10.1016/j.ajhg.2010.11.011, tying the bioconda package to the bio.tools GCTA record (record A's source).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gcta/README.html",
+      "finding": "The bioconda README describes GCTA as estimating the proportion of phenotypic variance explained by all genome-wide SNPs, matching record A's GREML description, and lists homepage https://yanglab.westlake.edu.cn/software/gcta.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name/label 'gcta', identical descriptions (Genome-wide Complex Trait Analysis, variance explained by genome-wide SNPs), and are versions of the same tool lineage (1.91.7beta vs 1.94.1); record A's author Jian Yang matches the Westlake Yang Lab homepage in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists MIT license while record B (bioconda) lists GPL-3.0-only; the license discrepancy is not resolved by the accessed pages but does not affect identity given the direct bio.tools cross-reference."
+  ],
+  "seconds": 13.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/gcta/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gcta/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/gcta/README.html",
+      "final": "https://bioconda.github.io/recipes/gcta/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4733,
+    "output_tokens": 709
+  }
+}

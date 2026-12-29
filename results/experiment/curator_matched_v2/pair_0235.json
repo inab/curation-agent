@@ -1,0 +1,47 @@
+{
+  "pair_id": "delve/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records identify different software: A is a feature selection tool for single-cell biological trajectories by Stanley/Purvis at github.com/jranek/delve, while B is a variant caller for mixed infections by Bernd Bohmeier at github.com/berndbohmeier/delve. The shared name \"delve\" and MIT license are not distinguishing, and the different functionality, authors, and repositories confirm distinct entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/repo field",
+      "finding": "A points to https://github.com/jranek/delve, a feature selection tool for preserving biological trajectories in single-cell data, authored by Natalie Stanley and Jeremy E. Puris (UNC).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/author fields",
+      "finding": "B points to https://github.com/berndbohmeier/delve, a variant caller for mixed infections authored by Bernd Bohmeier.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B description fields",
+      "finding": "Descriptions describe entirely different functionality: single-cell trajectory feature selection vs viral variant calling for mixed infections.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Different authors and maintainers with no overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct access was needed; the repository URLs, authors, and functionality differ unambiguously. If both repos were visited they would only confirm the distinction, but the supplied metadata is already decisive."
+  ],
+  "seconds": 6.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1713,
+    "output_tokens": 436
+  }
+}

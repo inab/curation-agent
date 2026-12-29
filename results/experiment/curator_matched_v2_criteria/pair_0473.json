@@ -1,0 +1,58 @@
+{
+  "pair_id": "king/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the KING kinship inference toolset for GWAS: record A is the Bioconda recipe for KING 2.2.7 (homepage people.virginia.edu/~wc9c/KING), and record B is a Galaxy Tool Shed wrapper for the same tool at version 2.2.7+galaxy0 — the same base version with a Galaxy packaging suffix. This is one tool distributed through different channels (Bioconda recipe and Galaxy wrapper).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records describe 'Kinship-based INference for GWAS', i.e. the KING toolset, with identical base version 2.2.7 (B's '+galaxy0' is a wrapper packaging suffix).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web field",
+      "finding": "Record A's homepage (http://people.virginia.edu/~wc9c/KING/) and download URL (kingrelatedness.com) point to the official KING distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/king/README.html",
+      "finding": "The Bioconda recipe page confirms the package 'king' is the same KING toolset (GPL3, homepage people.virginia.edu/~wc9c/KING, doi 10.1093/bioinformatics/btq559), with version 2.2.7 among released versions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy Tool Shed record for B could not be directly inspected, but name, version and description match record A exactly."
+  ],
+  "criterion": 2,
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/king/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/king/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/king/README.html",
+      "final": "https://bioconda.github.io/recipes/king/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5526,
+    "output_tokens": 755
+  }
+}

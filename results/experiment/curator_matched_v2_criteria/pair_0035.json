@@ -1,0 +1,58 @@
+{
+  "pair_id": "anndata/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Python package anndata from scverse (github.com/scverse/anndata), while record B is the R package r-anndata (github.com/dynverse/anndata), a separate reticulate wrapper around the Python anndata with its own authors (dynverse/rcannood), license, and repository. The B README explicitly states \"anndata for R is a reticulate wrapper for the Python anndata package\", confirming it is a dependent but distinct project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/repo fields",
+      "finding": "A points to github.com/scverse/anndata, the Python package 'positioned between pandas and xarray', BSD-3-Clause licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository fields",
+      "finding": "B points to github.com/dynverse/anndata, an R package (versions 0.7.5.x), MIT licensed, authored by Robrecht Cannoodt and Michael Chirico.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dynverse/anndata/blob/main/README.md",
+      "finding": "README states 'anndata for R is a reticulate wrapper for the Python anndata package' and that reticulate installs the Python anndata, showing B depends on (rather than is) the Python tool in record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The two records do not explicitly cross-reference each other; the relationship is inferred from each project's own repository and documentation."
+  ],
+  "criterion": 6,
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dynverse/anndata/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/dynverse/anndata/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dynverse/anndata/blob/main/README.md",
+      "final": "https://github.com/dynverse/anndata/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7014,
+    "output_tokens": 852
+  }
+}

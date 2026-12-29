@@ -1,0 +1,70 @@
+{
+  "pair_id": "genomedata/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Genomedata tool, cited identically as \"Hoffman MM, Buske OJ, Noble WS. 2010. The Genomedata format for storing large-scale functional genomics data\" with identical descriptions; the A page (noble.gs.washington.edu) is the same project's older hosting (version 1.3.x era) that later moved to h. hoffmanlab.org, which B's links point to (version 1.5–1.7 releases of the same codebase).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://noble.gs.washington.edu/proj/genomedata/",
+      "finding": "A's linked homepage shows Genomedata with the same Bioinformatics 2010 citation (Hoffman, Buske, Noble) and identical description of the format for efficient storage of genome-anchored numeric tracks.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://genomedata.hoffmanlab.org/",
+      "finding": "B's linked homepage shows the same Genomedata project, same citation and description, with a continuous version history from 1.2.x through 1.7.4 and the hoffmangroup/genomedata GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Documentation field",
+      "finding": "A's documentation URL is on hoffmanlab.org (https://hoffmanlab.org/proj/genomedata/doc/1.4.0/genomedata.pdf), the same domain as B's web link, showing A already points into the Hoffman lab hosting.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://genomedata.hoffmanlab.org/",
+      "loaded": true,
+      "final": "https://genomedata.hoffmanlab.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://noble.gs.washington.edu/proj/genomedata/",
+      "loaded": true,
+      "final": "https://noble.gs.washington.edu/proj/genomedata/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://genomedata.hoffmanlab.org/",
+      "final": "https://genomedata.hoffmanlab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://noble.gs.washington.edu/proj/genomedata/",
+      "final": "https://noble.gs.washington.edu/proj/genomedata/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9545,
+    "output_tokens": 590
+  }
+}

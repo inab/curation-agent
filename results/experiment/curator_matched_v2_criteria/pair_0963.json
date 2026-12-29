@@ -1,0 +1,58 @@
+{
+  "pair_id": "spot/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is SPOT (spot.cgsmd.isi.edu), a web tool from ISI that prioritizes SNPs from genetic association studies using genomic annotation. Record B is SPOT \"Swift Profiling of Transcriptomes,\" an R/Shiny gene-ranking app for transcriptomic expression profiles from a different developer group (Frischknecht lab). They share only the acronym \"SPOT\" but have different purposes, authors, and codebases.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (http://spot.cgsmd.isi.edu/)",
+      "finding": "Record A's SPOT prioritizes results of genetic association studies using genomic annotation, developed by SPOT Support at ISI.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository (https://github.com/EliasFarr/SPOT)",
+      "finding": "Record B's SPOT is 'Swift Profiling of Transcriptomes', an R/Shiny app by Farr, Sattler and Frischknecht for ranking genes according to user-defined expression profiles.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EliasFarr/SPOT README.md",
+      "finding": "The GitHub README confirms SPOT - Swift Profiling of Transcriptomes is an RNAseq/differential expression gene-ranking tool, entirely unrelated to SNP prioritization in genetic association studies.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The original SPOT website (spot.cgsmd.isi.edu) was not opened, but the record's own description sufficiently establishes its distinct purpose."
+  ],
+  "criterion": 1,
+  "seconds": 10.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/EliasFarr/SPOT",
+      "loaded": true,
+      "final": "https://github.com/EliasFarr/SPOT",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/EliasFarr/SPOT",
+      "final": "https://github.com/EliasFarr/SPOT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7954,
+    "output_tokens": 497
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "pair_id": "axiome/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "AXIOME2 is a ground-up rewrite in Python released as a separate repository (github.com/neufeld/AXIOME2) under a different license (MIT vs GPLv3+), whereas the original AXIOME (record A) is a Vala/C autotools project in github.com/neufeld/axiome — this matches criterion 6: a new version rewritten with new code and released as a separate tool in its own repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://neufeld.github.io/AXIOME/",
+      "finding": "Original AXIOME is a Vala/C tool built with GNU autotools, licensed GPLv3+, hosted in github.com/neufeld/axiome, with authors Hall, Lynch, Masella and contact Neufeld.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/neufeld/AXIOME2",
+      "finding": "AXIOME2 is a separate GitHub repository, ~96.8% Python, MIT license, version 2.0.4, with a different contributor set (Hall, Tsuji, Marchand, Elliott) — a distinct codebase from the Vala-based original.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/axiome/README.html",
+      "finding": "The Bioconda package 'axiome' packages AXIOME2 from github.com/neufeld/AXIOME2, not the original AXIOME.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 6,
+  "seconds": 37.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://neufeld.github.io/AXIOME/",
+      "loaded": true,
+      "final": "http://neufeld.github.io/AXIOME/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/neufeld/AXIOME2",
+      "loaded": true,
+      "final": "https://github.com/neufeld/AXIOME2",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/axiome/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/axiome/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "final": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://neufeld.github.io/AXIOME/",
+      "final": "http://neufeld.github.io/AXIOME/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/neufeld/AXIOME2",
+      "final": "https://github.com/neufeld/AXIOME2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/axiome/README.html",
+      "final": "https://bioconda.github.io/recipes/axiome/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 13287,
+    "output_tokens": 1687
+  }
+}

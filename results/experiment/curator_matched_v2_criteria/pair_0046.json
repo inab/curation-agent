@@ -1,0 +1,72 @@
+{
+  "pair_id": "artemis/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's Bioconda recipe packages the Artemis genome browser from the sanger-pathogens GitHub repository, and the Sanger Artemis page (record A's source) directs users to that same GitHub page (sanger-pathogens.github.io/Artemis) for downloads. The descriptions of both records match, describing the same free genome browser/annotation tool with six-frame translation.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.sanger.ac.uk/tool/artemis/",
+      "finding": "The Sanger Artemis tool page says 'Please see our GitHub page for download and installation instructions' and links to sanger-pathogens.github.io/Artemis, the same homepage/repository listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/artemis/README.html",
+      "finding": "The Bioconda artemis recipe describes 'A set of Java genome visualization tools including the Artemis genome browser & annotation tool' with homepage sanger-pathogens.github.io/Artemis/ and links to biotools:artemis.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description vs B.Description",
+      "finding": "Both records describe Artemis as a free genome viewer/annotation tool allowing visualization of sequence features and analyses with six-frame translation.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's original URL (www.sanger.ac.uk/science/tools/artemis) now redirects to an archived Sanger tool page; record B's metadata also mixes in unrelated links (e.g., imol.institute, david-bogdan/ARTEMIS), but the core records both concern the Sanger Artemis tool."
+  ],
+  "criterion": 2,
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/artemis/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/artemis/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.sanger.ac.uk/science/tools/artemis",
+      "loaded": true,
+      "final": "https://www.sanger.ac.uk/tool/artemis/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/artemis/README.html",
+      "final": "https://bioconda.github.io/recipes/artemis/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.sanger.ac.uk/science/tools/artemis",
+      "final": "https://www.sanger.ac.uk/tool/artemis/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9958,
+    "output_tokens": 632
+  }
+}

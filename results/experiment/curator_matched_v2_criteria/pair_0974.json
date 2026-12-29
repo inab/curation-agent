@@ -1,0 +1,78 @@
+{
+  "pair_id": "stellar/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe STELLAR, the SwifT Exact LocaL AligneR distributed as part of the SeqAn library. Record A's documentation link and record B's repository link both point to the same seqan/seqan GitHub apps/stellar directory, and both descriptions match the same pairwise local aligner tool; The version difference (1.4 vs 1.4.9) is a minor release difference of the same codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A documentation field",
+      "finding": "A's documentation points to https://github.com/seqan/seqan/tree/master/apps/stellar, the STELLAR app within the SeqAn repository",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository field",
+      "finding": "B's repository is https://github.com/seqan/seqan with web link to apps/stellar/README, the same codebase",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/seqan/seqan/tree/main/apps/stellar (README)",
+      "finding": "The README describes STELLAR, a tool for finding pairwise local alignments between long genomic or very many short sequences, matching both records' descriptions",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/stellar/README.html",
+      "finding": "The Bioconda recipe for stellar links its homepage to seqan/seqan, confirming the Bioconda package packages the same SeqAn STELLAR tool",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The old SeqAn project page http://www.seqan.de/projects/stellar/ linked in record A was not opened, but the GitHub evidence is already conclusive."
+  ],
+  "criterion": 3,
+  "seconds": 15.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/stellar/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/stellar/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/seqan/seqan/tree/master/apps/stellar",
+      "loaded": true,
+      "final": "https://github.com/seqan/seqan/tree/main/apps/stellar",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/stellar/README.html",
+      "final": "https://bioconda.github.io/recipes/stellar/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/seqan/seqan/tree/master/apps/stellar",
+      "final": "https://github.com/seqan/seqan/tree/main/apps/stellar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11218,
+    "output_tokens": 551
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "pair_id": "anvil/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the NHGRI AnVIL platform itself (a Genomic Data Science project website with authors Schatz and Philippakis), while record B is the Bioconductor AnVIL R package, a client library by the Bioconductor team that interacts with the AnVIL platform. One is the platform, the other a tool built to access it — related but distinct software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/description",
+      "finding": "A is the AnVIL project website (anvilproject.org), a platform for accessing data and running analyses, authored by Schatz and Philippakis",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/repo",
+      "finding": "B is the Bioconductor R package AnVIL ('Interact with AnVIL and Leonardo projects') hosted at github.com/Bioconductor/AnVIL, with an entirely different author list",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository links",
+      "finding": "B's repositories (git.bioconductor.org, Bioconductor GitHub) are all within the Bioconductor ecosystem and none point to anvilproject.org",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The shared AnVIL label and name could suggest a connection, but the records describe a platform and a client package for it, not the same software."
+  ],
+  "criterion": 1,
+  "seconds": 8.7,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 3321,
+    "output_tokens": 559
+  }
+}

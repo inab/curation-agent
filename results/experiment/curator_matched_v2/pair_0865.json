@@ -1,0 +1,93 @@
+{
+  "pair_id": "sbw/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SBW (Systems Biology Workbench): record A's name, description, and SourceForge repository match the SourceForge project \"sbw\", and record B's description is verbatim text from that project's website (sbw.sourceforge.net), with a matching author (Herbert Sauro) and matching website URL.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Repository field",
+      "finding": "Record A lists https://sourceforge.net/projects/sbw as repository, the SBW (Systems Biology Workbench) SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Description field",
+      "finding": "B's description 'open source framework connecting heterogeneous software application components-written in diverse programming languages... via a fast binary encoded-message system' appears verbatim on the sbw.sourceforge.net project website.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sbw.sourceforge.net/",
+      "finding": "The SBW project website describes the same framework (broker-based, modules, binary messages, SBML support) and hosts downloads from sourceforge.net/projects/sbw; both records' web URLs (sbw.sf.net and sbw.sourceforge.net) point here.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/sbw",
+      "finding": "The SourceForge project is titled 'SBW (Systems Biology Workbench)', matching record A's name/description and the same underlying software described on the website referenced by B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Authors field",
+      "finding": "B lists hsauro@u.washington.edu (Herbert Sauro), who is one of the original SBW authors named on the project website and a SourceForge project member (hsauro).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sbw.sourceforge.net/",
+      "loaded": true,
+      "final": "http://sbw.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://sbw.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sbw.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/sbw",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/sbw",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/sbw",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/sbw/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sbw.sourceforge.net/",
+      "final": "http://sbw.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/sbw",
+      "final": "https://sourceforge.net/projects/sbw",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9355,
+    "output_tokens": 612
+  }
+}

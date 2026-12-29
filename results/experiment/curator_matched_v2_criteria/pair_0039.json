@@ -1,0 +1,78 @@
+{
+  "pair_id": "aplcms/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe apLCMS, the R package for LC/MS metabolomics feature extraction by Tianwei Yu. The SourceForge project is administered by \"tianweiyu\" (Tianwei Yu), matching the GitHub repository author tianwei-yu, and both share the same purpose and historical context (Emory SPH instructions link / CUHK homepage).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://aplcms.sourceforge.io/",
+      "finding": "The SourceForge apLCMS project is 'Brought to you by: tianweiyu' and describes an R package generating a feature table from LC/MS spectra, the same tool and purpose as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tianwei-yu/apLCMS",
+      "finding": "The GitHub repository apLCMS is authored by tianwei-yu (Tianwei Yu), the same developer as the SourceForge project admin, and contains the apLCMS R package code.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B descriptions",
+      "finding": "Both records describe the same apLCMS R package for processing LC/MS metabolomics data (feature table generation), and both reference the same tool lineage (Emory SPH apLCMS instructions vs. Tianwei Yu's CUHK homepage).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project does not explicitly link to the GitHub repository, so the connection is inferred from the shared author, name and functionality."
+  ],
+  "criterion": 2,
+  "seconds": 13.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/tianwei-yu/apLCMS",
+      "loaded": true,
+      "final": "https://github.com/tianwei-yu/apLCMS",
+      "status": 200
+    },
+    {
+      "requested": "https://aplcms.sourceforge.io/",
+      "loaded": true,
+      "final": "https://aplcms.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://aplcms.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/aplcms/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tianwei-yu/apLCMS",
+      "final": "https://github.com/tianwei-yu/apLCMS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://aplcms.sourceforge.io/",
+      "final": "https://aplcms.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8116,
+    "output_tokens": 571
+  }
+}

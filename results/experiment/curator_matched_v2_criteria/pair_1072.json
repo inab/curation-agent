@@ -1,0 +1,46 @@
+{
+  "pair_id": "uniprotxmldownloader/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool \"uniprotxml_downloader\" from the galaxyp/galaxyproteomics organization: record A points to the GitHub source repo, and record B are Galaxy toolshed/usegalaxy.eu wrappers of the same tool, with matching descriptions and overlapping versions (2.4.0).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B name/version",
+      "finding": "Both records list the same tool name uniprotxml_downloader, and share version 2.4.0 (B also lists 2.0.0 and 2.5.0).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web field",
+      "finding": "Record A points to https://github.com/galaxyproteomics/tool-galaxyp/tools/uniprotxml_downloader, the source repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web field",
+      "finding": "Record B's URL is a usegalaxy.eu tool shed wrapper under repos/galaxyp/uniprotxml_downloader, consistent with the same project distributed as a Galaxy tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Descriptions match: 'Download UniProt proteome in XML or fasta formats' (A) vs 'Download proteome as XML or fasta' (B).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 6.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1933,
+    "output_tokens": 460
+  }
+}

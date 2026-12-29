@@ -1,0 +1,83 @@
+{
+  "pair_id": "cellid/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is Cell-ID, a SourceForge C/GTK+ toolchain for quantifying fluorescence intensity and morphology from microscopy cytometry (LGPL, last updated 2015), while B is CelliD, a Bioconductor R/Seurat package for extracting per-cell gene signatures from single-cell RNA-seq (GPL-3, Cortal & Rausell). Distinct functionality, authors, licenses, languages, and distribution distinguish the two.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cell-id",
+      "finding": "Record A's project is a SourceForge C/S-R bio-informatics toolchain for fluorescence quantification via microscope cytometry, license LGPL 2.0, maintainer 'abush84', last update 2015.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "finding": "Record B's project is the Bioconductor package CelliD, an R method (Depends R, Seurat, SingleCellExperiment) for single-cell RNA-seq gene signature extraction, GPL-3, authors Akira Cortal and Antonio Rausell.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description field",
+      "finding": "A describes microscope image-based cytometry quantification, not RNA-seq analysis.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Description field",
+      "finding": "B describes a clustering-free multivariate statistical method for single-cell RNA-seq gene signatures, with no overlap in functionality with A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The two records share a similar name ('cell-id' vs 'cellid'/'CelliD'), but neither repository, license, language, authors, nor functionality overlap."
+  ],
+  "seconds": 16.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/cell-id",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/cell-id",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cell-id",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cell-id/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/cell-id",
+      "final": "https://sourceforge.net/projects/cell-id",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10122,
+    "output_tokens": 709
+  }
+}

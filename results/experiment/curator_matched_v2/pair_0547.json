@@ -1,0 +1,58 @@
+{
+  "pair_id": "metamobilepicker/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (metamobilepicker.nl) resolves to the official MetaMobilePicker documentation, which explicitly points to the same GitLab repository (gitlab.com/jkerkvliet/metamobilepicker) that record B lists as its repository, and both describe the same pipeline for identifying MGEs (plasmids, IS, phages) and ARGs in metagenomic data.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://metamobilepicker.nl/ (record A Web field)",
+      "finding": "Redirects to the MetaMobilePicker documentation, whose pipeline description (MGEs including plasmids, insertion sequences, phages, plus AMR genes in metagenomic samples) matches record A's description and record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://metamobilepicker.readthedocs.io/en/latest/",
+      "finding": "The documentation states 'For the source code, go to https://gitlab.com/jkerkvliet/metamobilepicker', the exact repository URL listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Authors'",
+      "finding": "Author Anita C. Schürch; the GitLab namespace jkerkvliet is a different developer, but this does not affect identity since both records point to the same software project.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository directly; identity was established via the website's link to the shared GitLab repository.",
+    "Record A's listed author (Schürch) differs from the GitLab owner namespace (jkerkvliet); the documentation does not clarify authorship, but this is not decisive against identity."
+  ],
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://metamobilepicker.nl/",
+      "loaded": true,
+      "final": "https://metamobilepicker.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://metamobilepicker.nl/",
+      "final": "https://metamobilepicker.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4399,
+    "output_tokens": 512
+  }
+}

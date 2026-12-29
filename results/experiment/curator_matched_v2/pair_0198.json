@@ -1,0 +1,75 @@
+{
+  "pair_id": "croco/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes CroCo, a transcriptome cross-contamination detector developed by Simion, Belkhir, and Telford and hosted at gitlab.mbb.univ-montp2.fr, while record B describes croco-xlink (cschmidtlab/CroCo), an XL-MS data format converter by Julian Bender. They share only the \"CroCo\" name/label and have entirely different functionality, authors, and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web",
+      "finding": "A detects cross-contamination in HTS assembled transcriptomes; hosted at gitlab.mbb.univ-montp2.fr/mbb/CroCo with authors Simion, Belkhir, Telford.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/repository",
+      "finding": "B converts data formats from chemical cross-linking mass spectrometry (XL-MS), maintained in cschmidtlab GitHub repositories with author Julian Bender.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cschmidtlab/croco",
+      "finding": "The B repository README describes CroCo as converting XL-MS software outputs (Kojak, StavroX, Xi, pLink, xQuest) to xTable format — entirely unrelated to transcriptome contamination detection.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://cschmidtlab.github.io/CroCo/html/index.html",
+      "finding": "The B project documentation (©2019, Julian Bender) describes 'The CroCo cross-link converter' for cross-linking mass spectrometry data, with no connection to A's authors or GitLab site.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cschmidtlab/croco",
+      "loaded": true,
+      "final": "https://github.com/cschmidtlab/croco",
+      "status": 200
+    },
+    {
+      "requested": "https://cschmidtlab.github.io/CroCo",
+      "loaded": true,
+      "final": "https://cschmidtlab.github.io/CroCo/html/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cschmidtlab/croco",
+      "final": "https://github.com/cschmidtlab/croco",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cschmidtlab.github.io/CroCo",
+      "final": "https://cschmidtlab.github.io/CroCo/html/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9925,
+    "output_tokens": 590
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "pair_id": "strainseeker/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe StrainSeeker, the same bacterial strain identification tool from the University of Tartu: A points to the GitHub repo jiangweiyao/StrainSeeker (a fork of bioinfo-ut/StrainSeeker modified for Bioconda packaging), and B (the Bioconda recipe) explicitly downloads its source from that same jiangweiyao fork and lists the bioinfo-ut upstream repo, tying both records to the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jiangweiyao/StrainSeeker",
+      "finding": "The jiangweiyao/StrainSeeker repo (A's repository) is a fork of bioinfo-ut/StrainSeeker whose README states 'This is a forked version of StrainSeeker that is modified to be wrapped into Bioconda', and links to the same project page bioinfo.ut.ee/strainseeker, PeerJ article 3353, and BSD license as record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download field",
+      "finding": "B's download URL (https://github.com/jiangweiyao/StrainSeeker/archive/v1.5.1.tar.gz) points directly to the exact repository identified in record A, connecting the Bioconda package to A's software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records share the identical description ('A bacterial identification program for fast identification of bacterial strains from raw sequencing reads') and the same software name.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioinfo-ut/StrainSeeker",
+      "finding": "The bioinfo-ut/StrainSeeker repo (B's repository field) is the upstream project with the same README content (same homepage, article, license), and jiangweiyao's fork is 2 commits ahead of it, establishing a documented fork/distribution relationship rather than distinct tools.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B's repository field lists the upstream bioinfo-ut repo while its download source is the jiangweiyao fork, but since one is an explicitly documented Bioconda-oriented fork of the other, this does not undermine shared identity."
+  ],
+  "seconds": 15.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jiangweiyao/StrainSeeker",
+      "loaded": true,
+      "final": "https://github.com/jiangweiyao/StrainSeeker",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioinfo-ut/StrainSeeker",
+      "loaded": true,
+      "final": "https://github.com/bioinfo-ut/StrainSeeker",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jiangweiyao/StrainSeeker",
+      "final": "https://github.com/jiangweiyao/StrainSeeker",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioinfo-ut/StrainSeeker",
+      "final": "https://github.com/bioinfo-ut/StrainSeeker",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7431,
+    "output_tokens": 796
+  }
+}

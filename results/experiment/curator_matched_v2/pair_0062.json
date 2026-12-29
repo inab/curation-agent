@@ -1,0 +1,99 @@
+{
+  "pair_id": "axiome/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the original AXIOME (neufeld/AXIOME), a GPLv3+ C/Vala tool generating Makefiles for QIIME/mothur, while record B identifies AXIOME2 (neufeld/AXIOME2), a distinct MIT-licensed Python package. They share a lab and acronym lineage but are different codebases with different repositories, licenses, and authors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://neufeld.github.io/AXIOME/",
+      "finding": "A's website describes AXIOME: a GPLv3+ tool written in C/Vala (repo github.com/neufeld/AXIOME) automating QIIME/mothur via generated Makefiles, authored by Michael Hall, Michael Lynch, Andre Masella.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/axiome/README.html",
+      "finding": "B's bioconda recipe explicitly identifies the 'axiome' package as 'AXIOME2: Automation Extension and Integration of Microbial Ecology', pointing to the separate repository github.com/neufeld/AXIOME2.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (Repository, License, Authors)",
+      "finding": "B is AXIOME2 version 2.0.4, MIT licensed, Python (PyPI tarball), with authors Tsuji, Hall, Marcha, Elliott — a different implementation from A's GPLv3+ Vala/C tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://neufeld.github.io/AXIOME/",
+      "finding": "A's project uses GPLv3+ license and repo neufeld/AXIOME, while B is MIT licensed with repo neufeld/AXIOME2, confirming distinct projects rather than versions of one package.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Could not access the AXIOME2 README directly to see an explicit statement of the relationship to AXIOME (e.g., successor/rewrite), though the distinct repositories and licenses are decisive on their own."
+  ],
+  "seconds": 27.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://neufeld.github.io/AXIOME/",
+      "loaded": true,
+      "final": "http://neufeld.github.io/AXIOME/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/axiome/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/axiome/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://neufeld.github.io/AXIOME/",
+      "final": "http://neufeld.github.io/AXIOME/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "final": "https://github.com/neufeld/AXIOME2/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/axiome/README.html",
+      "final": "https://bioconda.github.io/recipes/axiome/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9824,
+    "output_tokens": 1124
+  }
+}

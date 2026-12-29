@@ -1,0 +1,84 @@
+{
+  "pair_id": "balrog/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same software entity: the Balrog prokaryotic gene finder by Markus Sommer (salzberg-lab). Record A points to the original Python/Jupyter repository, while record B (bioconda) packages the BalrogCPP C++ implementation, whose README explicitly identifies itself as the \"C++ version\" of the same tool with essentially the same description and the same author, license, and publication lineage. This is a directly documented relationship (upstream tool and its C++ rewrite), not just a shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes 'Balrog is a prokaryotic gene finder based on a Temporal Convolutional Network' and links to https://github.com/salzberg-lab/Balrog with author Markus J. Sommer.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/salzberg-lab/Balrog",
+      "finding": "The repository README states 'Balrog is a prokaryotic gene finder based on a Temporal Convolutional Network' (same text as record A), authored by Markusjsommer, MIT license, published in PLOS Computational Biology.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/salzberg-lab/BalrogCPP",
+      "finding": "The BalrogCPP repository README is titled 'Bacterial Annotation by Learned Representation Of Genes (C++ version)' and repeats nearly the identical Balrog description ('Balrog is a prokaryotic gene finder based on a Temporal Convolutional Network...'), by the same author Markusjsommer under salzberg-lab, MIT license, and installs via the bioconda package 'balrog' as shown in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/download links",
+      "finding": "Record B's bioconda packaging is built from BalrogCPP, the C++ implementation of the same Balrog gene finder described in record A, confirming the two records refer to the same software tool across different implementations/distribution channels.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.biorxiv.org/content/10.1101/2020.09.06.285304v1",
+      "finding": "BalrogCPP references a bioRxiv preprint and forthcoming PLOS Computational Biology publication, matching record A's repo publication in PLOS Computational Biology, indicating the same research software project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A points to the Python/Jupyter implementation while record B packages the C++ (BalrogCPP) implementation; they are distinct codebases, though the C++ version is explicitly documented as the C++ version of the same Balrog tool.",
+    "The bio.tools entry (A) lacks version information, preventing direct version-to-version correspondence with record B's version list."
+  ],
+  "seconds": 47.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/salzberg-lab/Balrog",
+      "loaded": true,
+      "final": "https://github.com/salzberg-lab/Balrog",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/salzberg-lab/BalrogCPP",
+      "loaded": true,
+      "final": "https://github.com/salzberg-lab/BalrogCPP",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/salzberg-lab/Balrog",
+      "final": "https://github.com/salzberg-lab/Balrog",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/salzberg-lab/BalrogCPP",
+      "final": "https://github.com/salzberg-lab/BalrogCPP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10283,
+    "output_tokens": 2644
+  }
+}

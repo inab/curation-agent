@@ -1,0 +1,58 @@
+{
+  "pair_id": "hsdfinder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe HSDFinder, a tool for predicting highly similar duplicates (HSDs) in eukaryotic genomes. Record A (bio.tools, web page hsdfinder.com) lists authors Xi Zhang, Yining Hu and David Roy Smith, while the GitHub repository in record B cites the same publications and authors (Xi Zhang, Yining Hu, David Roy Smith) and matches the bio.tools description verbatim, confirming they are the same tool distributed via bioconda/GitHub.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/zx0223winner/HSDFinder",
+      "finding": "Repository README describes HSDFinder as 'an integrated tool to predict highly similar duplicates (HSDs) in eukaryotic genomes' and cites references by Xi Zhang, Yining Hu and David Roy Smith (2021), matching record A's description and authors exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "'An integrated tool for predicting highly similar duplicates (HSDs) in eukaryotic genomes...' with authors Xi Zhang, David Roy Smith and Yining Hu.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zx0223winner/HSDFinder",
+      "finding": "README includes conda installation instructions ('conda install bioconda::hsdfinder'), linking the GitHub repo to the bioconda/GitHub distribution in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's website (http://hsdfinder.com/) was not directly checked, but overlapping authors, identical descriptions and matching publications are sufficient to establish identity."
+  ],
+  "criterion": 2,
+  "seconds": 11.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zx0223winner/HSDFinder",
+      "loaded": true,
+      "final": "https://github.com/zx0223winner/HSDFinder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zx0223winner/HSDFinder",
+      "final": "https://github.com/zx0223winner/HSDFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 13599,
+    "output_tokens": 563
+  }
+}

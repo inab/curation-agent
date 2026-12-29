@@ -1,0 +1,101 @@
+{
+  "pair_id": "mea/cmd__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the RNA \"mea\" tool from the Leipzig bioinformatics group: A is the Bioconda recipe for mea 0.6.4 (homepage bioinf.uni-leipzig.de/Software/mea/), and B is the Galaxy toolshed wrapper \"mea\" whose version 0.6.4.1 corresponds to the underlying software release 0.6.4 and whose description (predicting MEA structures and comparing RNA structures) matches that software's function.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, version 0.6.4 vs Record B, version 0.6.4.1",
+      "finding": "B's version 0.6.4.1 is consistent with a Galaxy wrapper build on top of mea 0.6.4, the exact version A packages; Galaxy tool versions conventionally encode the wrapped software's version plus a wrapper revision.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/homepage and Record B name/description",
+      "finding": "Both records carry the identical software name 'mea'; B's description ('Predict MEA structures and compare structures of RNAs') describes MEA RNA structure prediction and structure comparison, matching the purpose of the Leipzig mea software that A's homepage (bioinf.uni-leipzig.de/Software/mea/) points to.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mea/README.html",
+      "finding": "The Bioconda recipe page confirms package 'mea' with homepage http://www.bioinf.uni-leipzig.de/Software/mea/, matching record A; only the Leipzig origin is corroborated, but the upstream page itself is currently unreachable.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream homepage http://www.bioinf.uni-leipzig.de/Software/mea/ is unavailable, so the functional description of the Leipzig mea software could not be directly confirmed against B's description.",
+    "Record B provides no explicit URL, repository, or author link tying the Galaxy toolshed entry to the Leipzig mea; the connection rests on name, version pattern, and functional description.",
+    "No permitted source explicitly documents that the Galaxy 'mea' tool wraps the Leipzig mea software distributed via Bioconda."
+  ],
+  "seconds": 59.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mea/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mea/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/mea/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/mea/"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/mea/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mea/README.html",
+      "final": "https://bioconda.github.io/recipes/mea/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/mea/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/mea/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9591,
+    "output_tokens": 3033
+  }
+}

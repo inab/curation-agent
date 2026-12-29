@@ -1,0 +1,55 @@
+{
+  "pair_id": "sesame/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is NIST's Sesame, an optoelectronic drift-diffusion-Poisson solar cell solver (BSD-licensed, repo usnistgov/sesame, University of Maryland/NIST), while record B is the Bioconductor sesameData package, an annotation/test data companion to the SeSAMe DNA methylation package (repo zwdzwd/sesame, authors like Wanding Zhou). They share only the name \"sesame\" and have entirely different domains, authors, licenses, and repositories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pages.nist.gov/sesame/",
+      "finding": "A's website confirms Sesame is a drift-diffusion-Poisson solver for optoelectronic devices (solar cells, LEDs), BSD-licensed, source at github.com/usnistgov/sesame, from University of Maryland/NIST.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web links",
+      "finding": "B is the Bioconductor sesameData experiment data package providing annotation and test data for the SeSAMe DNA methylation package, with repositories github.com/zwdzwd/sesame and Bioconductor git.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B author/repository fields",
+      "finding": "B's authors (Wanding Zhou, Wubin Ding, Hui Shen, et al.) and its Artclub/bioconductor distribution channel do not overlap with A's NIST/University of Maryland provenance.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 75.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pages.nist.gov/sesame/",
+      "loaded": true,
+      "final": "https://pages.nist.gov/sesame/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pages.nist.gov/sesame/",
+      "final": "https://pages.nist.gov/sesame/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9174,
+    "output_tokens": 558
+  }
+}

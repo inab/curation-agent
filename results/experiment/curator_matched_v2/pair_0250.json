@@ -1,0 +1,90 @@
+{
+  "pair_id": "disir/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's SourceForge project \"DiSir\" is a Java tool for in-silico protein digestion (maintainer akerner, last updated 2016), while Record B's \"disir_package\" is a Python/Streamlit tool for identifying ligand-receptor interactions from single-cell RNA-seq data — different functionality, authors, and codebases.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/disir",
+      "finding": "SourceForge DiSir is described as 'In-silico digestion of proteins', Java/SWT, license Eclipse Public License, maintainer akerner, last update 2016-02-29.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B is 'Fast and robust method to identify ligand-receptor interactions at subunit level from single-cell RNA-sequencing data', GPL-3.0, hosted on GitHub (miladrafiee/disir_package) with a Streamlit web app.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B authors are Rapaport, Savova, and Vahid (Sanofi), with no overlap with SourceForge maintainer akerner.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://proteomicstools.org/",
+      "finding": "The project website listed in Record A is proteomicstools.org, consistent with a proteomics (protein digestion) focus; page currently unavailable.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "http://proteomicstools.org/ was inaccessible, but the SourceForge page itself confirms the project's distinct functionality and maintainer."
+  ],
+  "seconds": 10.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/disir",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/disir",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/disir",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/disir/",
+      "status": 200
+    },
+    {
+      "requested": "http://proteomicstools.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://proteomicstools.org/"
+    },
+    {
+      "requested": "http://proteomicstools.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/disir",
+      "final": "https://sourceforge.net/projects/disir",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://proteomicstools.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://proteomicstools.org/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5505,
+    "output_tokens": 555
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "pair_id": "ribor/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's label \"RiboR\" and repository link to the ribosomeprofiling GitHub organization, whose ribor repo explicitly describes the R interface for .ribo files and points to Bioconductor for installation; record B is that same Bioconductor ribor package with identical functionality, authors (Geng, Ozadam, Cenik), and citation, so the two records describe the same software (A's \"Ribo Ecosystem\" R interface distributed as Bioconductor ribor).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ribosomeprofiling.github.io/",
+      "finding": "A's project website describes the Ribo Ecosystem whose R interface is RiboR, with source at github.com/ribosomeprofiling/ribor, matching A's label 'RiboR' and repository field (github.com/ribosomeprofiling).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ribosomeprofiling/ribor",
+      "finding": "The ribosomeprofiling/ribor GitHub repo describes RiboR as the R interface for .ribo files and instructs installing it via Bioconductor ('BiocManager::install(\"ribor\")'), directly linking A's RiboR to the Bioconductor ribor package that B describes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/ribor",
+      "finding": "The Bioconductor ribor page (record B) shows authors Michael Geng, Hakan Ozadam, and Can Cenik and the vignette 'A Walkthrough of RiboR'—the same authors and naming as the ribosomeprofiling GitHub repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ribosomeprofiling.github.io/ and https://github.com/ribosomeprofiling/ribor",
+      "finding": "Both the ecosystem site and the GitHub repo cite the same paper: Ozadam, Geng, Cenik, 'RiboFlow, RiboR and RiboPy', Bioinformatics 36(9):2929-2931 (2020).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's name field is 'ribor' with the description of the broader Ribo Ecosystem rather than the RiboR package specifically; the label 'RiboR' and the GitHub evidence resolve this to the same entity as B."
+  ],
+  "seconds": 28.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ribosomeprofiling.github.io/",
+      "loaded": true,
+      "final": "https://ribosomeprofiling.github.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/ribor",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/ribor.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ribosomeprofiling/ribor",
+      "loaded": true,
+      "final": "https://github.com/ribosomeprofiling/ribor",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ribosomeprofiling.github.io/",
+      "final": "https://ribosomeprofiling.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/ribor",
+      "final": "https://bioconductor.org/packages/release/bioc/html/ribor.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ribosomeprofiling/ribor",
+      "final": "https://github.com/ribosomeprofiling/ribor",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18389,
+    "output_tokens": 1331
+  }
+}

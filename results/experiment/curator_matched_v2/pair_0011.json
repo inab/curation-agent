@@ -1,0 +1,84 @@
+{
+  "pair_id": "adapterremoval/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a helper tool in the UEA sRNA workbench (author Vincent Moulton) that removes adaptors from short reads and outputs FASTA, while Record B describes the well-established AdapterRemoval by Mikkel Schubert (originally Stinus Lindgreen), distributed via GitHub/bioconda/Galaxy. The records share only a generic name and the general purpose of adapter trimming; authors, hosting, and distribution channels are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field and name",
+      "finding": "A points to srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal, a helper tool of the UEA sRNA workbench, with author Vincent Moulton.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's tool removes adaptor fragments from short reads and outputs FASTA format; no repository, versions, or license given.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and authors",
+      "finding": "B identifies AdapterRemoval maintained by Mikkel Schubert at github.com/MikkelSchubert/adapterremoval, with extensive version history and GPL-3.0 license.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/MikkelSchubert/adapterremoval",
+      "finding": "The B repository is a C++ tool for trimming adapters from HTS FASTQ data, citing Lindgreen (2012) and Schubert et al. (2016); it has no connection to the UEA sRNA workbench or Vincent Moulton.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (srna-workbench.cmp.uea.ac.uk) was inaccessible, so the tool's exact provenance could not be independently confirmed; the determination relies on record A's supplied metadata (UEA sRNA workbench, Moulton) versus B's clearly documented identity (Schubert/Lindgreen AdapterRemoval)."
+  ],
+  "seconds": 15.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal"
+    },
+    {
+      "requested": "http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/MikkelSchubert/adapterremoval",
+      "loaded": true,
+      "final": "https://github.com/MikkelSchubert/adapterremoval",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/MikkelSchubert/adapterremoval",
+      "final": "https://github.com/MikkelSchubert/adapterremoval",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12147,
+    "output_tokens": 797
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "nanor/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge project in record A (NanoR) is maintained by user davidebolo1993 and redirects users to the GitHub repository davidebolo1993/NanoR, which is exactly record B's repository. Both records describe the same R package by Davide Bolognini for analysis of MinION/GridION nanopore sequencing data.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/nanor",
+      "finding": "SourceForge NanoR project is 'Brought to you by: davidebolo1993' and states 'As of 2018-11-18, this project can be found here' linking to https://github.com/davidebolo1993/NanoR.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/davidebolo1993/NanoR",
+      "finding": "GitHub repo NanoR is an R package by Davide Bolognini to analyze/visualize and compare ONT (nanopore) data, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/davidebolo1993/NanoR (README)",
+      "finding": "README cites 'NanoR: A user-friendly R package to analyze and compare nanopore sequencing data' (Bolognini et al., PLoS One 2019), consistent with the package described in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both describe an R package named NanoR for user-friendly analysis/comparison of MinION/GridION X5 nanopore sequencing data.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists license GPL-3.0 while the GitHub repository shows LGPL-3.0; this minor inconsistency does not affect identity.",
+    "Record B lists version 2.0 while the GitHub repository shows later releases (4.2); version differences alone do not distinguish identity."
+  ],
+  "seconds": 13.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://nanor.sourceforge.io/",
+      "loaded": true,
+      "final": "https://nanor.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://nanor.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/nanor/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/davidebolo1993/NanoR",
+      "loaded": true,
+      "final": "https://github.com/davidebolo1993/NanoR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://nanor.sourceforge.io/",
+      "final": "https://nanor.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/davidebolo1993/NanoR",
+      "final": "https://github.com/davidebolo1993/NanoR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8509,
+    "output_tokens": 654
+  }
+}

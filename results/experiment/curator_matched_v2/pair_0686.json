@@ -1,0 +1,75 @@
+{
+  "pair_id": "pepquery/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same PepQuery software: record A's website (pepquery.org) hosts the project whose description, GitHub repository (bzhanglab/PepQuery), publications, and support channels (Gitter, PepQuery Google Group) match those in record B, directly documented through corroborating sources.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://pepquery.org/",
+      "finding": "The site for record A's web link describes PepQuery as a peptide-centric/targeted search engine and links to the GitHub repo bzhanglab/PepQuery, the same repository listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bzhanglab/PepQuery",
+      "finding": "The GitHub repository's README describes 'PepQuery: a targeted peptide search engine for identifying or validating known and novel peptides' matching both records' descriptions, cites the same publications, and lists pepquery.org as web server.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Record A lists 'Gitter' and 'PepQuery Google Group' as contact authors; both are the support channels listed on pepquery.org for the same project, consistent with record B's GitHub-based distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download URL",
+      "finding": "Record B's download link (pepquery-2.0.2.tar.gz from www.pepquery.org) ties the bioconda/Galaxy distribution channels in record B to the same project website as record A and B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://pepquery.org/",
+      "loaded": true,
+      "final": "http://pepquery.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bzhanglab/PepQuery",
+      "loaded": true,
+      "final": "https://github.com/bzhanglab/PepQuery",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://pepquery.org/",
+      "final": "http://pepquery.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bzhanglab/PepQuery",
+      "final": "https://github.com/bzhanglab/PepQuery",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7750,
+    "output_tokens": 574
+  }
+}

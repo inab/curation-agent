@@ -1,0 +1,76 @@
+{
+  "pair_id": "ale/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe entirely different tools sharing only the name 'ale/ALE'. Record A is wrenlab's Automated Label Extraction CLI (Python, GEO metadata label extraction by Jonathan Wren's group), while record B is the Assembly Likelihood Estimator (C/C++, Scott Clark et al., genomic assembly likelihood scoring). Authors, languages, repositories and purposes are all distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/wrenlab/label-extraction",
+      "finding": "Repository contains ALE CLI for Automated Label Extraction from GEO metadata, written in Python, by wrenlab (Cory Giles, Xiavan Roopnarinesingh).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sc932/ALE",
+      "finding": "Repository is the Assembly Likelihood Estimator by Scott Clark (Cornell/JGI), written mostly in C, for assessing genome assembly likelihoods.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A authors/description",
+      "finding": "Record A lists Jonathan D. Wren as author and describes automated label extraction from GEO metadata.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B authors/description",
+      "finding": "Record B lists Scott Clark, Rob Egan, Eric Deveaud, Alexander Regueiro and Rens Holmer as authors(s), describing ALE: Assembly Likelihood Estimator.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 19.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/wrenlab/label-extraction",
+      "loaded": true,
+      "final": "https://github.com/wrenlab/label-extraction",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sc932/ALE",
+      "loaded": true,
+      "final": "https://github.com/sc932/ALE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/wrenlab/label-extraction",
+      "final": "https://github.com/wrenlab/label-extraction",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sc932/ALE",
+      "final": "https://github.com/sc932/ALE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9720,
+    "output_tokens": 438
+  }
+}

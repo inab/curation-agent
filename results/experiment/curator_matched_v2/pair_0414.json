@@ -1,0 +1,112 @@
+{
+  "pair_id": "hmcan/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (hmcan.sourceforge.io) carries a description — \"Histone Modification in Cancer (HMCan) is Hidden Markov Model based tool that is developed to detect histone modification in cancer ChIP-seq data. It applies three correction steps: copy number correction, GC bias correction and noise level correction\" — that is essentially identical to record B's bio.tools description, and that site is credited to KAUST's Computational Bioscience Research Center, matching B's KAUST web address. The two records are clearly about the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://hmcan.sourceforge.io/",
+      "finding": "The page describes 'Histone Modification in Cancer (HMCan)' as a Hidden Markov Model based tool to detect histone modification in cancer ChIP-seq data with copy number, GC bias, and noise level corrections — matching record B's description word-for-word.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hmcan.sourceforge.io/",
+      "finding": "The project homepage is copyright 'King Abdullah University of Science and Technology / Computational Bioscience Research Center', consistent with record B's web/documentation URLs at cbrc.kaust.edu.sa and its authors' affiliations (KAUST, In...).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/hmcan",
+      "finding": "The SourceForge project 'HMCan' lists its official web site as hmcan.sourceforge.io, connecting record A's repository/web to the content described above; project maintained by user 'ashoorhm', matching record B author Haitham Ashoor.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B (name)",
+      "finding": "Both records use the name 'hmcan'/'HMCan', differing only in case.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The KAUST URLs in record B (www.cbrc.kaust.edu.sa/hmcan/ and its desc.php) were inaccessible, so B's documentation link could not be directly verified.",
+    "No version or release information in either record to cross-check version history."
+  ],
+  "seconds": 30.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://hmcan.sourceforge.io/",
+      "loaded": true,
+      "final": "https://hmcan.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://hmcan.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://hmcan.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.cbrc.kaust.edu.sa/hmcan/",
+      "loaded": true,
+      "final": "https://www.cbrc.kaust.edu.sa/hmcan/",
+      "status": 503
+    },
+    {
+      "requested": "http://www.cbrc.kaust.edu.sa/hmcan/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/hmcan",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/hmcan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/hmcan",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/hmcan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://hmcan.sourceforge.io/",
+      "final": "https://hmcan.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.cbrc.kaust.edu.sa/hmcan/",
+      "final": "https://www.cbrc.kaust.edu.sa/hmcan/",
+      "status": 503,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_503",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/hmcan",
+      "final": "https://sourceforge.net/projects/hmcan",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 5553,
+    "output_tokens": 706
+  }
+}

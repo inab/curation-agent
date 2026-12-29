@@ -1,0 +1,80 @@
+{
+  "pair_id": "mapsplice/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MapSplice, the RNA-seq splice-junction detection tool from the same University of Kentucky netlab group; the Bioconda recipe for MapSplice2 (v2.2.1) explicitly cross-links to the bio.tools mapsplice record, and MapSplice2 is simply version 2 of the MapSplice toolset hosted by the same lab (netlab.uky.edu).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mapsplice/README.html",
+      "finding": "The Bioconda package page for mapsplice lists 'biotools: mapsplice' as a linked tool identifier, connecting the bioconda/bioconda-recipes mapsplice package to the bio.tools mapsplice record (record A's source).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.web / B.web",
+      "finding": "Record A's web link is http://www.netlab.uky.edu/p/bioinfo/MapSplice and record B's is http://www.netlab.uky.edu/p/bioinfo/MapSplice2 — both on the same University of Kentucky netlab site, with MapSplice2 being the version-2 page of the same tool (B's version 2.2.1 vs A unspecified).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description / B.description",
+      "finding": "Both descriptions are about MapSplice, a splice-junction discovery tool for RNA-seq reads (A describes splice detection for short/long reads; B describes mapping RNA-seq for splice junction discovery).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original netlab.uky.edu MapSplice pages (records' own web links) could not be directly opened to confirm the A–MapSplice2 relationship, and record A lists no version or repository; the link relies on the bioconda–biotools cross-reference and shared lab hosting."
+  ],
+  "criterion": 3,
+  "seconds": 20.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/davidroberson/MapSplice2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/davidroberson/MapSplice2/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/davidroberson/MapSplice2/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mapsplice/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mapsplice/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/davidroberson/MapSplice2/blob/main/README.md",
+      "final": "https://github.com/davidroberson/MapSplice2/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mapsplice/README.html",
+      "final": "https://bioconda.github.io/recipes/mapsplice/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6513,
+    "output_tokens": 958
+  }
+}

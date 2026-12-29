@@ -1,0 +1,78 @@
+{
+  "pair_id": "most/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is MOST (Multivariate Outcome Score Test), a C program by Danyu Lin at UNC for multivariate genetic association testing of traits, while record B's MOST is a Rutgers tool by Desmond Lun with a completely different purpose (MLST from sequencing reads / Metabolic Optimization and Simulation Tool). They share only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://dlin.web.unc.edu/software/MOST/",
+      "finding": "Record A's MOST is the 'Multivariate Outcome Score Test', written in C by Danyu Lin at UNC-Chapel Hill for genetic association tests with multivariate traits.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/desmondlun/MOST",
+      "finding": "Record B's repository is by Desmond Lun (Rutgers) and its README titles it 'Metabolic Optimization and Simulation Tool', unrelated to trait association testing.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors fields of records A and B",
+      "finding": "A lists Danyu Lin (UNC); B lists Desmond S. Lun (Rutgers) and others — different authors and institutions.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Web/documentation fields",
+      "finding": "A points to dlin.web.unc.edu; B points to most.ccib.rutgers.edu and github.com/desmondlun/MOST — entirely disjoint web presences.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B's description ('Determine MLST from sequencing reads') does not match its GitHub repository's README ('Metabolic Optimization and Simulation Tool'), suggesting some metadata confusion, but under either interpretation it is not record A's MOST."
+  ],
+  "criterion": 1,
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/desmondlun/MOST",
+      "loaded": true,
+      "final": "https://github.com/desmondlun/MOST",
+      "status": 200
+    },
+    {
+      "requested": "http://dlin.web.unc.edu/software/MOST/",
+      "loaded": true,
+      "final": "https://dlin.web.unc.edu/software/MOST/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/desmondlun/MOST",
+      "final": "https://github.com/desmondlun/MOST",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://dlin.web.unc.edu/software/MOST/",
+      "final": "https://dlin.web.unc.edu/software/MOST/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11566,
+    "output_tokens": 739
+  }
+}

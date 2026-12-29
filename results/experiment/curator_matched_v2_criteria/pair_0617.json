@@ -1,0 +1,116 @@
+{
+  "pair_id": "myrimatch/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to MyriMatch, the MS/MS database-search engine for peptide identification from tandem mass spectra: the bio.tools record the Vanderbilt tool, and record B is the GalaxyP Galaxy wrapper exposing the same tool (same lowercase tool name and description 'Identify peptides in tandem mass spectra', with wrapper versions 3.0.11579.0/3.0.21142.0 matching the Bumbershoot 3.0.21142 release that contains MyriMatch).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description vs B name/description",
+      "finding": "Both records carry the name myrimatch/MyriMatch and describe the same function: an MS/MS search engine for identifying peptides in tandem mass spectra (A: 'Another free MS/MS search engine'; B: 'Identify peptides in tandem mass spectra').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproteomics/tools-galaxyp (tools directory)",
+      "finding": "The tools-galaxyp repository is the GalaxyP community collection of Galaxy wrappers for existing proteomics toolskits; it includes related wrappers such as bumbershoot ('Update Bumbershoot to 3.0.21142-0e4f4a4') matching B's version numbers 3.0.21142.0/3.0.11579.0 for myrimatch, consistent with the wrapper targeting the same MyriMatch/Bumbershoot release family.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "Record A links to the Vanderbilt MSRC Bioinformatics MyriMatch source page, the canonical MyriMatch distribution; the page is currently unavailable but the record's author (Maureen Casey, Vanderbilt) confirms the Vanderbilt MyriMatch project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Vanderbilt MyriMatch page in record A could not be retrieved (page content unavailable).",
+    "The individual Galaxy wrapper XML for myrimatch could not be inspected directly to confirm the exact binary it invokes, but the name, description and version matching the Bumbershoot/MyriMatch release make the link unambiguous."
+  ],
+  "criterion": 2,
+  "seconds": 56.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "status": 200
+    },
+    {
+      "requested": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "loaded": true,
+      "final": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "status": 404
+    },
+    {
+      "requested": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "final": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools",
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tool-galaxyp%20myrimatch%20myrimatch%203.0.11579.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tool-galaxyp%20myrimatch%20myrimatch%203.0.11579.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tool-galaxyp%20myrimatch%20myrimatch%203.0.11579.0",
+      "offset": 0
+    },
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools/myrimatch",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fmyrimatch%2Fmyrimatch%2F3.0.11579.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 10,
+    "tool_calls": 9,
+    "input_tokens": 88179,
+    "output_tokens": 2424
+  }
+}

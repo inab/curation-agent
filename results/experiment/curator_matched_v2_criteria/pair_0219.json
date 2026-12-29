@@ -1,0 +1,78 @@
+{
+  "pair_id": "dante/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes DAnTE, a PNNL proteomics tool for protein quantitation/statistical analysis (whose successor is DanteR at omics.pnl.gov), whereas Record B describes DANTE, a RepeatExplorer/Novak-group tool for domain-based annotation of transposable elements. These are entirely unrelated projects sharing only a similar lowercase name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A's tool 'dante' is a protein quantitation/statistical analysis and visualization tool hosted at omics.pnl.gov (PNNL proteomics software).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://omics.pnl.gov/software/DAnTE.php (now pnnl-comp-mass-spec.github.io)",
+      "finding": "The PNNL page lists DanteR as a retired R-based omics/proteomics program, the successor to DAnTE, confirming record A's tool is a PNNL proteomics package with no connection to transposable elements.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository and authors",
+      "finding": "Record B's 'dante' is the DANTE package for domain-based annotation of transposable elements in DNA sequences (github.com/kavonrtep/dante, repeatexplorer.org), with authors Novak, Macas, Neumann and Hostakova.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kavonrtep/dante README",
+      "finding": "The GitHub README describes DANTE as a tool for domain based annotation of transposable elements in DNA sequence, citing the Novak et al. 2024 NAR Genomics and Bioinformatics publication - no link to PNNL or proteomics.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The original DAnTE page (http://omics.pnl.gov/software/DAnTE.php) redirects to a general PNNL software listing rather than a page for DAnTE itself, but the listing still confirms DanteR/DAnTE as PNNL proteomics software."
+  ],
+  "criterion": 1,
+  "seconds": 16.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://omics.pnl.gov/software/DAnTE.php",
+      "loaded": true,
+      "final": "https://pnnl-comp-mass-spec.github.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/kavonrtep/dante",
+      "loaded": true,
+      "final": "https://github.com/kavonrtep/dante",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://omics.pnl.gov/software/DAnTE.php",
+      "final": "https://pnnl-comp-mass-spec.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/kavonrtep/dante",
+      "final": "https://github.com/kavonrtep/dante",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16443,
+    "output_tokens": 631
+  }
+}

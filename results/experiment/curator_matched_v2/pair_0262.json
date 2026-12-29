@@ -1,0 +1,41 @@
+{
+  "pair_id": "duet/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the DUET web server for studying missense mutations in proteins (Pires et al., hosted at Cambridge/Melbourne), while record B is a GitHub/bioconda tool for SNP-assisted structural variant calling and phasing using ONT sequencing (Zhou et al.). The descriptions, authors, and repositories are entirely distinct, so these are different software entities despite the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a web server for studying missense mutations in proteins at bleoberis.bioc.cam.ac.uk, authored by Douglas E. V. Pires",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository field",
+      "finding": "B is a command-line/bioconda tool for SNP-assisted SV calling and phasing using ONT, hosted at github.com/yekaizhou/duet with BSD-3-Clause license",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B's authors (Luo, Lam, Zhou, Leung, Ahmed) share no overlap with A's author (Pires)",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A web server URL was not fetched, but the metadata descriptions alone are decisive"
+  ],
+  "seconds": 5.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1859,
+    "output_tokens": 399
+  }
+}

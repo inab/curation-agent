@@ -1,0 +1,63 @@
+{
+  "pair_id": "psortb/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy tool page for record B explicitly states it \"calls the command line tool PSORTb v3.0\", cites the Yu et al. PSORTb 3.0 paper, and links to http://www.psort.org/documentation — the same documentation site as record A. B is therefore a documented Galaxy interface to the same PSORTb software that record A describes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9 (Help section)",
+      "finding": "The Galaxy tool's help says 'This calls the command lines tool PSORTb v3.0 for prediction of prokaryotic localization sites' — directly connecting B's tool to the PSORTb software identified in A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=... (References section)",
+      "finding": "The tool cites Yu et al. (2010) 'PSORTb 3.0: Improved protein subcellular localization prediction...' and links to http://www.psort.org/documentation/index.html, the same documentation URL listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/Documentation fields vs Record B description",
+      "finding": "Both records describe bacterial/archaeal protein subcellular localization prediction under the name 'psortb', matching in function and naming.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B's version 0.0.9 is the Galaxy wrapper's version, not a PSORTb version; B is an interface/wrapper while A describes the PSORTb tool itself (v3.0.3), so versions differ but refer to different layers of the same software.",
+    "The http://www.psort.org/psortb/ page for record A was not opened, but record A's own fields (name, function, version 3.0.x, psort.org documentation) sufficiently establish its identity as PSORTb."
+  ],
+  "seconds": 27.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolsheed.g2.bx.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8348,
+    "output_tokens": 1497
+  }
+}

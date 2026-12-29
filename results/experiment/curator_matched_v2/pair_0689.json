@@ -1,0 +1,89 @@
+{
+  "pair_id": "peptideprophet/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same project website (peptideprophet.sourceforge.net), whose page describes PeptideProphet, a tool that validates peptide identifications from MS/MS spectra — matching B's description exactly. A's SourceForge repository/download and B's web link resolve to this same project, so the records describe the same software entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field / Record B Web field",
+      "finding": "Both records link to http://peptideprophet.sourceforge.net/ (B uses index.html), the same PeptideProphet project site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://peptideprophet.sourceforge.net/",
+      "finding": "The site describes PeptideProphet as software that automatically validates peptide assignments to MS/MS spectra made by database search programs, developed at the Institute for Systems Biology — matching B's description 'Validation of peptide identifications by MS/MS and database searches'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://peptideprophet.sourceforge.net/",
+      "finding": "The site links to SourceForge hosting and the sashimi/TPP project, consistent with A's repository/download pointing to the SourceForge PeptideProphet project and its note about the Trans-Proteomic Pipeline.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Authors field",
+      "finding": "B lists akeller@systemsbiology.org as an author, consistent with the site stating the software was developed at the Institute for Systems Biology (Keller being the PeptideProphet developer).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B's documentation link (tools.proteomecenter.org wiki) was not independently verified, but this does not affect the identity match."
+  ],
+  "seconds": 17.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://peptideprophet.sourceforge.net/",
+      "loaded": true,
+      "final": "http://peptideprophet.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://peptideprophet.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://peptideprophet.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://peptideprophet.sourceforge.net/index.html",
+      "loaded": true,
+      "final": "http://peptideprophet.sourceforge.net/index.html",
+      "status": 200
+    },
+    {
+      "requested": "http://peptideprophet.sourceforge.net/index.html",
+      "method": "plain_http",
+      "final": "https://peptideprophet.sourceforge.net/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://peptideprophet.sourceforge.net/",
+      "final": "http://peptideprophet.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://peptideprophet.sourceforge.net/index.html",
+      "final": "http://peptideprophet.sourceforge.net/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5527,
+    "output_tokens": 625
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "pair_id": "transtermhp/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe TransTermHP, a tool that finds rho-independent transcription terminators in bacterial genomes, with matching descriptions and near-identical versions (2.09 vs 2.09.1, a packaging difference). The Galaxy record is a wrapper of the same underlying tool distributed via Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records describe the same tool: 'Finds rho-independent transcription terminators in bacterial genomes.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version / B version",
+      "finding": "Versions 2.09 and 2.09.1 differ only in packaging, which is expected for the same tool wrapped for different repositories.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web link (usegalaxy.eu)",
+      "finding": "The Galaxy record is an IUC-maintained wrapper for transtermhp, the same tool the Bioconda recipe packages.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The usegalaxy.eu tool page could not be opened, so no direct confirmation from that page of the underlying tool version."
+  ],
+  "criterion": 2,
+  "seconds": 9.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu/repos/iuc/transtermhp/transtermhp/2.09.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 6843,
+    "output_tokens": 606
+  }
+}

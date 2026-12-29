@@ -1,0 +1,77 @@
+{
+  "pair_id": "genomicsupersignature/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (biotools) describes the GenomicSuperSignature R/Bioconductor package, matching B on package name, description, license, and authorship (Sean Davis appears in both; the Bioconductor page for the package in B lists the exact same title A uses: \"Interpretation of RNA-seq experiments through robust, efficient comparison to public databases\"). A's linked GenomicSuperSignaturePaper repository is a companion repo for the same package, whose README explicitly documents and installs the GenomicSuperSignature Bioconductor package.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description field",
+      "finding": "A describes 'GenomicSuperSignature ... a package for the interpretation of RNA-seq experiments through robust, efficient comparison to public databases', matching the Bioconductor package's title and B's description of near-instantaneous comparison to public archives.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "finding": "The Bioconductor page (referenced by B) lists title 'Interpretation of RNA-seq experiments through robust, efficient comparison to public databases', authors Sehyun Oh, Levi Waldron, Sean Davis, and license Artistic-2.0, matching A's name, description, license, and author Sean Davis.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "finding": "A's linked companion repository README states it describes model building and validation for the GenomicSuperSignature package, references GenomicSuperSignature::getModel() and BiocManager::install(\"GenomicSuperSignature\"), and links to github.com/shbrief/GenomicSuperSignature, the package repo cited in B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository/download fields",
+      "finding": "B's repositories (Bioconductor git, github.com/shbrief/GenomicSuperSignature) and downloads are for the same GenomicSuperSignature package A's biotools record describes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's web/repository fields point to the companion paper repository (GenomicSuperSignaturePaper) rather than the software's own package repository; identity is resolved via the matching package name, description, license, shared author, and the companion repo's explicit linkage to the Bioconductor package named in B."
+  ],
+  "seconds": 50.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "loaded": true,
+      "final": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "final": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 17552,
+    "output_tokens": 1779
+  }
+}

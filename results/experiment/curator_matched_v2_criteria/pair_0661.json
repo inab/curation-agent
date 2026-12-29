@@ -1,0 +1,78 @@
+{
+  "pair_id": "panda/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is PANDA, a message-passing method by Guo-Cheng Yuan / Kimberly Glass's group for reconstructing gene regulatory networks in yeast, while record B is the GitHub project \"PANDA\" by Wajid Arshad Abbasi, which predicts changes in protein binding affinity upon mutations. The shared name is only a coincidental acronym; the purposes, authors and repositories are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and authors",
+      "finding": "A describes a message-passing model integrating PPI, gene expression and motif data to reconstruct yeast regulatory networks, authored by Guo-Cheng Yuan.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository and authors",
+      "finding": "B is a GPL-3.0 tool by Wajid Arshad Abbasi et al. for predicting changes in protein binding affinity, hosted at github.com/wajidarshad/panda.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wajidarshad/panda",
+      "finding": "GitHub README states 'PANDA: To predict change in protein binding affinity upon mutations using sequences', with a paper by Abbasi et al. and a webserver at pandaaffinity.pythonanywhere.com — no connection to regulatory network reconstruction or Yuan/Glass.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 11.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/wajidarshad/panda/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/wajidarshad/panda/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/wajidarshad/panda/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/wajidarshad/panda",
+      "loaded": true,
+      "final": "https://github.com/wajidarshad/panda",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/wajidarshad/panda/blob/main/README.md",
+      "final": "https://github.com/wajidarshad/panda/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/wajidarshad/panda",
+      "final": "https://github.com/wajidarshad/panda",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8869,
+    "output_tokens": 521
+  }
+}

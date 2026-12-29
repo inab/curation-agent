@@ -1,0 +1,81 @@
+{
+  "pair_id": "xpyder/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the xPyder PyMOL plugin hosted at the same SourceForge project (sourceforge.net/projects/xpyder); A's repository is that project, and B's web URL (xpyder.sourceforge.net) serves the identical page content as A's web URL (xpyder.sourceforge.io), including the same description, user manual link, contact email, and citation.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository/download field; Record B web and documentation fields",
+      "finding": "Both records link to the same SourceForge project (sourceforge.net/projects/xpyder) and the same user manual file path.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://xpyder.sourceforge.io/ and http://xpyder.sourceforge.net/",
+      "finding": "Both web pages serve byte-for-byte identical content: xPyder download page with matching description, authors' contact (xpyder.pymol@gmail.com), citation (Pasi et al., J. Chem. Inf. Model. 2012), and links to the same SourceForge files.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description field; Record B description field",
+      "finding": "Descriptions are near-identical (B's is a prefix of A's) and both name the software xPyder.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 21.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://xpyder.sourceforge.io/",
+      "loaded": true,
+      "final": "https://xpyder.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://xpyder.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://xpyder.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://xpyder.sourceforge.net/",
+      "loaded": true,
+      "final": "http://xpyder.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://xpyder.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://xpyder.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://xpyder.sourceforge.io/",
+      "final": "https://xpyder.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://xpyder.sourceforge.net/",
+      "final": "http://xpyder.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6174,
+    "output_tokens": 469
+  }
+}

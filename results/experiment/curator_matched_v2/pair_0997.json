@@ -1,0 +1,61 @@
+{
+  "pair_id": "sylph/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation URL and its docs website both point to the same GitHub repository (bluenote-1577/sylph) that record B identifies as its repository, and A's description and version (v0.4.1, which also appears in B's version list) match B's project. This is a directly documented connection between the two records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Documentation field",
+      "finding": "A's manual points to https://github.com/bluenote-1577/sylph",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Repository field",
+      "finding": "B's repository is https://github.com/bluenote-1577/sylph",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sylph-docs.github.io/",
+      "finding": "A's website links to the GitHub repo bluenote-1577/sylph and describes the same software (ultrafast metagenomic profiling with ANI), citing the sylph Nature Biotechnology paper",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version vs Record B versions",
+      "finding": "A's version v0.4.1 appears in B's version list, showing overlapping version history for the same-named tool",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 9.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sylph-docs.github.io/",
+      "loaded": true,
+      "final": "https://sylph-docs.github.io/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sylph-docs.github.io/",
+      "final": "https://sylph-docs.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5891,
+    "output_tokens": 542
+  }
+}

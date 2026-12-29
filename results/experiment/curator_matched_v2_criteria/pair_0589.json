@@ -1,0 +1,94 @@
+{
+  "pair_id": "mousefm/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A points to the MouseFM-Backend repository (github.com/matmu/MouseFM-Backend), which the project itself describes as the backend (ETL scripts in Perl and a Java/Scala webserver) of the MouseFM tool; record B is the MouseFM R client package (github.com/matmu/MouseFM on Bioconductor/bioconda). The backend README explicitly distinguishes the two: \"This repository contains the backend of the MouseFM tool... The MouseFM client is available as an R package on Github or on Bioconductor.\" They are separate codebases in separate repositories with different purposes (server-side database/webserver vs R analysis package), so they are distinct software entities, even though both belong to the same MouseFM project family.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/matmu/MouseFM-Backend (README)",
+      "finding": "The backend repo's README states it contains the ETL scripts and webserver of MouseFM, and that the client is a separate R package at github.com/matmu/MouseFM / Bioconductor.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/MouseFM",
+      "finding": "MouseFM on Bioconductor is an R package for genetic finemapping in inbred mice, source repo github.com/matmu/MouseFM, distinct from the backend repo.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "Record A links to MouseFM-Backend (github.com/matmu/MouseFM-Backend), not the R package repository.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records belong to the same MouseFM project family by the same authors, so a curator treating the whole MouseFM tool (client + backend) as one entity could argue for 'same'; the split is based on the records pointing to different, separately maintained codebases."
+  ],
+  "criterion": 1,
+  "seconds": 47.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/matmu/MouseFM/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/matmu/MouseFM/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/matmu/MouseFM/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/matmu/MouseFM-Backend",
+      "loaded": true,
+      "final": "https://github.com/matmu/MouseFM-Backend",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/MouseFM",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/MouseFM.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/matmu/MouseFM/blob/main/README.md",
+      "final": "https://github.com/matmu/MouseFM/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/matmu/MouseFM-Backend",
+      "final": "https://github.com/matmu/MouseFM-Backend",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/MouseFM",
+      "final": "https://bioconductor.org/packages/release/bioc/html/MouseFM.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18392,
+    "output_tokens": 2396
+  }
+}

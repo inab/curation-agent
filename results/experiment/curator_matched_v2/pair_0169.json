@@ -1,0 +1,41 @@
+{
+  "pair_id": "cobra/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is CoBRA, a ChIP/ATAC-seq snakemake pipeline by Henry Long hosted at bitbucket.org/cfce/cobra, while record B is COBRA, a viral genome assembly tool for metagenomes data maintained by LinXing Chen at github.com/linxingchen/cobra. The descriptions, authors, and repositories point to entirely different software sharing only the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "A is a ChIP/ATAC-seq snakemake/Docker analysis pipeline hosted at bitbucket.org/cfce/cobra with docs at cfce-cobra.readthedocs.io, authored by Henry W. Long.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository, authors",
+      "finding": "B is a tool for assembling higher quality viral genomes from metagenomes, repository github.com/linxingchen/cobra, authored by LinXing Chen and others.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "B also lists opencobra.github.io/cobrapy, the COBRA constraint-based modeling toolbox — a third distinct project — indicating B conflates several same-named tools, none of which is the ChIP/ATAC-seq CoBRA of record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B appears to aggregate multiple distinct tools under the name 'cobra' (viral genome assembler and cobrapy), so it is internally inconsistent, but none of its components match record A's ChIP/ATAC-seq pipeline."
+  ],
+  "seconds": 7.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2171,
+    "output_tokens": 505
+  }
+}

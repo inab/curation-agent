@@ -1,0 +1,100 @@
+{
+  "pair_id": "elasticluster/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "B's download URL points to a source archive of the chapmanb/elasticluster repository at commit 8d6d108, which is exactly the head commit of A's repository, and the version listed (0.1.3bcbio) carry the \"bcbio\" fork label matching A's bcbio fork branch — so B is a bioconda distribution of the same software A's repository hosts.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "B download field",
+      "finding": "B's download URL is https://github.com/chapmanb/elasticluster/archive//8d6d108.tar.gz, tying the bioconda package to the chapmanb fork repository",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chapmanb/elasticluster",
+      "finding": "A's repository's latest commit on its bcbio branch is 8d6d108 ('Make AzureCloudProvider optional...'), matching B's download archive commit exactly",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/elasticluster/README.html",
+      "finding": "Bioconda recipe page lists versions 0.1.3bcbio-12 and 0.1.3bcbio-11, the 'bcbio' suffix matching the bcbio fork/branch of the chapmanb repository in record A",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository field",
+      "finding": "B's repository/homepage URL points to the upstream gc3-uzh-ch/elasticluster project; chapmanb's repo is a fork of that upstream elasticluster project, so both records belong to the same elasticluster software lineage",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The gc3-uzh-ch/elasticluster upstream GitHub page content was unavailable (page content unavailable), so the upstream relationship was inferred from chapmanb's repo being forked from elasticluster/elasticluster and its README describing the GC3 UZH project",
+    "B's metadata mixes upstream (gc3-uzh-ch) and fork (chapmanb) URLs; the deciding evidence is that the packaged source actually comes from chapmanb's fork at the exact commit of A's repository"
+  ],
+  "seconds": 30.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/chapmanb/elasticluster",
+      "loaded": true,
+      "final": "https://github.com/chapmanb/elasticluster",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/gc3-uzh-ch/elasticluster",
+      "loaded": true,
+      "final": "https://github.com/gc3-uzh-ch/elasticluster",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/gc3-uzh-ch/elasticluster",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/elasticluster/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/elasticluster/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/chapmanb/elasticluster",
+      "final": "https://github.com/chapmanb/elasticluster",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/gc3-uzh-ch/elasticluster",
+      "final": "https://github.com/gc3-uzh-ch/elasticluster",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/elasticluster/README.html",
+      "final": "https://bioconda.github.io/recipes/elasticluster/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15147,
+    "output_tokens": 1469
+  }
+}

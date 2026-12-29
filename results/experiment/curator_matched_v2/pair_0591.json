@@ -1,0 +1,78 @@
+{
+  "pair_id": "mpaserver/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation URL is exactly the GitHub repository listed in record B (github.com/compomics/meta-proteome-analyzer), and that repository is the MetaProteomeAnalyzer (MPA) project for metaproteomics analysis — matching both records' names, labels, and function. The shared repository is a direct, documented connection between the two records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "A's documentation points is github.com/compomics/meta-proteome-analyzer, identical to B's repository field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/compomics/meta-proteome-analyzer",
+      "finding": "The repository README identifies the software as MetaProteomeAnalyzer (MPA), a tool for analyzing and visualizing metaproteomics data, supporting X!Tandem and other search engines with MGF input and FASTA databases — consistent with A's description (MGF, X!Tandem) and B's versions (mpa-portable, mpa-server).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A label / Record B labels",
+      "finding": "Both records carry the label 'MetaProteomeAnalyzer', and B's release artifacts (mpa-portable, mpa-server) match the GitHub releases of the same name.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://code.google.com/p/meta-proteome-analyzer/",
+      "finding": "A's web link resolves (redirects) to the same CompOmics/meta-proteome-analyzer GitHub repository, tying A's legacy Google Code site to the current project in B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's author field is unknown/unreliable (webmaster@ms-utils.org), so authorship could not corroborate the match.",
+    "The old Google Code page content was only available via the redirecting GitHub page, not independently verified."
+  ],
+  "seconds": 23.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/compomics/meta-proteome-analyzer",
+      "loaded": true,
+      "final": "https://github.com/compomics/meta-proteome-analyzer",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/p/meta-proteome-analyzer/",
+      "loaded": true,
+      "final": "https://github.com/compomics/meta-proteome-analyzer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/compomics/meta-proteome-analyzer",
+      "final": "https://github.com/compomics/meta-proteome-analyzer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/p/meta-proteome-analyzer/",
+      "final": "https://github.com/compomics/meta-proteome-analyzer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15886,
+    "output_tokens": 880
+  }
+}

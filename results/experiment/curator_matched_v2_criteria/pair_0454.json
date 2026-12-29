@@ -1,0 +1,70 @@
+{
+  "pair_id": "irfinder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The williamritchie/IRFinder README explicitly states \"IRFinder Repository Moved — We have moved IRFinder to a new repository\" and points to dgaolab/IRFinder (dgao-lab), where maintenance continues; both records and repositories describe the same intron-retention detection tool with the same contributors (dg520/Dadi, williamritchie, rhagenson).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/williamritchie/IRFinder/blob/master/README.md",
+      "finding": "README states 'IRFinder Repository Moved... The future maintenance, updates and issue-reports will happen on the new site' and links to the new repository (dgao-lab/IRFinder)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dgaolab/IRFinder",
+      "finding": "dgaolab/IRFinder is the continuation repo with same description 'Detecting intron retention from RNA-Seq experiments', MIT license, same contributors (dg520, williamritchie, rhagenson), and tagged release v1.3.1 matching bioconda version 1.3.1",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes 'Detecting intron retention from RNA-Seq experiments', matching record B's 'Intron Retention Finder' purpose",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/williamritchie/IRFinder",
+      "loaded": true,
+      "final": "https://github.com/williamritchie/IRFinder",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dgaolab/IRFinder",
+      "loaded": true,
+      "final": "https://github.com/dgaolab/IRFinder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/williamritchie/IRFinder",
+      "final": "https://github.com/williamritchie/IRFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dgaolab/IRFinder",
+      "final": "https://github.com/dgaolab/IRFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8740,
+    "output_tokens": 496
+  }
+}

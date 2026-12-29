@@ -1,0 +1,71 @@
+{
+  "pair_id": "metabolabpy/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MetaboLabPy, the NMR metabolomics Python package by Christian Ludwig (ludwigc) at the University of Birmingham. Record A's website (ludwigc.github.io/metabolabpy) documents the software packaged into the three PyPI distributions listed in A, while the GitHub repository in B (github.com/ludwigc/metabolabpy) links its documentation to that same site and author, with matching functionality (1D/2D NMR metabolomics and tracer analysis) and the same PyPI package name metabolabpy.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ludwigc.github.io/metabolabpy",
+      "finding": "Project site states MetaboLabPy is an NMR processing Python package developed at the University of Birmingham, split into three PyPI packages: metabolabpy, qtmetabolabpy, metabolabpytools — matching record A's repository URLs.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ludwigc/metabolabpy",
+      "finding": "Repository README documents 'MetaboLabPy — Python package to process 1D and 2D NMR spectroscopic data for metabolomics and tracer based metabolism analysis', cites documentation at https://ludwigc.github.io/metabolabpy, lists developer Christian Ludwig (University of Birmingham), GPL-3.0 license, bioconda recipe and PyPI distribution metabolabpy — matching record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download URLs and version fields",
+      "finding": "B's tarball URLs are PyPI source distributions of metabolabpy (e.g. metabolabpy-0.9.86.tar.gz), the same PyPI package listed in record A's repository field.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A has no version field; the identity match rests on shared name, author, website, GitHub repository, and PyPI package linkage rather than an explicit cross-reference in the biotools record itself."
+  ],
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ludwigc.github.io/metabolabpy",
+      "loaded": true,
+      "final": "https://ludwigc.github.io/metabolabpy/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ludwigc/metabolabpy",
+      "loaded": true,
+      "final": "https://github.com/ludwigc/metabolabpy",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ludwigc.github.io/metabolabpy",
+      "final": "https://ludwigc.github.io/metabolabpy/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ludwigc/metabolabpy",
+      "final": "https://github.com/ludwigc/metabolabpy",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8958,
+    "output_tokens": 649
+  }
+}

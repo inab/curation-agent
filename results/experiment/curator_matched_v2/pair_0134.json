@@ -1,0 +1,77 @@
+{
+  "pair_id": "cega/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Although both records use the name \"cega\", they describe entirely different software: A is a Cytoscape graph-layout plugin on SourceForge, while B is the CEGA database of conserved vertebrate genomic elements at cega.ezlab.org (Zdobnov group, SIB/UniGe). Confirmed by both project websites.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://cega.sourceforge.net/",
+      "finding": "Record A's site describes CEGA as an open-source layout plugin for Cytoscape for graph visualization, matching record A's description and SourceForge repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://cega.ezlab.org/",
+      "finding": "Record B's site describes CEGA as 'Conserved Elements from Genomic Alignments', a database of conserved vertebrate elements, citing Dousse, Junier & Zdobnov, NAR Nov 2015 (PMID 26527719); the site is run by the EM Zdobnov Group, UniGe/SIB, matching record B's description and authors.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A is a Cytoscape layout plugin using an evolutionary algorithm; B provides precomputed conserved sequence sets across vertebrate phylogeny — unrelated functionality and different maintainers/websites.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records share only the name 'cega'; the shared name was the only potential connection, and it is contradicted by the distinct functionality, websites, and authors."
+  ],
+  "seconds": 13.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://cega.ezlab.org/",
+      "loaded": true,
+      "final": "https://cega.ezlab.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://cega.sourceforge.net/",
+      "loaded": true,
+      "final": "http://cega.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://cega.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://cega.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cega.ezlab.org/",
+      "final": "https://cega.ezlab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://cega.sourceforge.net/",
+      "final": "http://cega.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4512,
+    "output_tokens": 547
+  }
+}

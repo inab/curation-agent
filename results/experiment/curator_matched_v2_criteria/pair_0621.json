@@ -1,0 +1,97 @@
+{
+  "pair_id": "nastiseq/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is the Galaxy wrapper for NASTIseq: its name, version (1.0) and description (\"Identify cis-NATs using ssRNA-seq\") exactly match the Galaxy tool XML in the bgruening/galaxytools repository referenced by NASTIseq's own homepage, and the wrapper directly calls the NASTIseq R library (r-nastiseq) that record A describes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "finding": "The NASTIseq project homepage links its Galaxy wrapper at github.com/bgruening/galaxytools/tree/master/tools/rna_tools/nastiseq, showing the Galaxy tool and the bio.tools-recorded software are one project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bgruening/galaxytools/blob/master/tools/rna_tools/nastiseq/nastiseq.xml",
+      "finding": "The Galaxy wrapper has id 'nastiseq', name 'NASTIseq', version 1.0, description 'Identify cis-NATs using ssRNA-seq' (matching record B), and its script loads library(NASTIseq), requiring the r-nastiseq Bioconda package — i.e., it wraps the tool described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools) and Record B (galaxy_metadata, toolsshed)",
+      "finding": "Both records use the name NASTIseq, version 1.0, and describe identifying cis-NATs using strand-specific RNA-seq.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 24.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "loaded": true,
+      "final": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bgruening/galaxytools/tree/master/tools/rna_tools/nastiseq",
+      "loaded": true,
+      "final": "https://github.com/bgruening/galaxytools/tree/master/tools/rna_tools/nastiseq",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bgruening/galaxytools/blob/master/tools/rna_tools/nastiseq/nastiseq.xml",
+      "loaded": true,
+      "final": "https://github.com/bgruening/galaxytools/blob/master/tools/rna_tools/nastiseq/nastiseq.xml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "final": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bgruening/galaxytools/tree/master/tools/rna_tools/nastiseq",
+      "final": "https://github.com/bgruening/galaxytools/tree/master/tools/rna_tools/nastiseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bgruening/galaxytools/blob/master/tools/rna_tools/nastiseq/nastiseq.xml",
+      "final": "https://github.com/bgruening/galaxytools/blob/master/tools/rna_tools/nastiseq/nastiseq.xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bio.tools/nastiseq",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bgruening/galaxytools/master/tools/rna_tools/nastiseq/nastiseq.xml",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bgruening/galaxytools/master/tools/rna_tools/nastiseq/.shed.yml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 6,
+    "input_tokens": 28466,
+    "output_tokens": 1136
+  }
+}

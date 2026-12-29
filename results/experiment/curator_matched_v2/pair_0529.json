@@ -1,0 +1,98 @@
+{
+  "pair_id": "mdr/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes statistical software implementing Multifactor Dimensionality Reduction for detecting gene-gene interactions, hosted on SourceForge/epistasis.org, while record B describes a database of medium-chain dehydrogenase/reductase proteins hosted at a Swedish bioinformatics institute — completely different software entities that happen to share the acronym \"mdr\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is open-source software for Multifactor Dimensionality Reduction, a nonparametric alternative to logistic regression for detecting nonlinear interactions (genetic epistasis).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository/web fields",
+      "finding": "A is hosted at SourceForge (projects/mdr) and epistasis.org, a genetics/statistics context.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "B is a Medium-chain dehydrogenase/reductase (MDR) database — a protein database, not statistical epistasis software.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/authors fields",
+      "finding": "B is hosted at bioinfo.ifm.liu.se (Linköping University) with input/output types of protein sequences and protein features.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Both records' name field",
+      "finding": "Both records are named 'mdr', which alone cannot establish shared identity given the divergent descriptions.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Both project websites (epistasis.org/software.html and bioinfo.ifm.liu.se/services/mdr/) were inaccessible, so the descriptions could not be confirmed against the live sources; however the metadata descriptions are unambiguous and independent."
+  ],
+  "seconds": 16.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.bioinfo.ifm.liu.se/services/mdr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.bioinfo.ifm.liu.se/services/mdr/"
+    },
+    {
+      "requested": "http://www.bioinfo.ifm.liu.se/services/mdr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.epistasis.org/software.html",
+      "loaded": true,
+      "final": "http://epistasis.org/software.html",
+      "status": 404
+    },
+    {
+      "requested": "http://www.epistasis.org/software.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinfo.ifm.liu.se/services/mdr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.bioinfo.ifm.liu.se/services/mdr/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.epistasis.org/software.html",
+      "final": "http://epistasis.org/software.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3199,
+    "output_tokens": 615
+  }
+}

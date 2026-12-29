@@ -1,0 +1,63 @@
+{
+  "pair_id": "splicemap/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SpliceMap, the splice-junction detection tool for RNA-seq from the Wong lab at Stanford: they share an identical name and description, and the bioconda recipe (record B) points to the same Stanford Wong lab homepage cited in record A and cross-links the bio.tools entry for splicemap. The bioconda package is a distribution channel for the same software rather than a distinct entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name and description fields",
+      "finding": "Both records use the name splicemap and carry verbatim identical descriptions (splice-junction detection from RNA-seq, 50-100 nt long reads, paired-read information).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B field 'Web' and record A field 'Web'",
+      "finding": "Record B's homepage is https://web.stanford.edu/group/wonglab/SpliceMap, the same project website listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "finding": "The bioconda recipe page for splicemap repeats the same description, gives the Stanford Wong lab page as homepage, and lists biotools:splicemap (doi:10.1093/nar/gkq211) as related links, confirming the conda package packages the same SpliceMap software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A field 'Authors'",
+      "finding": "Record A identifies Kin Fai Au (Stanford Wong lab) as author, consistent with the SpliceMap tool distributed from the Wong lab site referenced by both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Stanford Wong lab URLs were supplied but not all were accessible for direct verification; identity is established through the shared website, identical descriptions, and the bioconda recipe's cross-links."
+  ],
+  "seconds": 12.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "final": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5263,
+    "output_tokens": 629
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "drawcell/lib",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is an R/Bioconductor package (drawCell) by Sanchez-Villalba and Yanne that generates cell images via the SwissBioPics API, while B is a MATLAB File Exchange function by Andrew Woodward that plots filled bacteria cells with specified geometry; they share only the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, authors, repository fields",
+      "finding": "A is an R package hosted at git.bioconductor.org/packages/drawCell, authored by Alvaro Sanchez-Villalba and Greg Yanne, generating cell images from the SwissBioPics API from taxonomy/subcellular IDs.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web link and description",
+      "finding": "B is hosted on mathworks.com File Exchange (id 70264-drawcell), authored by Andrew Woodward, and plots a filled bacteria cell with given length, width, position, angle, and color — a MATLAB utility unrelated to SwissBioPics or R/Bioconductor.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version 0.99.0 vs Record B version 1.0.1",
+      "finding": "Independent version histories with no overlap in authors, license, or platform further distinguish the two entities.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/drawCell",
+      "finding": "The Bioconductor page redirects to a removed-packages listing and no longer resolves to A's landing page, but nothing ties A to the MathWorks tool.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The MathWorks File Exchange page (https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell) could not be accessed to confirm its contents directly.",
+    "The Bioconductor package page is no longer available (redirects to the removed-packages list), so A's current status could not be verified from the live site."
+  ],
+  "seconds": 18.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/drawCell",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "loaded": true,
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "status": 403
+    },
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/drawCell",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10993,
+    "output_tokens": 829
+  }
+}

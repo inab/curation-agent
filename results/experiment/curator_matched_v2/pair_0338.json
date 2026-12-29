@@ -1,0 +1,119 @@
+{
+  "pair_id": "fusioncatcher/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to the SourceForge project \"fusioncatcher\" (somatic fusion-gene finder for RNA-seq, maintained by \"daninico\"/Daniel Nicorici), and record B points to the GitHub repository ndaniel/fusioncatcher, whose README/manual describes the same tool with matching aims, output files, and installation via the SourceForge bootstrap, explicitly designating SourceForge as the official release channel — so both records describe the same FusionCatcher software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ndaniel/fusioncatcher",
+      "finding": "GitHub repository ndaniel/fusioncatcher contains FusionCatcher with a README matching both records' descriptions, and its installation instructions download bootstrap.py from http://sf.net/projects/fusioncatcher, linking the GitHub repo to the SourceForge project identified in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ndaniel/fusioncatcher",
+      "finding": "README states 'Old releases and the latest official release of FusionCatcher are on https://sourceforge.net/projects/fusioncatcher/files/', confirming the GitHub and SourceForge locations host the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/p/fusioncatcher/wiki/Home/",
+      "finding": "SourceForge wiki (record A's links) describes FusionCatcher with nearly identical description text and is maintained by user 'daninico' (Daniel Nicorici), the same author listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md",
+      "finding": "The manual details output files (final-list_candidate_fusion_genes.txt, preliminary-list, etc.) that match the SourceForge wiki's described outputs, further corroborating a single project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub README.md link returned 'Page content unavailable'; the repository landing page and manual were used instead."
+  ],
+  "seconds": 22.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/p/fusioncatcher/wiki/Home/",
+      "loaded": true,
+      "final": "https://sourceforge.net/p/fusioncatcher/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/fusioncatcher/wiki/Home/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/fusioncatcher/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ndaniel/fusioncatcher",
+      "loaded": true,
+      "final": "https://github.com/ndaniel/fusioncatcher",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md",
+      "loaded": true,
+      "final": "https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "final": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/p/fusioncatcher/wiki/Home/",
+      "final": "https://sourceforge.net/p/fusioncatcher/wiki/Home/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ndaniel/fusioncatcher",
+      "final": "https://github.com/ndaniel/fusioncatcher",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md",
+      "final": "https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 27554,
+    "output_tokens": 787
+  }
+}

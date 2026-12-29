@@ -1,0 +1,75 @@
+{
+  "pair_id": "provean/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same PROVEAN (Protein Variation Effect Analyzer) tool: identical descriptions and GPL-3 licenses, and B's bioconda recipe links to the official JCVI PROVEAN project page, which matches the JCVI-affiliated homepage in A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Description / B Description",
+      "finding": "Both records share essentially the same description of PROVEAN predicting functional impact of amino acid substitutions/indels.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A License / B License",
+      "finding": "Both records list GPL-3 family licenses (GPL-3.0 / GPL-3).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/provean/README.html",
+      "finding": "The bioconda recipe for B names the package 'provean' (PROVEAN), with homepage https://www.jcvi.org/research/provean and download from sourceforge, confirming B is a distribution of PROVEAN.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.jcvi.org/research/provean",
+      "finding": "The official JCVI PROVEAN project page describes PROVEAN exactly as in both records and lists PROVEAN v1.1 as the current version, matching B's version 1.1.5; A's homepage is also at JCVI (provean.jcvi.org).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/provean/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/provean/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://www.jcvi.org/research/provean",
+      "loaded": true,
+      "final": "https://www.jcvi.org/research/provean",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/provean/README.html",
+      "final": "https://bioconda.github.io/recipes/provean/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.jcvi.org/research/provean",
+      "final": "https://www.jcvi.org/research/provean",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9188,
+    "output_tokens": 582
+  }
+}

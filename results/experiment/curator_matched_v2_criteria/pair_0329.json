@@ -1,0 +1,64 @@
+{
+  "pair_id": "fqtrim/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe fqtrim, a read trimming/filtering utility for high-throughput sequencing, hosted at ccb.jhu.edu/software/fqtrim by the same author (Geo Pertea at CCB JHU); the version difference (0.9.7 vs 0.95) alone does not make them different.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ccb.jhu.edu/software/fqtrim/",
+      "finding": "The official fqtrim homepage at CCB JHU describes the same tool as both records (trimming adapters, poly-A tails, Ns and low-quality 3' regions), matching the descriptions in A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Web / B.Web",
+      "finding": "Both records point to the same project homepage under ccb.jhu.edu/software/fqtrim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Both descriptions match the purpose stated on the official fqtrim page (filtering/trimming of next-gen reads data).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Download",
+      "finding": "Bioconda's fqtrim 0.9.7 tarball is downloaded from the same ccb.jhu.edu fqtrim site, confirming the same distribution source.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists version 0.95 while record B and the current homepage reference 0.9.7; this is only a version difference within the same codebase."
+  ],
+  "criterion": 3,
+  "seconds": 19.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ccb.jhu.edu/software/fqtrim/",
+      "loaded": true,
+      "final": "https://ccb.jhu.edu/software/fqtrim/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ccb.jhu.edu/software/fqtrim/",
+      "final": "https://ccb.jhu.edu/software/fqtrim/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7348,
+    "output_tokens": 625
+  }
+}

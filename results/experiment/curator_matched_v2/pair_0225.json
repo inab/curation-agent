@@ -1,0 +1,99 @@
+{
+  "pair_id": "decgpu/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe DecGPU and point to the same SourceForge project (decgpu.sourceforge.net / sourceforge.net/projects/decgpu), with matching descriptions (CUDA/MPI parallel distributed short-read error correction) and matching author (Yongchao Liu). The connection is directly documented via shared URLs and corroborating details.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository fields; Record B web field",
+      "finding": "Both records list the same project URLs: http://decgpu.sourceforge.net/ and https://sourceforge.net/projects/decgpu (Record B's web/documentation resolves to the same SourceForge site).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/decgpu",
+      "finding": "The SourceForge project page contains the exact summary from Record A and confirms the project is 'The first distributed and parallel short-read error corrector on GPUs' hosted by user nkcslyc, with website http://decgpu.sourceforge.net/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://decgpu.sourceforge.net/homepage.htm#contact (retrieved)",
+      "finding": "The project homepage identifies Yongchao Liu as the contact and cites the paper 'DecGPU: distributed error correction on massively parallel graphics processing units using CUDA and MPI' (BMC Bioinformatics 2011), matching Record B's author Dr. Yongchao Liu.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://decgpu.sourceforge.net/homepage.htm#introduction",
+      "finding": "The homepage describes DecGPU as a parallel and distributed error correction algorithm for high-throughput short reads using CUDA and MPI, matching both records' descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://decgpu.sourceforge.net/",
+      "loaded": true,
+      "final": "https://decgpu.sourceforge.net/homepage.htm#latest",
+      "status": 200
+    },
+    {
+      "requested": "http://decgpu.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://decgpu.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://decgpu.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://decgpu.sourceforge.net/homepage.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://decgpu.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://decgpu.sourceforge.net/homepage.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/decgpu",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/decgpu",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/decgpu",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/decgpu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://decgpu.sourceforge.net/",
+      "final": "https://decgpu.sourceforge.net/homepage.htm#latest",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/decgpu",
+      "final": "https://sourceforge.net/projects/decgpu",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7936,
+    "output_tokens": 611
+  }
+}

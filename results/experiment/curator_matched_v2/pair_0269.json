@@ -1,0 +1,120 @@
+{
+  "pair_id": "effectivet3/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconda recipe \"effectivet3\", which explicitly cross-links to the bio.tools entry effectivet3 (https://bio.tools/effectivet3); the retrieved bio.tools page matches record B exactly (same description \"Prediction of putative Type-III secreted proteins\", version 2.0.1, authors AT-CUBE/Roland Arnold, effectivedb.org homepage), and A's download artifact (TTSS_GUI_1.0.1_src_all.jar, the type-III secretion system program distribution) corresponds to EffectiveT3. This is a documented/registry-mediated match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "finding": "The Bioconda recipe for effectivet3 lists a biotools link to https://bio.tools/effectivet3, directly connecting record A's distribution to the bio.tools registry entry.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.tools/effectivet3",
+      "finding": "The bio.tools entry for effectivet3 states 'Prediction of putative Type-III secreted proteins', version 2.0.1, provider AT-CUBE with contact contact.cube@univie.ac.at, contributor Roland Arnold, and homepage http://www.effectivedb.org/method/effectivet3 — all matching record B field-for-field.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Download field (depot.galaxyproject.org/software/TTSS_GUI/TTSS_GUI_1.0.1_src_all.jar)",
+      "finding": "The jar A's conda package installs is 'TTSS_GUI' (type three secretion system GUI), which is the program distribution of EffectiveT3, the software described in the matching bio.tools entry.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Description/Homepage fields",
+      "finding": "A's description and homepage reference NoD/clinod (nucleolar localization prediction), which conflicts with the rest of the record; this appears to be a copy-paste error in the recipe metadata and does not match either B or the underlying package contents.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "http://www.effectivedb.org/method/effectivet3 (B's web/repository page) could not be retrieved, and the TTSS_GUI jar link on depot.galaxyproject.org was unavailable, so the direct web sources could not be independently inspected.",
+    "Record A's description and homepage point to the NoD/clinod software rather than EffectiveT3, a metadata inconsistency in the Bioconda recipe that was resolved via the recipe's biotools cross-link and the jar artifact name."
+  ],
+  "seconds": 49.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.effectivedb.org/method/effectivet3",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.effectivedb.org/method/effectivet3"
+    },
+    {
+      "requested": "http://www.effectivedb.org/method/effectivet3",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bio.tools/effectivet3",
+      "loaded": true,
+      "final": "https://bio.tools/effectivet3",
+      "status": 200
+    },
+    {
+      "requested": "https://depot.galaxyproject.org/software/TTSS_GUI/TTSS_GUI_1.0.1_src_all.jar",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "https://depot.galaxyproject.org/software/TTSS_GUI/TTSS_GUI_1.0.1_src_all.jar",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "final": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.effectivedb.org/method/effectivet3",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.effectivedb.org/method/effectivet3",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bio.tools/effectivet3",
+      "final": "https://bio.tools/effectivet3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://depot.galaxyproject.org/software/TTSS_GUI/TTSS_GUI_1.0.1_src_all.jar",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 12645,
+    "output_tokens": 2672
+  }
+}

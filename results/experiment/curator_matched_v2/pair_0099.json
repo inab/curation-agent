@@ -1,0 +1,83 @@
+{
+  "pair_id": "biox/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A identifies a SourceForge workflow/component management system for remote services (RMI, CORBA, SOAP), while B is a biological sequence compression and analysis tool hosted on GitHub/Bioconda — the shared name \"BioX\" is the only overlap, with fully distinct functionality, authors, and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository fields",
+      "finding": "A is a system for managing local/remote components (RMI, CORBA, SOAP) and composing workflows, hosted on SourceForge at biox.sourceforge.net.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://biox.sourceforge.net/",
+      "finding": "The project homepage describes BioDesk/BioX as an environment for creating analysis workflows integrating remote services via CORBA, Java-RMI or SOAP.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/biox/README.html",
+      "finding": "The Bioconda package 'biox' by TianMayCry9 is an efficient, lossless compression tool for biological sequence data with analysis features and phylogenetic tree construction.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B author/repository fields",
+      "finding": "B's author is TianMayCry9 with repository github.com/TianMayCry9/BioX, with no connection to the SourceForge BioX project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge BioX project (record A) has no author metadata in the record to cross-check against record B's author, but the functional and hosting differences are decisive."
+  ],
+  "seconds": 13.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/biox/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/biox/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://biox.sourceforge.net/",
+      "loaded": true,
+      "final": "http://biox.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://biox.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://biox.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/biox/README.html",
+      "final": "https://bioconda.github.io/recipes/biox/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://biox.sourceforge.net/",
+      "final": "http://biox.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5296,
+    "output_tokens": 571
+  }
+}

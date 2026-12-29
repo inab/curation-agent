@@ -1,0 +1,60 @@
+{
+  "pair_id": "footprint/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "unclear",
+  "confidence": "low",
+  "why": "Record B (Galaxy/toolshed \"footprint\", version 1.0.0) contains no description, homepage, repository link or author information that could tie it to A's footprint pipeline (the Ohler-lab ATAC-seq/DNase-seq footprinting pipeline packaged as Bioconda \"footprint\" 1.0.1). The shared name and the fact that A also had a 1.0.0 version are weak evidence, and no accessible source resolves the relationship.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "A is a Bioconda package 'footprint' (v1.0.1) for finding transcription factor footprints in ATAC-seq/DNase-seq data, from the Ohler lab with a GPL-2.0+ license and a specific download URL.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/footprint/README.html",
+      "finding": "The Bioconda recipe confirms package 'footprint' with versions 1.0.0 and 1.0.1, homepage at ohlerlab.mdc-berlin.de, but provides no Galaxy/toolshed connection.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "B is a Galaxy metadata/toolshed record named 'footprint' (v1.0.0) with no description, links, authors or repository information, so no overlap with A can be established.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B has no documentation, homepage, repository or author fields that could be compared with record A.",
+    "No link to the Galaxy ToolShed repository page was available among the displayed links, and constructing one was not permitted.",
+    "The Galaxy ToolShed hosts multiple unrelated tools named 'footprint'; the matching name and version alone cannot establish identity."
+  ],
+  "criterion": null,
+  "seconds": 29.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/footprint/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/footprint/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/footprint/README.html",
+      "final": "https://bioconda.github.io/recipes/footprint/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5538,
+    "output_tokens": 1544
+  }
+}

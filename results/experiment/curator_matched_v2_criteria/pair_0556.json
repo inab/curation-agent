@@ -1,0 +1,86 @@
+{
+  "pair_id": "methylsig/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe methylSig, an R package for differential methylation analysis of WGBS/RRBS data from the Sartor lab: record A's documentation points to the sartorlab/methylSig GitHub repository, and record B (Bioconductor/bioconda) uses the same sartorlab/methylSig repo as its GitHub mirror and bug-report location. The Bioconductor page cites the same package with the Sartor-lab authors (Park, Cavalcante) and links to github.com/sartorlab/methylSig.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Documentation field",
+      "finding": "Record A points to https://github.com/sartorlab/methylSig/blob/master/README.md, the same repository used by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.17/bioc/html/methylSig.html",
+      "finding": "Bioconductor methylSig page lists bug reports at https://github.com/sartorlab/methylSig/issues and authors Yongseok Park and Raymond G. Cavalcante, describing differential methylation testing for WGBS/RRBS.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Repository fields",
+      "finding": "Record B includes both the Bioconductor git repository and github.com/sartorlab/methylSig, the same repo referenced in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Both describe an R package for DNA methylation analysis of bisulfite sequencing (WGBS/RRBS) experiments.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage link (sartorlab.ccmb.med.umich.edu) could not be verified directly; the GitHub README link returned no content, but the overlapping repository and Bioconductor evidence is sufficient."
+  ],
+  "criterion": 2,
+  "seconds": 18.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.17/bioc/html/methylSig.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.17/bioc/html/methylSig.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sartorlab/methylSig/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/sartorlab/methylSig/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/sartorlab/methylSig/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.17/bioc/html/methylSig.html",
+      "final": "https://bioconductor.org/packages/3.17/bioc/html/methylSig.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sartorlab/methylSig/blob/main/README.md",
+      "final": "https://github.com/sartorlab/methylSig/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8487,
+    "output_tokens": 756
+  }
+}

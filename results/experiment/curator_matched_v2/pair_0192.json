@@ -1,0 +1,75 @@
+{
+  "pair_id": "cosap/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same COSAP \"Comparative Sequencing Analysis Platform\": record A's website cosap.bio is the same cloud-based NGS analysis platform whose \"GO TO PLATFORM\" link leads to cosap.bio/portal (record B's web field) and whose GitHub repository is MBaysanLab/cosap, and the GitHub contributors (marifergun, asimemul) match B's authors, corroborating the identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cosap.bio/",
+      "finding": "The cosap.bio homepage describes a cloud-based NGS analysis platform with 'Germline & Somatic Variant Detection' and links 'GO TO PLATFORM' to https://cosap.bio/portal and 'VIEW ON GITHUB', matching record B's web/portal link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/MBaysanLab/cosap",
+      "finding": "The GitHub repository README describes COSAP as the Comparative Sequencing Analysis Platform for NGS data, with homepage cosap.bio/portal, confirming the same platform as both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/MBaysanLab/cosap",
+      "finding": "Repository contributors include @marifergun (Mehmet Arif Ergün) and @asimemul (Abdullah Asim Emul), matching record B's author list, and the org 'MBaysanLab' aligns with record A and B authors Mehmet Baysan (baysanm@itu.edu.tr, ITU).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records describe 'Comparative Sequencing Analysis Platform' NGS analysis software with the name cosap.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cosap.bio/",
+      "loaded": true,
+      "final": "https://cosap.bio/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/MBaysanLab/cosap",
+      "loaded": true,
+      "final": "https://github.com/MBaysanLab/cosap",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cosap.bio/",
+      "final": "https://cosap.bio/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/MBaysanLab/cosap",
+      "final": "https://github.com/MBaysanLab/cosap",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8013,
+    "output_tokens": 683
+  }
+}

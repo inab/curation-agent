@@ -1,0 +1,101 @@
+{
+  "pair_id": "mageck/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MAGeCK (Model-based Analysis of Genome-wide CRISPR-Cas9 Knockout): A's description matches the SourceForge summary verbatim, and A's two linked resources (the johanneskoester Bitbucket repo and the SourceForge project) share identical file structure, version history, and even identical commit hashes with B's liulab Bitbucket repository, which is the development repo for the same project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes 'Computational tool to identify important genes from the recent genome-scale CRISPR-Cas9 knockout screens technology', verbatim the SourceForge project summary for MAGeCK.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/johanneskoester/mageck",
+      "finding": "Johannes Köster's mageck repo is the same codebase as liulab/mageck: identical directory layout (bin, conda, demo, doc, mageck, rra, mageck.beta, setup.py), identical README describing MAGeCK, and identical commit hashes (e.g., da1e62cdd9990f1b826b8b9146da606204d7f793 for COPYING appear in both repos). Its work is 'Porting MAGeCK to Python 3'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/johanneskoester/mageck README",
+      "finding": "The README states 'For a stable version of MAGeCK, please visit: https://sourceforge.net/projects/mageck/' — the same stable-release site B's SourceForge/website links to.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/mageck/",
+      "finding": "The SourceForge project is MAGeCK, developed by Wei Li and Han Xu in X. Shirley Liu's lab at Dana-Farber Cancer Institute, matching A's author attribution 'Dana Farber'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/liulab/mageck",
+      "finding": "B's repository (liulab/mageck) is the official MAGeCK development repo under X. Shirley Liu Lab, points to the same SourceForge stable releases, and contains the 0.5.9.x version history matching B's version 0.5.9.5.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 31.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/liulab/mageck",
+      "loaded": true,
+      "final": "https://bitbucket.org/liulab/mageck/src/master/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mageck/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/mageck/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mageck/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mageck/",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/johanneskoester/mageck",
+      "loaded": true,
+      "final": "https://bitbucket.org/johanneskoester/mageck/src/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/liulab/mageck",
+      "final": "https://bitbucket.org/liulab/mageck/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/mageck/",
+      "final": "https://sourceforge.net/projects/mageck/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/johanneskoester/mageck",
+      "final": "https://bitbucket.org/johanneskoester/mageck/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 24822,
+    "output_tokens": 1288
+  }
+}

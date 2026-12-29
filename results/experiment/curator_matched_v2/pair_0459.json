@@ -1,0 +1,72 @@
+{
+  "pair_id": "isoem/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records connect to the same IsoEM/IsoEM2 software: record A's documentation points to the mandricigor/isoem2 GitHub repository, and record B (labeled IsoEM2, version 1.0.0) has a description matching that repository's function of inferring isoform and gene expression levels from RNA-Seq data.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "finding": "The isoem2 repository, cited as documentation in record A, describes estimating isoform/gene expression levels from RNA-Seq alignments — matching record B's description and its 'IsoEM2' label; the repo also references test data hosted at dna.engr.uconn.edu, the domain in A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://dna.engr.uconn.edu/ion/",
+      "finding": "The UConn page in record A is Ion Mandoiu's homepage, one of record A's listed authors, consistent with both records describing the same IsoEM/IsoEM2 software family from that group.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name 'isoem', label 'IsoEM2', version 1.0.0)",
+      "finding": "B's name and label match the isoem2 software distributed via the Galaxy toolshed, the same lineage as A's 'IsoEM' label and A's documentation link to the isoem2 repo.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A carries no version, so whether it denotes IsoEM (v1) or IsoEM2 specifically cannot be confirmed from metadata alone; the connection is inferred through the shared isoem2 repository, which A's documentation references and B's label/description matches.",
+    "The Galaxy toolshed repository for record B could not be directly inspected; only the record's metadata was available."
+  ],
+  "seconds": 24.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://dna.engr.uconn.edu/?page_id=105",
+      "loaded": true,
+      "final": "https://dna.engr.uconn.edu/ion/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "loaded": true,
+      "final": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://dna.engr.uconn.edu/?page_id=105",
+      "final": "https://dna.engr.uconn.edu/ion/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "final": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5612,
+    "output_tokens": 1146
+  }
+}

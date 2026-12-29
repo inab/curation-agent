@@ -1,0 +1,81 @@
+{
+  "pair_id": "ctatlncrna/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the CTAT-lncRNA tool: the bioconda record packages the NCIP/ctat-lncrna GitHub project, and the Galaxy/toolshed record is a Galaxy wrapper named ctat_lncrna whose description (\"filters a high-quality set of lncRNA from reconstructed RNA-seq data\") matches the same project's purpose; the version difference (1.0.0 vs 1.0.1) is not decisive.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A repository field / B name",
+      "finding": "Both records use the same tool name (ctat-lncrna vs ctat_lncrna, differing only in separator).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B describes filtering a high-quality set of lncRNAs from reconstructed RNA-seq data, which is the purpose of the NCIP ctat-lncrna project packaged in A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "finding": "The bioconda recipe page confirms the package corresponds to the NCIP/ctat-lncrna GitHub project, depending on slncky, with versions 1.0.1 and 1.0.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record B contains no explicit link to the NCIP GitHub repository, so the connection is based on matching name and purpose.",
+    "The NCIP/ctat-lncrna GitHub page itself was inaccessible, so the project description could not be directly verified from the repository."
+  ],
+  "criterion": 2,
+  "seconds": 21.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/NCIP/ctat-lncrna",
+      "loaded": true,
+      "final": "https://github.com/NCIP/ctat-lncrna",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/NCIP/ctat-lncrna",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/NCIP/ctat-lncrna",
+      "final": "https://github.com/NCIP/ctat-lncrna",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "final": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7981,
+    "output_tokens": 988
+  }
+}

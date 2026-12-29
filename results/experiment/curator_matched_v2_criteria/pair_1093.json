@@ -1,0 +1,81 @@
+{
+  "pair_id": "viralrecall/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The original ViralRecall repository (record A's homepage) explicitly directs users to ViralRecall 3.0 (record B's repository) as \"a new and better version of this tool,\" stating the 2.0 code will no longer be maintained. Both records describe the same tool for detecting giant virus (NCLDV) signatures, with continuing version numbering (2.0 → 3.0) and the same name and purpose.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/faylward/viralrecall (README)",
+      "finding": "README states: 'a new and better version of this tool (v3.0) has been written by the intrepid Abdeali Jivaji and can be found here: https://github.com/abdealijivaji/ViralRecall_3.0 ... The 2.0 code will remain here but will no longer be maintained.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description / record B description",
+      "finding": "Both describe the same purpose: detection of giant virus (NCLDV) signatures in genomic data; A is v2.0 and B distributes v3.x, a version difference only.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/faylward/viralrecall (contributors)",
+      "finding": "abdealijivaji (author of ViralRecall_3.0) is a contributor to the original f. Aylward repository, indicating continuity between the two.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The ViralRecall_3.0 README page could not be rendered, so its own description of the relationship was not directly verified.",
+    "ViralRecall 3.0 is a rewritten codebase by a different author; if judged strictly as an independent reimplementation (criterion 6) it could be argued 'different', but the original author's explicit presentation of it as the successor version of the same tool supports the 'same' verdict."
+  ],
+  "criterion": 2,
+  "seconds": 40.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/abdealijivaji/ViralRecall_3.0/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/abdealijivaji/ViralRecall/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/abdealijivaji/ViralRecall_3.0/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/faylward/viralrecall",
+      "loaded": true,
+      "final": "https://github.com/faylward/viralrecall",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/abdealijivaji/ViralRecall_3.0/blob/main/README.md",
+      "final": "https://github.com/abdealijivaji/ViralRecall/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/faylward/viralrecall",
+      "final": "https://github.com/faylward/viralrecall",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9229,
+    "output_tokens": 2435
+  }
+}

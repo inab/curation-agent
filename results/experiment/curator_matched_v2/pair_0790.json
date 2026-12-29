@@ -1,0 +1,81 @@
+{
+  "pair_id": "quasitools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (https://phac-nml.github.io/quasitools/) is the official documentation site of the phac-nml/quasitools GitHub repository that record B points to; the GitHub README explicitly lists \"Website: https://phac-nml.github.io/quasitools/\" and the tool lists, version 0.7.0, and Apache-2.0 license all correspond. This is a directly documented match via cross-referenced URLs.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/quasitools (README, Resources section)",
+      "finding": "The GitHub repository that record B identifies lists its website as https://phac-nml.github.io/quasitools/, which is exactly record A's Web field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://phac-nml.github.io/quasitools/ (Resources section)",
+      "finding": "The project website that record A identifies links back to https://github.com/phac-nml/quasitools, closing the cross-reference between A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. GitHub README at https://github.com/phac-nml/quasitools",
+      "finding": "Both describe the same suite of viral quasispecies analysis tools (aacoverage, ntvar, aavar, codonvar, complexity, consensus, distance, dnds, drmutations, hydra, quality) with identical tool names and functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/quasitools (Release section)",
+      "finding": "GitHub repository shows release quasitools 0.7.0, matching record B's version 0.7.0, and its bioconda distribution channel matches B's sources (bioconda_recipes, github).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/quasitools (license)",
+      "finding": "Repository is Apache-2.0 licensed, matching both records' license fields; contributors include Eric Enns, Eric Marinier, Camy Tran, and Ahmed Kidwai, matching B's author list and A's PHAC/NML affiliation.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/phac-nml/quasitools",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/quasitools",
+      "status": 200
+    },
+    {
+      "requested": "https://phac-nml.github.io/quasitools/",
+      "loaded": true,
+      "final": "https://phac-nml.github.io/quasitools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phac-nml/quasitools",
+      "final": "https://github.com/phac-nml/quasitools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://phac-nml.github.io/quasitools/",
+      "final": "https://phac-nml.github.io/quasitools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11260,
+    "output_tokens": 690
+  }
+}

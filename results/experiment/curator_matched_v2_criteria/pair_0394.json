@@ -1,0 +1,66 @@
+{
+  "pair_id": "halx/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (HalX) is a Laboratory Information Management System for tracking biochemical/molecular/structural biology experiments, while record B (hal-x) is a Python package for clustering high-dimensional data using scikit-learn and FFT-accelerated t-SNE — entirely different purposes, authors, and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is a LIMS (Laboratory Information Management System) hosted on SourceForge for tracking biochemical experiments",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a PyPI package for clustering high-dimensional data using scikit-learn and FFT-accelerated t-SNE, authored by Pankaj Mehta and James Anibal",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A repository vs B web link",
+      "finding": "A points to sourceforge.net/projects/halx, B points to pypi.org/project/hal-x — no shared hosting, authors, or publications",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The PyPI page for hal-x could not be opened, but the biotools metadata description is sufficient."
+  ],
+  "criterion": 1,
+  "seconds": 6.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/hal-x/",
+      "loaded": true,
+      "final": "https://pypi.org/project/hal-x/",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/hal-x/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/hal-x/",
+      "final": "https://pypi.org/project/hal-x/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3735,
+    "output_tokens": 416
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "pair_id": "contrav2/web",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both bio.tools records describe the same tool (ConTrav2, v2.0) with identical descriptions, the same authors and organization (Pieter De Bleser, ugent.be), the same label 'ConTrav2', and web URLs that point to the same UGent-hosted ConTra v2 service on mirror hostnames (bioit.dmbr.ugent.be vs bioit.irc.ugent.be). The records are duplicates describing the same software, just with slightly different record IDs and homepage mirrors.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B description",
+      "finding": "Identical descriptions: 'A tool to identify transcription factor binding sites across species.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B version",
+      "finding": "Both records list version 2.0",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B authors and labels",
+      "finding": "Same authors (ugent.be; pieter.debleser@ugent.be) and same label 'ConTrav2'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B web fields",
+      "finding": "Homepages are same-service URLs on UGent mirror hosts (bioit.dmbr.ugent.be/contrav2/index.php and bioit.irc.ugent.be/contrav2/index.php?v2)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "All listed homepage and documentation URLs are currently unavailable, so the tool's website could not be inspected directly."
+  ],
+  "criterion": 2,
+  "seconds": 15.2,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "http://bioit.dmbr.ugent.be/contrav2/index.php",
+      "loaded": true,
+      "final": "https://bioit.irc.ugent.be/contrav2/index.php",
+      "status": 404
+    },
+    {
+      "requested": "http://bioit.dmbr.ugent.be/contrav2/index.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://bioit.irc.ugent.be/contrav2/index.php?v2",
+      "loaded": true,
+      "final": "https://bioit.irc.ugent.be/contrav2/index.php?v2",
+      "status": 404
+    },
+    {
+      "requested": "http://bioit.irc.ugent.be/contrav2/index.php?v2",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://bioit2.irc.ugent.be/contra/v3/#/help",
+      "loaded": true,
+      "final": "https://bioit2.irc.ugent.be/contra/v3/#/help",
+      "status": 403
+    },
+    {
+      "requested": "http://bioit2.irc.ugent.be/contra/v3/#/help",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioit.dmbr.ugent.be/contrav2/index.php",
+      "final": "https://bioit.irc.ugent.be/contrav2/index.php",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://bioit.irc.ugent.be/contrav2/index.php?v2",
+      "final": "https://bioit.irc.ugent.be/contrav2/index.php?v2",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://bioit2.irc.ugent.be/contra/v3/#/help",
+      "final": "https://bioit2.irc.ugent.be/contra/v3/#/help",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 6709,
+    "output_tokens": 700
+  }
+}

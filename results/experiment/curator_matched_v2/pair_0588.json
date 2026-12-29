@@ -1,0 +1,100 @@
+{
+  "pair_id": "motifscan/*",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record B is clearly identified as the shao-lab MotifScan (GitHub repo, Bioconda recipe with homepage bioinfo.sibs.ac.cn/shaolab/motifscan, PyPI package, Cell Discovery 2018 citation), while record A only offers the name \"motifscan\", a bare biotools entry with unknown authors, and a dead Stanford URL (motifscan.stanford.edu). Nothing retrieved connects the Stanford site or the \"non-parametric\" description to the shao-lab Python package, but nothing confirms they are different tools either, so shared identity cannot be resolved.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/shao-lab/MotifScan",
+      "finding": "The shao-lab/MotifScan repository by Hongduo Sun describes a Python/C tool that scans genomic regions for occurrences of known motifs, distributed via PyPI and bioconda; it identifies the software in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "finding": "The Bioconda recipe for motifscan lists its homepage as http://bioinfo.sibs.ac.cn/shaolab/motifscan/index.php (Shao lab, Shanghai Institutes for Biological Sciences), not motifscan.stanford.edu, and links to the shao-lab GitHub repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A website field",
+      "finding": "Record A's only substantive pointer is the URL http://motifscan.stanford.edu/, which is unreachable ('Page content unavailable'), so the software it identifies cannot be characterized beyond the name and the 'non-parametric DNA motif scanning algorithm' description.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B authors/versions",
+      "finding": "Record A lists no author, version, or license; Record B lists author haydensun, version 1.3.0, and BSD-3-Clause license, so the records share only the tool name and the broad motif-scanning function.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Stanford website http://motifscan.stanford.edu/ is inaccessible, so record A's software cannot be identified or connected to/ separated from the shao-lab MotifScan.",
+    "No publication, author, or version information is available for record A to corroborate or refute a link to the shao-lab tool.",
+    "No web search is available in this run, so no further permitted lookups could resolve the Stanford page's content."
+  ],
+  "seconds": 67.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://motifscan.stanford.edu/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://motifscan.stanford.edu/"
+    },
+    {
+      "requested": "http://motifscan.stanford.edu/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/shao-lab/MotifScan",
+      "loaded": true,
+      "final": "https://github.com/shao-lab/MotifScan",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://motifscan.stanford.edu/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://motifscan.stanford.edu/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/shao-lab/MotifScan",
+      "final": "https://github.com/shao-lab/MotifScan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "final": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15349,
+    "output_tokens": 3343
+  }
+}

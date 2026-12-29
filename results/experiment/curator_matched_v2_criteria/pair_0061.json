@@ -1,0 +1,72 @@
+{
+  "pair_id": "autophylo/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Auto-phylo v2, a Docker-based pipeline maker by Jorge Vieira's group hosted at evolution6.i3s.up.pt, whose v1 predecessor is also hosted at the same i3s site — not on Google Code. Record B is a separate \"autophylo\" Google Code project with different authors (bils.se / Erik Lund), described as a Python/Biopython-based automatic phylogenetic pipeline. Different authors, repositories and codebases with only a coincidentally similar name and general purpose.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "finding": "Auto-phylo v2 documentation shows it is by the Phenotypic Evolution Group / SING Research Group (Jorge Vieira et al.), Docker-based, with v1 also hosted at evolution6.i3s.up.pt/static/auto-phylo/v1/, not at Google Code",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/autophylo/",
+      "finding": "Record B's project is hosted on Google Code, labelled phylogenetics/biopython/python, associated with bils.se and Erik Lund — no connection to the i3s/Portuguese auto-phylo project",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Authors differ: A lists Jorge Vieira (i3s.up.pt); B lists bils.se organization and an unknown person (eriklund@gmail.com)",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Google Code archive page does not reveal detailed author or content information beyond labels, but the available evidence (different authors and hosts) is decisive"
+  ],
+  "criterion": 1,
+  "seconds": 14.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "loaded": true,
+      "final": "https://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/archive/p/autophylo/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/autophylo/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "final": "https://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/archive/p/autophylo/",
+      "final": "https://code.google.com/archive/p/autophylo/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6121,
+    "output_tokens": 791
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "pair_id": "bmge/cmd__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B's version \"1.12+galaxy0\" follows the Galaxy convention of underlying-tool-version + wrapper revision, so it identifies BMGE 1.12 wrapped for Galaxy — the same underlying software as record A (BMGE 1.12, Block Mapping and Gathering using Entropy from Institut Pasteur). The connection is inferred from the matching distinctive name and exact version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "BMGE (Block Mapping and Gathering using Entropy), version 1.12, authored by Simonetta Gribaldo and Alexis Criscuolo at Institut Pasteur.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Name 'bmge' with version '1.12+galaxy0', the Galaxy wrapper version convention indicating the wrapped tool is version 1.12, matching record A's version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B labels",
+      "finding": "Both records carry the identical label 'BMGE', a distinctive alignment-trimming tool name.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Institut Pasteur software page was inaccessible, so it could not be used to independently confirm version 1.12 or the tool's distribution to Galaxy.",
+    "Record B contains no description, authors, or links, so the exact Galaxy wrapper provenance (e.g., which Galaxy tool shed) is unverified."
+  ],
+  "seconds": 12.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "loaded": true,
+      "final": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "status": 403
+    },
+    {
+      "requested": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "final": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4243,
+    "output_tokens": 641
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "pair_id": "uniqprimer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage and Record B's linked repository both point to the same GitHub repo (SouthGreenPlatform/Uniqprimer), whose README states the tool was \"encapsulated in Galaxy\" by IRRI and South Green, matching the Galaxy wrapper in record B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Web field",
+      "finding": "Record A lists https://github.com/SouthGreenPlatform/Uniqprimer as its homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SouthGreenPlatform/Uniqprimer README",
+      "finding": "README describes Uniqprimer as a tool to design specific primers of bacterial sequences and states it 'has been... encapsulated in Galaxy by IRRI and South Green bioinformatics platform'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "finding": "Repository contains a uniqprimer-0.5.0 directory and uniqprimer.xml Galaxy tool definition, matching record B's version 0.5.0 and description 'Design specific primers of sequences'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no explicit homepage URL in its metadata; the connection is established through the shared GitHub repository and matching tool description/version."
+  ],
+  "criterion": 2,
+  "seconds": 10.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "loaded": true,
+      "final": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "final": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5657,
+    "output_tokens": 498
+  }
+}

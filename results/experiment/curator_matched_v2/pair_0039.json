@@ -1,0 +1,114 @@
+{
+  "pair_id": "aplcms/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe apLCMS, Tianwei Yu's R package for adaptive processing of LC/MS metabolomics data; the records share name, author, function, and corroborating update details — the SourceForge project (record A) is administered by \"tianweiyu\" with last update 2021-11-01, and the GitHub repo (record B) is authored by Tianwei Yu with version 6.6.9 dated 2021-11-1. The identity is inferred from these corroborating, distinctive details rather than a direct cross-link.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/aplcms",
+      "finding": "SourceForge project apLCMS (record A) is 'Brought to you by: tianweiyu', generates a feature table from a batch of LC/MS spectra, and was last updated 2021-11-01.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tianwei-yu/apLCMS/blob/master/DESCRIPTION",
+      "finding": "GitHub DESCRIPTION (record B) states Package: apLCMS, Title: Adaptive processing of LC-MS data, Version 6.6.9, Date 2021-11-1, Author/Maintainer Tianwei Yu — matching the same software, author, and update as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the name apLCMS and describe generating a feature table from LC/MS metabolomics spectra; record B identifies Tianwei Yu as author, matching record A's SourceForge maintainer.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The apLCMS website (https://mypage.cuhk.edu.cn/academics/yutianwei/apLCMS/) was inaccessible and could not provide a direct cross-link between the GitHub repo and the SourceForge project.",
+    "No direct documented relationship (e.g., the GitHub repo linking to the SourceForge download) was found; identity is established by inference from matching name, author, function, and update."
+  ],
+  "seconds": 26.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/tianwei-yu/apLCMS",
+      "loaded": true,
+      "final": "https://github.com/tianwei-yu/apLCMS",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/aplcms",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/aplcms",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/aplcms",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/aplcms/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/tianwei-yu/apLCMS/blob/master/DESCRIPTION",
+      "loaded": true,
+      "final": "https://github.com/tianwei-yu/apLCMS/blob/master/DESCRIPTION",
+      "status": 200
+    },
+    {
+      "requested": "https://mypage.cuhk.edu.cn/academics/yutianwei/apLCMS/",
+      "loaded": true,
+      "final": "https://mypage.cuhk.edu.cn/academics/yutianwei/apLCMS/",
+      "status": 404
+    },
+    {
+      "requested": "https://mypage.cuhk.edu.cn/academics/yutianwei/apLCMS/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tianwei-yu/apLCMS",
+      "final": "https://github.com/tianwei-yu/apLCMS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/aplcms",
+      "final": "https://sourceforge.net/projects/aplcms",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/tianwei-yu/apLCMS/blob/master/DESCRIPTION",
+      "final": "https://github.com/tianwei-yu/apLCMS/blob/master/DESCRIPTION",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://mypage.cuhk.edu.cn/academics/yutianwei/apLCMS/",
+      "final": "https://mypage.cuhk.edu.cn/academics/yutianwei/apLCMS/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 20932,
+    "output_tokens": 1096
+  }
+}

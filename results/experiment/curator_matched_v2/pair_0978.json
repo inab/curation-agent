@@ -1,0 +1,77 @@
+{
+  "pair_id": "straw/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records describe entirely different software sharing only the name \"straw\": A is the STRAW phylogenetics web server (species tree reconstruction with MP-EST, STAR, NJst) at the University of Georgia, while B is the aidenlab \"Straw\" library for streaming contact data from .hic files (Hi-C genomics).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is STRAW, a web server of workflows for reconstruction of phylogenies of species using MP-EST, STAR, and NJst methods, hosted at UGA (bioinformatics.publichealth.uga.edu), authored by Liang Liu.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aidenlab/straw",
+      "finding": "B's repository README states 'Straw is library which allows rapid streaming of contact data from .hic files' with C++, R, Python, and MATLAB versions, citing the Juicebox/Cell Systems 2016 paper — a Hi-C data tool with no relation to phylogenetics.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/strawc/README.html",
+      "finding": "The Bioconda strawc recipe is 'Straw bound with pybind11' with homepage aidenlab/straw, confirming record B points to the aidenlab Straw Hi-C library.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors and versions",
+      "finding": "B's authors (Shamim, Kalibera, Douglas, etc.) and distribution channels (PyPI hic-straw, Bioconda) have no overlap with A's author (Liang Liu) or A's UGA web server.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The STRAW web server page at bioinformatics.publichealth.uga.edu was not retrieved, but its distinct purpose, domain, and authorship in record A are already decisive."
+  ],
+  "seconds": 14.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aidenlab/straw",
+      "loaded": true,
+      "final": "https://github.com/aidenlab/straw",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/strawc/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/strawc/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aidenlab/straw",
+      "final": "https://github.com/aidenlab/straw",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/strawc/README.html",
+      "final": "https://bioconda.github.io/recipes/strawc/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9786,
+    "output_tokens": 656
+  }
+}

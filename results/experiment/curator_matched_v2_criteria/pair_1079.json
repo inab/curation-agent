@@ -1,0 +1,84 @@
+{
+  "pair_id": "vanted/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe VANTED (\"Visualization and Analysis of NeTworks containing Experimental Data\"), a Java tool for biological network visualization and omics data mapping. The SourceForge project explicitly states it preserves the VANTED development history and directs users to www.vanted.org for current developments, which is the same tool documented at the University of Konstanz CLS site referenced by the bio.tools record (Criterion 2: same software, hosted separately).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "VANTED - Visualization and Analysis of NeTworks containing Experimental Data; SourceForge preserves development history and points to www.vanted.org for recent developments.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "bio.tools record for VANTED: graph editing of biological pathways, omics data integration, mapping, statistics and visualization, version 2.5.3.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/vanted",
+      "finding": "SourceForge project summary confirms 'VANTED - Visualization and Analysis of NeTworks containing Experimental Data', Java, Bio-Informatics, and external link www.vanted.org.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.cls.uni-konstanz.de/software/vanted/",
+      "finding": "Konstanz CLS page titled 'Vanted - Visualisation and Analysis of Networks conTaining Experimental Data' with matching functionality (graphs, data mapping, add-ons).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page itself does not directly link to the Konstanz CLS page, so the connection rests on matching names, descriptions, and the www.vanted.org pointer."
+  ],
+  "criterion": 2,
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.cls.uni-konstanz.de/software/vanted/",
+      "loaded": true,
+      "final": "https://cls.uni-konstanz.de/software/vanted/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vanted",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/vanted",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vanted",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/vanted/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.cls.uni-konstanz.de/software/vanted/",
+      "final": "https://cls.uni-konstanz.de/software/vanted/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/vanted",
+      "final": "https://sourceforge.net/projects/vanted",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8437,
+    "output_tokens": 782
+  }
+}

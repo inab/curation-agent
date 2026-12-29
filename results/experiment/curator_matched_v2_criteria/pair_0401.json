@@ -1,0 +1,81 @@
+{
+  "pair_id": "hclust/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A (h-clust) is a tool by Bernie Devlin for selecting tag SNPs sets from genotype data, while record B (h_clust) is a Galaxy tool that performs generic hierarchical clustering on numeric data tables — different purposes and no shared authors, repository or publication. The similar names alone are not enough to establish identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is described as a clustering method to rapidly identify a set of tag SNPs based on genotype data, authored by Bernie Devlin.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a Galaxy tool that generates hierarchical cluster analysis on a numeric data table, with no indication of tag SNP selection or shared authorship.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage and manual links (wpicr.wpic.pitt.edu) are dead and could not be checked.",
+    "Record B has no author, repository or publication fields to cross-check against A."
+  ],
+  "criterion": 1,
+  "seconds": 34.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/hclust.htm",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/hclust.htm"
+    },
+    {
+      "requested": "http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/hclust.htm",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/instructions.htm",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/instructions.htm"
+    },
+    {
+      "requested": "http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/instructions.htm",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/hclust.htm",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/hclust.htm",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/instructions.htm",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://wpicr.wpic.pitt.edu/WPICCompGen/hclust/instructions.htm",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3815,
+    "output_tokens": 654
+  }
+}

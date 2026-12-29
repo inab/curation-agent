@@ -1,0 +1,78 @@
+{
+  "pair_id": "qsar/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a 2004-era SourceForge Java project building a GUI for QSAR model construction (using CDK, JOELib, R) by developers egonw, rajarshi and wegner, while record B is a deep-learning ensemble QSAR prediction tool (1D-CNN/RNN, SMILES features) from Sungroh Yoon's Data Science & AI Laboratory at Seoul National University. The two share only the name \"qsar\" and the QSAR topic; they have different authors, repositories, purposes and implementations.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/qsar",
+      "finding": "SourceForge 'QSAR' project: Java-based GUI for building QSAR/QSPR models using CDK, JOELib and R, maintained by egonw, rajarshi and wegner, last active 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://data.snu.ac.kr/QSAR/",
+      "finding": "SNU 'QSAR' site describes a Comprehensive Ensemble method for QSAR prediction with deep learning (1D-CNN and RNN on SMILES), with code at github.com/hobae/QSAR — an unrelated method and codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B authors/URLs",
+      "finding": "Record A links to sourceforge.net/projects/qsar; record B links to data.snu.ac.kr/QSAR with author Sungroh Yoon — no overlap in developers, hosting or links.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No link between the SourceForge QSAR project (egonw/rajarshi/wegner) and the SNU Comprehensive Ensemble tool was found, but the absence of any shared authors, repository or codebase is decisive on its own."
+  ],
+  "criterion": 1,
+  "seconds": 18.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/qsar",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/qsar",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/qsar",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/qsar/",
+      "status": 200
+    },
+    {
+      "requested": "http://data.snu.ac.kr/QSAR/",
+      "loaded": true,
+      "final": "https://data.snu.ac.kr/QSAR/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/qsar",
+      "final": "https://sourceforge.net/projects/qsar",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://data.snu.ac.kr/QSAR/",
+      "final": "https://data.snu.ac.kr/QSAR/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7719,
+    "output_tokens": 647
+  }
+}

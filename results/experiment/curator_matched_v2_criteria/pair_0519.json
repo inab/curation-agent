@@ -1,0 +1,42 @@
+{
+  "pair_id": "mapsembler2/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy wrapper for mapsembler2 version 2.2.4 (version string \"2.2.4+galaxy0/1\"), matching record A's mapsembler2 2.2.4 from bioconda; both describe the same targeted assembly tool, just distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A version field",
+      "finding": "Record A lists mapsembler2 version 2.2.4",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version field",
+      "finding": "Record B lists versions 2.2.4+galaxy0 and 2.2.4+galaxy1, the Galaxy wrapper convention indicating a wrapper around upstream version 2.2.4",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B description fields",
+      "finding": "Both records describe mapsembler2 as 'targeted assembly software' with the same tool name",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record provides no repository or homepage link tying it explicitly to the bioconda/bio.tools mapsembler2; the identity is inferred from matching name, version and purpose."
+  ],
+  "criterion": 2,
+  "seconds": 6.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1873,
+    "output_tokens": 406
+  }
+}

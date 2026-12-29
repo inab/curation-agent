@@ -1,0 +1,52 @@
+{
+  "pair_id": "leapr/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository linked from record B (github.com/biodataganache/leapR, which redirects to pnnl/leapR) is the development repository for the same leapR tool: its README states \"leapR is available through Bioconductor repository\" and describes the same multi-omics pathway enrichment analysis tool, with the same PNNL authors (sgosline, jjacobson95, VincentDanna).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/pnnl/leapR",
+      "finding": "Record B's link github.com/biodataganache/leapR resolves to pnnl/leapR; the repo is the same leapR project, and the README explicitly says leapR is available through the Bioconductor repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pnnl/leapR",
+      "finding": "README describes leapR as an R tool carrying out statistical enrichment analysis on single- or multi-omics data, matching both records' descriptions; contributors include sgosline, jjacobson95 and VincentDanna, matching the authors in record A (Sara Gosline, Jason McDermott/Jeremy Jacobson, Vincent Danna).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a version number, so exact version alignment cannot be verified, though this does not affect the identity decision."
+  ],
+  "criterion": 2,
+  "seconds": 10.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/biodataganache/leapR",
+      "loaded": true,
+      "final": "https://github.com/pnnl/leapR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/biodataganache/leapR",
+      "final": "https://github.com/pnnl/leapR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7500,
+    "output_tokens": 509
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "gdsctools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the same GDSCTools Python package for analyzing GDSC (Genomics of Drug Sensitivity in Cancer) data: the ReadTheDocs documentation linked from record A points to the same GitHub repository (CancerRxGene/gdsctools) and author Thomas Cokelaer, and the PyPI page linked from record B hosts the same package with the same description, same version 1.0.1, and same repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://gdsctools.readthedocs.io/en/master/",
+      "finding": "The documentation site referenced by record A describes GDSCTools, a Python library for the GDSC project, developed by Thomas Cokelaer (Institut Pasteur) with Mathew Garnett and Julio Saez-Rodriguez — the same authors listed in record A — and links to the GitHub repository CancerRxGene/gdsctools and to PyPI (https://pypi.org/project/gdsctools/).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/gdsctools/",
+      "finding": "The PyPI page referenced by record B (gdsctools 1.0.1, released Oct 30 2017) is authored by Thomas Cokelaer under a BSD license, links to the same ReadTheDocs documentation and GitHub repository CancerRxGene/gdsctools, and matches record B's description and version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://gdsctools.readthedocs.io/en/master/",
+      "finding": "ReadTheDocs page states 'Current version: 1.0.1, Jan 09, 2018', matching record B's version 1.0.1.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A / Record B",
+      "finding": "Record A names 'gdsctools' with authors Thomas Cokelaer, Mathew J Garnett, Julio Saez-Rodriguez; record B names 'gdsctools' distributed via PyPI/bioconda — consistent with the single project documented at the shared repository and docs.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://gdsctools.readthedocs.io/en/master/",
+      "loaded": true,
+      "final": "https://gdsctools.readthedocs.io/en/master/",
+      "status": 200
+    },
+    {
+      "requested": "http://pypi.python.org/pypi/gdsctools",
+      "loaded": true,
+      "final": "https://pypi.org/project/gdsctools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://gdsctools.readthedocs.io/en/master/",
+      "final": "https://gdsctools.readthedocs.io/en/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://pypi.python.org/pypi/gdsctools",
+      "final": "https://pypi.org/project/gdsctools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9528,
+    "output_tokens": 706
+  }
+}

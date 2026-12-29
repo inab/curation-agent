@@ -1,0 +1,111 @@
+{
+  "pair_id": "rubioseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RUbioSeq+, the integrated NGS analysis suite: record A's SourceForge project and CNIO website match record B's sourceforge.net website and versioned bio.tools entry, and B's functionality (parallelized pipelines for SNVs/CNVs and bisulfite-seq) is exactly what A describes for RUbioSeq+.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rubioseq",
+      "finding": "The SourceForge project 'RUbioSeq' carries the exact description from record A and links to A's website http://rubioseq.bioinfo.cnio.es/ as the project's external web site; it is the same project B points to via rubioseq.sourceforge.net.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. Record B description",
+      "finding": "B's 'integrated software suite of parallelized pipelines to detect exome variants (SNVs and CNVs) and Bisulfite-seq analyses' matches A's description of RUbioSeq+ parallelized pipelines for SNV/CNV, bisulfite-seq and ChIP-seq analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web field",
+      "finding": "B's website http://rubioseq.sourceforge.net/ resolves to the same SourceForge RUbioSeq project that record A lists as its repository/download.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rubioseq (Files/Summary)",
+      "finding": "The project remains active (last update 2017-03-30) and hosted by maintainer 'mirucam', consistent with B's version 3.8.1 being a later RUbioSeq+ release than the v3.2.1 core mentioned in A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The PMC article (PMC3694642) referenced by record B could not be opened to confirm the publication, and the CNIO site was not directly verified; the match rests on the shared SourceForge project and matching functionality/description."
+  ],
+  "seconds": 29.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/rubioseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rubioseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rubioseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rubioseq/",
+      "status": 200
+    },
+    {
+      "requested": "http://rubioseq.sourceforge.net/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rubioseq//",
+      "status": 200
+    },
+    {
+      "requested": "http://rubioseq.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://rubioseq.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3694642/",
+      "loaded": true,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3694642/",
+      "status": 203
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3694642/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/rubioseq",
+      "final": "https://sourceforge.net/projects/rubioseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://rubioseq.sourceforge.net/",
+      "final": "https://sourceforge.net/projects/rubioseq//",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3694642/",
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3694642/",
+      "status": 203,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10887,
+    "output_tokens": 1011
+  }
+}

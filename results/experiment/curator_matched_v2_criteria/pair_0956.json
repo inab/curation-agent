@@ -1,0 +1,70 @@
+{
+  "pair_id": "spiat/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The deprecated cancer-evolution/SPIAT repository (record A) explicitly directs users to TrigosTeam/SPIAT for the latest version, which is the repository behind record B; both records describe SPIAT, the R package for spatial image analysis of tissues, with overlapping authors including Anna S. Trigos.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cancer-evolution/SPIAT README",
+      "finding": "The README states: \"UPDATE December 2022: THIS REPO IS NOW DEPRECATED For the latest version of SPIAT, please visit: https://github.com/TrigosTeam/SPIAT. SPIAT is also available on Bioconductor\"",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/TrigosTeam/SPIAT README/contributors",
+      "finding": "TrigosTeam/SPIAT is the active SPIAT R package on Bioconductor, with contributors overlapping the old repo (cancer-evolution, fuerzhou, annatrigos, mblue9, johnzhu997)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B descriptions",
+      "finding": "Both describe SPIAT, an R package for spatial image analysis of tissues / multiplex immunohistochemistry image analysis; shared author Anna S. Trigos appears in both records",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cancer-evolution/SPIAT",
+      "loaded": true,
+      "final": "https://github.com/cancer-evolution/SPIAT",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/trigosteam/SPIAT",
+      "loaded": true,
+      "final": "https://github.com/trigosteam/SPIAT",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cancer-evolution/SPIAT",
+      "final": "https://github.com/cancer-evolution/SPIAT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/trigosteam/SPIAT",
+      "final": "https://github.com/trigosteam/SPIAT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11795,
+    "output_tokens": 547
+  }
+}

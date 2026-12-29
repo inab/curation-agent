@@ -1,0 +1,42 @@
+{
+  "pair_id": "gmwi2/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GMWI2, the Gut Microbiome Wellness Index 2 command-line tool; record A's web link points directly to the Bioconda GMWI2 package, which record B corresponds to, and both descriptions match in method and purpose (MetaPhlAn3 profiling, binary presence/absence transformation, Lasso-penalized logistic regression).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A:Web",
+      "finding": "Record A's web URL (https://anaconda.org/bioconda/GMWI2) is the Bioconda package page for GMWI2, matching record B's bioconda_recipes source",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A:Description vs B:Description",
+      "finding": "Both describe the same pipeline: quality control, MetaPhlAn3 taxonomic profiling, binary presence/absence transformation, and Lasso-penalized logistic regression to predict health status",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B:Repository",
+      "finding": "Record B's GitHub repository (danielchang2002/GMWI2) is the same tool referenced by the Bioconda recipe",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists Jaeyun Sung as author while record B lists Daniel Chang; this may reflect metadata attribution differences between sources but does not contradict the shared identity given the matching web link and descriptions"
+  ],
+  "criterion": 2,
+  "seconds": 6.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2768,
+    "output_tokens": 428
+  }
+}

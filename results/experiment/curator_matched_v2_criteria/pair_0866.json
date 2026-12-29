@@ -1,0 +1,82 @@
+{
+  "pair_id": "scampi/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (SourceForge \"SCAMPI: molecular marker identification\") is a Java/PL-SQL workflow tool by markojung and susannepfeifer for detecting molecular markers via BLAST/Primer3, while record B (bio.tools SCAMPI) is Arne Elofsson group's membrane protein topology predictor at scampi.cbr.su.se. They share only the name and are clearly unrelated projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/scampi",
+      "finding": "The SourceForge project is 'SCAMPI: molecular marker identification', written in Java/PL-SQL, developed by markojung and susannepfeifer, integrating BLAST and Primer3 for marker discovery.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://scampi.cbr.su.se/",
+      "finding": "The bio.tools-linked SCAMPI is a web server by Arne Elofsson's group for predicting membrane protein topology from amino acid sequences (SCAMPI2), with a 2015 Bioinformatics publication.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "Record A describes rapid in-silico detection of molecular markers through sequence comparison.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description",
+      "finding": "Record B describes prediction of membrane protein topology from first principles.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 13.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/scampi",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/scampi",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/scampi",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/scampi/",
+      "status": 200
+    },
+    {
+      "requested": "http://scampi.cbr.su.se/",
+      "loaded": true,
+      "final": "https://scampi.cbr.su.se/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/scampi",
+      "final": "https://sourceforge.net/projects/scampi",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://scampi.cbr.su.se/",
+      "final": "https://scampi.cbr.su.se/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7489,
+    "output_tokens": 653
+  }
+}

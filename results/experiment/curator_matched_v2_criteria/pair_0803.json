@@ -1,0 +1,70 @@
+{
+  "pair_id": "rdeval/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's description is verbatim identical to the GitHub README of vgl-hub/rdeval (record B's repository), and the readthedocs documentation (A's web link) explicitly points to the GitHub repo vgl-hub/rdeval as the tool's source code. Both records share the name, MIT license, and overlapping versions (e.g. 0.0.7).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "finding": "The readthedocs documentation (linked in record A) states rdeval's source code is available at https://github.com/vgl-hub/rdeval, the repository in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "finding": "The GitHub README contains the exact sentence 'rdeval is a single, fast and exhaustive tool for summary statistics and simultaneous manipulation of sequence read files in fa*[.gz], bam, and cram formats', matching record A's description, and links the same ReadTheDocs documentation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "version/license fields",
+      "finding": "Both records list MIT license and overlapping versions (record A: 0.0.7; record B includes v0.0.7 among its versions).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "loaded": true,
+      "final": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "final": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "final": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8926,
+    "output_tokens": 524
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "spaniel/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to the GitHub repository RachelQueen1/Spaniel, whose README explicitly states that Spaniel is an R package available from Bioconductor (BiocManager::install('Spaniel')), and its development branch is the source of the versions published there; record B is the Bioconductor Spaniel package. Both share the same author (Rachel Queen), MIT license, and spatial transcriptomics functionality, confirming the GitHub repo in A is the upstream development repository for the Bioconductor distribution in B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/RachelQueen1/Spaniel (README.md)",
+      "finding": "The GitHub README states 'The current stable version of Spaniel (version 1.1.0) is available from Bioconductor' with install instructions via BiocManager::install('Spaniel'), directly connecting A's repository to B's Bioconductor package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/Spaniel.html",
+      "finding": "Bioconductor Spaniel page lists Rachel Queen as author/maintainer, MIT license, and the same description as record B (Spatial Transcriptomics Analysis, 10X Visium import, spanielPlot).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Authors' field vs Record B 'Authors' field",
+      "finding": "Both records identify Rachel Queen (rachel.queen@newcastle.ac.uk) as author, and both are MIT-licensed R packages for spatial transcriptomics analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/RachelQueen1/Spaniel",
+      "finding": "The GitHub repo contains the same R package structure (R/, man/, vignettes/, DESCRIPTION, NAMESPACE) and README examples matching Bioconductor package functionality, e.g., spanielPlot for Visium data.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/Spaniel.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/Spaniel.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/RachelQueen1/Spaniel",
+      "loaded": true,
+      "final": "https://github.com/RachelQueen1/Spaniel",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/Spaniel.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/Spaniel.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/RachelQueen1/Spaniel",
+      "final": "https://github.com/RachelQueen1/Spaniel",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10429,
+    "output_tokens": 648
+  }
+}

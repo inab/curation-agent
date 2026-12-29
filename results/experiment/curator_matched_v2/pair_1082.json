@@ -1,0 +1,152 @@
+{
+  "pair_id": "varlinker/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe software named varlinker, version 0.1.0, MIT-licensed, and record A's documentation explicitly points to the very repository (IBCHgenomic/varlinker) that record B identifies as its repository; both records also share the same author, Gaurav Sablok. The match is inferred from these corroborating, distinctive details rather than a directly documented link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "A's documentation URL is the README of IBCHgenomic/varlinker, which is the same repository B lists as its repository/homepage",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B version, license, labels",
+      "finding": "Both records give the same name varlinker, version v0.1.0, MIT license, and matching functionality descriptions (variant linking/annotation)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "Record A's authors are Gaurav Sablok (sablokrep/varlinker and IBCHgenomic are both Sablok-linked GitHub accounts), consistent with a repo transfer/rename rather than two different tools",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/varlinker/README.html",
+      "finding": "Bioconda recipe page confirms varlinker 0.1.0, MIT license, homepage IBCHgenomic/varlinker, matching record B exactly",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub repositories (IBCHgenomic/varlinker and sablokrep/varlinker) could not be accessed, so the transfer/rename relationship between the two repository URLs could not be directly confirmed",
+    "No publication or release notes were accessible to verify that the sablokrep and IBCHgenomic repos host identical code"
+  ],
+  "seconds": 60.9,
+  "page_failures": 4,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/varlinker/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/varlinker/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/IBCHgenomic/varlinker",
+      "loaded": true,
+      "final": "https://github.com/IBCHgenomic/varlinker",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/IBCHgenomic/varlinker",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://github.com/IBCHgenomic/varlinker/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/IBCHgenomic/varlinker/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/IBCHgenomic/varlinker/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/IBCHgenomic/varlinker/releases/download/v0.1.0/varlinker.tar.gz",
+      "loaded": true,
+      "final": "https://github.com/IBCHgenomic/varlinker/releases/download/v0.1.0/varlinker.tar.gz",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/IBCHgenomic/varlinker/releases/download/v0.1.0/varlinker.tar.gz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/sablokrep/varlinker",
+      "loaded": true,
+      "final": "https://github.com/sablokrep/varlinker",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/sablokrep/varlinker",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/varlinker/README.html",
+      "final": "https://bioconda.github.io/recipes/varlinker/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/IBCHgenomic/varlinker",
+      "final": "https://github.com/IBCHgenomic/varlinker",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://github.com/IBCHgenomic/varlinker/blob/main/README.md",
+      "final": "https://github.com/IBCHgenomic/varlinker/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/IBCHgenomic/varlinker/releases/download/v0.1.0/varlinker.tar.gz",
+      "final": "https://github.com/IBCHgenomic/varlinker/releases/download/v0.1.0/varlinker.tar.gz",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/sablokrep/varlinker",
+      "final": "https://github.com/sablokrep/varlinker",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 11473,
+    "output_tokens": 1116
+  }
+}

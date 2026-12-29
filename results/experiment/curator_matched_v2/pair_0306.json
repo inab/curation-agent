@@ -1,0 +1,69 @@
+{
+  "pair_id": "fastme/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same FastME phylogeny inference software from ATGC Montpellier/LIRMM: record A's website (atgc-montpellier.fr/fastme/) presents FastME by Vincent Lefort (LIRMM), and the bioconda package in record B explicitly links to biotools:fastme, the FastME 2.0 paper (10.1093/molbev/msv150), and the same usersguide/binaries pages under atgc-montpellier.fr/fastme/. Name, description (both quote \"a comprehensive, accurate and fast distance-based phylogeny inference program\"), license (GPL-3.0), and upstream source (gite.lirmm.fr/atgc/FastME) all corroborate shared identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.atgc-montpellier.fr/tool/fastme/",
+      "finding": "The ATGC FastME page describes FastME by Vincent Lefort, Richard Desper and Olivier Gascuel (LIRMM), a distance-based phylogeny inference program based on Balanced Minimum Evolution with NNI/SPR refinements — matching record A's description and author (Vincent Lefort, LIRMM).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fastme/README.html",
+      "finding": "The Bioconda fastme package, matching record B, cites biotools:fastme, doi 10.1093/molbev/msv150 (the FastME 2.0 paper), homepage atgc-montpellier.fr/fastme/binaries.php and documentation usersguide.php — the same project site as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools) fields",
+      "finding": "Record A identifies FastME v2.1.4, GPL-3.0, web http://www.atgc-montpellier.fr/fastme/, with the balanced-minimum-evolution/NNI/SPR description; record B lists fastme versions including 2.1.4.2, GPLv3, with downloads from gite.lirmm.fr/atgc/FastME and description matching the FastME 2.0 paper title — consistent name, license, description, and overlapping versions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.atgc-montpellier.fr/fastme/",
+      "loaded": true,
+      "final": "https://www.atgc-montpellier.fr/tool/fastme/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/fastme/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fastme/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.atgc-montpellier.fr/fastme/",
+      "final": "https://www.atgc-montpellier.fr/tool/fastme/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fastme/README.html",
+      "final": "https://bioconda.github.io/recipes/fastme/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8397,
+    "output_tokens": 853
+  }
+}

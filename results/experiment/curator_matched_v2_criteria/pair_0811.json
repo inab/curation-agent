@@ -1,0 +1,70 @@
+{
+  "pair_id": "red/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's RED is an RNA Editing Detector (Java/GPLv3, authors Di Wu and Xing Li, http://redetector.github.io), while record B's Red is a C++ tool for de-novo detection of genomic repeats by Hani Zakaria Girgis. They are entirely different projects with no shared purpose, authors or repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/REDetector/RED",
+      "finding": "RED is 'RNA Editing Detector', a Java/GPLv3 program to detect and visualize RNA editing events using NGS data, by Xing Li and Di Wu (BUPT/CQMU).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BioinformaticsToolsmith/Red",
+      "finding": "Red is 'an intelligent, rapid, accurate tool for detecting repeats de-novo on the genomic scale', written in C++ by Hani Zakaria Girgis (BioinformaticsToolsmith), citing Girgis 2015 BMC Bioinformatics.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B",
+      "finding": "Record A lists authors Di Wu and Xing Li; Record B lists Hani Zakaria Girgis, and their descriptions (RNA editing detection vs repeat masking) are unrelated.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/REDetector/RED",
+      "loaded": true,
+      "final": "https://github.com/kding7785/RED",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BioinformaticsToolsmith/Red",
+      "loaded": true,
+      "final": "https://github.com/BioinformaticsToolsmith/Red",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/REDetector/RED",
+      "final": "https://github.com/kding7785/RED",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BioinformaticsToolsmith/Red",
+      "final": "https://github.com/BioinformaticsToolsmith/Red",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11386,
+    "output_tokens": 420
+  }
+}

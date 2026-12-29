@@ -1,0 +1,81 @@
+{
+  "pair_id": "xipp/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Both records are named \"xipp\", but A identifies an EXtensible Instrument Processing Protocol implementation (C/C++ UDP instrument networking, SourceForge project) while B identifies a Java NMR protein/nucleotides analysis package by NIH researchers — completely distinct software with different functionality, languages, authors, and distribution channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository link",
+      "finding": "A describes XIPP: 'EXtensible Instrument Processing Protocol' for querying/configuring/streaming data from XIPP-enabled instruments over UDP, cross-platform C/C++",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/xipp",
+      "finding": "The SourceForge project 'Xipp' (maintainers amwilder, ksguillory, scotthiatt; registered 2008; LGPLv2; C++) matches record A exactly",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://spin.niddk.nih.gov/dgarrett/Xipp/xipp.html",
+      "finding": "The linked NIH site confirms B is Xipp, a Java NMR analysis package by Dr. Daniel S. Garrett (lab of Dr. G. Marius Clore), version 1.21.7, distributed as Install4J installers for Linux/MacOS from spin.niddk.nih.gov",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is described as a Java re-write/extension of the PIPP NMR analysis package, a completely different domain, language, author, and distribution from A",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 20.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://xipp.sourceforge.io/",
+      "loaded": true,
+      "final": "https://xipp.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://xipp.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/xipp/",
+      "status": 200
+    },
+    {
+      "requested": "https://spin.niddk.nih.gov/dgarrett/Xipp/xipp.html",
+      "loaded": true,
+      "final": "https://spin.niddk.nih.gov/dgarrett/Xipp/xipp.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://xipp.sourceforge.io/",
+      "final": "https://xipp.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://spin.niddk.nih.gov/dgarrett/Xipp/xipp.html",
+      "final": "https://spin.niddk.nih.gov/dgarrett/Xipp/xipp.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8446,
+    "output_tokens": 532
+  }
+}

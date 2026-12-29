@@ -1,0 +1,83 @@
+{
+  "pair_id": "qiime/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe QIIME 1, the microbiome analysis pipeline: record A's website (qiime.org) is the official QIIME site, and the SourceForge project in record B explicitly points back to www.qiime.org as its website, with both records naming the same software and version-1 lineage (A \"1\", B \"1.9.1\").",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://qiime.org/",
+      "finding": "The site for record A's Web field is the official QIIME site, describing QIIME 1 (final release 1.9.1, succeeded by QIIME 2), a microbiome analysis pipeline matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/qiime",
+      "finding": "The SourceForge QIIME project (record B's repository) states 'You can now find us at github.com/qiime... As always, you can find the QIIME website at http://www.qiime.org', directly linking record B's repository to record A's website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B's description 'Quantitative Insights Into Microbial Ecology' is the expansion of the QIIME acronym, consistent with both records naming 'qiime'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version field; qiime.org",
+      "finding": "Record A's version '1' and record B's version '1.9.1' both fall within QIIME 1, which the qiime.org page confirms had releases 1.3.0 through 1.9.1 with the archived 1.9.1 tarball on Zenodo.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's listed authors (unimelb.edu.au, gaviton Huttley at ANU) do not correspond to the known QIIME development team and could not be corroborated; the match instead rests on the shared website, name, and functionality."
+  ],
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://qiime.org/",
+      "loaded": true,
+      "final": "http://qiime.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/qiime",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/qiime",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/qiime",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/qiime/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://qiime.org/",
+      "final": "http://qiime.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/qiime",
+      "final": "https://sourceforge.net/projects/qiime",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7563,
+    "output_tokens": 673
+  }
+}

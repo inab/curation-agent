@@ -1,0 +1,62 @@
+{
+  "pair_id": "evoker/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge record (A) explicitly says the repository is inactive and points users to the GitHub repository (wtsi-medical-genomics/evoker), which is the documentation source of record B. The GitHub releases confirm evoker_2.2 is \"the latest version (v2.2) of Evoker available from the now inactive sourceforge repository\", directly linking the two records as the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Evoker on SourceForge is a graphical tool for plotting genotype intensity data; the repository note states it is no longer active and directs users to the GitHub link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "finding": "The evoker_2.2 release notes state it is the latest version (v2.2) of Evoker from the now inactive sourceforge repository, with binaries copied from that repository; later releases (2.3, 2.4, 2.4.1) continue the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B documentation",
+      "finding": "Record B's documentation link points to the same GitHub releases page (github.com/wtsi-medical-genomics/evoker/releases), and B's version 2.2 matches the release copied from SourceForge.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same purpose: a graphical tool for visualizing genotype intensity data to assess genotype calls in GWAS quality control.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "loaded": true,
+      "final": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "final": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5862,
+    "output_tokens": 585
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pair_id": "scclassifr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconductor package scClassifR by Vy Nguyen and Johannes Griss (MedUni Wien), and record B is the bio.tools entry pointing to the GitHub repository grisslab/scClassifR, whose README matches B's description verbatim and whose contributor list includes the same authors (jgriss, nttvy). Both describe the same cell-type classification tool for scRNA-seq data, just hosted/distributed in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/grisslab/scClassifR README",
+      "finding": "GitHub README text matches B's description word-for-word ('automatically classifies cells in scRNA-seq datasets... supports both Seurat and SingleCellExperiment objects as input').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/grisslab/scClassifR contributors",
+      "finding": "Repository contributors are jgriss (Johannes Griss), nttvy (Vy Nguyen) and nturaga, matching the authors listed in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records describe a cell-type classification framework for scRNA-seq data using pretrained models, with matching purpose and shared author Johannes Griss.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/grisslab/scClassifR",
+      "finding": "Repository is 100% R, consistent with the Bioconductor R package in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub repo carries a deprecation notice stating the package was renamed to scAnnotatR; the exact correspondence between the Bioconductor scClassifR version (1.3.0) and the GitHub codebase state was not verified.",
+    "Direct cross-links (e.g., Bioconductor page linking to the GitHub repo) were not explicitly confirmed from the opened page."
+  ],
+  "criterion": 2,
+  "seconds": 13.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/grisslab/scClassifR",
+      "loaded": true,
+      "final": "https://github.com/grisslab/scClassifR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/grisslab/scClassifR",
+      "final": "https://github.com/grisslab/scClassifR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/grisslab/scclassifR",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8600,
+    "output_tokens": 783
+  }
+}

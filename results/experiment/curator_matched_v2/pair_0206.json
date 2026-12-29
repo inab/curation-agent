@@ -1,0 +1,186 @@
+{
+  "pair_id": "ctd/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the Comparative Toxicogenomics Database (CTD): record A's SourceForge project is explicitly titled \"Comparative Toxicogenomics Database\" and describes a publicly-available, web-based database of genes/proteins of human toxicological significance, matching record B's label \"The Comparative Toxicogenomics Database (CTD)\" and its curated chemical-gene/human-health focus. The distinctive full name and matched mission, together with the 2003 registration consistent with CTD's development era, support shared identity, inferred from corroborating details rather than a direct cross-link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A SourceForge project name/summary",
+      "finding": "Project named 'Comparative Toxicogenomics Database', described as a publicly-available, web-based database of genes and proteins of human toxicological significance, built with Oracle, Tomcat and Python.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B label and description",
+      "finding": "B is labeled 'The Comparative Toxicogenomics Database (CTD)' and is a curated web-based database on chemical-gene interactions and human health at http://ctd.mdibl.org/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ctd",
+      "finding": "SourceForge project 'ctd' (registered 2003-10-29, admin Glenn T. Colby, status Beta, last update 2015-10-13) is dormant with 0 downloads, describing the database as 'under development' — consistent with CTD's early, pre/early-launch development period in the early 2000s.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/u/gcolby/profile/",
+      "finding": "The only project associated with admin 'Glenn T. Colby' on SourceForge is the Comparative Toxicogenomics Database project; no other competing 'Comparative Toxicogenomics Database' project exists on SourceForge.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://ctd.mdibl.org/",
+      "finding": "The CTD website listed in record B could not be accessed, so no direct cross-reference between the live MDIBL-hosted CTD and the SourceForge project could be obtained.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "All ctd.mdibl.org links from record B (homepage, help pages) were inaccessible, so no direct documentation linking the MDIBL-hosted CTD to the SourceForge project could be retrieved.",
+    "The affiliation of SourceForge admin 'Glenn T. Colby' with the MDIBL/CTD development team could not be verified from the supplied pages.",
+    "No explicit upstream/downstream relationship (e.g., the SourceForge repository hosting the CTD codebase) is documented in either record; identity rests on the distinctive shared name, matched descriptions, and 2003 timeframe."
+  ],
+  "seconds": 77.6,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://ctd.sourceforge.io/",
+      "loaded": true,
+      "final": "https://ctd.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://ctd.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ctd/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ctd",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ctd",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ctd",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ctd/",
+      "status": 200
+    },
+    {
+      "requested": "http://ctd.mdibl.org/",
+      "loaded": true,
+      "final": "https://ctdbase.org/",
+      "status": 302
+    },
+    {
+      "requested": "http://ctd.mdibl.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/u/gcolby/profile/",
+      "loaded": true,
+      "final": "https://sourceforge.net/u/gcolby/profile/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/u/gcolby/profile/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/u/gcolby/profile/",
+      "status": 200
+    },
+    {
+      "requested": "http://ctd.mdibl.org/help/;jsessionid=36B57F3336DDAD90324A8A536EB17EE0",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ctd.mdibl.org/help/;jsessionid=36B57F3336DDAD90324A8A536EB17EE0"
+    },
+    {
+      "requested": "http://ctd.mdibl.org/help/;jsessionid=36B57F3336DDAD90324A8A536EB17EE0",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://ctd.mdibl.org/help/tutorials.jsp",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ctd.mdibl.org/help/tutorials.jsp"
+    },
+    {
+      "requested": "http://ctd.mdibl.org/help/tutorials.jsp",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ctd.sourceforge.io/",
+      "final": "https://ctd.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/ctd",
+      "final": "https://sourceforge.net/projects/ctd",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://ctd.mdibl.org/",
+      "final": "https://ctdbase.org/",
+      "status": 302,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "blocked_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/u/gcolby/profile/",
+      "final": "https://sourceforge.net/u/gcolby/profile/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://ctd.mdibl.org/help/;jsessionid=36B57F3336DDAD90324A8A536EB17EE0",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ctd.mdibl.org/help/;jsessionid=36B57F3336DDAD90324A8A536EB17EE0",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://ctd.mdibl.org/help/tutorials.jsp",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ctd.mdibl.org/help/tutorials.jsp",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "http://ctd.mdibl.org/help/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 7,
+    "input_tokens": 42989,
+    "output_tokens": 3938
+  }
+}

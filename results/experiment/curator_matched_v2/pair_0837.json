@@ -1,0 +1,57 @@
+{
+  "pair_id": "rnasnoop/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy toolshed distribution of RNAsnoop: it carries the same distinctive name and the same function (finding targets of a H/ACA snoRNA), which matches the upstream tool documented at the A-record's website (confirmed live, authored by htafer). The connection is inferred from corroborating, distinctive details (name, H/ACA snoRNA target-search function) rather than a direct cross-reference, but the distinctive functionality match makes it strong.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "A is 'rnasnoop', a tool for searching H/ACA snoRNA stem interactions with target sequences.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name/description",
+      "finding": "B is 'rnasnoop' with description 'Find targets of a query H/ACA snoRNA', version 2.1.6.0 (Galaxy toolhed).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.bioinf.uni-leipzig.de/~htafer/RNAsnoop/RNAsnoop.html",
+      "finding": "Live page confirms RNAsnoop is a tool to search for interactions between an H/ACA snoRNA stem and target sequences, contact htafer — matching A's citation and B's function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct documented link (e.g., a URL or cross-reference) between the Galaxy toolshed package and the upstream RNAsnoop was available; the match rests on the distinctive name and matching H/ACA snoRNA functionality."
+  ],
+  "seconds": 11.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/~htafer/RNAsnoop/RNAsnoop.html",
+      "loaded": true,
+      "final": "https://www.bioinf.uni-leipzig.de/~htafer/RNAsnoop/RNAsnoop.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/~htafer/RNAsnoop/RNAsnoop.html",
+      "final": "https://www.bioinf.uni-leipzig.de/~htafer/RNAsnoop/RNAsnoop.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3132,
+    "output_tokens": 593
+  }
+}

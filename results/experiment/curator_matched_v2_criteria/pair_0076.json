@@ -1,0 +1,78 @@
+{
+  "pair_id": "bedtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe bedtools, the genomic-interval arithmetic suite created by Aaron Quinlan (arq5x): record A is the original SourceForge-hosted project and record B is its GitHub (bedtools2)/bio.tools presence. The GitHub README states \"First created through urgency and adrenaline by Aaron Quinlan Spring 2009. Maintained by the Quinlan Laboratory,\" citing the same Quinlan & Hall 2010 BEDTools paper, and the readthedocs documentation used by B covers the same utilities (intersect, merge, etc.) described in A. This is the same software project whose hosting moved from SourceForge to GitHub.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "BEDTools is a suite for comparing genomic features in BED format (intersect, merge, paired-end overlaps), hosted at people.virginia.edu/~arq5x/bedtools.html and SourceForge.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arq5x/bedtools2 README",
+      "finding": "The GitHub repo bedtools2 is the same bedtools 'swiss army knife for genome arithmetic', created by Aaron Quinlan in Spring 2009 and maintained by the Quinlan Laboratory, citing Quinlan AR and Hall IM 2010 BEDTools paper.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://bedtools.readthedocs.io/en/latest/",
+      "finding": "The bedtools documentation linked in record B describes the same BED-format utilities and is maintained by the Quinlan laboratory, the same author as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B versions",
+      "finding": "Record B covers multiple bedtools versions (2.22–2.31.1) of the same codebase, consistent with criterion 3.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's University of Virginia page and SourceForge link are the older hosting location; direct confirmation from the dead/old SourceForge project that it points to bedtools2 was not retrieved, but authorship, purpose, name and citation align."
+  ],
+  "criterion": 2,
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://bedtools.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://bedtools.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/arq5x/bedtools2",
+      "loaded": true,
+      "final": "https://github.com/arq5x/bedtools2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bedtools.readthedocs.io/en/latest/",
+      "final": "https://bedtools.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/arq5x/bedtools2",
+      "final": "https://github.com/arq5x/bedtools2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11933,
+    "output_tokens": 764
+  }
+}

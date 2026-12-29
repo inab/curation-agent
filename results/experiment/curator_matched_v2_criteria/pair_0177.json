@@ -1,0 +1,72 @@
+{
+  "pair_id": "compalignp/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"compalignp\" version 1.0 with matching descriptions (fractional identity between trusted and test alignments); the Bioconda package is a packaging of the same BRAliBase/rnateam tool that the Galaxy toolshed wrapper exposes, and both cite the same purpose and version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "Bioconda package compalignp v1.0, 'Compute fractional identity between trusted alignment and test alignment', homepage http://www.biophys.uni-duesseldorf.de/bralibase/",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fcompalignp%2Fcompalignp%2F1.0",
+      "finding": "Galaxy tool Compalignp v1.0 'Fractional identities between alignments'; help text 'Compute fractional identity between trusted alignment and test alignment'; Requirements list compalignp (Version 1.0), confirming the Galaxy wrapper runs the same underlying compalignp program",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "finding": "Bioconda recipe homepage and description match record A; same package name and version 1.0",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No shared repository or publication link was directly confirmed between the two records, but matching name, version, descriptions and tool purpose are decisive."
+  ],
+  "criterion": 2,
+  "seconds": 19.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fcompalignp%2Fcompalignp%2F1.0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fcompalignp%2Fcompalignp%2F1.0",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "final": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fcompalignp%2Fcompalignp%2F1.0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fcompalignp%2Fcompalignp%2F1.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11612,
+    "output_tokens": 750
+  }
+}

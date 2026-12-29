@@ -1,0 +1,70 @@
+{
+  "pair_id": "dockq/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web link (wallnerlab.org/DockQ) redirects to the github.com/wallnerlab/DockQ repository, which is the same DockQ project as bjornwallner/DockQ in record B — the README there instructs cloning from https://github.com/bjornwallner/DockQ/. Both records describe the same tool: a quality measure for protein, nucleic acid and small molecule docking models (the reimplemented pure-Python DockQ v2).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://wallnerlab.org/DockQ",
+      "finding": "The biotools homepage URL resolves to the GitHub repository github.com/wallnerlab/DockQ, tying record A directly to the project's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wallnerlab/DockQ README.md",
+      "finding": "The README says 'git clone https://github.com/bjornwallner/DockQ/', showing the wallnerlab and bjornwallner URLs point to the same project; the project is 'A Quality Measure for Protein, Nucleic Acids and Small Molecule Docking Models', matching record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wallnerlab/DockQ README (Citing DockQ)",
+      "finding": "The README cites the DockQ v2 paper 'DockQ v2: Improved automatic quality measure for proteins multimers, nucleic acids and small molecules' (10.1093/bioinformatics/btae586), the reimplemented pure-Python tool described in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://wallnerlab.org/DockQ",
+      "loaded": true,
+      "final": "https://github.com/wallnerlab/DockQ",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bjornwallner/DockQ",
+      "loaded": true,
+      "final": "https://github.com/wallnerlab/DockQ",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://wallnerlab.org/DockQ",
+      "final": "https://github.com/wallnerlab/DockQ",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bjornwallner/DockQ",
+      "final": "https://github.com/wallnerlab/DockQ",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16075,
+    "output_tokens": 592
+  }
+}

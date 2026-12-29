@@ -1,0 +1,71 @@
+{
+  "pair_id": "taverna/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Taverna Workflow Management System, the same software at different stages of its life cycle: record A explicitly documents the move from SourceForge to the Apache Taverna project (taverna.apache.org), and record B points to the Apache incubator site (taverna.incubator.apache.org) for Taverna 3.1.0, whose releases (e.g. taverna-server-3.1.0-incubating, 2018-01-17) and description (\"domain-independent suite of tools used to design and execute data-driven/scientific workflows\") match the same project. This is a documented continuation rather than a coincidental name match.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A states Taverna is no longer hosted on SourceForge and has moved to the Apache Software Foundation (https://taverna.apache.org), with the SourceForge project retained as an archive of older Taverna 1.x releases.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/web/version",
+      "finding": "Record B describes Taverna as a domain-independent Workflow Management System for scientific workflows, version 3.1.0, with web/documentation URLs at taverna.incubator.apache.org — the Apache-hosted Taverna project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://incubator.apache.org/projects/taverna.html (both taverna.apache.org and taverna.incubator.apache.org resolve here)",
+      "finding": "The Apache Incubator page for Taverna describes it as 'a domain-independent suite of tools used to design and execute data-driven workflows', records the project entering Apache incubation in 2014 with releases including taverna-server-3.1.0-incubating and taverna-engine-3.1.0-incubating (matching B's version 3.1.0), and lists committers including Stian Soiland-Reyes, matching the same software that moved to Apache.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original live taverna.apache.org and taverna.incubator.apache.org websites are no longer directly accessible (both redirect to the Apache Incubator status page), so the connection relies on the redirect content and the documented project trajectory rather than the project's own homepage text."
+  ],
+  "seconds": 57.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://taverna.apache.org/",
+      "loaded": true,
+      "final": "https://incubator.apache.org/projects/taverna.html",
+      "status": 200
+    },
+    {
+      "requested": "https://taverna.incubator.apache.org/",
+      "loaded": true,
+      "final": "https://incubator.apache.org/projects/taverna.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://taverna.apache.org/",
+      "final": "https://incubator.apache.org/projects/taverna.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://taverna.incubator.apache.org/",
+      "final": "https://incubator.apache.org/projects/taverna.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10101,
+    "output_tokens": 992
+  }
+}

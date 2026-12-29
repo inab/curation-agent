@@ -1,0 +1,70 @@
+{
+  "pair_id": "phageterm/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify PhageTerm, the tool for determining bacteriophage termini and packaging from NGS data. The SourceForge page referenced by record A explicitly documents a Galaxy wrapper version of PhageTerm, matching record B's Galaxy toolshed/galaxy_metadata provenance, so the identity is documented rather than merely inferred.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, name, web",
+      "finding": "Record A identifies 'phageterm' with the description 'Determining Bacteriophage Termini and Packaging using NGS data' and links to the SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description",
+      "finding": "Record B identifies 'phageterm' with the near-identical description 'Determine Bacteriophage Termini and Packaging Mode using randomly fragmented NGS data' as a Galaxy toolshed entry.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/phageterm/",
+      "finding": "The SourceForge PhageTerm page states 'A direct graphical interface is still available as a Galaxy wrapper version at https://galaxy.pasteur.fr', documenting that the Galaxy wrapper is a version of the same PhageTerm software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/phageterm/",
+      "finding": "The SourceForge project is maintained by jgarneau and mmonot, matching the authors listed in record A (Julian Garneau, Marc Monot).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a direct link tying it to the SourceForge project; the connection relies on the identical tool name, matching description, and the SourceForge page's documentation of a Galaxy wrapper version.",
+    "Record B's specific versions (1.0.11, 1.0.12) could not be directly verified against the SourceForge files page."
+  ],
+  "seconds": 12.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/phageterm/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/phageterm/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/phageterm/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/phageterm/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/phageterm/",
+      "final": "https://sourceforge.net/projects/phageterm/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4735,
+    "output_tokens": 732
+  }
+}

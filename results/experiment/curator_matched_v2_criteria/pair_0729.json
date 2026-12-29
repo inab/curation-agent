@@ -1,0 +1,78 @@
+{
+  "pair_id": "pm4ngs/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same PM4NGS tool by Roberto Vera Alvarez with identical descriptions, and record B's GitHub repositories (ncbi/pm4ngs and NLM-DIR/pm4ngs) contain the same README, citations, and documentation URL (https://pm4ngs.readthedocs.io) linked in record A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B description fields",
+      "finding": "Both records describe PM4NGS, a tool generating a standard organizational structure for NGS data analysis with Jupyter notebooks and CWL workflows.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B author fields",
+      "finding": "Both records list Roberto Vera Alvarez (veraalva@ncbi.nlm.nih.gov) as an author.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pm4ngs.readthedocs.io/en/latest/",
+      "finding": "The readthedocs documentation (record A's web link) states 'Edit on GitHub' pointing to github.com/ncbi/pm4ngs, which is record B's repository, and shows the same author and citations.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NLM-DIR/pm4ngs",
+      "finding": "The NLM-DIR/pm4ngs repository has the same README content, citation, and reference to https://pm4ngs.readthedocs.io documentation, confirming it is the same project hosted under the NLM-DIR GitHub organization.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No single record-level field directly maps record A's biotools entry to record B's GitHub repos; the connection was established by opening the readthedocs and GitHub pages."
+  ],
+  "criterion": 2,
+  "seconds": 13.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pm4ngs.readthedocs.io/",
+      "loaded": true,
+      "final": "https://pm4ngs.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ncbi/pm4ngs",
+      "loaded": true,
+      "final": "https://github.com/NLM-DIR/pm4ngs",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pm4ngs.readthedocs.io/",
+      "final": "https://pm4ngs.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ncbi/pm4ngs",
+      "final": "https://github.com/NLM-DIR/pm4ngs",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11452,
+    "output_tokens": 548
+  }
+}

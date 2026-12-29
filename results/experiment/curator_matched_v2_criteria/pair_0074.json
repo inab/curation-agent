@@ -1,0 +1,88 @@
+{
+  "pair_id": "bedgraphtobigwig/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe a tool named \"bedgraphtobigwig\" performing the same operation (converting bedGraph/BED files to bigWig); record A documents the ENCODE-packaged UCSC kentUtils bedGraphToBigWig binary, and record B is a Galaxy Tool Shed wrapper of that same conversion tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A: name/description",
+      "finding": "Record A is named 'bedgraphtobigwig' and described as converting bedGraph to bigWig files.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A: documentation link",
+      "finding": "Record A's documentation points to https://github.com/ENCODE-DCC/kentUtils, the ENCODE DCC's collection of UCSC command-line utilities, which includes the bedGraphToBigWig binary.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ENCODE-DCC/kentUtils",
+      "finding": "The ENCODE-DCC/kentUtils repository is a set of UCSC command line bioinformatic utilities used by the ENCODE DCC.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: name/description",
+      "finding": "Record B is named 'bedgraphtobigwig' (v1.2) and described as converting a (Ribosome Profile) BED file to a BigWig, i.e. the same bedGraph/BED-to-bigWig conversion wrapped as a Galaxy tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy Tool Shed record for B provides no repository or documentation URL, so it cannot be confirmed directly that it wraps the same UCSC bedGraphToBigWig utility from ENCODE-DCC/kentUtils.",
+    "The ENCODE project page for record A (https://www.encodeproject.org/software/bedgraphtobigwig/) could not be retrieved, so its exact content is unknown.",
+    "B's description is specific to ribosome profiling, so it could in principle be an independent implementation of the bedGraph-to-bigWig conversion; no code source is available to verify."
+  ],
+  "criterion": 2,
+  "seconds": 58.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "loaded": true,
+      "final": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "status": 405
+    },
+    {
+      "requested": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ENCODE-DCC/kentUtils",
+      "loaded": true,
+      "final": "https://github.com/ENCODE-DCC/kentUtils",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "final": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "status": 405,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_405",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ENCODE-DCC/kentUtils",
+      "final": "https://github.com/ENCODE-DCC/kentUtils",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7869,
+    "output_tokens": 3246
+  }
+}

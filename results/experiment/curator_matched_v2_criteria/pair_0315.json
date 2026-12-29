@@ -1,0 +1,90 @@
+{
+  "pair_id": "ffpphylogeny/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project FFP-Feature Frequency Profile Phylogeny, and Record B is a Galaxy toolshed wrapper named ffp_phylogeny whose description (\"An alignment free comparison tool for phylogenetic analysis and text comparison\") and label (\"Feature Frequency Profile Phylogeny\") match the SourceForge project's name and description verbatim. This is the same underlying tool distributed/wrapped in Galaxy.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.description vs B.description",
+      "finding": "B's description 'An alignment free comparison tool for phylogenetic analysis and text comparison' is a near-verbatim subset of A's description of the FFP tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.name / B.labels",
+      "finding": "B's label 'Feature Frequency Profile Phylogeny' matches the SourceForge project title 'FFP-Feature Frequency Profile Phylogeny' retrieved from the project web site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ffp-phylogeny",
+      "finding": "The SourceForge page for ffp-phylogeny confirms it is an alignment-free comparison tool for phylogenetic analysis and text comparison, matching the Galaxy toolshed record's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.name / B.name",
+      "finding": "Record names 'ffp-phylogeny' (A) and 'ffp_phylogeny' (B) differ only by separator characters, consistent with the same tool exposed via a Galaxy wrapper.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed record provides no explicit homepage or repository link tying it to the SourceForge project, so the match relies on name and description agreement."
+  ],
+  "criterion": 2,
+  "seconds": 18.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ffp-phylogeny.sourceforge.io/",
+      "loaded": true,
+      "final": "https://ffp-phylogeny.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://ffp-phylogeny.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ffp-phylogeny/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ffp-phylogeny",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ffp-phylogeny",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ffp-phylogeny",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ffp-phylogeny/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ffp-phylogeny.sourceforge.io/",
+      "final": "https://ffp-phylogeny.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/ffp-phylogeny",
+      "final": "https://sourceforge.net/projects/ffp-phylogeny",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8949,
+    "output_tokens": 765
+  }
+}

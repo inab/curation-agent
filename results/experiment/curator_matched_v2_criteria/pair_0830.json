@@ -1,0 +1,85 @@
+{
+  "pair_id": "rnacofold/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the SourceForge project implementing the Ziv-Ukelson et al. \"faster algorithm for RNA co-folding\" in C++, while record B is a Galaxy wrapper (version 2.1.6.0, description \"Calculate secondary structures of two RNAs with dimerization\") matching RNAcofold from the ViennaRNA package — a separate codebase implementing RNA co-folding independently.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnacofold",
+      "finding": "Record A's project implements the algorithm from Ziv-Ukelson, Gat-Viks, Wexler and Shamir's paper 'A faster algorithm for RNA co-folding', written in C++, maintained by 'troyandodo', registered 2008.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B is a Galaxy tool named rnacofold with version 2.1.6.0 and description 'Calculate secondary structures of two RNAs with dimerization', matching the ViennaRNA package's RNAcofold (version 2.1.6 numbering), a different codebase from the SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A and B share the name rnacofold, but neither record links the SourceForge project to the Galaxy wrapper; shared name alone is weak evidence.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B does not explicitly name the underlying software (e.g. ViennaRNA), so its identity as the ViennaRNA RNAcofold is inferred from the version number and description rather than a direct statement.",
+    "No Galaxy toolshed page or wrapper repository was available/opened to confirm the wrapped executable."
+  ],
+  "criterion": 6,
+  "seconds": 34.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://rnacofold.sourceforge.io/",
+      "loaded": true,
+      "final": "https://rnacofold.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://rnacofold.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnacofold/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnacofold",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnacofold",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnacofold",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnacofold/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://rnacofold.sourceforge.io/",
+      "final": "https://rnacofold.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/rnacofold",
+      "final": "https://sourceforge.net/projects/rnacofold",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8709,
+    "output_tokens": 2014
+  }
+}

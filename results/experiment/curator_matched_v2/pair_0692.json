@@ -1,0 +1,57 @@
+{
+  "pair_id": "perseus/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes Perseus, the shotgun proteomics/MaxQuant analysis package from Jürgen Cox at Max Planck Biochemistry, while record B describes a pedigree visualization web tool from the Aranzana lab — entirely different software, domains, authors, and functionality despite the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, authors, web",
+      "finding": "A is a proteomics package analyzing MaxQuant output, authored by Jürgen Cox at the Max Planck Institute of Biochemistry (biochem.mpg.de).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aranzana-lab/PERSEUS",
+      "finding": "B's repository is PERSEUS by aranzana-lab, 'an interactive and intuitive web-based tool for pedigree visualization' using Neo4j and MongoDB, with no proteomics functionality.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and authors",
+      "finding": "B's authors (Maria José Aranzana, Carles Onielfa) and its repository/web home (bioinformatics.cragenomica.es) are unrelated to A's Cox lab at biochem.mpg.de.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's own website (biochem.mpg.de/en/rg/cox) was not inspected, but the description, author, and lab details are already decisive."
+  ],
+  "seconds": 12.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aranzana-lab/PERSEUS",
+      "loaded": true,
+      "final": "https://github.com/aranzana-lab/PERSEUS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aranzana-lab/PERSEUS",
+      "final": "https://github.com/aranzana-lab/PERSEUS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5615,
+    "output_tokens": 469
+  }
+}

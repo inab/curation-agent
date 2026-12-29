@@ -1,0 +1,84 @@
+{
+  "pair_id": "ngsreports/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A's web link identifies the shinyNgsreports repository — the Shiny GUI app that accompanies the ngsReports R package — while Record B identifies the ngsReports Bioconductor package itself (smped/ngsReports, bioconductor.org), which the ngsReports README explicitly describes as separate software from its companion shiny app. The two records therefore point to related but distinct packages.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's only web link is https://github.com/UofABioinformaticsHub/shinyNgsreports, the repository of the shinyNgsreports Shiny GUI package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "finding": "The shinyNgsreports repo README describes it as a 'Graphical User Interface for inspecting ngs log files using the ngsReports R package', installed as a separate package and used together with ngsReports via library(shinyNgsreports) and fastqcShiny().",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smped/ngsReports",
+      "finding": "The ngsReports README distinguishes the two: 'A Graphical User Interface (Shiny App) has been developed for interactive inspection of many FastQC reports. The ngsReports shiny apps can be installed here' — linking to the separate shinyNgsreports repo.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/repository fields",
+      "finding": "Record B identifies the ngsReports Bioconductor R package (smped/ngsReports, git.bioconductor.org/packages/ngsReports, bioconductor.org package pages) with versions 2.4.0/2.9.0/2.13.1.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "finding": "Both projects are related: shinyNgsreports cites the ngsReports paper and depends on the ngsReports package, but is a distinct installable R package (shinyNgsreports).",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's description mixes text describing the ngsReports Bioconductor package ('A Bioconductor package for managing FastQC reports...') with the shinyNgsreports repo's About text ('The shiny app that accompanies the ngsReports R package'), so the biotools record's intent is ambiguous; the web link is the decisive identifier.",
+    "Record B lists some authors (e.g., A Wokaty, J Wokaty) not tied to shinyNgsreports, consistent with the Bioconductor package being the target."
+  ],
+  "seconds": 34.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "loaded": true,
+      "final": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/smped/ngsReports",
+      "loaded": true,
+      "final": "https://github.com/smped/ngsReports",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "final": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/smped/ngsReports",
+      "final": "https://github.com/smped/ngsReports",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10586,
+    "output_tokens": 2129
+  }
+}

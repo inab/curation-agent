@@ -1,0 +1,76 @@
+{
+  "pair_id": "mia/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is MIAnalyzer/MIA, a Python deep-learning application for microscopic image analysis (Körber, Cell Reports Methods 2023, GPL-3.0), while record B is the Bioconductor/conda R package \"mia\" for microbiome data analysis (microbiome/mia, Artistic-2.0, Tuomas Borman et al.). The two share only the short name \"mia\" but have entirely different purposes, codebases, languages, licenses, authors and repositories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/MIAnalyzer/MIA",
+      "finding": "A's repository is 'MIA - Microscopic Image Analyzer', a Python deep-learning application for image labeling, training and inference, licensed GPL, authored by nkoerb.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/microbiome/mia",
+      "finding": "B's repository is 'mia - Microbiome analysis', an R (90%)/C++ Bioconductor package for microbiome analysis using TreeSummarizedExperiment, Artistic-2.0 licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Description field of record B",
+      "finding": "B's description concerns microbiome analysis based on SummarizedExperiment/TreeSummarizedExperiment infrastructure, unrelated to microscopic image analysis in A's description.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors fields",
+      "finding": "A lists a single author (Nils Körber, microscopy paper in Cell Reports Methods); B lists dozens of Bioconductor/community authors with no overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 13.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/MIAnalyzer/MIA",
+      "loaded": true,
+      "final": "https://github.com/MIAnalyzer/MIA",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/microbiome/mia",
+      "loaded": true,
+      "final": "https://github.com/microbiome/mia",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/MIAnalyzer/MIA",
+      "final": "https://github.com/MIAnalyzer/MIA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/microbiome/mia",
+      "final": "https://github.com/microbiome/mia",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14910,
+    "output_tokens": 485
+  }
+}

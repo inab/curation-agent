@@ -1,0 +1,75 @@
+{
+  "pair_id": "proteus/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies ProTeUs, a Hebrew University (HUJI) web resource/archive of functional signatures in protein termini authored by Michal Linial, while record B identifies the bartongroup/Proteus R package for downstream analysis of MaxQuant proteomics data, authored by Marek Gierlinski. Despite the similar names, the two records describe entirely different software: different authors, websites, functionality, and distribution.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is described as 'An archive of functional signatures in protein termini' hosted at proteus.cs.huji.ac.il, authored by Michal Linial (HUJI).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository https://github.com/bartongroup/Proteus",
+      "finding": "B is the bartongroup/Proteus R package, a Bioconda-distributed tool for analysing proteomics (MaxQuant output) data, authored by Marek Gierlinski and Gasta88.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bartongroup/Proteus (README)",
+      "finding": "The GitHub README confirms Proteus is an R package for downstream analysis of MaxQuant output with visualization and limma differential expression, in pure R — no connection to the HUJI protein-termini signature database.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/r-proteus-bartongroup/README.html",
+      "finding": "The Bioconda recipe page describes r-proteus-bartongroup solely as the R package for analysing proteomics data, with no reference to the HUJI ProTeUs web tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bartongroup/Proteus",
+      "loaded": true,
+      "final": "https://github.com/bartongroup/Proteus",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/r-proteus-bartongroup/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/r-proteus-bartongroup/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bartongroup/Proteus",
+      "final": "https://github.com/bartongroup/Proteus",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/r-proteus-bartongroup/README.html",
+      "final": "https://bioconda.github.io/recipes/r-proteus-bartongroup/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8923,
+    "output_tokens": 743
+  }
+}

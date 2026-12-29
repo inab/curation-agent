@@ -1,0 +1,78 @@
+{
+  "pair_id": "debreak/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe DeBreak, the same long-read structural variant caller. The ChongLab/DeBreak repository referenced by record B is a direct fork of Maggi-Chen/DeBreak (record A's homepage), containing an identical README (\"DeBreak – A SV caller for long-read single-molecular sequencing data\", author Maggi Chen, maggic@uab.edu) and identical version-1.3 code files, with both repositories pointing to the same bioconda package.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ChongLab/DeBreak",
+      "finding": "The ChongLab/DeBreak repository is explicitly labeled 'forked from Maggi-Chen/DeBreak' and is one commit ahead of Maggi-Chen/DeBreak:master",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ChongLab/DeBreak",
+      "finding": "ChongLab/DeBreak has an identical README and file list to Maggi-Chen/DeBreak (same 'DeBreak' tool, author Maggi Chen, maggic@uab.edu, same debreak-1.3 file versions)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ChongLab/DeBreak",
+      "finding": "Both repositories share the same About description 'Structural variant caller for real-time long-read sequencing data' matching record B's description",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field / Record B repository field",
+      "finding": "Both records point to a GitHub repository named DeBreak under the same author group (Maggi Chen / Zechen Chen of the same UAB lab), with MIT license",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks version and publication information, so matching relies on repository identity, description and authors."
+  ],
+  "criterion": 2,
+  "seconds": 20.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Maggi-Chen/DeBreak",
+      "loaded": true,
+      "final": "https://github.com/Maggi-Chen/DeBreak",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ChongLab/DeBreak",
+      "loaded": true,
+      "final": "https://github.com/ChongLab/DeBreak",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Maggi-Chen/DeBreak",
+      "final": "https://github.com/Maggi-Chen/DeBreak",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ChongLab/DeBreak",
+      "final": "https://github.com/ChongLab/DeBreak",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 21125,
+    "output_tokens": 944
+  }
+}

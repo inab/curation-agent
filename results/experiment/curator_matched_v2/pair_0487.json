@@ -1,0 +1,77 @@
+{
+  "pair_id": "leapr/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's GitHub URL (biodataganache/leapR) redirects to pnnl/leapR, whose README describes the same software (\"Layered Enrichment Analysis of Pathways in R\"), points to Bioconductor for installation, and links to pnnl.github.io/leapR — the exact URL listed on record A's Bioconductor page. Shared authors (Sara Gosline, Jeremy Jacobson, Vincent Danna) and identical functionality/description further connect the two records to the same package.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/pnnl/leapR",
+      "finding": "The URL from record B (biodataganache/leapR) redirects to github.com/pnnl/leapR; its README describes 'Layered Enrichment Analysis of Pathways in R (leapR) a tool that carries out statistical enrichment analysis on single- or multi-omics data', matching record B's description, and states leapR is installable via Bioconductor.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/leapR",
+      "finding": "Bioconductor leapR page lists URL https://pnnl.github.io/leapR/, the same homepage as the GitHub repo's site, linking record A's Bioconductor package to the GitHub repository in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pnnl/leapR",
+      "finding": "Contributors include @sgosline (Sara Gosline), @jjacobson95 (Jeremy Jacobson), @VincentDanna and @biodataganache, matching record A's author list.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes a pathway-enrichment package for multi-omics data using SummarizedExperiment, matching the GitHub README's functionality description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The biodataganache/leapR page could only be inspected via its redirect to pnnl/leapR, not as an independent archived copy, but the redirect itself indicates repository continuity."
+  ],
+  "seconds": 18.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/biodataganache/leapR",
+      "loaded": true,
+      "final": "https://github.com/pnnl/leapR",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/leapR",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/leapR.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/biodataganache/leapR",
+      "final": "https://github.com/pnnl/leapR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/leapR",
+      "final": "https://bioconductor.org/packages/release/bioc/html/leapR.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9789,
+    "output_tokens": 791
+  }
+}

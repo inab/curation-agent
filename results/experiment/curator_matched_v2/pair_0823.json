@@ -1,0 +1,90 @@
+{
+  "pair_id": "ribopicker/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify riboPicker, the tool for identifying and removing rRNA-like sequences from metatranscriptomic datasets: record A explicitly links to the ribopicker.sourceforge.net project, and record B (a Galaxy Tool Shed wrapper, version 1.0.0) carries the exact name and tagline \"Easy identification and removal of rRNA-like sequences\" used on that project's website. The version difference reflects the Galaxy wrapper's own versioning, not a distinct tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://ribopicker.sourceforge.net/",
+      "finding": "The riboPicker project website's tagline is 'Easy identification and removal of rRNA-like sequences' and it describes automatic identification and removal of rRNA-like sequences from metatranscriptomic datasets, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (name, description, labels)",
+      "finding": "Record B is named 'ribopicker' with label riboPicker and description 'Easy identification and removal of rRNA-like sequences', exactly matching the project website's tagline and function.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (web and documentation links)",
+      "finding": "Record A points to http://ribopicker.sourceforge.net/ and its manual, which is the same riboPicker project whose functionality matches both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://ribopicker.sourceforge.net/manual.html",
+      "finding": "The manual documents the standalone Perl-based riboPicker with GPL licensing, confirming a single underlying tool that is distributed in multiple forms (web, standalone).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's Galaxy Tool Shed repository itself was not accessible to directly confirm the wrapper's upstream URL or that its version 1.0.0 wraps this riboPicker rather than another tool.",
+    "Record B provides no URL, author, or repository link fields, so the match rests on exact name and description alignment with the project website."
+  ],
+  "seconds": 22.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://ribopicker.sourceforge.net/",
+      "loaded": true,
+      "final": "http://ribopicker.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://ribopicker.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://ribopicker.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://ribopicker.sourceforge.net/manual.html",
+      "loaded": true,
+      "final": "http://ribopicker.sourceforge.net/manual.html",
+      "status": 200
+    },
+    {
+      "requested": "http://ribopicker.sourceforge.net/manual.html",
+      "method": "plain_http",
+      "final": "https://ribopicker.sourceforge.net/manual.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ribopicker.sourceforge.net/",
+      "final": "http://ribopicker.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://ribopicker.sourceforge.net/manual.html",
+      "final": "http://ribopicker.sourceforge.net/manual.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 13613,
+    "output_tokens": 1126
+  }
+}

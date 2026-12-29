@@ -1,0 +1,102 @@
+{
+  "pair_id": "xmipp/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe XMIPP, the image-processing suite for 3D electron microscopy of biological specimens. The bio.tools record's site (xmipp.i2pc.es) is the current home of the same project that the SourceForge record points to (stable releases at xmipp.cnb.csic.es), maintained by the same CNB-CSIC/I2PC team.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://xmipp.i2pc.es/",
+      "finding": "Homepage describes Xmipp as 'A suite of image processing programs, primarily aimed at single-particle 3D electron microscopy', licensed under GPL, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/xmipp",
+      "finding": "SourceForge project states stable releases are available at http://xmipp.cnb.csic.es, i.e., the same CNB-CSIC/I2PC-hosted site family as xmipp.i2pc.es.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "Record A describes XMIPP as an image processing suite for 3D-reconstruction of biological specimens from TEM data; record B's web page describes the same purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://xmipp.i2pc.es/ (contact / CNB-CSIC links)",
+      "finding": "The i2pc.es site links to cnb.csic.es and i2pc.es (Biocomputing Unit, CNB-CSIC), the same institution behind the SourceForge maintainers (delarosatrevin, rmarabini) and the bio.tools authors (I2PC, i2pc@cnb.csic.es).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 20.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://xmipp.sourceforge.io/",
+      "loaded": true,
+      "final": "https://xmipp.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://xmipp.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/xmipp/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/xmipp",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/xmipp",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/xmipp",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/xmipp/",
+      "status": 200
+    },
+    {
+      "requested": "http://xmipp.i2pc.es/",
+      "loaded": true,
+      "final": "https://xmipp.i2pc.es/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://xmipp.sourceforge.io/",
+      "final": "https://xmipp.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/xmipp",
+      "final": "https://sourceforge.net/projects/xmipp",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://xmipp.i2pc.es/",
+      "final": "https://xmipp.i2pc.es/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16775,
+    "output_tokens": 938
+  }
+}

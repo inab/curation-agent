@@ -1,0 +1,152 @@
+{
+  "pair_id": "magictool/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"MAGIC Tool\" (MicroArray Genome Imaging and Clustering Tool), a Java microarray data analysis application, and record A's SourceForge project explicitly designates a Davidson College biology site (http://www.bio.davidson.edu/magic) as its project home, matching record B's Davidson-hosted website, manual (\"MAGIC Users Guide\"), and description. The identity is inferred from this corroborating overlap of distinctive name, function, and institution rather than a direct cross-link.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/magictool",
+      "finding": "The SourceForge project MagicTool's summary describes the identical software: 'MicroArray Genome Imaging and Clustering Tool (MAGIC tool) is a platform-independant java program for analyzing MicroArray data' and lists http://www.bio.davidson.edu/magic as its external project site, tying record A to the Davidson College-hosted MAGIC Tool project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B field: Web",
+      "finding": "Record B's website is http://www.bio.davidson.edu/projects/magic/magic.html, a MAGIC Tool page on the same Davidson College domain referenced by record A's project site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields: Name, Description, Documentation",
+      "finding": "Record B describes 'MAGIC Tool' as integrated microarray data analysis software with a 'MAGIC Users Guide v1-6' manual, matching record A's MAGIC (MicroArray Genome Imaging and Clustering Tool) microarray analysis software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://magictool.sourceforge.io/",
+      "finding": "The SourceForge MagicTool page confirms it is a Java (Java Swing) microarray analysis tool distributed via SourceForge, consistent with both records' shared functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Davidson College pages (http://www.bio.davidson.edu/projects/magic/magic.html and the users guide PDF) were inaccessible, so a direct cross-link between the SourceForge project and record B's website could not be retrieved.",
+    "Record B's author metadata is 'Unknown', so no author-level corroboration was available."
+  ],
+  "seconds": 83.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://magictool.sourceforge.io/",
+      "loaded": true,
+      "final": "https://magictool.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://magictool.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/magictool/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/magictool",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/magictool",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/magictool",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/magictool/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bio.davidson.edu/projects/magic/magic.html",
+      "loaded": false,
+      "error": "Page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "requested": "http://www.bio.davidson.edu/projects/magic/magic.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/magictool/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/magictool/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/magictool/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/magictool/files/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bio.davidson.edu/projects/magic/MAGIC%20Users%20Guide%20v1-6.pdf",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "http://www.bio.davidson.edu/projects/magic/MAGIC%20Users%20Guide%20v1-6.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://magictool.sourceforge.io/",
+      "final": "https://magictool.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/magictool",
+      "final": "https://sourceforge.net/projects/magictool",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.bio.davidson.edu/projects/magic/magic.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Timeout 30000ms exceeded.",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/magictool/files/",
+      "final": "https://sourceforge.net/projects/magictool/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.bio.davidson.edu/projects/magic/MAGIC%20Users%20Guide%20v1-6.pdf",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 28617,
+    "output_tokens": 1440
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "proteomiqonpsmbasedquantification/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconda package for the ProteomIQon.PSMBasedQuantification tool and record B is a Galaxy wrapper of the same tool: both share the identical name, B's description matches the tool's purpose in A, and both link to the same ProteomIQon project (csbiology.github.io/ProteomIQon/ and github.com/CSBiology/ProteomIQon), where PSMBasedQuantification is listed in the official tool directory. The version difference (0.0.8 vs 0.0.9) does not indicate a distinct project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A/B name and description",
+      "finding": "Both records are named proteomiqon_psmbasedquantification, and B's description (label-free and full metabolic labeled quantification) matches the purpose described in A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A links",
+      "finding": "A points to the ProteomIQon project homepage and GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://csbiology.github.io/ProteomIQon/tools/",
+      "finding": "PSMBasedQuantification is listed among the 18 official ProteomIQon tools, confirming it is the same underlying tool distributed via both Bioconda and Galaxy.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B version fields",
+      "finding": "Versions differ (0.0.9 vs 0.0.8), which under criterion 3 is not evidence of distinct software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed record B lacks explicit homepage/repository links, so the link to ProteomIQon was inferred from the tool name and matching description; no direct toolshed entry was opened."
+  ],
+  "criterion": 2,
+  "seconds": 19.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200
+    },
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/tools/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/tools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/",
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/tools/",
+      "final": "https://csbiology.github.io/ProteomIQon/tools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 9544,
+    "output_tokens": 873
+  }
+}

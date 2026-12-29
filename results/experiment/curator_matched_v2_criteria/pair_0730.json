@@ -1,0 +1,86 @@
+{
+  "pair_id": "pocketdepth/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe a tool named PocketDepth for finding binding pockets/sites in protein structures, with A's SourceForge project authored by Kalidas Y. (ykalidasy) and B's bio.tools record pointing to the tool's original academic homepage; name, purpose and description match, consistent with the same tool distributed via multiple registries.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "PocketDepth helps determine binding grooves for protein molecules; authored by Kalidas Y. (PMID 17949996)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Algorithm for finding binding sites (pockets) in protein structures, named pocketdepth, hosted at proline.physics.iisc.ernet.in",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pocketdepth.sourceforge.io/",
+      "finding": "SourceForge project 'PocketDepth: binding site prediction' brought by user ykalidasy (Kalidas Y.), C code for bioinformatics/drug discovery",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The proline.physics.iisc.ernet.in homepage (Record B web link) is unavailable, so no direct cross-reference between the two sources could be verified.",
+    "No publication or author field in the bio.tools record to confirm the underlying project directly."
+  ],
+  "criterion": 2,
+  "seconds": 20.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://proline.physics.iisc.ernet.in/pocketdepth/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://proline.physics.iisc.ernet.in/pocketdepth/"
+    },
+    {
+      "requested": "http://proline.physics.iisc.ernet.in/pocketdepth/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://pocketdepth.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pocketdepth.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pocketdepth.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pocketdepth/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://proline.physics.iisc.ernet.in/pocketdepth/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://proline.physics.iisc.ernet.in/pocketdepth/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://pocketdepth.sourceforge.io/",
+      "final": "https://pocketdepth.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6425,
+    "output_tokens": 652
+  }
+}

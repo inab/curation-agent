@@ -1,0 +1,74 @@
+{
+  "pair_id": "bibliospec/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe BiblioSpec, and record B's Bioconda recipe lists its homepage as the same skyline.ms BiblioSpec page that record A uses for documentation, confirming both refer to the same spectral library tool from the MacCoss lab.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "finding": "The Bioconda recipe for bibliospec declares its homepage as https://skyline.ms/project/home/software/BiblioSpec/begin.view?, the same BiblioSpec page linked in record A's documentation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A documentation / B homepage",
+      "finding": "Both records point to the same skyline.ms BiblioSpec project URL, and both are named 'bibliospec' describing the same spectral library peptide identification tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The skyline.ms project page itself was unavailable (Page content unavailable), but the Bioconda recipe metadata already confirms the shared homepage."
+  ],
+  "criterion": 2,
+  "seconds": 10.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "loaded": true,
+      "final": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "status": 403
+    },
+    {
+      "requested": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "final": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "final": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5425,
+    "output_tokens": 414
+  }
+}

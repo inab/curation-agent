@@ -1,0 +1,83 @@
+{
+  "pair_id": "maven/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge project \"MAVEN\" (maven.sourceforge.net), an elastic network model tool for biomolecular motions, while record B identifies \"MAVEN\" (Mechanism of Action Visualisation and ENrichment), an R Shiny app by Layla Hosseini-Gerami at GitHub/laylagerami/MAVEN for compound mechanism-of-action analysis. They share only the name but have different developers, codebases, purposes, and licenses.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/maven",
+      "finding": "SourceForge project MAVEN: elastic network model tool for biomolecules functional motions, C++/MATLAB/Perl, LGPLv2.1, maintainer 'mzimm', last updated 2014.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://laylagerami.github.io/MAVEN/",
+      "finding": "B's project site describes MAVEN as 'Mechanism of Action Visualisation and ENrichment', an R Shiny app integrating DoRoThEA, PROGENy, CARNIVAL and PIDGIN for compound mechanism-of-action analysis.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository https://github.com/laylagerami/MAVEN and authors",
+      "finding": "B's authors (Layla Hosseini-Gerami, Andreas Bender, Cambridge) and GPL-3.0 license have no overlap with A's SourceForge project (mzimm, LGPL).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's description (ENM generation for biomolecule equilibrium motions) matches the SourceForge project page exactly, confirming A is the ENM tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "http://maven.sourceforge.net/ was not opened directly, but the SourceForge project page already confirms record A's identity."
+  ],
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/maven",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/maven",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/maven",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/maven/",
+      "status": 200
+    },
+    {
+      "requested": "https://laylagerami.github.io/MAVEN/",
+      "loaded": true,
+      "final": "https://laylagerami.github.io/MAVEN/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/maven",
+      "final": "https://sourceforge.net/projects/maven",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://laylagerami.github.io/MAVEN/",
+      "final": "https://laylagerami.github.io/MAVEN/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7630,
+    "output_tokens": 637
+  }
+}

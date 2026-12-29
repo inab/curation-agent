@@ -1,0 +1,58 @@
+{
+  "pair_id": "neatgenreads/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A explicitly links to the GitHub repository zstephens/neat-genreads, whose README states \"NEAT's gen_reads.py is... a fine-grained read simulator. It simulates real-looking data using models learned from specific datasets\" — matching the descriptions in both A and B. B's name (neat_genread) and labels (NEAT-genReads) match A's name (neat-genreads) and labels (NEAT-genreads), with the underscore being the Galaxy ToolShed naming convention.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/zstephens/neat-genreads",
+      "finding": "README describes the NEAT project whose main program gen_reads.py 'is a fine-grained read simulator. It simulates real-looking data using models learned from specific datasets' with 'several supporting utilities for generating models used for simulation' — matching A's description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B fields",
+      "finding": "Both records share near-identical names variants (neat-genreads / neat_genread), near-identical labels (NEAT-genreads / NEAT-genReads), and the same one-line description ('a fine-grained read simulator').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B comes from Galaxy toolshed/galaxy_metadata sources; the underscored package name is consistent with Galaxy ToolShed wrapping of the NEAT read simulator described in the zstephens/neat-genreads repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no explicit URL tying it to the zstephens/neat-genreads repository; the match rests on the identical name, description, and Galaxy distribution context.",
+    "B's version 1.0.0 likely refers to the Galaxy wrapper version rather than NEAT's own version, but this does not affect entity identity."
+  ],
+  "seconds": 14.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zstephens/neat-genreads",
+      "loaded": true,
+      "final": "https://github.com/zstephens/neat-genreads",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zstephens/neat-genreads",
+      "final": "https://github.com/zstephens/neat-genreads",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9357,
+    "output_tokens": 745
+  }
+}

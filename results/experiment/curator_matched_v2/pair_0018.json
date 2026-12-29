@@ -1,0 +1,71 @@
+{
+  "pair_id": "alder/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ALDER, the admixture-induced linkage disequilibrium software from MIT CSAIL: the bioconda recipe points to the same MIT homepage (http://cb.csail.mit.edu/cb/alder/) as record A, shares version 1.03 and the alder_v1.03.tar.gz download, and explicitly cross-references bio.tools:alder. The bioconda recipe directly links both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/alder/README.html",
+      "finding": "The bioconda recipe for alder links to bio.tools:alder and doi 10.1534/genetics.112.147330, and lists homepage http://cb.csail.mit.edu/cb/alder/ with package version 1.03, matching record A's biotools entry.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://cb.csail.mit.edu/cb/alder/",
+      "finding": "The MIT CSAIL ALDER page confirms ALDER v1.03 (March 5, 2013) computes weighted LD for population admixture inference, with download alder_v1.03.tar.gz, matching both records' name, version, description, and download URL.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share name 'alder', version 1.03, matching descriptions about admixture/linkage disequilibrium, and reference the same MIT download artifact alder_v1.03.tar.gz at the cb.csail.mit.edu/cb/alder/ site.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's author is listed as unknown (only an email, loh@hsph.harvard.edu), but the upstream MIT page identifies authors Po-Ru Loh, Mark Lipson, David Reich, and Bonnie Berger; this does not affect the identity verdict."
+  ],
+  "seconds": 17.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/alder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/alder/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://groups.csail.mit.edu/cb/alder/",
+      "loaded": true,
+      "final": "https://cb.csail.mit.edu//alder/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/alder/README.html",
+      "final": "https://bioconda.github.io/recipes/alder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://groups.csail.mit.edu/cb/alder/",
+      "final": "https://cb.csail.mit.edu//alder/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6111,
+    "output_tokens": 556
+  }
+}

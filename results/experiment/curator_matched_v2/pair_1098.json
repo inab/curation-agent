@@ -1,0 +1,71 @@
+{
+  "pair_id": "virulign/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A identifies VIRULIGN, the codon-correct alignment tool packaged by Bioconda at version 1.1.1 (upstream repository mirand863/virulign, which carries the v1.1.1 release tag). Record B is a Galaxy tool record for \"virulign\" whose version \"1.1.1+galaxy0\" is Galaxy's wrapper-version convention for upstream virulign 1.1.1, so both records describe the same underlying software with the exact matching upstream version.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mirand863/virulign",
+      "finding": "The repository hosts VIRULIGN, a tool for codon-correct pairwise alignments; its latest release tag is v1.1.1, matching A's version and B's upstream version number.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/virulign/README.html",
+      "finding": "Bioconda package virulign has version 1.1.1 (1.1.1-0 through 1.1.1-6), describing the same tool as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "B's version 1.1.1+galaxy0 uses the Galaxy wrapper convention (+galaxy0) around the upstream tool version 1.1.1, matching A's version and name virulign/VIRULIGN.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (galaxy_metadata) contains no repository URL, author, or description, so the link rests on the name and the matching 1.1.1 upstream version embedded in the Galaxy wrapper version string."
+  ],
+  "seconds": 63.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/mirand863/virulign",
+      "loaded": true,
+      "final": "https://github.com/mirand863/virulign",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/virulign/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/virulign/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mirand863/virulign",
+      "final": "https://github.com/mirand863/virulign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/virulign/README.html",
+      "final": "https://bioconda.github.io/recipes/virulign/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7163,
+    "output_tokens": 1180
+  }
+}

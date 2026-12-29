@@ -1,0 +1,107 @@
+{
+  "pair_id": "geoss/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same software, GEOSS (Gene Expression Open Source System), formerly GeneX Va: the GEOSS website explicitly states the current SourceForge project is \"geoss\" and the old project is \"va-genex\", and both SourceForge projects are maintained by the same team (jlk3x, tdj4m, twl8n) with the same description and license. Record A uses the renamed project's pages while record B uses the original GeneX Va project's pages, which are documented as the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://geoss.sourceforge.net/",
+      "finding": "The GEOSS website states it was 'previously known as GeneX Va', and lists both 'Our current SourceForge project page is: http://sourceforge.net/projects/geoss/' and 'Our old SourceForge project page is: http://sourceforge.net/projects/va-genex/', connecting both records' repositories to the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/va-genex",
+      "finding": "The va-genex project page (record B's repository) is titled 'GEOSS Gene Expression Open Source System', describes it as 'used to be called Genex Va', and is brought by the same maintainers (jlk3x, tdj4m, twl8n) as the geoss project page (record A's repository).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/geoss",
+      "finding": "The geoss project page carries the same description as record A and lists 'GEOSS Gene Expression Open Source System' (the va-genex project) among related/recommended projects, with identical maintainer trio.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same functionality (web-based multiuser gene expression database/analysis for microarray data, formerly GeneX Va) under the name GEOSS/geoss, differing only in which SourceForge project page (geoss vs va-genex) they cite.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 19.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://geoss.sourceforge.net/",
+      "loaded": true,
+      "final": "http://geoss.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://geoss.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://geoss.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/geoss",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/geoss",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/geoss",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/geoss/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/va-genex",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/va-genex",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/va-genex",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/va-genex/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://geoss.sourceforge.net/",
+      "final": "http://geoss.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/geoss",
+      "final": "https://sourceforge.net/projects/geoss",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/va-genex",
+      "final": "https://sourceforge.net/projects/va-genex",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13408,
+    "output_tokens": 770
+  }
+}

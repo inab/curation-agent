@@ -1,0 +1,56 @@
+{
+  "pair_id": "biomartr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's CRAN page (biomartr, author Hajk-Georg Drost, version 1.0.7) explicitly lists the rOpenSci repository https://github.com/ropensci/biomartr and docs.ropensci.org/biomartr as its URL — exactly the repository and documentation referenced by record B (bioconda r-biomartr). Both describe the same R package for genomic data retrieval by the same author.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "finding": "CRAN page for biomartr (author Hajk-Georg Drost, version 1.0.7) lists URL https://github.com/ropensci/biomartr and https://docs.ropensci.org/biomartr, which are the exact repository and documentation links in record B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/description vs Record B",
+      "finding": "Both records name Hajk-Georg Drost as author and describe the same package purpose (genomic/metagenomic data retrieval from NCBI and Ensembl)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download links",
+      "finding": "Record B's CRAN download URL points to the same CRAN tarball family (biomartr_1.0.7.tar.gz) as record A's CRAN page",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "final": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8189,
+    "output_tokens": 587
+  }
+}

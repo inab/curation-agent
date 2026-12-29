@@ -1,0 +1,90 @@
+{
+  "pair_id": "epidecoder/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe epidecodeR, the R/Bioconductor package by Kandarp Joshi and Dan Ohtan Wang for analyzing epigenetic/epitranscriptomic modification impacts on gene dysregulation. Record A points to a Bioconductor mirror page for epidecodeR, while record B identifies the same package via its Bioconductor repository, GitHub repo, and bioconda recipe; the retrieved GitHub README confirms the identical name, description, author (kandarpRJ = Kandarp Joshi), and online shiny app listed in record B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/Authors/Description",
+      "finding": "A identifies 'epidecodeR', authors Kandarp Joshi and Dan Ohtan Wang, R package analyzing epigenetic/epitranscriptomic modification effects on gene dysregulation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web field",
+      "finding": "A links to https://bioconductor.riken.jp/packages/3.13/bioc/html/epidecodeR.html, a Bioconductor mirror page for the same package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kandarpRJ/epidecodeR",
+      "finding": "GitHub repository kandarpRJ/epidecodeR (listed in record B) has README describing epidecodeR with the same description as record B, contributed by kandarpRJ (Kandarp Joshi) and Nitesh Turaga, linking to the shiny app epidecoder.shinyapps.io/shinyapp/ also listed in B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Repository/Download fields",
+      "finding": "B's Bioconductor git repository (git.bioconductor.org/packages/epidecodeR) and tarball downloads (epidecodeR_1.10.0.tar.gz) identify the same Bioconductor package distribution channel as record A's Bioconductor mirror link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Authors field",
+      "finding": "B lists Kandarp Joshi (kandarpbioinfo@gmail.com) and Dan Ohtan Wang, matching A's author list.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor RIKEN mirror page for record A could not be retrieved, but the package identity is corroborated by the GitHub README and Bioconductor URLs in record B."
+  ],
+  "seconds": 26.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconductor.riken.jp/packages/3.13/bioc/html/epidecodeR.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://bioconductor.riken.jp/packages/3.13/bioc/html/epidecodeR.html"
+    },
+    {
+      "requested": "https://bioconductor.riken.jp/packages/3.13/bioc/html/epidecodeR.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/kandarpRJ/epidecodeR",
+      "loaded": true,
+      "final": "https://github.com/kandarpRJ/epidecodeR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.riken.jp/packages/3.13/bioc/html/epidecodeR.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://bioconductor.riken.jp/packages/3.13/bioc/html/epidecodeR.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/kandarpRJ/epidecodeR",
+      "final": "https://github.com/kandarpRJ/epidecodeR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8060,
+    "output_tokens": 788
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "pair_id": "discosnp/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (colibread.inria.fr/software/discosnp) explicitly links the discoSnp software to the GitHub repository https://github.com/GATB/DiscoSnp, which is record B's repository, tying both records to the same DiscoSnp/DiscoSnp++ software lineage. A's older version 1.2.5 and license difference reflect an earlier release of the same project, which the colibread page describes as having evolved into DiscoSnp++ on that same GATB repo.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://colibread.inria.fr/software/discosnp/",
+      "finding": "Record A's website lists its download location as 'github page: https://github.com/GATB/DiscoSnp', the same repository as record B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Authors' field",
+      "finding": "Both records list Pierre Peterlongo (pierre.peterlongo@inria.fr) as author",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gatb.inria.fr/software/discosnp/",
+      "finding": "GATB page describes DiscoSnp/DiscoSnp++ (SNP and indel discovery from NGS reads, no reference needed) and licenses it under Affero GPL v3, matching record B's license and function",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://colibread.inria.fr/software/discosnp/",
+      "finding": "Colib'read page describes discoSnp's evolution from isolated-SNP detection to DiscoSnp++ with indel detection, connecting the historical v1.x described in record A to the GATB/DiscoSnp versions in record B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Version' field",
+      "finding": "Record A lists version 1.2.5 with CECILL-2.0 license while record B lists versions 0.0.101–2.6.2 with AGPL-3.0, consistent with different release eras of the same project rather than distinct software",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's license (CECILL-2.0) differs from record B's (AGPL-3.0-or-later), likely reflecting the older v1.2.5 release, but this was not directly confirmed against the old release's licensing"
+  ],
+  "seconds": 21.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://colibread.inria.fr/software/discosnp/",
+      "loaded": true,
+      "final": "https://colibread.inria.fr/software/discosnp/",
+      "status": 200
+    },
+    {
+      "requested": "https://gatb.inria.fr/software/discosnp/",
+      "loaded": true,
+      "final": "https://gatb.inria.fr/software/discosnp/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://colibread.inria.fr/software/discosnp/",
+      "final": "https://colibread.inria.fr/software/discosnp/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gatb.inria.fr/software/discosnp/",
+      "final": "https://gatb.inria.fr/software/discosnp/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8902,
+    "output_tokens": 1158
+  }
+}

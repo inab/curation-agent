@@ -1,0 +1,64 @@
+{
+  "pair_id": "orfer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ORFer: the SourceForge project 'orfer' (record A) hosts the tool whose summary begins \"ORFer reads the NCBI GenBank XML sequence format...\", matching record B's biotools description verbatim, and both point to the same proteinstrukturfabrik.de website and the same SourceForge project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/orfer",
+      "finding": "The SourceForge project 'orfer' (ORFprimer) summary describes ORFer reading NCBI GenBank XML and extracting ORFs, identical in substance to record A and B descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Repository / B.Web",
+      "finding": "Both records reference the same SourceForge project (sourceforge.net/projects/orfer) and the same proteinstrukturfabrik.de website family.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Description",
+      "finding": "biotools ORFer v1.3.2.2 description is a near-verbatim match of the ORFer description given in the SourceForge project summary (GenBank XML, GI/accession retrieval, ORF extraction).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Both project websites (proteinstrukturfabrik.de links) could not be verified directly; the decision rests on the SourceForge summary and overlapping links."
+  ],
+  "criterion": 2,
+  "seconds": 14.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/orfer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/orfer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/orfer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/orfer/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/orfer",
+      "final": "https://sourceforge.net/projects/orfer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6512,
+    "output_tokens": 824
+  }
+}

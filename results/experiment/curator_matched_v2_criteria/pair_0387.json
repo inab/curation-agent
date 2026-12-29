@@ -1,0 +1,114 @@
+{
+  "pair_id": "gsearch/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's gSearch (Hwang/Song, Soongsil University, ml.ssu.ac.kr) is a whole-genome sequencing search tool, while record B's gsearch (Zhao/Both, Konstantinidis lab) is a Rust-based microbial genome search tool based on MinHash and HNSW, published in NAR 2024. Different authors, codebases, homepages and purposes; only the name coincides.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "Authors are Kyu-Baek Hwang and Taemin Song; homepage at ml.ssu.ac.kr/gSearch; description: fast and flexible general search tool for whole-genome sequencing.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "finding": "gSearch page credits Kyu-Baek Hwang, Taemin Song and Sek Won Kong (Children's Hospital Boston & Soongsil University).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jean-pierreBoth/gsearch",
+      "finding": "GitHub README: GSearch by Jianshu Zhao and Jean-Pierre Both, Rust-based microbial genome search using Minhash/HNSW, citing Zhao et al. 2024 NAR.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gsearch/README.html",
+      "finding": "Bioconda recipe confirms gsearch is a microbial genome search program based on MinHash-like metrics (DOI 10.1093/nar/gkae609), a distinct project from the ml.ssu.ac.kr gSearch.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No publication or DOI listed in record A to compare directly with record B's paper; however authors, homepages and methods differ completely."
+  ],
+  "criterion": 1,
+  "seconds": 26.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "loaded": true,
+      "final": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jean-pierreBoth/gsearch/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/jean-pierreBoth/gsearch/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/jean-pierreBoth/gsearch/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/jean-pierreBoth/gsearch",
+      "loaded": true,
+      "final": "https://github.com/jean-pierreBoth/gsearch",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/gsearch/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gsearch/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "final": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jean-pierreBoth/gsearch/blob/main/README.md",
+      "final": "https://github.com/jean-pierreBoth/gsearch/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/jean-pierreBoth/gsearch",
+      "final": "https://github.com/jean-pierreBoth/gsearch",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gsearch/README.html",
+      "final": "https://bioconda.github.io/recipes/gsearch/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 17697,
+    "output_tokens": 820
+  }
+}

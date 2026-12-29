@@ -1,0 +1,70 @@
+{
+  "pair_id": "svdetect/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project page for SVDetect and record B is its bio.tools entry; both share the identical name and near-identical description, and B's web/documentation links (http://svdetect.sourceforge.net/Site/Home.html) are the SVDetect project site confirmed on the SourceForge page.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is described as 'a tool to identify genomic structural variations from paired-end and mate-pair sequencing data'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes identifying genomic structural variations from paired-end and mate-pair Illumina/SOLiD sequencing data, matching A's purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/svdetect",
+      "finding": "The SourceForge page for SVDetect lists 'SVDetect Web Site: http://svdetect.sourceforge.net/', the same site that record B's web link (Home.html) points to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "B's web link http://svdetect.sourceforge.net/Site/Home.html is a sub-page of the same project website recorded in A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools record lists no explicit homepage repository URL for cross-checking, but the shared sourceforge.net project site is decisive."
+  ],
+  "criterion": 2,
+  "seconds": 10.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/svdetect",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/svdetect",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/svdetect",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/svdetect/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/svdetect",
+      "final": "https://sourceforge.net/projects/svdetect",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6385,
+    "output_tokens": 503
+  }
+}

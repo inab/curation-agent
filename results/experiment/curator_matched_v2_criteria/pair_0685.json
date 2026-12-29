@@ -1,0 +1,87 @@
+{
+  "pair_id": "pepnovo/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PepNovo, a de novo peptide sequencing tool for tandem mass spectrometry, and the Bioconda recipe for pepnovo explicitly cross-links to the bio.tools pepnovo record (biotools: pepnovo), confirming the shared identity. Record A's metadata links (ProteoSAFe, MSGFPlus) appear mis-curated, but its name, description, and labels match PepNovo exactly.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pepnovo/README.html",
+      "finding": "The bioconda pepnovo recipe page contains a 'biotools: pepnovo' cross-link, directly associating the Bioconda package with the bio.tools record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A / B descriptions",
+      "finding": "Both records describe a de novo peptide sequencing tool for mass spectrometry data (A: 'De novo sequencing using probabilistic network modeling'; B: 'high throughput de novo peptide sequencing tool for tandem mass spectrometry data').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B homepage field",
+      "finding": "The bioconda record points to the UCSD proteomics site (proteomics.ucsd.edu/Software/PepNovo/), the same developer community as record A's proteomics.ucsd.edu links.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web/documentation fields",
+      "finding": "Record A's web and documentation links point to ProteoSAFe and MSGFPlus pages, which do not match PepNovo; this appears to be metadata miscuration rather than a distinct tool.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's web and documentation links point to other UCSD tools (ProteoSAFe, MSGFPlus) and could not be reconciled with PepNovo.",
+    "The UCSD PepNovo homepage could not be opened to confirm it is still live."
+  ],
+  "criterion": 2,
+  "seconds": 17.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/pepnovo/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pepnovo/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://proteomics.ucsd.edu/Software/PepNovo/",
+      "loaded": true,
+      "final": "http://proteomics.ucsd.edu/Software/PepNovo/",
+      "status": 404
+    },
+    {
+      "requested": "http://proteomics.ucsd.edu/Software/PepNovo/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/pepnovo/README.html",
+      "final": "https://bioconda.github.io/recipes/pepnovo/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://proteomics.ucsd.edu/Software/PepNovo/",
+      "final": "http://proteomics.ucsd.edu/Software/PepNovo/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6714,
+    "output_tokens": 823
+  }
+}

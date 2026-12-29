@@ -1,0 +1,76 @@
+{
+  "pair_id": "gedas/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe distinct projects that merely share the \"gedas\" acronym: the SourceForge project (A) is \"Gene Expression Data Analysis Studio\" (GPL, C++/Qt, maintained by \"phoolimin\", registered 2007), while the biotools record (B) points to the 2004 \"Gene Expression Data Analysis Suite\" by T. V. Prasad et al., a separate freeware tool with different authors, licensing and origin.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gedas",
+      "finding": "SourceForge project 'Gene Expression Data Analysis Studio', C++/Qt, GPLv2, admin 'phoolimin', registered 2007",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://gedas.bizhat.com/gedas.htm",
+      "finding": "B's site is 'Gene Expression Data Analysis Suite' by T. V. Prasad, P. Ravindra Babu and S. I. Ahson (2004), freeware with mandatory citation, source available from author",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors field",
+      "finding": "B's author is recorded as tvprasad2002@yahoo.com, matching the bizhat GEDAS and not the SourceForge maintainer",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 19.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gedas",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gedas",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gedas",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gedas/",
+      "status": 200
+    },
+    {
+      "requested": "http://gedas.bizhat.com/gedas.htm",
+      "loaded": true,
+      "final": "https://gedas.bizhat.com/gedas.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gedas",
+      "final": "https://sourceforge.net/projects/gedas",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://gedas.bizhat.com/gedas.htm",
+      "final": "https://gedas.bizhat.com/gedas.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6660,
+    "output_tokens": 998
+  }
+}

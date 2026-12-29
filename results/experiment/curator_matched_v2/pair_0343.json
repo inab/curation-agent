@@ -1,0 +1,84 @@
+{
+  "pair_id": "gblocks/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records are distributions of the same Gblocks alignment-trimming tool by Castresana: they share the identical name, identical description, and overlapping versions (0.91b), and the Galaxy version string \"0.91b+galaxy0\" indicates a Galaxy wrapper around the same 0.91b upstream release that bioconda packages.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description field",
+      "finding": "Identical description text 'Selection of conserved blocks from multiple alignments for their use in phylogenetic analysis' in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, version fields",
+      "finding": "A lists version 0.91b (bioconda) and B lists versions 0.91b, 1.0.0, 0.91b+galaxy0 (Galaxy toolshed), showing a shared upstream release version distributed through two channels.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "finding": "The bioconda gblocks recipe page confirms the gblocks package with the same description and upstream homepage https://molevol-ibe.csic.es/Gblocks.html, matching record A's web link (Gblocks.html at Castresana's site).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, version 0.91b+galaxy0",
+      "finding": "The '+galaxy0' suffix convention identifies a Galaxy wrapper package of the upstream 0.91b Gblocks release, i.e., the same upstream software as record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream page http://molevol.cmima.csic.es/castresana/Gblocks.html was inaccessible, so the upstream homepage could not be directly confirmed; the bioconda recipe documentation page serves as corroboration instead."
+  ],
+  "seconds": 15.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://molevol.cmima.csic.es/castresana/Gblocks.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://molevol.cmima.csic.es/castresana/Gblocks.html"
+    },
+    {
+      "requested": "http://molevol.cmima.csic.es/castresana/Gblocks.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://molevol.cmima.csic.es/castresana/Gblocks.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://molevol.cmima.csic.es/castresana/Gblocks.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "final": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4335,
+    "output_tokens": 749
+  }
+}

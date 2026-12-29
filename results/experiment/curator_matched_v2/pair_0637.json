@@ -1,0 +1,57 @@
+{
+  "pair_id": "oligoarrayaux/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same OligoArrayAux software: identical names and descriptions (subset of UNAFold for use with OligoArray), matching homepage URLs (mfold vs unafold albany.edu variants of the same page), and the Bioconda recipe (record B's source) confirms it packages OligoArrayAux 3.8 from that same homepage. Version 3.8-1 vs 3.8 is a packaging revision difference only, not a distinct entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and record B description",
+      "finding": "Both records describe OligoArrayAux as a subset of the UNAFold package for use with OligoArray, with essentially identical descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link and record B web link",
+      "finding": "Record A points to mfold.rna.albany.edu/?q=DINAMelt/OligoArrayAux and record B to unafold.rna.albany.edu/?q=DINAMelt/OligoArrayAux — the same page on the same project's site (mfold/unafold are the same Albany server).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/oligoarrayaux/README.html",
+      "finding": "The Bioconda recipe page (record B's source) shows oligoarrayaux packages with versions 3.8.1-0 and 3.8-0, matching record A's version 3.8-1 and record B's 3.8, and links the same UNAFold homepage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream albany.edu pages (mfold/unafold) were not opened directly; identity is established via corroborating metadata and the Bioconda recipe page."
+  ],
+  "seconds": 11.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/oligoarrayaux/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/oligoarrayaux/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/oligoarrayaux/README.html",
+      "final": "https://bioconda.github.io/recipes/oligoarrayaux/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5163,
+    "output_tokens": 604
+  }
+}

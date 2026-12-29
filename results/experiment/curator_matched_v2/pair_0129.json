@@ -1,0 +1,77 @@
+{
+  "pair_id": "cats/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is the SourceForge project \"Cycles Analysis and Time Series analysis\" (a time-series/cycles analysis package by raytomes), while B is CATS, a Bioconductor R package from IPK Gatersleben (Crop Analysis Tools Suite / Cancer Specific Transcriptomic Signature). They share only a short name; their descriptions, authors, repositories, and websites are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cats-.sourceforge.io/",
+      "finding": "Record A's project is 'Cycles Analysis and Time Series analysis' by raytomes, a planning-stage software package for time series manipulation and cycles analysis referencing cyclesresearchinstitute.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/guldenolgun/CATS",
+      "finding": "Record B's GitHub repository is an R/Bioconductor package CATS (Cancer Specific Transcriptomic Signature) by guldenolgun, unrelated to time-series cycles analysis.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web links",
+      "finding": "Record B describes IPK Gatersleben sequence-analysis tools (BLAST server, Kmasker, BARLEX) hosted at cats.ipk-gatersleben.de, with Bioconductor repository git.bioconductor.org/packages/CATS — no overlap with Record A's purpose, author (raytomes), or SourceForge hosting.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B's description mixes the IPK 'Crop Analysis Tools Suite' web platform with the unrelated Bioconductor/GitHub CATS package, but neither interpretation matches Record A's cycles/time-series project, so the A-vs-B distinction is unaffected."
+  ],
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cats-.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cats-.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cats-.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cats-/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/guldenolgun/CATS",
+      "loaded": true,
+      "final": "https://github.com/guldenolgun/CATS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cats-.sourceforge.io/",
+      "final": "https://cats-.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/guldenolgun/CATS",
+      "final": "https://github.com/guldenolgun/CATS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9400,
+    "output_tokens": 649
+  }
+}

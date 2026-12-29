@@ -1,0 +1,91 @@
+{
+  "pair_id": "dagchainer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B (bioconda/kullrich GitHub) explicitly identifies itself as the DAGchainer project: its repo description says \"Fork of the DAGchainer project https://sourceforge.net/projects/dagchainer\", i.e., precisely the software record A points to, with only minor changes to compile on macOS and the same description, name, and publication. B is a distribution/re-hosting of the same software entity as A, with a directly documented relationship.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/kullrich/dagchainer/blob/main/README.md",
+      "finding": "The kullrich/dagchainer repo (record B's repository) is described as 'Fork of the DAGchainer project https://sourceforge.net/projects/dagchainer' with 'only minor changes made to compile on macOS', crediting the original project admins Joshua Orvis and Brian Haas and the original page http://dagchainer.sourceforge.net/ (record A's web/repository).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kullrich/dagchainer/blob/main/README.md",
+      "finding": "B's description 'DAGchainer identifies chains of gene pairs sharing conserved order between genomic regions...' is verbatim the same as A's description, and both reference the same publication (Haas et al. 2004, doi:10.1093/bioinformatics/bth397) and original manual at http://dagchainer.sourceforge.net/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/dagchainer/README.html",
+      "finding": "The bioconda package 'dagchainer' (record B) links to the kullrich/dagchainer GitHub homepage and the same doi 10.1093/bioinformatics/bth397, confirming B packages the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records use the name 'dagchainer' and identical functional descriptions; A points to the SourceForge original, B to its GitHub fork used for the Bioconda build.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconda/GitHub entity is a fork re-hosted for packaging rather than the primary upstream; a curator treating forks as separate entities from their upstream could consider this a related-but-distinct distribution, though the fork's README presents it as the same project with minor build fixes."
+  ],
+  "seconds": 32.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/kullrich/dagchainer",
+      "loaded": true,
+      "final": "https://github.com/kullrich/dagchainer",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/kullrich/dagchainer/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/kullrich/dagchainer/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/dagchainer/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/dagchainer/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/kullrich/dagchainer",
+      "final": "https://github.com/kullrich/dagchainer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/kullrich/dagchainer/blob/main/README.md",
+      "final": "https://github.com/kullrich/dagchainer/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/dagchainer/README.html",
+      "final": "https://bioconda.github.io/recipes/dagchainer/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14801,
+    "output_tokens": 1202
+  }
+}

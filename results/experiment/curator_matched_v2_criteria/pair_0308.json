@@ -1,0 +1,81 @@
+{
+  "pair_id": "fastqscreen/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the bio.tools entry for FastQ Screen, whose description matches the FastQ Screen tool by Steven Wingett (Babraham Bioinformatics) that record B distributes via GitHub and Bioconda. The bwhpc wiki page is simply one of the tool's documented hosting pages, and record B's homepage lists the Babraham project page as the same tool's home.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's description ('screen a library of short reads against a set of reference libraries' as a QC pipeline check for contamination) matches the standard description of FastQ Screen by Steven Wingett.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://stevenwingett.github.io/FastQ-Screen/",
+      "finding": "The FastQ Screen homepage describes a QC tool for screening sequence libraries against a panel of genomes, matching A's description, and links to the same Bioconda recipe and Babraham project homepage listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B license",
+      "finding": "Both records list GPL-3.0/GPLv3, consistent with the same software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bwhpc-c5.de wiki link in record A is dead, so A's web link could not be verified directly.",
+    "Record A lists no version or repository, so matching relies on name, description and license."
+  ],
+  "criterion": 2,
+  "seconds": 19.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.bwhpc-c5.de/wiki/index.php/FastQ_screen",
+      "loaded": true,
+      "final": "https://wiki.bwhpc.de/e/FastQ_screen",
+      "status": 404
+    },
+    {
+      "requested": "https://www.bwhpc-c5.de/wiki/index.php/FastQ_screen",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://stevenwingett.github.io/FastQ-Screen/",
+      "loaded": true,
+      "final": "https://stevenwingett.github.io/FastQ-Screen/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.bwhpc-c5.de/wiki/index.php/FastQ_screen",
+      "final": "https://wiki.bwhpc.de/e/FastQ_screen",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://stevenwingett.github.io/FastQ-Screen/",
+      "final": "https://stevenwingett.github.io/FastQ-Screen/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 14607,
+    "output_tokens": 721
+  }
+}

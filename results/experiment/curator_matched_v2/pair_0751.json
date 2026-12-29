@@ -1,0 +1,103 @@
+{
+  "pair_id": "protege/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Protégé, the Stanford free, open-source ontology platform: record B points to protege.stanford.edu (confirmed as the Protégé ontology editor site) and record A points to the SourceForge project that hosts the same software's distributions (e.g., protege-5.1.0 files, Java bio-informatics project with near-verbatim matching descriptions). The SourceForge project is a distribution channel of the same Protégé platform referenced by the biotools record.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/protege",
+      "finding": "The SourceForge project (record A's repository) is a Java bio-informatics project whose summary 'free, open-source platform that provides a suite of tools to construct domain models and knowledge-based applications with frame-based and Semantic Web ontologies' matches record A's description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/protege",
+      "finding": "The SourceForge page shows top search 'protege-5.1.0' and hosts a 'protege' file directory, indicating Protégé desktop release distributions are served there, consistent with the 'Protege 5.0' label in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://protege.stanford.edu/",
+      "finding": "The Stanford site (record B's web link) confirms Protégé is a free, open-source ontology editor, written in Java with a plug-in architecture, available as Protégé Desktop and WebProtégé, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B's description ('free, open-source platform that provides a growing user community with a suite of tools to construct domains models and knowledge-based applications with ontologies') closely parallels record A's description, indicating a shared source of the platform identity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The two records point to different distribution/hosting channels (SourceForge vs. Stanford site), and the current Stanford Protégé project primarily uses GitHub (github.com/protegeproject); the direct linkage between the SourceForge project and the Stanford site was inferred from matching descriptions, Java platform, and hosted release names (protege-5.1.0) rather than an explicit cross-reference on either page."
+  ],
+  "seconds": 28.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://protege.sourceforge.io/",
+      "loaded": true,
+      "final": "https://protege.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://protege.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/protege/",
+      "status": 200
+    },
+    {
+      "requested": "http://protege.stanford.edu/",
+      "loaded": true,
+      "final": "https://protege.stanford.edu/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/protege/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/protege/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/protege/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/protege/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://protege.sourceforge.io/",
+      "final": "https://protege.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://protege.stanford.edu/",
+      "final": "https://protege.stanford.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/protege/files/",
+      "final": "https://sourceforge.net/projects/protege/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13566,
+    "output_tokens": 1252
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "hemdag/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools hemdag) explicitly lists the bioconda package https://anaconda.org/bioconda/r-hemdag as its web link, which is exactly the distribution described in record B, and both records describe the same HEMDAG R package of hierarchical ensemble methods for DAG-structured ontologies (e.g., Gene Ontology), citing the same Bioinformatics 2021 paper by Notaro et al. that includes Giorgio Valentini as co-author.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.web",
+      "finding": "Record A's web link is https://anaconda.org/bioconda/r-hemdag, the bioconda package that record B is built from.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description",
+      "finding": "A's description 'A family of modular and scalable hierarchical ensemble methods to improve Gene Ontology term prediction' matches the title of the Bioinformatics 2021 HEMDAG paper by Marco Notaro et al. (including Giorgio Valentini as co-author), cited in the GitHub repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marconotaro/hemdag",
+      "finding": "The GitHub repository README describes HEMDAG as an R package of Hierarchical Ensemble Methods for DAGs (GO, HPO, FunCat), linking to the same Bioinformatics article, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://anaconda.org/bioconda/r-hemdag",
+      "finding": "The bioconda package r-hemdag hosts HEMDAG 2.7.4 from CRAN repository marconotaro/hemdag, matching record B, and its license GPL-3.0-or-later matches record A's GPL-3.0.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists only Giorgio Valentini as author while record B lists marconotaro (Marco Notaro); this is a metadata recording difference, not a contradiction, since the associated publication lists both as co-authors."
+  ],
+  "criterion": 2,
+  "seconds": 19.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marconotaro/hemdag",
+      "loaded": true,
+      "final": "https://github.com/marconotaro/hemdag",
+      "status": 200
+    },
+    {
+      "requested": "https://anaconda.org/bioconda/r-hemdag",
+      "loaded": true,
+      "final": "https://anaconda.org/channels/bioconda/packages/r-hemdag/overview",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marconotaro/hemdag",
+      "final": "https://github.com/marconotaro/hemdag",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://anaconda.org/bioconda/r-hemdag",
+      "final": "https://anaconda.org/channels/bioconda/packages/r-hemdag/overview",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9545,
+    "output_tokens": 879
+  }
+}

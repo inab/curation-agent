@@ -1,0 +1,58 @@
+{
+  "pair_id": "helixer/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A resolves to the Helixer GitHub repository (weberlab-hhu/Helixer redirects to usadellab/Helixer), a GPL-3.0 deep-learning gene annotation tool whose README explicitly documents \"Galaxy ToolShed\" installations of Helixer; record B is the Galaxy toolshed wrapper \"helixer\" for gene calling, with versions 0.3.2+galaxy1 and 0.3.6+galaxy0 matching Helixer's own 0.3.x release series. The shared name, matching function (gene calling/annotation), and wrapper versions tracking the upstream Helixer versions connect B to the same software as A, with the Galaxy channel being a distribution channel rather than a distinct tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A identifies 'helixer', a deep-learning gene annotation tool, GPL-3.0, web link https://github.com/weberlab-hhu/Helixer.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/weberlab-hhu/Helixer (redirects to https://github.com/usadellab/Helixer)",
+      "finding": "The repository is Helixer, a structural genome annotation tool using deep neural networks and an HMM, GPL-3.0 licensed, with releases up to v0.3.8; its README states 'There is also a Galaxy installation of Helixer' via the Galaxy ToolShed, confirming a documented Galaxy distribution of this exact tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B is the Galaxy toolshed/galaxy_metadata 'helixer' record described as 'Gene calling', with versions 0.3.2+galaxy1 and 0.3.6+galaxy0 — the '+galaxy' suffix convention for Galaxy wrappers, with base versions matching Helixer's 0.3.x release series.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no explicit URL linking it to the upstream Helixer repository, so the connection relies on name, function, the Galaxy version scheme matching Helixer releases, and the README's mention of a Galaxy ToolShed installation.",
+    "No direct lookup of the Galaxy ToolShed repository page was possible from the supplied links."
+  ],
+  "seconds": 24.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/weberlab-hhu/Helixer",
+      "loaded": true,
+      "final": "https://github.com/usadellab/Helixer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/weberlab-hhu/Helixer",
+      "final": "https://github.com/usadellab/Helixer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9603,
+    "output_tokens": 1365
+  }
+}

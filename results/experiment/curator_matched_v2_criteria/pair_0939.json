@@ -1,0 +1,58 @@
+{
+  "pair_id": "soda/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes SODa, a Fe/Mn superoxide dismutase sequence prediction web tool from ULB, while record B describes soda-gallery, a Python-based UCSC genome browser snapshot-taker and gallery-maker by Alex Reynolds. Despite the similar names, the tools have entirely different purposes, authors, and codebases.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Description of record A",
+      "finding": "A is a predictor of Fe/Mn superoxide dismutase (SOD) target sequences hosted at babylone.ulb.ac.be by ULB authors",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Description of record B",
+      "finding": "B is a Python-based UCSC genome browser snapshot-taker and gallery-maker by Alex Reynolds, hosted on github.com/alexpreynolds/soda",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 7.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/alexpreynolds/soda/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/alexpreynolds/soda/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/alexpreynolds/soda/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/alexpreynolds/soda/blob/main/README.md",
+      "final": "https://github.com/alexpreynolds/soda/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4905,
+    "output_tokens": 363
+  }
+}

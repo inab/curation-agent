@@ -1,0 +1,78 @@
+{
+  "pair_id": "express/cmd__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy record \"express\" (devteam/express, v1.1.1) wraps the eXpress tool: its description (\"Quantify the abundances of a set of target sequences from sampled subsequences\") is verbatim the eXpress tagline, and eXpress 1.1.1 is a documented release of the same project maintained by Adam Roberts and Lior Pachter (adarob/eXpress). Both records are distributions of the same underlying software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "eXpress is a streaming tool for quantifying abundances of target sequences from sampled subsequences, version 1.5.1, hosted at github.com/adarob/eXpress.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Galaxy tool 'express' (devteam/express v1.1.1) described as 'Quantify the abundances of a set of target sequences from sampled subsequences', identical to eXpress's purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pachterlab.github.io/eXpress/index.html",
+      "finding": "The eXpress homepage confirms eXpress is the Pachter-lab tool for quantifying target-sequence abundances, lists release history including 1.1.1, and links the source at github.com/adarob/eXpress and eXpress-D at github.com/adarob/eXpress-d, matching record A's links.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pachterlab.github.io/eXpress/index.html",
+      "finding": "eXpress 1.1.1 was a documented release (06.24.2012), matching Galaxy record B's version 1.1.1 of the express tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed page (usegalaxy.eu/root?tools_id=...) could not be opened to directly inspect the wrapper's source link.",
+    "Record B lacks explicit author or homepage links tying it to adarob/eXpress; the match rests on name, description and version."
+  ],
+  "criterion": 2,
+  "seconds": 23.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pachterlab.github.io/eXpress/index.html",
+      "loaded": true,
+      "final": "https://pachterlab.github.io/eXpress/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pachterlab.github.io/eXpress/index.html",
+      "final": "https://pachterlab.github.io/eXpress/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 26676,
+    "output_tokens": 1399
+  }
+}

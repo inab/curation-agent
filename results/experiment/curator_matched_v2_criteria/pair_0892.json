@@ -1,0 +1,96 @@
+{
+  "pair_id": "seqexpress/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a C++/Qt cross-platform tool by SourceForge user zhixingfeng for estimating gene/isoform expression levels from mRNA-Seq data with sequencing-bias correction, whereas record B points to the www.seqexpress.com SeqExpress, a Windows desktop analysis and visualisation package for microarray gene expression experiments. The two projects share only the name; their purpose, authors, platforms and websites differ.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/seqexpress",
+      "finding": "SourceForge SeqExpress by zhixingfeng: cross-platform (Linux/Mac/Windows), C++/Qt, 'estimates gene/isoform expression level via mRNA-Seq data' with sequencing-bias correction; registered 2010, status 'Planning', 0 downloads.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.seqexpress.com/",
+      "finding": "The B record's website describes SeqExpress as an integrated analysis and desktop visualisation program for gene expression experiments, free, Windows standalone, with clustering, ontology visualisation and GEO integration — matching B's description ('functional enrichment... ontology browsing').",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B",
+      "finding": "The two records share the name 'seqexpress' but have different descriptions, websites (seqexpress.sourceforge.io vs www.seqexpress.com), and no cross-links between them.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 21.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://seqexpress.sourceforge.io/",
+      "loaded": true,
+      "final": "https://seqexpress.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://seqexpress.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/seqexpress/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/seqexpress",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/seqexpress",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/seqexpress",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/seqexpress/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.seqexpress.com/",
+      "loaded": true,
+      "final": "http://www.seqexpress.com/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://seqexpress.sourceforge.io/",
+      "final": "https://seqexpress.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/seqexpress",
+      "final": "https://sourceforge.net/projects/seqexpress",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.seqexpress.com/",
+      "final": "http://www.seqexpress.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 19084,
+    "output_tokens": 827
+  }
+}

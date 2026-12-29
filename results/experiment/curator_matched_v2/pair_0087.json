@@ -1,0 +1,79 @@
+{
+  "pair_id": "biokit/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the PyPI/bioconda Python package \"biokit\" (BSD-licensed, with Python dependencies like biopython, easydev, matplotlib), while record B identifies BioKIT, Steenwyk & Rokas' MIT-licensed UNIX shell toolkit for sequence data — different software sharing only a name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/biokit/README.html",
+      "finding": "Record A's package is a Python package distributed via PyPI and bioconda, depending on biopython, bioservices, easydev, pandas, scipy, matplotlib — a Python visualization/analysis library, BSD license, versions 0.4.x/0.5.x.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and web fields",
+      "finding": "Record B is BioKIT by Jacob L. Steenwyk and Antonis Rokas, a UNIX shell toolkit for molecular sequence data, MIT-licensed, hosted at github.com/JLSteenwyk/BioKIT with versions v0.0.3–v1.1.3.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name/license fields",
+      "finding": "The two records share only the 'biokit' name; they differ in license (BSD vs MIT), version schemes (0.4–0.5 vs v0.0.3–v1.1.3), implementation (Python library vs shell toolkit), and authors/maintainers.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The PyPI page http://pypi.python.org/pypi/biokit could not be retrieved directly; A's identity is established via the bioconda recipe page instead."
+  ],
+  "seconds": 17.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/biokit/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/biokit/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://pypi.python.org/pypi/biokit",
+      "loaded": true,
+      "final": "https://pypi.org/project/biokit/",
+      "status": 200
+    },
+    {
+      "requested": "http://pypi.python.org/pypi/biokit",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/biokit/README.html",
+      "final": "https://bioconda.github.io/recipes/biokit/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://pypi.python.org/pypi/biokit",
+      "final": "https://pypi.org/project/biokit/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6243,
+    "output_tokens": 811
+  }
+}

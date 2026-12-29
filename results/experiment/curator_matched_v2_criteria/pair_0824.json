@@ -1,0 +1,84 @@
+{
+  "pair_id": "ribopicker/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy toolshed wrapper with the identical name (riboPicker), matching description (\"Easy identification and removal of rRNA-like sequences\" vs. \"identify and remove rRNA sequences\"), and version 1.0.0 matching riboPicker's released version. This is the same software distributed through different channels (SourceForge project vs Galaxy wrapper).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ribopicker",
+      "finding": "Source SourceForge project 'riboPicker' by rschmieder, described as a tool to identify and remove rRNA sequences from metagenomic/metatranscriptomic datasets.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions refer to identifying/removing rRNA-like sequences, and the names match (ribopicker / riboPicker).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Record B version 1.0.0 matches the riboPicker release version distributed on SourceForge.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/ribopicker",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ribopicker",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ribopicker",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ribopicker/",
+      "status": 200
+    },
+    {
+      "requested": "http://ribopicker.sf.net/",
+      "loaded": true,
+      "final": "https://ribopicker.sourceforge.net/",
+      "status": 403
+    },
+    {
+      "requested": "http://ribopicker.sf.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/ribopicker",
+      "final": "https://sourceforge.net/projects/ribopicker",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://ribopicker.sf.net/",
+      "final": "https://ribopicker.sourceforge.net/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6273,
+    "output_tokens": 473
+  }
+}

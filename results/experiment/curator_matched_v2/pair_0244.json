@@ -1,0 +1,86 @@
+{
+  "pair_id": "disco/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes DISCO, a Duke Donald Lab tool for determining structures of protein homo-oligomers using RDCs and distance restraints, while record B describes Disco, a multi-threaded distributed-memory OLC metagenome assembler by Abhishek Biswas et al. — entirely different software that merely shares the name \"disco\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A is DISCO for protein homo-oligomer structure determination from RDCs/NOE restraints, hosted at donaldlab.cs.duke.edu, version 1.0.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository and download links",
+      "finding": "B is Disco, a Distributed Memory Overlap-Layout-Consensus Metagenome Assembler from github.com/abiswas-odu/Disco with versions 1.0–1.3 and authors at ORNL/ODU.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B fields",
+      "finding": "The two records share only the lowercase name 'disco'; the functionality (protein structure determination vs. metagenome assembly), authors, home sites, and version histories all differ.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both web pages (Duke DISCO site and GitHub README) were inaccessible when opened, so verification relied on the supplied record metadata alone."
+  ],
+  "seconds": 23.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://donaldlab.cs.duke.edu/software/DISCO/index.php",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://donaldlab.cs.duke.edu/software/DISCO/index.php"
+    },
+    {
+      "requested": "https://donaldlab.cs.duke.edu/software/DISCO/index.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/abiswas-odu/Disco/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/abiswas-odu/Disco/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/abiswas-odu/Disco/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://donaldlab.cs.duke.edu/software/DISCO/index.php",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://donaldlab.cs.duke.edu/software/DISCO/index.php",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/abiswas-odu/Disco/blob/main/README.md",
+      "final": "https://github.com/abiswas-odu/Disco/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4648,
+    "output_tokens": 558
+  }
+}

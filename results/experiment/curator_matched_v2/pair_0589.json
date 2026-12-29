@@ -1,0 +1,77 @@
+{
+  "pair_id": "mousefm/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the MouseFM backend repository (github.com/matmu/MouseFM-Backend), while record B identifies the MouseFM R client package distributed via Bioconductor/bioconda (github.com/matmu/MouseFM). A's own backend README explicitly distinguishes these as two components: the backend repo versus the client R package that B describes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "Record A 'Web' field",
+      "finding": "A points to github.com/matmu/MouseFM-Backend, and its description states the repository contains the backend (ETL scripts and webserver) of the MouseFM tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/matmu/MouseFM-Backend",
+      "finding": "The backend repository's README states it contains the backend of the MouseFM tool and that the MouseFM client is a separate R package at github.com/matmu/MouseFM / Bioconductor, confirming A identifies the backend component.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/matmu/MouseFM",
+      "finding": "The client repository is a pure R package (100% R, GPL-3) for genetic finemapping in inbred mice, matching B's bioconductor-mousefm record (same description, versions 1.12.0–1.21.0, same repos).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/matmu/MouseFM-Backend (language breakdown)",
+      "finding": "The backend repo is written in Perl (44%), Java (25%), Shell (23%), and Scala, entirely different code from the R client package, confirming two distinct software artifacts.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records share the MouseFM name and overlapping authors (Busch, Wohlers), so they are related components of the same tool family, but the records identify different software entities (backend vs R client)."
+  ],
+  "seconds": 28.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/matmu/MouseFM-Backend",
+      "loaded": true,
+      "final": "https://github.com/matmu/MouseFM-Backend",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/matmu/MouseFM",
+      "loaded": true,
+      "final": "https://github.com/matmu/MouseFM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/matmu/MouseFM-Backend",
+      "final": "https://github.com/matmu/MouseFM-Backend",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/matmu/MouseFM",
+      "final": "https://github.com/matmu/MouseFM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10683,
+    "output_tokens": 1346
+  }
+}

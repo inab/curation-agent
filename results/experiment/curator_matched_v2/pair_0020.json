@@ -1,0 +1,80 @@
+{
+  "pair_id": "alevin/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify \"alevin\", and B's Galaxy version string \"1.3.0+galaxy2\" follows the convention for wrapping the upstream tool alevin, whose description matches A's (\"quantification and analysis of 3' tagged-end single-cell sequencing data\"). B is therefore the Galaxy distribution/wrapper of the same alevin software described by A, a connection inferred from corroborating details rather than a direct cross-reference.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name field",
+      "finding": "Both records use the name/label 'alevin'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description fields",
+      "finding": "A's description ('family of algorithms for quantification and analysis of 3' tagged-end single-cell sequencing data') and B's ('Quantification and analysis of 3' tagged-end single-cell sequencing data') describe the same functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, version field",
+      "finding": "Version '1.3.0+galaxy2' is the Galaxy wrapper convention indicating the upstream alevin tool version 1.3.0, consistent with B being the Galaxy distribution of the alevin tool recorded in A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The salmon.readthedocs.io alevin documentation pages referenced by record A returned 'page not found' / unavailable, so the upstream tool's documentation could not be directly inspected.",
+    "Record B contains no repository URL or author information, so the link to A's alevin is corroborative but not directly documented."
+  ],
+  "seconds": 19.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "loaded": true,
+      "final": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "status": 404
+    },
+    {
+      "requested": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://salmon.readthedocs.io/en/latest/alevin.html#references",
+      "loaded": true,
+      "final": "https://salmon.readthedocs.io/en/latest/alevin.html#references",
+      "status": null
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "final": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://salmon.readthedocs.io/en/latest/alevin.html#references",
+      "final": "https://salmon.readthedocs.io/en/latest/alevin.html#references",
+      "status": null,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 5023,
+    "output_tokens": 1131
+  }
+}

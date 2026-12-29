@@ -1,0 +1,69 @@
+{
+  "pair_id": "agtools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same agtools software: the retrieved GitHub repository (Vini2/agtools, cited in record B) and the agtools readthedocs documentation confirm the package is distributed via Bioconda (anaconda.org/bioconda/agtools), PyPI (pypi.org/project/agtools), and documented at agtools.readthedocs.io — exactly the sources listed in record A, with matching descriptions of a Python framework for manipulating assembly graphs (GFA format).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Vini2/agtools",
+      "finding": "The GitHub repository for agtools explicitly points to the PyPI package (https://pypi.org/project/agtools/), Bioconda (https://anaconda.org/bioconda/agtools), and Read the Docs documentation (https://agtools.readthedocs.io/) — matching the distribution channels and documentation URL in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://agtools.readthedocs.io/",
+      "finding": "The agtools readthedocs site describes 'a Python framework for manipulating assembly graphs for downstream metagenomic applications, with a focus on the GFA format,' identical to record A's description, and links to the same GitHub source, PyPI, and Bioconda channels.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda/PyPI/readthedocs links) and Record B (github.com/Vini2/agtools, tag v1.0.2)",
+      "finding": "Record A's package name 'agtools', bioconda channel, and readthedocs documentation match the same project documented in record B, whose GitHub releases (e.g. v1.0.2 tar.gz) provide the Bioconda recipe versions listed in B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://agtools.readthedocs.io/",
+      "loaded": true,
+      "final": "https://agtools.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Vini2/agtools",
+      "loaded": true,
+      "final": "https://github.com/Vini2/agtools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://agtools.readthedocs.io/",
+      "final": "https://agtools.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Vini2/agtools",
+      "final": "https://github.com/Vini2/agtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11440,
+    "output_tokens": 588
+  }
+}

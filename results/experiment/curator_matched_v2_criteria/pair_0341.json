@@ -1,0 +1,76 @@
+{
+  "pair_id": "gapfiller/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the BaseClear tool by Walter Pirovano (website baseclear.com) for closing gaps within scaffolds, while record B is the SourceForge \"GapFiller\" maintained by fnadalin — a C++ seed-and-extend local assembler filling gaps within paired reads. Different authors, hosts and codebases indicate two distinct projects that happen to share the name \"gapfiller\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A author/web fields",
+      "finding": "bio.tools record lists Walter Pirovano as author and http://www.baseclear.com/ as website — the BaseClear GapFiller for closing scaffold gaps",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gapfiller",
+      "finding": "SourceForge project 'GapFiller' is by 'fnadalin', a seed-and-extend de novo local assembler (C++) for filling gaps within paired reads, usable for DNA and RNA",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gapfiller/README.html",
+      "finding": "Bioconda package (v2.1.x, GPLv3) is built from the SourceForge project, not from BaseClear",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 42.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gapfiller",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gapfiller",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gapfiller",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gapfiller/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/gapfiller/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gapfiller/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gapfiller",
+      "final": "https://sourceforge.net/projects/gapfiller",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gapfiller/README.html",
+      "final": "https://bioconda.github.io/recipes/gapfiller/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7994,
+    "output_tokens": 2061
+  }
+}

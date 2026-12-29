@@ -1,0 +1,75 @@
+{
+  "pair_id": "sap/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe unrelated software that merely share the name \"SAP\": A is the Simple Angle Predictor for protein backbone angle (GitLab, Griffith University authors), while B is W.R. Taylor's pairwise structure alignment program (GitHub/bioconda, authors Taylor and Kleinjung). Distinct functionality, authors, repositories, and licenses confirm they are different entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/mahnewton/sap",
+      "finding": "A's repository hosts the 'Simple Angle Predictor (SAP)' that predicts protein backbone angles phi, psi, theta, and tau, maintained by M. A. Hakim Newton.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mathbio-nimr-mrc-ac-uk/SAP",
+      "finding": "B's repository is 'SAP : Pairwise structures alignment via double dynamic programming' by W.R. Taylor (1999), with Jens Kleinjung as code releaser/maintainer — entirely different functionality and authorship from A's Simple Angle Predictor.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A's authors are Fereshteh Mataeimoghadam and M. A. Hakim Newton (Griffith University); B's author is Jens Kleinjung — no overlap in personnel.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B license/Repository",
+      "finding": "B is GPL-3.0-licensed C code distributed via bioconda and the mathbio-nimr-mrc-ac-uk GitHub organization, with no connection to A's GitLab repository.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://gitlab.com/mahnewton/sap",
+      "loaded": true,
+      "final": "https://gitlab.com/mahnewton/sap",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mathbio-nimr-mrc-ac-uk/SAP",
+      "loaded": true,
+      "final": "https://github.com/mathbio-nimr-mrc-ac-uk/SAP",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gitlab.com/mahnewton/sap",
+      "final": "https://gitlab.com/mahnewton/sap",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mathbio-nimr-mrc-ac-uk/SAP",
+      "final": "https://github.com/mathbio-nimr-mrc-ac-uk/SAP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7793,
+    "output_tokens": 572
+  }
+}

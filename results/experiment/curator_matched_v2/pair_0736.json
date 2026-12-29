@@ -1,0 +1,71 @@
+{
+  "pair_id": "prada/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes PRADA, an RNA-seq analysis toolkit (gene expression, fusion detection) from MD Anderson hosted on SourceForge, while record B describes the Bioconductor R package 'prada' for high-throughput phenotyping experiments (FACS, high-content screening) by Florian Hahne — the shared name is the only overlap.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "PRADA processes RNA-seq data: gene expression, fusion identification, intragenic deletions; developed at MD Anderson.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Bioconductor package 'prada' analyzes high-throughput phenotyping data from flow cytometry and high-content screening.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/versions fields",
+      "finding": "Record B lists Florian Hahne as author, versions 1.67.0/1.50.0, GPL-3.0/LGPL license, Bioconductor git repository — no authors or overlap with MD Anderson's PRADA.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository vs Record B repository",
+      "finding": "A points to SourceForge; B points to the Bioconductor git repository; no cross-reference between them.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The MD Anderson PRADA website (bioinformatics.mdanderson.org) was listed but the Bioconductor landing page could not be retrieved to directly confirm the package scope; the verdict rests on the record metadata itself."
+  ],
+  "seconds": 12.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/prada.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/prada.html",
+      "status": 404
+    },
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/prada.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/prada.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/prada.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4096,
+    "output_tokens": 624
+  }
+}

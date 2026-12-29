@@ -1,0 +1,107 @@
+{
+  "pair_id": "boxshade/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the classic BOXshade program for producing shaded printouts of multiple-aligned protein or DNA sequences. The bio.tools record (curated by SIB) links to the SIB/EMBnet BOXshade web form, while the SourceForge project distributes the same-named tool with the same description, and was maintained by an SIB-affiliated developer (c4chris). These are two distribution points of the same underlying tool (criterion 2).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A vs B name and description",
+      "finding": "Both records are named 'boxshade' and describe a program for creating printouts from multiple-aligned protein or DNA sequences.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://boxshade.sourceforge.io/",
+      "finding": "SourceForge project summary: 'Boxshade is a program for creating good looking printouts from multiple-aligned protein or DNA sequences', maintained by c4chris (Christian Iseli, SIB), language Pascal, Bio-Informatics.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web link",
+      "finding": "The bio.tools record's web link points to the SIB EMBnet BOXshade form (https://embnet.vital-it.ch/software/BOX_form.html), and its author is the SIB Swiss Institute of Bioinformatics.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The EMBnet/SIB web pages (vital-it.ch) are no longer accessible, so the exact distribution relationship between the embnet server and the SourceForge project could not be confirmed from the live page.",
+    "No explicit cross-reference (e.g., the SourceForge page linking to the embnet BOXshade form, or vice versa) was available."
+  ],
+  "criterion": 2,
+  "seconds": 33.8,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://boxshade.sourceforge.io/",
+      "loaded": true,
+      "final": "https://boxshade.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://boxshade.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/boxshade/",
+      "status": 200
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/BOX_form.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/BOX_form.html"
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/BOX_form.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/BOX_error.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/BOX_error.html"
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/BOX_error.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://boxshade.sourceforge.io/",
+      "final": "https://boxshade.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://embnet.vital-it.ch/software/BOX_form.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/BOX_form.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://embnet.vital-it.ch/software/BOX_error.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/BOX_error.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11097,
+    "output_tokens": 1324
+  }
+}

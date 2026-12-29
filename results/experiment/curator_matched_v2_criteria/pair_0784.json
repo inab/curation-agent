@@ -1,0 +1,84 @@
+{
+  "pair_id": "qiime/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to QIIME 1 (Quantitative Insights Into Microbial Ecology), the microbiome analysis pipeline: record A's bio.tools entry links to qiime.org and describes exactly that pipeline, while record B's SourceForge project and Bioconda recipe for qiime 1.9.1 point to the same qiime.org website and PyPI package. The SourceForge page confirms the project website is www.qiime.org, the same site referenced by record A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B name/description fields",
+      "finding": "Both records are named 'qiime' and describe the same microbiome analysis pipeline (demultiplexing, OTU picking, diversity analyses for microbial ecology).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://qiime.org/",
+      "finding": "qiime.org is the QIIME 1 homepage; it describes QIIME 1 releases up to 1.9.1 (archived on Zenodo, DOI 10.5281/zenodo.18036) and its successor QIIME 2, confirming both records concern QIIME 1.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/qiime",
+      "finding": "The SourceForge QIIME project states its website is http://www.qiime.org, the same site record A links to, and that the project moved to GitHub.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.python.org/packages/source/q/qiime/qiime-1.9.1.tar.gz (record B download link)",
+      "finding": "The PyPI 'qiime' package version 1.9.1 corresponds to the QIIME 1 releases described on qiime.org.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists an organization (unimelb.edu.au) and Gavin Huttley as authors, which does not match the QIIME development team led by Greg Caporaso; this may reflect an error or incomplete author metadata in the bio.tools record, but it does not outweigh the matching name, website and purpose."
+  ],
+  "criterion": 2,
+  "seconds": 15.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://qiime.org/",
+      "loaded": true,
+      "final": "http://qiime.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/qiime",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/qiime",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/qiime",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/qiime/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://qiime.org/",
+      "final": "http://qiime.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/qiime",
+      "final": "https://sourceforge.net/projects/qiime",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8546,
+    "output_tokens": 727
+  }
+}

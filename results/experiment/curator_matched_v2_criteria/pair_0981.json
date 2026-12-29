@@ -1,0 +1,70 @@
+{
+  "pair_id": "stringmlst/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository jordanlab/stringMLST (which record B aggregates via bioconda, Galaxy and ToolShed) uses the exact same description of stringMLST as record A, and belongs to the Jordan Lab at Georgia Tech, whose contact email (king.jordan@biology.gatech.edu) matches the author/support contact in record A. Both records describe the same k-mer-based MLST prediction tool, just distributed through different channels (project web page vs. repository/package/wrappers).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jordanlab/stringMLST",
+      "finding": "The repository README states 'stringMLST is a tool for detecting the MLST of an isolate directly from the genome sequencing reads. stringMLST predicts the ST of an isolate in a completely assembly and alignment free manner', verbatim matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Record A's support contact is king.jordan@biology.gatech.edu, the Jordan Lab PI at Georgia Tech, whose GitHub organization 'jordanlab' hosts the repository in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jordanlab/stringMLST",
+      "finding": "The README identifies the tool as 'Fast k-mer based tool for multi locus sequence typing (MLST)', matching record A and B's purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jordanlab/stringMLST",
+      "loaded": true,
+      "final": "https://github.com/jordanlab/stringMLST",
+      "status": 200
+    },
+    {
+      "requested": "http://jordan.biology.gatech.edu/page/software/stringmlst/index.html",
+      "loaded": true,
+      "final": "https://jordan.biosci.gatech.edu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jordanlab/stringMLST",
+      "final": "https://github.com/jordanlab/stringMLST",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://jordan.biology.gatech.edu/page/software/stringmlst/index.html",
+      "final": "https://jordan.biosci.gatech.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12905,
+    "output_tokens": 625
+  }
+}

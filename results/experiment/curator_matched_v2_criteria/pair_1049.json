@@ -1,0 +1,78 @@
+{
+  "pair_id": "tromer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe 'tromer: transcriptome analyser' with identical descriptions and reference the same project (Iseli / LICR / SIB), the same publications, and the same data (MPSS mappings, SAGE, Affymetrix); the SourceForge page hosts the software code while the ExPASy page hosts the Tromer web service/database of the same tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://tromer.sourceforge.net/",
+      "finding": "SourceForge project page describes 'tromer: transcriptome analyser' written by Christian Iseli at LICR, with the same description as both metadata records and the same publications (MPSS atlas, NAR D509, PNAS 2003).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://epd.expasy.org/tromer/",
+      "finding": "ExPASy TromER page describes the same transcriptome analyser project, references the same papers and provides access to the Tromer Web Service and software FTP download.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B description fields",
+      "finding": "Both records carry the identical description text for the transcriptome analyser project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page could not be directly inspected for an explicit cross-link to the ExPASy page, but the shared authorship (Iseli/LICR), identical descriptions and overlapping publications and data make the match unambiguous."
+  ],
+  "criterion": 2,
+  "seconds": 17.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://epd.expasy.org/tromer/",
+      "loaded": true,
+      "final": "https://epd.expasy.org/tromer/",
+      "status": 200
+    },
+    {
+      "requested": "http://tromer.sourceforge.net/",
+      "loaded": true,
+      "final": "http://tromer.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://tromer.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://tromer.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://epd.expasy.org/tromer/",
+      "final": "https://epd.expasy.org/tromer/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://tromer.sourceforge.net/",
+      "final": "http://tromer.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5736,
+    "output_tokens": 539
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "pair_id": "quasr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is QUASR, a standalone lightweight NGS pipeline in Python/Java hosted on SourceForge by a single developer (sw10), focused on viral NGS data processing, consensus generation and minority-variant determination. Record B is QuasR, an R/Bioconductor package from the Friedrich Miescher Institute (fmicompbio, Stadler et al.) for quantifying and annotating short reads in ChIP-seq/RNA-seq/Bis-seq workflows. They are unrelated projects sharing only a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "QUASR is a Python3 (6.X) / Java (7.X) pipeline for NGS processing (duplicate removal, demultiplexing, primer removal, consensus generation, minority-variant determination), hosted on SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://quasr.sourceforge.io/",
+      "finding": "SourceForge project page confirms QUASR is a cross-platform Python NGS pipeline maintained by user 'sw10', last updated 2013, GPLv3, with no Bioconductor or FMI connection.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fmicompbio/QuasR",
+      "finding": "GitHub repository confirms QuasR is an R package by Michael Stadler and colleagues at the Friedrich Miescher Institute for quantification/annotation of short reads (ChIP-seq, RNA-seq, Bis-seq), published in Bioinformatics 2015 (Gaidatzis et al.).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository links",
+      "finding": "Record B is the Bioconductor QuasR package (bioconductor/git.bioconductor.org/github fmicompbio), with different authors, language (R/C/C++), and scientific purpose (genomic region quantification) from record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A provides only SourceForge metadata; no author name beyond the SourceForge username 'sw10' to fully exclude author overlap, but the projects' purposes, languages, repositories and publication records are entirely disjoint."
+  ],
+  "criterion": 1,
+  "seconds": 20.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/fmicompbio/QuasR/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/fmicompbio/QuasR/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/fmicompbio/QuasR/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/fmicompbio/QuasR",
+      "loaded": true,
+      "final": "https://github.com/fmicompbio/QuasR",
+      "status": 200
+    },
+    {
+      "requested": "https://quasr.sourceforge.io/",
+      "loaded": true,
+      "final": "https://quasr.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://quasr.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/quasr/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fmicompbio/QuasR/blob/main/README.md",
+      "final": "https://github.com/fmicompbio/QuasR/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/fmicompbio/QuasR",
+      "final": "https://github.com/fmicompbio/QuasR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://quasr.sourceforge.io/",
+      "final": "https://quasr.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 19273,
+    "output_tokens": 844
+  }
+}

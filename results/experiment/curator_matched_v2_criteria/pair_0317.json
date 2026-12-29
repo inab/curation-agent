@@ -1,0 +1,100 @@
+{
+  "pair_id": "finestructure/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for finestructure explicitly links to the bio.tools record for fineSTRUCTURE and to the same DOI/publication, and both records describe the identical algorithm for identifying population structure using dense sequencing data, authored by Dan Lawson at Bristol. The bio.tools page (paintmychromosomes.com) and the Bioconda recipe's homepage both resolve to Dan Lawson's fineSTRUCTURE project at Bristol.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/finestructure/README.html",
+      "finding": "Bioconda README lists 'biotools: fineSTRUCTURE' and the publication doi:10.1371/journal.pgen.1002453, directly connecting record B to record A's source biotools record",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://people.maths.bris.ac.uk/~madjl/finestructure/finestructure.html",
+      "finding": "The Bristol fineSTRUCTURE page is titled 'PaintMyChromosome.com - fineSTRUCTURE', authored by Daniel Lawson (dan.lawson@bristol.ac.uk), matching both record A's author email and bio.tools homepage paintmychromosomes.com",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description / B.description",
+      "finding": "Both records describe fineSTRUCTURE, a Bayesian model-based clustering algorithm for identifying population structure using dense sequencing data",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.version",
+      "finding": "Bioconda package finestructure version 4.1.1 matches the current binary download fs_4.1.1.zip on the Bristol fineSTRUCTURE site",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web link http://paintmychromosomes.com/ returned no page content when opened, but the Bristol site confirms it is the same fineSTRUCTURE project site"
+  ],
+  "criterion": 2,
+  "seconds": 20.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://people.maths.bris.ac.uk/~madjl/finestructure/finestructure.html",
+      "loaded": true,
+      "final": "https://people.maths.bris.ac.uk/~madjl/finestructure/finestructure.html",
+      "status": 200
+    },
+    {
+      "requested": "http://paintmychromosomes.com/",
+      "loaded": true,
+      "final": "http://paintmychromosomes.com/",
+      "status": 200
+    },
+    {
+      "requested": "http://paintmychromosomes.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/finestructure/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/finestructure/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://people.maths.bris.ac.uk/~madjl/finestructure/finestructure.html",
+      "final": "https://people.maths.bris.ac.uk/~madjl/finestructure/finestructure.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://paintmychromosomes.com/",
+      "final": "http://paintmychromosomes.com/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/finestructure/README.html",
+      "final": "https://bioconda.github.io/recipes/finestructure/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11621,
+    "output_tokens": 725
+  }
+}

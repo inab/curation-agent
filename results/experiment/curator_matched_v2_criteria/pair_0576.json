@@ -1,0 +1,106 @@
+{
+  "pair_id": "mobster/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"Mobster\", the same Java MEI-detection tool: record A's SourceForge project and record B's GitHub repository share matching descriptions (detecting non-reference MEI events in BAM files via discordant read pair and split-read methods), the same publication lineage (Thung et al. Genome Biol. 2014), and overlapping authors (Jayne Hehir-Kwa / jyhehir appears in both; Djie Thung among GitHub contributors). The SourceForge project appears dormant (last update 2016) while the GitHub repository and Bioconda recipe carry the same codebase forward, indicating a hosting move rather than a separate project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/mobster/",
+      "finding": "SourceForge Mobster: Java tool to detect novel MEI events in BAM files using discordant read pair and split-read methods, registered 2014, last update 2016.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jyhehir/mobster",
+      "finding": "GitHub mobster: Java (97%) tool for detecting MEI and gene retrotransposition events in WGS/WES data, citing Thung et al. Genome Biol. 2014; version 0.2.4.1 builds a MobileInsertions jar.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors vs B authors",
+      "finding": "Record A lists Jayne Hehir-Kwa (radboudumc.nl); record B includes 'Jayne' (jayne.hehir-kwa), 'jyhehir', 'Djie Twan Thung' among contributors — same research group.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Descriptions match: both tools detect MEI insertions in next-generation sequencing BAM files; both projects are written in Java.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository link, so the exact code identity of the SourceForge release versus the GitHub version is inferred from description, language, publication and authorship rather than a direct cross-link."
+  ],
+  "criterion": 2,
+  "seconds": 25.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/mobster/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/mobster/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mobster/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mobster/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jyhehir/mobster/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/jyhehir/mobster/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/jyhehir/mobster/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/jyhehir/mobster",
+      "loaded": true,
+      "final": "https://github.com/jyhehir/mobster",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/mobster/",
+      "final": "https://sourceforge.net/projects/mobster/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jyhehir/mobster/blob/main/README.md",
+      "final": "https://github.com/jyhehir/mobster/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/jyhehir/mobster",
+      "final": "https://github.com/jyhehir/mobster",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15219,
+    "output_tokens": 1195
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "fusioncatcher/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository (record B) explicitly references record A's SourceForge project (\"Old releases and the latest official release of FusionCatcher are on https://sourceforge.net/projects/fusioncatcher/files/\" and the sf.net bootstrap script), both records share the same tool name and near-identical description, and the tool is by the same author (Daniel Nicorici). This is the same software hosted in multiple places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "finding": "GitHub README states that official releases of FusionCatcher are hosted on the SourceForge project https://sourceforge.net/projects/fusioncatcher/files/, linking record A's hosting to the GitHub repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ndaniel/fusioncatcher",
+      "finding": "GitHub repo description 'Finder of somatic fusion genes in RNA-seq data' matches record A's description of FusionCatcher searching for somatic fusion genes in RNA-seq data.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records describe the same tool purpose (searching for novel/known somatic fusion genes, translocations and chimeras in RNA-seq data) with largely identical wording.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B author list",
+      "finding": "Lead author Daniel Nicorici matches the FusionCatcher authorship cited in the GitHub repo's citation (D. Nicorici et al., bioRxiv 2014).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ndaniel/fusioncatcher",
+      "loaded": true,
+      "final": "https://github.com/ndaniel/fusioncatcher",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "final": "https://github.com/ndaniel/fusioncatcher/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ndaniel/fusioncatcher",
+      "final": "https://github.com/ndaniel/fusioncatcher",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11740,
+    "output_tokens": 582
+  }
+}

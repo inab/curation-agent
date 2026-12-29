@@ -1,0 +1,84 @@
+{
+  "pair_id": "protrac/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe proTRAC, a Perl tool for detecting genomic piRNA clusters, and both link to the same small RNA group in Mainz for their homepage/download (smallrnagroup-mainz.de and smallrnagroup.uni-mainz.de). The Bioconda recipe packages the same tool distributed via the SourceForge/homepage project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both describe proTRAC, a tool detecting genomic piRNA clusters considering read features.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web and B Web",
+      "finding": "Both records point to the smallrnagroup Mainz software page (www.smallrnagroup-mainz.de/software.html vs www.smallrnagroup.uni-mainz.de/software.html).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/protrac",
+      "finding": "SourceForge project proTRAC is written in Perl, its web site is the smallrnagroup-mainz.de page, and its license is CC BY-NC 2.0, matching the Bioconda recipe's license and homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/protrac/README.html",
+      "finding": "Bioconda protrac package homepage is smallrnagroup.uni-mainz.de/software.html with versions like 2.4.2 and 2.3.1, consistent with the same tool's version history.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The smallrnagroup.uni-mainz.de homepage could not be directly verified, but the matching names, descriptions, license (CC BY-NC 2.0), and Perl implementation across both records make the identity clear."
+  ],
+  "criterion": 2,
+  "seconds": 16.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/protrac/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/protrac/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/protrac",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/protrac",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/protrac",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/protrac/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/protrac/README.html",
+      "final": "https://bioconda.github.io/recipes/protrac/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/protrac",
+      "final": "https://sourceforge.net/projects/protrac",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8027,
+    "output_tokens": 680
+  }
+}

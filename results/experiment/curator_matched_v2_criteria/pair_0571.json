@@ -1,0 +1,56 @@
+{
+  "pair_id": "mirprefer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool, miR-PREFeR (hangelwen/miR-PREFeR): record A's documentation link points to the same GitHub repository that record B packages, with matching description, purpose, contact email (hangelwen@gmail.com), and labels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A documentation field",
+      "finding": "Record A's documentation URL is https://github.com/hangelwen/miR-PREFeR, which is also record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hangelwen/miR-PREFeR",
+      "finding": "The GitHub README describes miR-PREFeR as plant miRNA prediction from small RNA-seq data, matching record A's description, and lists contact hangelwen@gmail.com.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B labels and authors",
+      "finding": "Both records share the label 'miR-PREFeR' and the author email hangelwen@gmail.com.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hangelwen/miR-PREFeR",
+      "loaded": true,
+      "final": "https://github.com/hangelwen/miR-PREFeR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hangelwen/miR-PREFeR",
+      "final": "https://github.com/hangelwen/miR-PREFeR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11351,
+    "output_tokens": 371
+  }
+}

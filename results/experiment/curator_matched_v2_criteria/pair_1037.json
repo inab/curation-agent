@@ -1,0 +1,62 @@
+{
+  "pair_id": "transgenescan/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge page explicitly states TransGeneScan has been migrated to GitHub (https://github.com/COL-IU/TransGeneScan), which is exactly the repository referenced by record B (bio.tools/Bioconda/GitHub). The GitHub repo confirms the same tool, same description (gene finding for metatranscriptomic sequences), same author (Wazim Mohammed Ismail), and the v1.3.0 release referenced in B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "SourceForge record states 'TransGeneScan is migrated to Github (https://github.com/COL-IU/TransGeneScan). TransGeneScan is no longer maintained in SourceForge.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/web fields",
+      "finding": "Record B's web, repository and download all point to https://github.com/COL-IU/TransGeneScan, including the v1.3.0 tag archive.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/COL-IU/TransGeneScan",
+      "finding": "The GitHub repository README describes TransGeneScan as a gene finding tool for metatranscriptomic sequences, authored by Wazim Mohammed Ismail, with release v1.3.0 — matching both records' descriptions and B's version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/COL-IU/TransGeneScan",
+      "finding": "Repo license is GPL-3.0, matching record B's GPL-3.0-only license field.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/COL-IU/TransGeneScan",
+      "loaded": true,
+      "final": "https://github.com/COL-IU/TransGeneScan",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/COL-IU/TransGeneScan",
+      "final": "https://github.com/COL-IU/TransGeneScan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8896,
+    "output_tokens": 507
+  }
+}

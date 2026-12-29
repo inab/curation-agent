@@ -1,0 +1,65 @@
+{
+  "pair_id": "ribopicker/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe riboPicker, a tool for identifying and removing rRNA-like sequences. Record A points directly to the SourceForge project at ribopicker.sourceforge.net, whose homepage tag it as \"Easy identification and removal of rRNA-like sequences\" — the exact description given in the Galaxy toolshed record B, which wraps the same tool for Galaxy.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A links to the riboPicker SourceForge homepage and describes automatic identification and removal of rRNA-like sequences from metatranscriptomic data",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://ribopicker.sourceforge.net/",
+      "finding": "The riboPicker homepage tagline is 'Easy identification and removal of rRNA-like sequences', matching record B's description exactly",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (Galaxy toolshed)",
+      "finding": "Record a Galaxy tool named 'ribopicker' whose description matches the riboPicker project tagline",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no direct repository or homepage link to confirm the underlying tool",
+    "The author of record B is not listed, so the riboPicker attribution rests on the name and matching description"
+  ],
+  "criterion": 2,
+  "seconds": 14.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://ribopicker.sourceforge.net/",
+      "loaded": true,
+      "final": "http://ribopicker.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://ribopicker.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://ribopicker.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ribopicker.sourceforge.net/",
+      "final": "http://ribopicker.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4654,
+    "output_tokens": 678
+  }
+}

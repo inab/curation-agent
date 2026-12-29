@@ -1,0 +1,106 @@
+{
+  "pair_id": "conodictor/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same software entity \"ConoDictor\": A is the GitHub repository for ConoDictor (v2.x standalone), while B is the bio.tools record for the ConoDictor web server at conco.ebc.ee — the same tool's earlier web interface. This connection is corroborated by matching name, identical descriptions of functionality (classification of conopeptides into superfamilies using HMMs and generalized profiles), and shared author Dominique Koua. The GitHub README explicitly acknowledges building on the decade-old web server.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A lists Dominique Koua, Anicet Ebou, Sébastien Dutertre; B lists Koua D — the same lead author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B descriptions",
+      "finding": "Both describe conopeptide superfamily prediction using HMMs and generalized profiles.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/koualab/conodictor (README)",
+      "finding": "The ConoDictor 2 repository builds on the earlier ConoDictor web server, linking the standalone v2.x software to the original web interface; both records are about the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web: http://conco.ebc.ee/",
+      "finding": "B points to the ConoDictor web server, the original interface for the same ConoDictor tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The web server at http://conco.ebc.ee/ and its documentation page are no longer accessible, so direct confirmation of the web server's content was not possible.",
+    "B describes the original web-server version (v1) while A describes the standalone v2.x line; they are versions of the same project rather than identical codebases."
+  ],
+  "seconds": 67.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/koualab/conodictor",
+      "loaded": true,
+      "final": "https://github.com/koualab/conodictor",
+      "status": 200
+    },
+    {
+      "requested": "http://conco.ebc.ee/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://conco.ebc.ee/"
+    },
+    {
+      "requested": "http://conco.ebc.ee/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://conco.ebc.ee/index.php?pid=17",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://conco.ebc.ee/index.php?pid=17"
+    },
+    {
+      "requested": "http://conco.ebc.ee/index.php?pid=17",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/koualab/conodictor",
+      "final": "https://github.com/koualab/conodictor",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://conco.ebc.ee/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://conco.ebc.ee/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://conco.ebc.ee/index.php?pid=17",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://conco.ebc.ee/index.php?pid=17",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15805,
+    "output_tokens": 2333
+  }
+}

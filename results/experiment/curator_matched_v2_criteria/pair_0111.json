@@ -1,0 +1,84 @@
+{
+  "pair_id": "bridger/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe a tool named \"bridger\" for de novo assembly of RNA-Seq data, and the SourceForge project confirms Bridger is the de novo transcriptome assembler distributed there; the Galaxy record is a wrapper of the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A describes Bridger, a de novo transcriptome assembler for RNA-Seq data using splicing graphs and minimum path cover.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description/name",
+      "finding": "B is a Galaxy toolshed wrapper named 'bridger' v1 described as 'De novo assembly of RNA-Seq data'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnaseqassembly/",
+      "finding": "The SourceForge 'RNA-Seq Assembly' project distributes Bridger, an efficient de novo transcriptome assembler for RNA-Seq data, matching both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record B contains no links or author information, so the connection rests on matching name and RNA-Seq assembly purpose."
+  ],
+  "criterion": 2,
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqassembly/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnaseqassembly/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqassembly/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnaseqassembly/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/rnaseqassembly/",
+      "final": "https://sourceforge.net/projects/rnaseqassembly/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "final": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7276,
+    "output_tokens": 532
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "amber/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the AMBER biomolecular simulation program (force fields and molecular simulation package, ambermd.org), while record B is CAMI's AMBER, an evaluation package for metagenome bin assessment. They share only the AMBER name and are entirely distinct projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://ambermd.org/",
+      "finding": "Record A is the Amber molecular dynamics simulation suite (force fields for biomolecule simulation), developed at Rutgers and other universities.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/CAMI-challenge/AMBER",
+      "finding": "Record B is AMBER: Assessment of Metagenome BinnERs, a Python evaluation package for benchmarking metagenome binning, from the CAMI challenge.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 46.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/CAMI-challenge/AMBER",
+      "loaded": true,
+      "final": "https://github.com/CAMI-challenge/AMBER",
+      "status": 200
+    },
+    {
+      "requested": "http://ambermd.org/",
+      "loaded": true,
+      "final": "https://ambermd.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/CAMI-challenge/AMBER",
+      "final": "https://github.com/CAMI-challenge/AMBER",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://ambermd.org/",
+      "final": "https://ambermd.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13995,
+    "output_tokens": 369
+  }
+}

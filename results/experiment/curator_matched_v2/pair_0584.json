@@ -1,0 +1,78 @@
+{
+  "pair_id": "mosclip/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MOSClip (Multi-Omics Survival Clip), the same R package for multi-omics survival pathway/module analysis. The cavei/MOSClip repository (record A) is the original by Paolo Martini (\"cavei\"), and the CaluraLab/MOSClip repository (record B) is the continued development of the same package, with overlapping author lists, identical functionality, name, license, and READMEs citing the same NAR paper (10.1093/nar/gkz324).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cavei/MOSClip",
+      "finding": "Repository README describes MOSClip as 'Multi Omics Survival Clip', combining survival analysis and graphical model theory for pathway/module testing in a multi-omic framework; sole contributor is cavei (Paolo Martini), who is also listed as an author in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/CaluraLab/MOSClip",
+      "finding": "Repository README describes the same 'Multi-Omics Survival Clip' package with the same functionality (survival-associated pathway/module testing integrating multi-omics), cites the same NAR paper, and its contributor list includes @cavei (Paolo Martini) alongside CaluraLab members and jwokaty, matching record B's author list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/CaluraLab/MOSClip README",
+      "finding": "The README cites 'MOSClip: Multi-Omic and Survival Pathway Analysis for the Identification of Survival Associated Gene and Modules' (doi 10.1093/nar/gkz324), whose title matches record A's description word-for-word.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name MOSClip, AGPL-3 family license, R package subject, overlapping author Paolo Martini, and highly similar descriptions of multi-omic survival pathway/module analysis.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The cavei/MOSClip repository has no explicit documented link (fork relationship or redirect) to CaluraLab/MOSClip; identity is inferred from shared name, functionality, authorship, and the matching publication title.",
+    "Record A's documentation URL (cavei.github.io/MOSClip) was not opened; the identity conclusion does not depend on it."
+  ],
+  "seconds": 19.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cavei/MOSClip",
+      "loaded": true,
+      "final": "https://github.com/cavei/MOSClip",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/CaluraLab/MOSClip",
+      "loaded": true,
+      "final": "https://github.com/CaluraLab/MOSClip",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cavei/MOSClip",
+      "final": "https://github.com/cavei/MOSClip",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/CaluraLab/MOSClip",
+      "final": "https://github.com/CaluraLab/MOSClip",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8486,
+    "output_tokens": 875
+  }
+}

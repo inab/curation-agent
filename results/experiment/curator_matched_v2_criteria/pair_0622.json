@@ -1,0 +1,58 @@
+{
+  "pair_id": "neatgenreads/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the bio.tools entry for neat-genreads (a fine-grained read simulator by zstephens), and Record B is a Galaxy wrapper for the same tool, with the same name variant (neat_genreads/NEAT-genReads), same description (\"fine-grained read simulator\") and a matching version label. The GitHub repository confirms this is one underlying software project with Galaxy being just one distribution channel.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "neat-genreads described as 'A fine-grained read simulator' by zstephens (zstephe2@illinois.edu), with web link https://github.com/zstephens/neat-genreads",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Galaxy metadata entry 'neat_genreads' described as 'Is is a fine-grained read simulator', labeled NEAT-genReads",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zstephens/neat-genreads",
+      "finding": "The repository README describes NEAT as a fine-grained read simulator with gen_reads.py as the main program, matching both records' descriptions and the name/label",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record does not include an explicit repository URL, so identification relies on matching name, description and version against the bio.tools record and the GitHub project"
+  ],
+  "criterion": 2,
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zstephens/neat-genreads",
+      "loaded": true,
+      "final": "https://github.com/zstephens/neat-genreads",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zstephens/neat-genreads",
+      "final": "https://github.com/zstephens/neat-genreads",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10145,
+    "output_tokens": 475
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "pair_id": "obi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Ontology for Biomedical Investigations, a community-standard ontology (terminology system) for describing scientific investigations, while record B identifies a Python command-line tool named \"Obi\" for positive selection analysis distributed via jcalvento's Anaconda channel. These are entirely different entities that happen to share the lowercase name \"obi\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://purl.obolibrary.org/obo/obi (resolved to http://obi-ontology.org/)",
+      "finding": "Record A's web link is the OBI ontology, which 'helps you communicate clearly about scientific investigations by defining more than 2500 terms for assays, devices, objectives' — an ontology/terminology resource, not executable software",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jcalvento/obi",
+      "finding": "Record B's repository is a Python tool for positive selection analysis that runs BLAST, alignments and Hyphy/Datamonkey analyses, distributed on anaconda.org/jcalvento/obi — completely different functionality from a biomedical-investigations ontology",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description field",
+      "finding": "Record A describes an 'integrated set of generic and domain-specific terms' for the biosciences — a controlled vocabulary, not analysis software",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository fields",
+      "finding": "Record B is 'Obi: Positive selection analysis' hosted at github.com/jcalvento/obi with a conda distribution",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "SourceForge and Anaconda links for record B could not be directly opened, but the GitHub README and record metadata are sufficient to distinguish the entities"
+  ],
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jcalvento/obi",
+      "loaded": true,
+      "final": "https://github.com/jcalvento/obi",
+      "status": 200
+    },
+    {
+      "requested": "http://purl.obolibrary.org/obo/obi",
+      "loaded": true,
+      "final": "http://obi-ontology.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jcalvento/obi",
+      "final": "https://github.com/jcalvento/obi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://purl.obolibrary.org/obo/obi",
+      "final": "http://obi-ontology.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8389,
+    "output_tokens": 596
+  }
+}

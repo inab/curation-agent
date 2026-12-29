@@ -1,0 +1,101 @@
+{
+  "pair_id": "crisprcas/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies the specific tool CRISPRCasFinder, while record B identifies the CRISPRCas portal described as a suite of web applications hosted at the same domain; A's web page (crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index) is a subpath of B's site, indicating a component-of-portal relationship rather than shared identity. Both web pages were inaccessible, so this rests on the record descriptions themselves.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A describes a single program, CRISPRCasFinder, for detecting CRISPRs and Cas genes in user-submitted sequences, hosted at .../CrisprCasFinder/Index.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web field",
+      "finding": "B describes a suite of web applications for CRISPR analysis hosted at the domain root crisprcas.i2bc.paris-saclay.fr, an umbrella entity of which CRISPRCasFinder is plausibly one component.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "finding": "Page content unavailable; could not verify the tool page.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://crisprcas.i2bc.paris-saclay.fr/",
+      "finding": "Page content unavailable; could not verify the suite portal contents.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Both referenced web pages (the CRISPRCasFinder page and the CRISPRCas domain root) were inaccessible, so the precise composition of the suite and the role of CRISPRCasFinder within it could not be confirmed.",
+    "Version and author metadata were absent for both records, limiting corroboration."
+  ],
+  "seconds": 49.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index"
+    },
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/"
+    },
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://crisprcas.i2bc.paris-saclay.fr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/",
+      "offset": 0
+    },
+    {
+      "url": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 4648,
+    "output_tokens": 1509
+  }
+}

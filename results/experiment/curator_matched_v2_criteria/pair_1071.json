@@ -1,0 +1,80 @@
+{
+  "pair_id": "uniprot/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the UniProt knowledgebase itself (the database/resource at uniprot.org), while record B is a third-party Python client library (boscoh/uniprot) that queries UniProt's REST API to retrieve sequence identifiers and metadata. The GitHub readme confirms B is a Python interface to the UniProt website, not the UniProt knowledgebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A describes 'The universal protein knowledgebase in 2021' hosted at https://www.uniprot.org/, i.e. the UniProt database resource itself.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository and downloads",
+      "finding": "B is a Python library 'uniprot' by Bosco Ho distributed on PyPI/Bioconda that retrieves protein sequence identifiers and metadata from uniprot.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/boscoh/uniprot (README)",
+      "finding": "The GitHub readme describes 'uniprot.py provides a Python interface to the UniProt website http://uniprot.org' — a client tool for the database, not the database itself.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A has no version, authors or repository metadata that could be compared in more depth."
+  ],
+  "criterion": 1,
+  "seconds": 12.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/boscoh/uniprot/blob/main/readme.md",
+      "loaded": true,
+      "final": "https://github.com/boscoh/uniprot/blob/main/readme.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/boscoh/uniprot/blob/main/readme.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/boscoh/uniprot",
+      "loaded": true,
+      "final": "https://github.com/boscoh/uniprot",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/boscoh/uniprot/blob/main/readme.md",
+      "final": "https://github.com/boscoh/uniprot/blob/main/readme.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/boscoh/uniprot",
+      "final": "https://github.com/boscoh/uniprot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11769,
+    "output_tokens": 510
+  }
+}

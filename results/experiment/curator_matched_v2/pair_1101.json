@@ -1,0 +1,154 @@
+{
+  "pair_id": "visse/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (biotools 'vissE') describes the visse.cloud webserver whose backend is the vissEServerRpkg wrapper package (a separate R package named 'vissEServer' with MIT license), while record B describes the Bioconductor R package 'vissE' (GPL-3, versions 1.10.0-1.19.0). These are distinct software entities: the webserver wrapper and the Bioconductor package. The Dockerfile in vissEServerRpkg shows it installs the Bioconductor vissE package as a separate dependency, proving they are distinct codebases/packages.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/DESCRIPTION",
+      "finding": "vissEServerRpkg's DESCRIPTION file shows: Package: vissEServer, Title: 'Wrapping functions for vissE server to use', License: MIT — this is a separate wrapper package, not the Bioconductor vissE package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/Dockerfile",
+      "finding": "The Dockerfile in vissEServerRpkg runs 'devtools::install_github('davisLaboratory/vissE')' to install the Bioconductor vissE package as a dependency, confirming vissEServerRpkg and the Bioconductor vissE are distinct codebases with a dependency relationship.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A: Description='Webserver to visualise higher order molecular phenotypes from enrichment analysis'",
+      "finding": "Record A describes a webserver (visse.cloud) — this is a wrapper/server deployment of the vissE functionality, distinct from the Bioconductor R package.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B: Description='This package enables the interpretation and analysis of results from a gene set enrichment analysis...'",
+      "finding": "Records B describes the Bioconductor R package vissE (versions 1.10.0-1.19.0, GPL-3 license, repository git.bioconductor.org/packages/vissE and github.com/DavisLaboratory/vissE).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/DavisLaboratory/vissE/blob/main/DESCRIPTION",
+      "finding": "The Bioconductor vissE package's DESCRIPTION shows Package: vissE, Version: 1.11.1, License: GPL-3, Authors: Dharmesh D. Bhuva (aut, cre) and Ahmed Mohamed (ctb). This is distinct from vissEServerRpkg's DESCRIPTION (Package: vissEServer, MIT license).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A: Authors='Melissa J Davis'",
+      "finding": "Records A and B share overlapping authors/teams (Ahmed Mohamed, DavisLaboratory) and related functionality, but have different package names, licenses, and code.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The biotools record A may actually describe the vissE software project broadly, which could encompass both the webserver and the Bioconductor package. If so, records A and B might refer to the same underlying software project (vissE) distributed via different channels (webserver vs Bioconductor). However, the Dockerfile evidence shows they are distinct codebases with a dependency relationship, suggesting they are different software entities."
+  ],
+  "seconds": 2937.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ahmohamed/vissEServerRpkg",
+      "loaded": true,
+      "final": "https://github.com/ahmohamed/vissEServerRpkg",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/DavisLaboratory/vissE",
+      "loaded": true,
+      "final": "https://github.com/DavisLaboratory/vissE",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/Dockerfile",
+      "loaded": true,
+      "final": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/Dockerfile",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/vissE.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/vissE.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/DavisLaboratory/vissE/blob/main/DESCRIPTION",
+      "loaded": true,
+      "final": "https://github.com/DavisLaboratory/vissE/blob/main/DESCRIPTION",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/DESCRIPTION",
+      "loaded": true,
+      "final": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/DESCRIPTION",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ahmohamed/vissEServerRpkg",
+      "final": "https://github.com/ahmohamed/vissEServerRpkg",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/DavisLaboratory/vissE",
+      "final": "https://github.com/DavisLaboratory/vissE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/Dockerfile",
+      "final": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/Dockerfile",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/vissE.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/vissE.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/DavisLaboratory/vissE/blob/main/DESCRIPTION",
+      "final": "https://github.com/DavisLaboratory/vissE/blob/main/DESCRIPTION",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/DESCRIPTION",
+      "final": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/DESCRIPTION",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bio.tools/vissE",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ahmohamed/vissEServerRpkg/master/DESCRIPTION",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 8,
+    "input_tokens": 110361,
+    "output_tokens": 26373
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pair_id": "uniqprimer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"Uniqprimer\": record A (bio.tools) links to the GitHub repository SouthGreenPlatform/Uniqprimer, and that repository contains the Galaxy tool directory \"uniqprimer-0.5.0\" (matching B's version 0.5.0) with the README stating \"Uniqprimer designs specific primers of bacterial sequences\", matching B's description. The tools name and version align, and the repository links both records to the same software entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A 'Web' field",
+      "finding": "Record A lists https://github.com/SouthGreenPlatform/Uniqprimer as the project repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'Version' field",
+      "finding": "Record B identifies software version 0.5.0 with description 'Design specific primers of sequences.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "finding": "Repository contains directory 'uniqprimer-0.5.0' and files consistent with a Galaxy tool wrapper (uniqprimer.xml, uniqprimer.sh, COPYING, README.md).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SouthGreenPlatform/Uniqprimer#readme",
+      "finding": "README states 'Uniqprimer designs specific primers of bacterial sequences. The goal of this tool is to accept a number of 'include' FASTA files of diagnostic target genomes...' and that it was 'encapsulated in Galaxy by IRRI... and South Green bioinformatics platform'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Description' field",
+      "finding": "Record A describes Uniqprimer as a Python pipeline deployed in Rice Galaxy for designing primer sets for PCR assays, matching the repository's stated function and Galaxy deployment.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B does not provide a direct repository link, so the connection relies on name, version (0.5.0), and description matching the GitHub repository referenced by record A."
+  ],
+  "seconds": 31.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "loaded": true,
+      "final": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "final": "https://github.com/SouthGreenPlatform/Uniqprimer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4841,
+    "output_tokens": 727
+  }
+}

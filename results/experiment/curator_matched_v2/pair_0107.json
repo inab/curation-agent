@@ -1,0 +1,106 @@
+{
+  "pair_id": "boxshade/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"boxshade,\" a program for creating printouts from multiple-aligned protein or DNA sequences, and their descriptions match nearly verbatim (B's description is a condensed form of A's distinctive wording). This is corroborated by the live SourceForge project page, whose summary uses the same wording as record A and identifies boxshade as the classic Pascal bio-informatics tool; record B is the biotools entry for the same program with the SIB/EMBnet web form as its access point. The connection is inferred from matching distinctive descriptions and function, since the embnet pages are unreachable and no explicit cross-link between the two exists.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "'Boxshade is a program for creating good looking printouts from multiple-aligned protein or DNA sequences' — distinctive description shared with record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://boxshade.sourceforge.io/",
+      "finding": "Live SourceForge project page for boxshade confirms the exact description from record A: command-line Pascal bio-informatics tool for printouts from multiple-aligned protein/DNA sequences, public domain license, last updated 2014.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web link",
+      "finding": "Record B points to the SIB/EMBnet Boxshade web form (embnet.vital-it.ch/software/BOX_form.html), an interface for running Boxshade; distribution channel differs but name, function, and description match the same underlying software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The embnet.vital-it.ch pages (BOX_form.html, BOX_error.html) were inaccessible, so no explicit cross-link between the SourceForge project and the SIB/EMBnet web service could be verified.",
+    "No author overlap could be confirmed between the two records (A lists SourceForge maintainer c4chris; B lists SIB)."
+  ],
+  "seconds": 21.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://boxshade.sourceforge.io/",
+      "loaded": true,
+      "final": "https://boxshade.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://boxshade.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/boxshade/",
+      "status": 200
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/BOX_form.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/BOX_form.html"
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/BOX_form.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/BOX_error.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/BOX_error.html"
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/BOX_error.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://boxshade.sourceforge.io/",
+      "final": "https://boxshade.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://embnet.vital-it.ch/software/BOX_form.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/BOX_form.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://embnet.vital-it.ch/software/BOX_error.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/BOX_error.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9240,
+    "output_tokens": 991
+  }
+}

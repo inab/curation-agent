@@ -1,0 +1,58 @@
+{
+  "pair_id": "kggseq/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe 'kggseq' with identical descriptions and share the same homepage/documentation URLs (grass.cgs.hku.hk/limx/kggseq/); the Bioconda recipe is simply a package distribution of the same tool described in the bio.tools record.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Description: 'Software platform constituted of Bioinformatics and statistical genetics functions... for sequencing-based genetic mapping of variants/genes responsible for human diseases/traits.' identical to record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "finding": "Bioconda recipe for kggseq lists homepage http://grass.cgs.hku.hk/limx/kggseq/, the same URL given as documentation in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B homepage",
+      "finding": "Record B homepage http://grass.cgs.hku.hk/limx/kggseq/ matches the documentation URL in record A, showing both records point to the same project website.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version and the author field is incomplete, but this does not affect the identity determination."
+  ],
+  "criterion": 2,
+  "seconds": 10.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "final": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5610,
+    "output_tokens": 447
+  }
+}

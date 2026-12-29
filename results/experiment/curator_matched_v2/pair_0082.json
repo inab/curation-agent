@@ -1,0 +1,112 @@
+{
+  "pair_id": "bioc/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the BioC SourceForge project — the interchange format specification and hub linking many separate language implementations (C++, Java, Ruby, Go, Python via PyPI) and corpora. Record B is the bionlplab/bioc Python library, a distinct codebase implementing that format, with its own GitHub repo, authors, and MIT license. B's README explicitly references BioC XML/JSON format as data it processes (a format/implementation relationship), not that the two projects are the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://bioc.sourceforge.net/",
+      "finding": "Record A identifies the BioC SourceForge project: a minimalist interchange format with a DTD, corpora, and links to many independent implementations (BioC C++, BioC Java, BioC SWIG, BioC RUBY, 'BioC Python' via PyPI, Go BioC) hosted at separate URLs.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bionlplab/bioc",
+      "finding": "Record B identifies a standalone Python library 'bioc' at github.com/bionlplab/bioc (Python 100%, MIT license, maintained by Yifan Peng, Jake Lever, Robert Martin) for processing BioC XML/JSON, Brat, and PubTator formats — it is an implementation of the BioC format, not the SourceForge project itself.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bionlplab/bioc README",
+      "finding": "B's README links 'BioC XML / JSON format' to http://bioc.sourceforge.net/ and cites the BioC paper (Comeau et al., PMID 24048470) as a reference, showing B implements the format defined by A's project rather than being the same entity.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository field; Record B repository field",
+      "finding": "A's repository is sourceforge.net/projects/bioc while B's is github.com/bionlplab/bioc — different repositories and distribution channels (SourceForge vs PyPI/Bioconda), and A hosts no copy of B's Python code.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description; Record B description",
+      "finding": "A describes the format/corpora/tools hub ('simple code to hold/read/write data'), whereas B is specifically 'data structures and code to read/write BioC XML and Json' — B is one implementation of A's format.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The PyPI page for the 'bioc' package (https://pypi.python.org/pypi/bioc/) listed on the SourceForge site was inaccessible, so the lineage of the 'BioC Python' implementation listed on the SourceForge hub could not be inspected directly.",
+    "The SourceForge project page aggregates many community implementations, so the precise boundary between the 'BioC' hub project and listed implementations relies on the repository and authorship differences observed."
+  ],
+  "seconds": 46.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bioc.sourceforge.net/",
+      "loaded": true,
+      "final": "http://bioc.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://bioc.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://bioc.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bionlplab/bioc",
+      "loaded": true,
+      "final": "https://github.com/bionlplab/bioc",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.python.org/pypi/bioc/",
+      "loaded": true,
+      "final": "https://pypi.org/project/bioc/",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.python.org/pypi/bioc/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioc.sourceforge.net/",
+      "final": "http://bioc.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bionlplab/bioc",
+      "final": "https://github.com/bionlplab/bioc",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pypi.python.org/pypi/bioc/",
+      "final": "https://pypi.org/project/bioc/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 20079,
+    "output_tokens": 2271
+  }
+}

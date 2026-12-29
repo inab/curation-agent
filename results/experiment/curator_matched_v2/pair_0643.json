@@ -1,0 +1,63 @@
+{
+  "pair_id": "oncocnv/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same software: record A's documentation points to the GitHub repo BoevaLab/ONCOCNV, which is exactly record B's repository and download source, and both records describe the same functionality and share the author Valentina Boeva.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "Record A's general documentation URL is https://github.com/BoevaLab/ONCOCNV/, the same repository given in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BoevaLab/ONCOCNV",
+      "finding": "The repo describes ONCOCNV as 'a package to detect copy number changes in Targeted Deep Sequencing and exome-seq data', matching both records' descriptions, and lists Valentina Boeva (valeu) as contributor/maintainer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors valeu",
+      "finding": "Both records list Valentina Boeva as author (valentina.boeva@curie.fr in A, valeu/valentina.boeva@gmail.com in B), consistent with the repo's contributor.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and download links",
+      "finding": "Record B's repository, download (tag v7.0), and readme all resolve within the same BoevaLab/ONCOCNV GitHub project that record A's documentation points to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web URL https://oncocnv.curie.fr/ was not opened, but it is not needed to resolve identity since both records already point to the same GitHub repository."
+  ],
+  "seconds": 10.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/BoevaLab/ONCOCNV",
+      "loaded": true,
+      "final": "https://github.com/BoevaLab/ONCOCNV",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BoevaLab/ONCOCNV",
+      "final": "https://github.com/BoevaLab/ONCOCNV",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6746,
+    "output_tokens": 540
+  }
+}

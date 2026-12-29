@@ -1,0 +1,91 @@
+{
+  "pair_id": "seqem/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe tools with distinct functionality, authors, and hosting institutions: A is a genotype-calling EM algorithm hosted at the Miami Hihg lab (M. Schmidt), while B is Eran Halperin's tool for estimating expression levels of homologous genes. B's own description (\"does not call SNP variants inside the EM algorithm\") explicitly contrasts its scope with tools like A's.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a genotype-calling algorithm applying EM to estimate genotype probabilities and nucleotide-read error rate for unrelated individuals with NGS data",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B estimates expression levels of homologous genes from short reads and explicitly notes it does not call SNP variants inside the EM algorithm",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/web",
+      "finding": "A is attributed to M. Schmidt (mschmidt@med.miami.edu) at hihg.med.miami.edu",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/web",
+      "finding": "B is attributed to E. Halperin (ehalperin@cs.ucla.edu) and hosted at www.cs.tau.ac.il/~heran/cozygene/software",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both project websites were inaccessible, so the distinctness rests solely on the record descriptions, authors, and hosting sites"
+  ],
+  "seconds": 75.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://hihg.med.miami.edu/software-download/seqem-version-1.0",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hihg.med.miami.edu/software-download/seqem-version-1.0"
+    },
+    {
+      "requested": "http://hihg.med.miami.edu/software-download/seqem-version-1.0",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.cs.tau.ac.il/~heran/cozygene/software/seqem.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.cs.tau.ac.il/~heran/cozygene/software/seqem.html"
+    },
+    {
+      "requested": "http://www.cs.tau.ac.il/~heran/cozygene/software/seqem.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://hihg.med.miami.edu/software-download/seqem-version-1.0",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hihg.med.miami.edu/software-download/seqem-version-1.0",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.cs.tau.ac.il/~heran/cozygene/software/seqem.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.cs.tau.ac.il/~heran/cozygene/software/seqem.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3216,
+    "output_tokens": 732
+  }
+}

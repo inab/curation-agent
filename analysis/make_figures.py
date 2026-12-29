@@ -29,7 +29,7 @@ LABELS, VERDICTS = ["Same", "Different", "Unclear"], ["Same", "Different", "Uncl
 
 def style():
     plt.rcParams.update({
-        "font.family": "sans-serif", "font.sans-serif": ["Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"],
+        "font.family": "sans-serif", "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
         "font.size": 7.5, "axes.edgecolor": BASELINE, "axes.linewidth": 0.6, "axes.labelcolor": INK_2,
         "axes.spines.top": False, "axes.spines.right": False, "axes.spines.left": False,
         "xtick.color": INK_2, "ytick.color": INK, "ytick.major.size": 0, "xtick.major.size": 0,
@@ -46,8 +46,8 @@ def save(fig, out, name):
 
 def dot(ax, y, value, ci, color, marker="o", label=True):
     """A point with its 95% interval and the value printed to the right of the interval."""
-    ax.plot(ci, [y, y], color=color, lw=1.5, solid_capstyle="round", zorder=2)
-    ax.plot(value, y, marker, color=color, ms=6, mec="white", mew=1, zorder=3)
+    ax.plot(ci, [y, y], color=color, lw=1.5, solid_capstyle="round", zorder=2, clip_on=False)
+    ax.plot(value, y, marker, color=color, ms=6, mec="white", mew=1, zorder=3, clip_on=False)
     if label:
         ax.text(max(ci[1], value) + 0.025, y, f"{100 * value:.0f}%", va="center", fontsize=7)
 
@@ -99,7 +99,7 @@ def fig_confusion(r, out):
         for j, n in enumerate(k):
             s = n / sum(k)
             ax.add_patch(plt.Rectangle((j + 0.015, y - 0.485), 0.97, 0.97, color=SEQ(s), lw=0))
-            ax.text(j + 0.5, y, f"{n}\n{100 * s:.0f}%", ha="center", va="center", fontsize=7,
+            ax.text(j + 0.5, y, f"{n}\n{'<1' if 0 < s < 0.005 else format(100 * s, '.0f')}%", ha="center", va="center", fontsize=7,
                     color="white" if s > 0.6 else INK, linespacing=1.2)
     ax.set_yticks([0, -1, -2, -3.2], [f"{t}\n(n = {sum(k)})" for t, k in rows])
     ax.set_xticks([j + 0.5 for j in range(4)], VERDICTS)
@@ -115,7 +115,7 @@ def fig_confusion(r, out):
 
 
 def fig_errors(r, out):
-    rows = [("criteria", "Agent,\ncriteria prompt"), ("original", "Agent,\noriginal prompt"),
+    rows = [("criteria", "Agent,\nwith guide"), ("original", "Agent,\nwithout guide"),
             ("shared_url", "Baseline:\nshared URL"), ("always_same", "Baseline:\nalways Same")]
     fig, axes = plt.subplots(1, 2, figsize=(TWO_COL, 1.9), sharey=True, gridspec_kw={"wspace": 0.12})
     d = r["data"]["final_labels"]

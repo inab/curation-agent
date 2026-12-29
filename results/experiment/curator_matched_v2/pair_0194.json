@@ -1,0 +1,98 @@
+{
+  "pair_id": "cpc2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The CPC2_standalone repository's README explicitly describes itself as the official standalone package of Coding Potential Calculator (CPC) 2, points to the same CPC2 web server (cpc2.cbi.pku.edu.cn) for tutorials, and lists the same contact email (cpc@mail.cbi.pku.edu.cn) that record A gives as the author contact. The gao-lab.org web server likewise presents CPC 2.0 with the same functionality (\"fast and accurate coding potential calculator based on sequence intrinsic features\") matching record A's description, so both records identify the same CPC2 software, with A describing the web service and B its official standalone distribution.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/gao-lab/CPC2_standalone",
+      "finding": "README states this is a python 2 version of CPC2 (same as the original paper) and is the 'Official repo for the standalone package of Coding Potential Calculator (CPC) 2'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gao-lab/CPC2_standalone README",
+      "finding": "The README gives contact cpc@mail.cbi.pku.edu.cn and points users to http://cpc2.cbi.pku.edu.cn for tutorial and more details, tying record B's repo directly to record A's web site and author contact",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://cpc2.gao-lab.org/",
+      "finding": "The gao-lab.org site hosts 'CPC 2.0', the fast and accurate coding potential calculator based on sequence intrinsic features (Kang et al. 2017), matching record A's name, version 2.0 and description",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/description/version",
+      "finding": "Record A identifies cpc2 as the Coding Potential Calculator v2.0 web service at cpc2.cbi.pku.edu.cn with contact cpc@mail.cbi.pku.edu.cn",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "http://cpc2.cbi.pku.edu.cn/ returned no page content (site appears down), so the cross-reference was confirmed via the gao-lab mirror and GitHub README rather than the original record A URL"
+  ],
+  "seconds": 24.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/gao-lab/CPC2_standalone",
+      "loaded": true,
+      "final": "https://github.com/gao-lab/CPC2_standalone",
+      "status": 200
+    },
+    {
+      "requested": "http://cpc2.gao-lab.org/",
+      "loaded": true,
+      "final": "https://cpc2.gao-lab.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://cpc2.cbi.pku.edu.cn/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cpc2.cbi.pku.edu.cn/"
+    },
+    {
+      "requested": "http://cpc2.cbi.pku.edu.cn/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gao-lab/CPC2_standalone",
+      "final": "https://github.com/gao-lab/CPC2_standalone",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://cpc2.gao-lab.org/",
+      "final": "https://cpc2.gao-lab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://cpc2.cbi.pku.edu.cn/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cpc2.cbi.pku.edu.cn/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 7734,
+    "output_tokens": 1256
+  }
+}

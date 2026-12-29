@@ -1,0 +1,84 @@
+{
+  "pair_id": "eggnogmapper/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify eggNOG-mapper, the EMBL tool for fast functional annotation of novel sequences via eggNOG orthology data: A's documentation URL (github.com/jhcepas/eggnog-mapper/wiki) redirects to the wiki of the same repository B lists (github.com/eggnogdb/eggnog-mapper), and A's description matches that wiki's text nearly verbatim; A's author Daniel Mende and Jaime Huerta-Cepas (jhcepas, a B author and top contributor), and both cite the same web service (eggnog-mapper.embl.de). A is an older biotools record of the same software that B aggregates from multiple sources.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/eggnogdb/eggnog-mapper/wiki",
+      "finding": "A's documentation link github.com/jhcepas/eggnog-mapper/wiki resolves to the eggnogdb/eggnog-mapper wiki (jhcepas = Jaime Huerta-Cepas, listed as an author in B), showing the old GitHub path and B's current repo are the same project; the wiki text also matches A's description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/eggnogdb/eggnog-mapper",
+      "finding": "The repository is 'eggNOG-mapper', a tool for fast functional annotation of novel sequences using precomputed orthology from the eggNOG database, AGPL-3.0 licensed, with jhcepas as top contributor and citation naming Huerta-Cepas, Bork, and Cantalapiedra — all matching A's description and B's metadata.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/eggnogdb/eggnog-mapper/wiki (Home)",
+      "finding": "Wiki states 'EggNOG-mapper is also available as a public online web resource: http://eggnog-mapper.embl.de', matching both A's EMBL/web-service context and B's web link http://eggnog-mapper.embl.de/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Repository and Web fields",
+      "finding": "B's web link eggnog-mapper.embl.de and authors (Jaime Huerta-Cepas, Peer Bork, Carlos P. Cantalapiedra) connect to the same EMBL eggNOG-mapper project described by A, whose authors are EMBL-affiliated (Zeller, Mende) and whose web link is the eggNOG web app emapper.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version 1; Record B versions 2.x",
+      "finding": "Version differences reflect the same tool's release history, not distinct entities.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's documentation URL (jhcepas/eggnog-mapper/wiki) only resolves as a redirect; the original standalone repository history was not independently inspected, though the redirect behavior and author overlap are decisive.",
+    "A's stated GPL-3.0 license differs from B's AGPL-3.0, likely an outdated value in the older biotools record; this does not affect identity given the strong web and repository evidence."
+  ],
+  "seconds": 21.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/eggnogdb/eggnog-mapper",
+      "loaded": true,
+      "final": "https://github.com/eggnogdb/eggnog-mapper",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jhcepas/eggnog-mapper/wiki",
+      "loaded": true,
+      "final": "https://github.com/eggnogdb/eggnog-mapper/wiki",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/eggnogdb/eggnog-mapper",
+      "final": "https://github.com/eggnogdb/eggnog-mapper",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jhcepas/eggnog-mapper/wiki",
+      "final": "https://github.com/eggnogdb/eggnog-mapper/wiki",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14794,
+    "output_tokens": 1179
+  }
+}

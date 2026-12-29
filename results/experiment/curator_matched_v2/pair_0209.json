@@ -1,0 +1,90 @@
+{
+  "pair_id": "cudaec/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify a GPU-based short-read error-correction tool named cuda-ec/CUDA-EC: A's SourceForge project explicitly states the software was added to the NVIDIA Tesla Bio Workbench, matching B's NVIDIA bio-sciences provenance (authors \"Nvidia support\", NVIDIA bio pages), and both descriptions describe the same parallel error-correction function. The match is inferred from corroborating, distinctive details rather than a direct cross-link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes 'a fast parallel error correction tool for short reads' hosted at the cuda-ec SourceForge project, noted as part of the NVIDIA Tesla Bio Workbench.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes 'a scalable parallel algorithm for correcting sequencing errors in high-throughput short-read data' under the name cuda-ec.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/web",
+      "finding": "B's provenance is NVIDIA (authors 'Nvidia support', links to nvidia.com bio_info_life_sciences.html), consistent with A's statement that the tool is in the NVIDIA Tesla Bio Workbench.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://cuda-ec.sourceforge.io/",
+      "finding": "The SourceForge page confirms CUDA-EC is a fast parallel error-correction tool for short reads (C, Linux, maintained by hxshi) included in the NVIDIA Tesla Bio Workbench, matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.nvidia.com/object/bio_info_life_sciences.html",
+      "finding": "The NVIDIA URL from B now redirects to NVIDIA's general HPC page and no longer lists the tool, so it provides no direct confirmation of the identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The NVIDIA Bio Workbench page linked from B no longer exists (redirects to a generic NVIDIA HPC page), so a direct cross-reference between B's NVIDIA listing and the SourceForge project could not be retrieved.",
+    "Neither record contains a direct link to the other's primary source (B has no link to the SourceForge repository)."
+  ],
+  "seconds": 34.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cuda-ec.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cuda-ec.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cuda-ec.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cuda-ec/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.nvidia.com/object/bio_info_life_sciences.html",
+      "loaded": true,
+      "final": "https://www.nvidia.com/en-us/high-performance-computing/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cuda-ec.sourceforge.io/",
+      "final": "https://cuda-ec.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.nvidia.com/object/bio_info_life_sciences.html",
+      "final": "https://www.nvidia.com/en-us/high-performance-computing/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9383,
+    "output_tokens": 1647
+  }
+}

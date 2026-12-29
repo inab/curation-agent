@@ -1,0 +1,78 @@
+{
+  "pair_id": "cscape/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is 'Cscape (Cancer Landscape)', a SourceForge visualization tool for Reverse Phase Protein Microarray data (C#/JavaScript/Perl, BSD license), while Record B is CScape, a cancer somatic-mutation oncogenic-status predictor hosted at cscape.biocompute.org.uk by Mark F. Rogers — entirely different purposes, codebases and authors sharing only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cscape",
+      "finding": "A is 'Cscape (Cancer Landscape)', a visualization app for RPMA data using the Google Maps API, written in C#, JavaScript and Perl, BSD-licensed, last updated 2015.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://cscape.biocompute.org.uk/",
+      "finding": "B's site confirms CScape is a Cancer Variant Predictor that predicts the oncogenic status of somatic point mutations, with no connection to RPMA visualization.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B's author is Mark F. Rogers, whereas A's SourceForge maintainers are karlmayer and kelgalla — no shared authors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The cscape.sourceforge.io homepage could not be checked directly, but the SourceForge project page provided equivalent descriptive information."
+  ],
+  "criterion": 1,
+  "seconds": 14.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/cscape",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/cscape",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cscape",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cscape/",
+      "status": 200
+    },
+    {
+      "requested": "http://cscape.biocompute.org.uk/",
+      "loaded": true,
+      "final": "http://cscape.biocompute.org.uk/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/cscape",
+      "final": "https://sourceforge.net/projects/cscape",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://cscape.biocompute.org.uk/",
+      "final": "http://cscape.biocompute.org.uk/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7067,
+    "output_tokens": 538
+  }
+}

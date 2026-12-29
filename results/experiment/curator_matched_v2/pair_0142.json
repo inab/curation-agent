@@ -1,0 +1,133 @@
+{
+  "pair_id": "centroidfold/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify CentroidFold, Kengo Sato's tool for predicting RNA secondary structures: record A's SourceForge project is maintained by \"sato-kengo\", and record B's biotools entry lists author Sato K. (sato-kengo@aist.go.jp). The biotools web server entry (rtools.cbrc.jp/centroidfold) is the web interface of the same CentroidFold software distributed via SourceForge, and differing interfaces alone do not make the entities distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/centroidfold",
+      "finding": "The SourceForge project 'CentroidFold' ('CentroidFold for predicting RNA secondary structures', C++, GPL) is brought to you by the SourceForge user 'sato-kengo'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Authors field",
+      "finding": "Record B lists the author as 'Sato K. (sato-kengo@aist.go.jp)', matching the SourceForge maintainer username of the project in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Description and Record B Description",
+      "finding": "Both records describe CentroidFold for predicting RNA secondary structures, and both use the same label/name 'CentroidFold'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Repository and Record B Web",
+      "finding": "Record A points to the SourceForge code distribution, while record B points to the CentroidFold web server (rtools.cbrc.jp/centroidfold); these are two distribution channels/interfaces of the same software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The CentroidFold web server at rtools.cbrc.jp and the PMC article PMC2703931 (citation given in record B) were inaccessible, so the web server's direct documentation of its relationship to the SourceForge software could not be retrieved."
+  ],
+  "seconds": 37.8,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://centroidfold.sourceforge.io/",
+      "loaded": true,
+      "final": "https://centroidfold.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://centroidfold.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/centroidfold/",
+      "status": 200
+    },
+    {
+      "requested": "http://rtools.cbrc.jp/centroidfold/",
+      "loaded": true,
+      "final": "https://rtools.cbrc.jp/centroidfold/",
+      "status": 404
+    },
+    {
+      "requested": "http://rtools.cbrc.jp/centroidfold/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2703931/",
+      "loaded": true,
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2703931/",
+      "status": 203
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2703931/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/centroidfold",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/centroidfold",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/centroidfold",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/centroidfold/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://centroidfold.sourceforge.io/",
+      "final": "https://centroidfold.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://rtools.cbrc.jp/centroidfold/",
+      "final": "https://rtools.cbrc.jp/centroidfold/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2703931/",
+      "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2703931/",
+      "status": 203,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/centroidfold",
+      "final": "https://sourceforge.net/projects/centroidfold",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 12034,
+    "output_tokens": 1658
+  }
+}

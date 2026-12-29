@@ -1,0 +1,82 @@
+{
+  "pair_id": "metilene/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same metilene software: the Galaxy wrapper's help text (B) points to the same upstream homepage (http://www.bioinf.uni-leipzig.de/Software/metilene/) that record A's bioconda package packages, with matching descriptions and the same publication (Jühling et al. 2015, doi 10.1101/gr.196394.115); B is simply a Galaxy toolshed wrapper of the same upstream tool at an earlier version (0.2.6.1 vs 0.2.8).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fmetilene%2Fmetilene%2F0.2.6.1",
+      "finding": "Galaxy tool help states the standalone metilene software is documented at http://www.bioinf.uni-leipzig.de/Software/metilene/manual.pdf and downloadable at http://www.bioinf.uni-leipzig.de/Software/metilene/, which is the same upstream site record A (bioconda metilene) points to.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fmetilene%2Fmetilene%2F0.2.6.1",
+      "finding": "Galaxy tool page cites Juhling et al. 2015, 'metilene: Fast and sensitive calling of differentially methylated regions from bisulfite sequencing data' (doi 10.1101/gr.196394.115).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metilene/README.html",
+      "finding": "Bioconda recipe page lists the same Leipzig homepage, description 'Fast and sensitive detection of differential DNA methylation', GPL license, and doi 10.1101/gr.196394.115, with versions including 0.2.8 and 0.2.6.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version field / Record B version list",
+      "finding": "A packages version 0.2.8 while the Galaxy wrapper targets metilene 0.2.6.1; the bioconda version history includes 0.2.6-2, showing the same upstream version lineage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Leipzig homepage (http://www.bioinf.uni-leipzig.de/Software/metilene/) was not directly opened; the connection is established through the Galaxy help text and bioconda documentation page, which independently reference the same upstream URL and publication."
+  ],
+  "seconds": 22.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/metilene/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/metilene/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fmetilene%2Fmetilene%2F0.2.6.1",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fmetilene%2Fmetilene%2F0.2.6.1",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/metilene/README.html",
+      "final": "https://bioconda.github.io/recipes/metilene/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fmetilene%2Fmetilene%2F0.2.6.1",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fmetilene%2Fmetilene%2F0.2.6.1",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fmetilene%2Fmetilene%2F0.2.6.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11611,
+    "output_tokens": 1115
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pair_id": "racon/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Racon consensus/polishing tool for long-read assembly. Record A's repository (isovic/racon) is explicitly documented as the original repository of the same project, with the official maintained repository being github.com/lbcb-sci/racon, which is record B's repository; the descriptions are identical and both are MIT-licensed.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/isovic/racon (README, 'About' section)",
+      "finding": "The isovic/racon repository states: 'Note: This was the original repository which will no longer be officially maintained. Please use the new official repository here: github.com/lbcb-sci/racon'. This directly connects record A's repository to record B's repository as the same Racon project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description field vs. Record B description field",
+      "finding": "Both records use the identical description text ('Consensus module for raw de novo DNA assembly of long uncorrected reads(s).') including the same verbatim paragraph about Pacific Biosciences and Oxford Nanopore support, indicating the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and Record B license fields",
+      "finding": "Both records report the MIT license, consistent with the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/isovic/racon (contributors and README)",
+      "finding": "Contributors include rvaser (Robert Vaser), who is listed as an author in record B, and Ivan Sovic (isovic), listed in B's author list; the contact emails (ivan.sovic@irb.hr, robert.vaser@fer.hr) match B's author records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Record A lists unrelated authors (Chon-Sik Kang, Changsoo Kim) not associated with the Racon project, suggesting erroneous metadata in record sourced from biotools.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's author field (Chon-Sik Kang, Changsoo Kim) conflicts with the Racon project's actual authors; this appears to be a metadata error and does not undermine the repository-level connection.",
+    "Both records contain a mixture of distribution-channel metadata (bioconda, Galaxy wrappers) that track versions of the same upstream tool, so they are the same software entity rather than two distinct tools."
+  ],
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/isovic/racon",
+      "loaded": true,
+      "final": "https://github.com/isovic/racon",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/isovic/racon",
+      "final": "https://github.com/isovic/racon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10286,
+    "output_tokens": 796
+  }
+}

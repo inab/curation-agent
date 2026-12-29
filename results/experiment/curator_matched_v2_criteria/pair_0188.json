@@ -1,0 +1,92 @@
+{
+  "pair_id": "copyrighter/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy wrapper in the AmpliCopyrighter repository (tool id \"copyrighter\", name \"CopyRighter\", version 0.45, description \"trait bias corrector for microbial profiles\") matches record A's bio.tools entry (bio.tools name \"copyrighter\", description \"Correct trait bias in microbial profiles\", GPL-3.0, same GitHub repository fangly/AmpliCopyrighter) and record B's Galaxy Tool Shed entry exactly. Both records describe the same CopyRighter software distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "bio.tools record named 'copyrighter' with description 'Correct trait bias in microbial profiles' and web link https://github.com/fangly/AmpliCopyrighter",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Galaxy Tool Shed record named 'copyrighter', version 0.45, described as 'trait bias corrector for microbial profiles'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fangly/AmpliCopyrighter/blob/master/galaxy/copyrighter.xml",
+      "finding": "The Galaxy wrapper in the same repository has tool id 'copyrighter', name 'CopyRighter', version '0.45' and description 'trait bias corrector for microbial profiles', exactly matching record B and wrapping the tool described in record A",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fangly/AmpliCopyrighter",
+      "finding": "Repository README documents copyrighter as a tool to 'Correct trait bias in microbial profiles' (version 0.46), GPL-licensed, matching record A's description and license",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks explicit repository or homepage links, so identification relies on the name, version, description and label 'CopyRighter' matching the Galaxy wrapper in the AmpliCopyrighter repository"
+  ],
+  "criterion": 2,
+  "seconds": 22.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/fangly/AmpliCopyrighter",
+      "loaded": true,
+      "final": "https://github.com/fangly/AmpliCopyrighter",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/fangly/AmpliCopyrighter/tree/master/galaxy",
+      "loaded": true,
+      "final": "https://github.com/fangly/AmpliCopyrighter/tree/master/galaxy",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/fangly/AmpliCopyrighter/blob/master/galaxy/copyrighter.xml",
+      "loaded": true,
+      "final": "https://github.com/fangly/AmpliCopyrighter/blob/master/galaxy/copyrighter.xml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fangly/AmpliCopyrighter",
+      "final": "https://github.com/fangly/AmpliCopyrighter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/fangly/AmpliCopyrighter/tree/master/galaxy",
+      "final": "https://github.com/fangly/AmpliCopyrighter/tree/master/galaxy",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/fangly/AmpliCopyrighter/blob/master/galaxy/copyrighter.xml",
+      "final": "https://github.com/fangly/AmpliCopyrighter/blob/master/galaxy/copyrighter.xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 24738,
+    "output_tokens": 976
+  }
+}

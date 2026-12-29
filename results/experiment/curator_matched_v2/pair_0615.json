@@ -1,0 +1,79 @@
+{
+  "pair_id": "mvpa/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes MvpaShiny, an R Shiny app by Olav Kvalheim for multivariate pattern analysis of multicollinear (chemometric) data, while record B describes the Galaxy multi-omics visualization plugin (MVP), a JavaScript Galaxy plug-in for proteogenomic data visualization. They are distinct software differing in function, language/ecosystem, authors, and distribution channels, with only a superficially similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field (mvpashiny.org)",
+      "finding": "A is MvpaShiny, an R Shiny app implementing Multivariate Pattern Analysis (MVPA) for revealing predictive association patterns in multicollinear data, authored by Olav M. Kvalheim (University of Bergen).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproteomics/mvpapplication-git",
+      "finding": "The B repository confirms it is the Galaxy-based MVP visualization plugin for viewing genomic sequencing and mass spectrometry proteomics results (proteogenomics), written 99.3% in JavaScript with contributors Thomas McGowan and Reid Wagner.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, license, and training material",
+      "finding": "B is a Galaxy plug-in (Multi-omics Visualization Platform) with Galaxy training material on proteogenomics, MIT license — a completely different ecosystem and functionality from an R Shiny chemometrics app.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A project website http://www.mvpashiny.org/ was inaccessible, but the record's own description and author fields sufficiently identify A as distinct from B's confirmed Galaxy plugin."
+  ],
+  "seconds": 14.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.mvpashiny.org/",
+      "loaded": true,
+      "final": "https://www.mvpashiny.org/",
+      "status": 403
+    },
+    {
+      "requested": "http://www.mvpashiny.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/galaxyproteomics/mvpapplication-git.git",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/mvpapplication-git",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.mvpashiny.org/",
+      "final": "https://www.mvpashiny.org/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/galaxyproteomics/mvpapplication-git.git",
+      "final": "https://github.com/galaxyproteomics/mvpapplication-git",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5714,
+    "output_tokens": 664
+  }
+}

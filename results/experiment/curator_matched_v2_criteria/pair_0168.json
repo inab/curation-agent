@@ -1,0 +1,82 @@
+{
+  "pair_id": "cnv/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is PennCNV, a Perl/C-based HMM CNV detection tool from SNP genotyping arrays by Kai Wang et al., while record B is CNV Workshop, an entirely different web-enabled platform for analyzing genome variation developed by a different team (SourceForge project 'cnv' by Wenocur et al., associated with BMC Bioinformatics 11:74). They share only the generic short name \"cnv\" but have different authors, purposes, technologies, and publications.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes PennCNV, a CNV detection tool from SNP genotyping arrays (Illumina/Affymetrix), hosted at penncnv.openbioinformatics.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://penncnv.openbioinformatics.org/en/latest/",
+      "finding": "PennCNV is a free HMM-based CNV detection tool (Wang K et al., Genome Research 2007), implemented in Perl/C with a GitHub repository at WGLab/PennCNV.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B describes CNV Workshop, a web-enabled platform for analyzing genome variation, associated with BMC Bioinformatics 11:74, hosted at SourceForge project 'cnv'.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cnv",
+      "finding": "The SourceForge project is CNV Workshop, a Java/Perl web application by a distinct team (awenocur, murphyatgenome, etc.), with its own BMC Bioinformatics publication.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://penncnv.openbioinformatics.org/",
+      "loaded": true,
+      "final": "https://penncnv.openbioinformatics.org/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cnv",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/cnv",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cnv",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cnv/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://penncnv.openbioinformatics.org/",
+      "final": "https://penncnv.openbioinformatics.org/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/cnv",
+      "final": "https://sourceforge.net/projects/cnv",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8198,
+    "output_tokens": 606
+  }
+}

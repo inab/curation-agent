@@ -1,0 +1,78 @@
+{
+  "pair_id": "dcats/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository holab-hku/DCATS is the development repo of the same R package that is distributed on Bioconductor as DCATS: the GitHub README explicitly instructs installing \"DCATS\" from Bioconductor via BiocManager, and both records share the same name, MIT license, matching description (differential composition analysis for single-cell experiments) and overlapping authors (Xinyi Lin, Yuanhua Huang, Joshua W.K. Ho).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/holab-hku/DCATS (README)",
+      "finding": "README gives Bioconductor installation instructions (BiocManager::install(\"DCATS\")) alongside GitHub installation, linking the GitHub repo to the Bioconductor package DCATS.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/DCATS",
+      "finding": "Bioconductor DCATS: 'Differential Composition Analysis Transformed by a Similarity matrix', single-cell differential composition, MIT license, authors Xinyi Lin, Chuen Chau, Yuanhua Huang, Joshua W.K. Ho.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/holab-hku/DCATS (README)",
+      "finding": "GitHub repo is an R package for detecting differential composition abundances between conditions in single-cell experiments, MIT license, with dependencies (MCMCpack, robustbase, aod, e1071) identical to the Bioconductor package imports.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B metadata",
+      "finding": "Both records share name DCATS, MIT license, and overlapping authors (Yuanhua Huang, Joshua W.K. Ho) with matching purpose (differential composition analysis for single-cell experimental designs).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The biotools record (A) has no explicit link to the Bioconductor package, but the shared authors, description, license and the GitHub README's Bioconductor installation instructions make the connection clear."
+  ],
+  "criterion": 2,
+  "seconds": 17.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/DCATS",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/DCATS.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/holab-hku/DCATS",
+      "loaded": true,
+      "final": "https://github.com/holab-hku/DCATS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/DCATS",
+      "final": "https://bioconductor.org/packages/release/bioc/html/DCATS.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/holab-hku/DCATS",
+      "final": "https://github.com/holab-hku/DCATS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11823,
+    "output_tokens": 713
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "extractseq/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A is clearly the EMBOSS command-line tool extractseq (r6, \"extract regions from a sequence\"), but record B is a Galaxy Tool Shed tool named \"extractseq\" with versions 0.03/1.01 and a different specific function (\"Extract Sequence around variant positions\"). B shares only the name with A; its differing function and independent version numbering mean it could be unrelated software or a Galaxy wrapper around EMBOSS's extractseq, and the records provide no link, repository, or author information for B to resolve this.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "finding": "Record A's documentation page confirms it is the EMBOSS extractseq program (version EMBOSS:6.4.0.0) whose function is 'Extract regions from a sequence'.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (version r6, authors EMBOSS/EMBL-EBI, repository emboss.open-bio.org)",
+      "finding": "Record A is anchored to the EMBOSS project via its version, authors, and emboss.open-bio.org links.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (sources galaxy_metadata, toolshed; versions 0.03, 1.01; description 'Extract Sequence around variant positions')",
+      "finding": "Record B describes a Galaxy tool with its own version numbering (0.03/1.01) and a more specific function than A's generic region extraction, with no repository, website, or author linking it to EMBOSS.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Names of both records",
+      "finding": "Both records use the tool name 'extractseq', which is the only shared identifier.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no website, repository, documentation, or author links, so the Galaxy Tool Shed repository content for the 'extractseq' tool could not be inspected to see whether it wraps or depends on EMBOSS's extractseq.",
+    "Search and URL construction are not permitted in this run, so no further lookup could establish or refute a connection between the Galaxy tool and EMBOSS."
+  ],
+  "seconds": 145.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "loaded": true,
+      "final": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "final": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 15224,
+    "output_tokens": 8223
+  }
+}

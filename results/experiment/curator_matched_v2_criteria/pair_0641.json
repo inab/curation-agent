@@ -1,0 +1,80 @@
+{
+  "pair_id": "olsdialog/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe OLS Dialog, a Java front end to the Ontology Lookup Service, with nearly identical descriptions. Record A's Google Code page and GitHub README, and record B's CompOmics project page, all refer to the same tool, which the CompOmics page further confirms is the same OLS Dialog project (now maintained at PRIDE-Toolsuite/ols-dialog), with Barsnes et al. BMC Bioinformatics 2010 as its original publication and Harald Barsnes among the CompOmics developers.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records describe 'Java front end to the Ontology Lookup Service allowing easy access to biomedical ontologies' — the same tool with matching descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A documentation / B web",
+      "finding": "A's documentation points to github.com/compomics/ols-dialog, and B's homepage is the CompOmics project page for the same tool, linking the same GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://compomics.github.io/projects/ols-dialog.html",
+      "finding": "The CompOmics page describes OLS Dialog in the same terms, cites Barsnes et al. BMC Bioinformatics 2010, and notes the project is now maintained at github.com/PRIDE-Toolsuite/ols-dialog, confirming a single project tracked across hosting moves (Google Code -> GitHub -> PRIDE-Toolsuite).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The code.google.com link for record A is defunct and the GitHub README.txt could not be retrieved, so A's web link could not be directly inspected."
+  ],
+  "criterion": 2,
+  "seconds": 15.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://compomics.github.io/projects/ols-dialog.html",
+      "loaded": true,
+      "final": "https://compomics.github.io/projects/ols-dialog.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/compomics/ols-dialog/blob/master/README.txt",
+      "loaded": true,
+      "final": "https://github.com/compomics/ols-dialog/blob/master/README.txt",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/compomics/ols-dialog/blob/master/README.txt",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://compomics.github.io/projects/ols-dialog.html",
+      "final": "https://compomics.github.io/projects/ols-dialog.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/compomics/ols-dialog/blob/master/README.txt",
+      "final": "https://github.com/compomics/ols-dialog/blob/master/README.txt",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7664,
+    "output_tokens": 755
+  }
+}

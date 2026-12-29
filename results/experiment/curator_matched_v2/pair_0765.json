@@ -1,0 +1,81 @@
+{
+  "pair_id": "provean/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify PROVEAN with identical descriptions, and record B's download URL (https://sourceforge.net/projects/provean and .../files/provean-1.1.5.tar.gz) point directly into the same SourceForge project/provean repository that record A identifies, while the SourceForge page (opened) shows the same description and the same external site (provean.jcvi.org / jcvi.org). The bioconda recipe is a packaging of the same upstream PROVEAN software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B 'Description'",
+      "finding": "Both records carry the identical PROVEAN description: predicts the impact of amino acid substitutions/indels on protein function based on BLAST similarity changes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/provean",
+      "finding": "The SourceForge project 'provean' presents the same description and links to the project website provean.jcvi.org, confirming record A's SourceForge project is the PROVEAN software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/provean/README.html",
+      "finding": "The bioconda provean recipe page lists homepage https://www.jcvi.org/research/provean (matching B's web field) and packages provean 1.1.5, which B's download field retrieves from the same SourceForge project listed in A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'Download'",
+      "finding": "B's download URL https://sourceforge.net/projects/provean/files/provean-1.1.5.tar.gz is a file within the SourceForge project https://sourceforge.net/projects/provean, which is A's repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/provean/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/provean/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/provean",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/provean",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/provean",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/provean/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/provean/README.html",
+      "final": "https://bioconda.github.io/recipes/provean/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/provean",
+      "final": "https://sourceforge.net/projects/provean",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7596,
+    "output_tokens": 695
+  }
+}

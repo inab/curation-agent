@@ -1,0 +1,75 @@
+{
+  "pair_id": "metabcombiner/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same R package \"metabCombiner\": record B's Bioconductor page lists bug reports at the GitHub repository https://www.github.com/hhabra/metabCombiner/issues, which is exactly the repository named as A's website. The functionality, package name, and author overlap (Hani Habra and Alla Karnovsky) also match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/metabCombiner.html",
+      "finding": "The Bioconductor metabCombiner page lists 'Bug Reports: https://www.github.com/hhabra/metabCombiner/issues', tying record B's Bioconductor package to the GitHub repository named as record A's website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Authors / B Authors",
+      "finding": "Both records share authors Hani Habra (B's author/maintainer hhabra1@gmail.com matches GitHub repo owner 'hhabra' = Hani Habra) and Alla Karnovsky.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description / B Description",
+      "finding": "Both describe an R package for aligning/matching LC-HRMS metabolomics feature tables and concatenating datasets, with near-identical descriptions ('paired untargeted LC-MS metabolomics feature matching and concatenation of disparately acquired datasets').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hhabra/metabCombiner",
+      "finding": "The GitHub repository is an R package named metabCombiner with DESCRIPTION version 1.15.2, consistent with the Bioconductor release lineage (versions 1.12.0–1.21.0).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hhabra/metabCombiner",
+      "loaded": true,
+      "final": "https://github.com/hhabra/metabCombiner",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/metabCombiner.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/metabCombiner.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hhabra/metabCombiner",
+      "final": "https://github.com/hhabra/metabCombiner",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/metabCombiner.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/metabCombiner.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11198,
+    "output_tokens": 607
+  }
+}

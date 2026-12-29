@@ -1,0 +1,87 @@
+{
+  "pair_id": "stream/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a tool for modeling transcriptional regulation of a specific gene (Denis Bauer, IMB UQ), while record B is STREAM, a single-cell trajectory reconstruction and mapping tool from the Pinello lab (Huidong Chen et al.). They share only the name \"stream\"; the purpose, authors, and hosting differ completely.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Bioinformatics application to model transcriptional regulation of a specific gene and predict transcriptional output, authored by Denis C. Bauer (d.bauer@imb.uq.edu.au)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "STREAM: Single-cell Trajectories Reconstruction, Exploration And Mapping of single-cell data, from pinellolab, authors include Huidong Chen, Qian Zhang and Darío Hereñú",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "A's site stream.imb.uq.edu.au is at the Institute for Molecular Bioscience, University of Queensland, distinct from B's GitHub/homepage (github.com/pinellolab/STREAM, stream.pinellolab.org)",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (stream.imb.uq.edu.au) and Record B's external pages could not be opened, but the descriptions in the records themselves are sufficient to distinguish the tools."
+  ],
+  "criterion": 1,
+  "seconds": 15.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/pinellolab/STREAM/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/pinellolab/STREAM/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/pinellolab/STREAM/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://stream.pinellolab.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://stream.pinellolab.org/"
+    },
+    {
+      "requested": "http://stream.pinellolab.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/pinellolab/STREAM/blob/main/README.md",
+      "final": "https://github.com/pinellolab/STREAM/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://stream.pinellolab.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://stream.pinellolab.org/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7321,
+    "output_tokens": 546
+  }
+}

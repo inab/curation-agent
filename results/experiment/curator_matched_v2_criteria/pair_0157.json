@@ -1,0 +1,107 @@
+{
+  "pair_id": "cirifull/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A's web link resolves to the SourceForge \"CIRI\" project (CircRNA Identifier, a de novo circRNA identification tool), and its description matches CIRI, whereas record B is the CIRI-full package on GitHub/Bioconda for full-length circRNA reconstruction and quantification — a distinct tool in the same CIRI family with a different purpose, repository and publication.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ciri",
+      "finding": "The SourceForge project A points to is CIRI, described as 'CircRNA Identifier. A de novo circular RNA identification tool', maintained by gy-james and kevinzjy.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioinfo-biols/CIRI-full",
+      "finding": "Record B's repository is CIRI-full, 'Full length circRNA reconstruction and quantification using BSJ and reverse overlap (RO) features', which bundles CIRI2 and CIRI-AS in ./bin as components — a separate tool with its own publication (Zheng et al. 2019).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description ('CircRNA Identifier. A de novo circular RNA identification tool.') describes circRNA identification, not full-length reconstruction and quantification as in record B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors fields",
+      "finding": "Both records share overlapping authors (Jinyang Zhang, Fangqing Zhao's group), showing the same lab's tool family rather than distinct unrelated projects.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A is internally inconsistent: it is named 'ciri-full' but its description and links point to the original CIRI SourceForge project, so it may be a mis-curated bio.tools record for CIRI-full rather than a record for CIRI.",
+    "The bio.tools record itself was not directly viewable to confirm which tool it is intended to describe."
+  ],
+  "criterion": 1,
+  "seconds": 50.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/ciri",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ciri",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ciri",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ciri/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/bioinfo-biols/CIRI-full",
+      "loaded": true,
+      "final": "https://github.com/bioinfo-biols/CIRI-full",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/ciri",
+      "final": "https://sourceforge.net/projects/ciri",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "final": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/bioinfo-biols/CIRI-full",
+      "final": "https://github.com/bioinfo-biols/CIRI-full",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14236,
+    "output_tokens": 2812
+  }
+}

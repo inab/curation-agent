@@ -1,0 +1,81 @@
+{
+  "pair_id": "p3bsseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same SourceForge project \"p3bsseq\": record A references the project site/repo (p3bsseq.sourceforge.io, sourceforge.net/projects/p3bsseq) and record B's documentation URL (sourceforge.net/p/p3bsseq/wiki/Home/) is the wiki of that same project. The descriptions and author information are consistent with the retrieved project pages.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/p3bsseq",
+      "finding": "The SourceForge project page for P3BSseq hosts the project whose web site is https://p3bsseq.sourceforge.io/ (record A's Web/Download) and whose wiki is https://sourceforge.net/p/p3bsseq/wiki/ (record B's documentation).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/p/p3bsseq/wiki/Home/",
+      "finding": "The wiki page (B's documentation link) describes 'P3BSseq: Parallel processing pipeline software for automatic analysis of bisulfite sequencing data' by authors including Marcos J. Araúzo-Bravo with contact mararabra@yahoo.co.uk, matching B's author and description and A's SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/p3bsseq",
+      "finding": "The project summary describes P3BSseq as a 'Parallel processing pipeline for analysis of bisulfite sequencing data', matching both records' descriptions; both A and B resolve to this single project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/p3bsseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/p3bsseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/p3bsseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/p3bsseq/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/p3bsseq/wiki/Home/",
+      "loaded": true,
+      "final": "https://sourceforge.net/p/p3bsseq/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/p3bsseq/wiki/Home/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/p3bsseq/wiki/Home/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/p3bsseq",
+      "final": "https://sourceforge.net/projects/p3bsseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/p/p3bsseq/wiki/Home/",
+      "final": "https://sourceforge.net/p/p3bsseq/wiki/Home/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12567,
+    "output_tokens": 550
+  }
+}

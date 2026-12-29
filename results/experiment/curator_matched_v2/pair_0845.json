@@ -1,0 +1,77 @@
+{
+  "pair_id": "rp2paths/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the tool \"rp2paths\" that enumerates pathways from RetroPath2.0 output; the brsynth/rp2paths GitHub repository (linked by record A) documents exactly this functionality, and record B's versions (1.5.1, 2.1.x) fall within that repository's release range (tags span 1.4.3 through 2.1.3), confirming both records point to the same software distributed through different channels (bio.tools vs Galaxy ToolShed wrappers).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/brsynth/rp2paths",
+      "finding": "The brsynth/rp2paths repository is 'RP2paths -- RetroPath2.0 to pathways', which 'extracts the set of pathways that lies in a metabolic space file outputted by the RetroPath2.0 workflow' — matching record A's description 'Pathway enumeration from RetroPath2.0 retrosynthesis output' and record' shared name.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/brsynth/rp2paths",
+      "finding": "The repository's release tags span 1.4.3 (marked Latest) through 2.1.3 (CHANGELOG bump 2.1.2 → 2.1.3), covering both record A's version 1.4.3 and record B's versions 1.5.1, 2.1.4, and 2.1.0+galaxy2 — the latter being Galaxy ToolShed wrapper version conventions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/brsynth/rp2paths",
+      "finding": "Repository is MIT licensed, matching record A's MIT license field; Thomas Duigou (record A author) is a contributor (tduigou).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name fields",
+      "finding": "Both records use the name/label 'rp2paths'/'RP2paths' and describe enumerating pathways from RetroPath2.0 output; B's 'galaxy_metadata, toolshed' provenance indicates Galaxy ToolShed wrappers of the same upstream tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B supplies no direct URLs; the link to the Galaxy ToolShed wrapper repository was not independently verified, but the name, functionality description, and version all align with the brsynth/rp2paths project."
+  ],
+  "seconds": 20.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/brsynth/rp2paths",
+      "loaded": true,
+      "final": "https://github.com/brsynth/rp2paths",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/brsynth/rp2paths/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/brsynth/rp2paths/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/brsynth/rp2paths",
+      "final": "https://github.com/brsynth/rp2paths",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/brsynth/rp2paths/blob/master/README.md",
+      "final": "https://github.com/brsynth/rp2paths/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9364,
+    "output_tokens": 1048
+  }
+}

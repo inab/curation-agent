@@ -1,0 +1,88 @@
+{
+  "pair_id": "a1slottogelbandartogelonlinesingapore4dterpercaya/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both bio.tools records advertise the identical entity \"A1SLOTTOGEL Bandar Togel Online Singapore 4D Terpercaya\", with matching names (case-only difference) and near-identical descriptions of a Singapore 4D togel gambling site; they are simply two hosted/promotional instances of the same spam record.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A/B name field",
+      "finding": "Names are identical up to capitalization: 'A1SLOTTOGEL-Bandar Togel Online Singapore 4D Terpercaya' vs 'A1SLOTTOGEL Bandar Togel Online Singapore 4D Terpercaya' with same label text",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B description",
+      "finding": "Both descriptions promote the same Singapore 4D togel gambling service (A1SLOTTOGEL, singapore pools 4D, betting bonuses)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://159.223.168.197/ and https://heylink.me/Singapore4D/",
+      "finding": "Both web links were inaccessible, so their target content could not be compared",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Both listed web links (spam-promoted gambling URLs) were inaccessible, so the landing pages could not be compared.",
+    "Neither record lists authors, publications, or a repository, as these are spam metadata entries rather than genuine scientific software."
+  ],
+  "criterion": 2,
+  "seconds": 25.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://159.223.168.197/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://159.223.168.197/"
+    },
+    {
+      "requested": "https://159.223.168.197/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://heylink.me/Singapore4D/",
+      "loaded": true,
+      "final": "https://heylink.me/Singapore4D/",
+      "status": 403
+    },
+    {
+      "requested": "https://heylink.me/Singapore4D/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://159.223.168.197/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://159.223.168.197/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://heylink.me/Singapore4D/",
+      "final": "https://heylink.me/Singapore4D/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3872,
+    "output_tokens": 681
+  }
+}

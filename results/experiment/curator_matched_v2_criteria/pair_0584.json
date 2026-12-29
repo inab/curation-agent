@@ -1,0 +1,72 @@
+{
+  "pair_id": "mosclip/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MOSClip, a multi-omics survival pathway analysis R package authored by Paolo Martini. The cavei/MOSClip repository (record A) is the original home of the same tool, and the CaluraLab/MOSClip repository (record B) is the continuation of the same codebase — cavei (Paolo Martini) appears as a contributor, the README describes the same method and cites the same NAR 2019 publication (10.1093/nar/gkz324), and both repos share identical purpose, name, and language.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/CaluraLab/MOSClip",
+      "finding": "CaluraLab/MOSClip contributors include @cavei (Paolo Martini), the author of the cavei/MOSClip repository in record A; the two repos share the same tool name, purpose and R language.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/CaluraLab/MOSClip/blob/main/README.md",
+      "finding": "The README describes the same MOSClip method (topological pathway analysis, multi-omic survival analysis) and cites Martini et al. 2019, NAR, doi 10.1093/nar/gkz324, matching record A's description of survival-associated pathway/module analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors",
+      "finding": "Both records list Paolo Martini as an author, and both use the label/name MOSClip with AGPL-3 license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The exact relationship between the cavei/MOSClip and CaluraLab/MOSClip repositories (e.g. whether CaluraLab is a formal fork or relocated repository) is not stated explicitly in a README, but contributor overlap and identical descriptions strongly indicate the same software."
+  ],
+  "criterion": 2,
+  "seconds": 16.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cavei/MOSClip",
+      "loaded": true,
+      "final": "https://github.com/cavei/MOSClip",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/CaluraLab/MOSClip",
+      "loaded": true,
+      "final": "https://github.com/CaluraLab/MOSClip",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cavei/MOSClip",
+      "final": "https://github.com/cavei/MOSClip",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/CaluraLab/MOSClip",
+      "final": "https://github.com/CaluraLab/MOSClip",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9293,
+    "output_tokens": 692
+  }
+}

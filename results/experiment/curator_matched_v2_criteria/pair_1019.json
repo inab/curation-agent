@@ -1,0 +1,58 @@
+{
+  "pair_id": "telogator/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records carry the distinctive name \"telogator\" for a tool reporting chromosome-specific telomere lengths from long reads; the GitHub repository confirms this exact tool and purpose, and the Galaxy record is a wrapper-style entry (version 2.2.3+galaxy1) for the same-named tool, indicating the same software distributed through Galaxy.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://github.com/zstephens/telogator",
+      "finding": "Repository named telogator, described as 'A method for measuring chromosome-specific telomere length (TL) from long reads', matching record A's description and versioning of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors and web link",
+      "finding": "Record A links to the telogator GitHub repository and lists the authors of the Bioinformatics 2022 Telogator publication.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version 2.2.3+galaxy1",
+      "finding": "The '+galaxy1' suffix indicates a Galaxy wrapper version of the underlying tool named telogator, consistent with the same tool being distributed via Galaxy.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no description, homepage or repository links, so the connection rests on the shared distinctive name and the Galaxy wrapper convention; the Galaxy toolshed wrapper itself was not directly inspectable from the provided records."
+  ],
+  "criterion": 2,
+  "seconds": 17.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://github.com/zstephens/telogator",
+      "loaded": true,
+      "final": "https://github.com/zstephens/telogator",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://github.com/zstephens/telogator",
+      "final": "https://github.com/zstephens/telogator",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6072,
+    "output_tokens": 837
+  }
+}

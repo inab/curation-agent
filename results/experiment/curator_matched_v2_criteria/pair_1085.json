@@ -1,0 +1,42 @@
+{
+  "pair_id": "vasp/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Vienna Ab initio Simulation Package (VASP), hosted at vasp.at, while record B is VaSP, a Bioconductor/R package for quantifying variations of splicing in populations. They are unrelated projects that share a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/web fields",
+      "finding": "A is 'vasp', the Vienna Ab initio Simulation Package, website https://www.vasp.at/ and VASP manual at cms.mpi.univie.ac.at",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/repository fields",
+      "finding": "B is VaSP, an R/Bioconductor package for 'Quantification and Visualization of Variations of Splicing in Population', maintained in git.bioconductor.org/packages/VaSP and github.com/yuhuihui2011/VaSP with distinct authors (Huihui Yu et al.)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's stated purpose (binding site comparison in aligned protein structures, solid volumes for protein shape) also does not match B's splicing-variation purpose",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's description appears internally inconsistent with its name and website (the description text resembles a different structural-biology tool), but the vasp.at link and VASP manual clearly identify it as the Vienna Ab initio Simulation Package, which is distinct from VaSP regardless."
+  ],
+  "criterion": 1,
+  "seconds": 8.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 3181,
+    "output_tokens": 524
+  }
+}

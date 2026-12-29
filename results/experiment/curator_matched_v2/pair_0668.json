@@ -1,0 +1,84 @@
+{
+  "pair_id": "partition/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes Dawson's PARTITION, a population-genetics program for assigning individuals to populations from co-dominant genotype markers (hosted at genetix.univ-montp2.fr), while record B is the USCbiostats \"partition\" R package for data reduction/dimensionality reduction. The two have entirely different authors, websites, repositories, and functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a model-based population-genetics tool for identifying population and assigning individuals using co-dominant genotype markers; author K.J. Dawson.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B is an R package (CRAN, USCbiostats GitHub) for data reduction/agglomerative partitioning, with authors Millstein, Barrett, Queen, etc.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://uscbiostats.github.io/partition/",
+      "finding": "The B project website confirms partition is a fast, flexible framework for data reduction (surjective dimensionality reduction), unrelated to population genetics.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web vs Record B repository",
+      "finding": "A's site is genetix.univ-montp2.fr (now inaccessible), completely distinct from B's CRAN/GitHub resources.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's project website (genetix.univ-montp2.fr) is no longer accessible, so it could not be directly inspected; the determination relies on A's metadata description and author."
+  ],
+  "seconds": 24.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://uscbiostats.github.io/partition/",
+      "loaded": true,
+      "final": "https://uscbiostats.github.io/partition/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genetix.univ-montp2.fr/partition/partition.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genetix.univ-montp2.fr/partition/partition.html"
+    },
+    {
+      "requested": "http://www.genetix.univ-montp2.fr/partition/partition.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://uscbiostats.github.io/partition/",
+      "final": "https://uscbiostats.github.io/partition/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.genetix.univ-montp2.fr/partition/partition.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genetix.univ-montp2.fr/partition/partition.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8528,
+    "output_tokens": 587
+  }
+}

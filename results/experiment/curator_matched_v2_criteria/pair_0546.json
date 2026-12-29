@@ -1,0 +1,58 @@
+{
+  "pair_id": "metageneannotator/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MetaGeneAnnotator, the same gene-finding program for prokaryotes and phage: record A is the Bioconda package and record B is the Galaxy Tool Shed wrapper of the same underlying tool, both pointing to the same upstream version 1.0 (B's \"+galaxy1\" is only a Galaxy revision suffix).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "A is the Bioconda package for MetaGeneAnnotator, 'gene-finding program for prokaryote and phage', version 1.0, homepage http://metagene.nig.ac.jp/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name/description",
+      "finding": "B is a Galaxy/Tool Shed record named metagene_annotator with the same description ('Gene-finding program for prokaryote and phage') and version 1.0+galaxy1, indicating a Galaxy wrapper of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "finding": "The Bioconda README confirms the package packages MetaGeneAnnotator with homepage http://metagene.nig.ac.jp/, matching the upstream tool both records describe.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream homepage http://metagene.nig.ac.jp/ was not visited (may be dead), but this does not affect the match between the two records."
+  ],
+  "criterion": 2,
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "final": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5393,
+    "output_tokens": 739
+  }
+}

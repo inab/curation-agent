@@ -1,0 +1,91 @@
+{
+  "pair_id": "edena/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe EDENA, a GPL-licensed de novo short-read assembler hosted at genomic.ch (edena/edena.php, same site), and the Bioconda recipe page explicitly cross-links to the biotools:edena entry (https://bio.tools/edena) that record A comes from. The match is corroborated by matching name, function, license, version lineage (V3.131028 from the same download URL family), and author (David Hernandez, genomic.ch).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B name/description fields",
+      "finding": "Both records are named 'edena' and describe a de novo short-read assembler (A: bacterial genomes from Illumina short reads; B: de novo short reads assembler).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B web fields",
+      "finding": "A lists http://www.genomic.ch/edena and B lists http://www.genomic.ch/edena.php — the same upstream project website domain.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/edena/README.html",
+      "finding": "The Bioconda recipe for edena lists 'biotools: edena' (https://bio.tools/edena) as a linked identifier, explicitly connecting record B's package to the bio.tools record that record A is drawn from.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/edena/README.html",
+      "finding": "The recipe's homepage is http://www.genomic.ch/edena.php and its download origin (per record B) is http://www.genomic.ch/edena/EdenaV3.131028.tar.gz, matching record A's website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B license/version fields",
+      "finding": "Both records declare GPL-3.0(-or-later) licensing; A gives version 3 and B gives 3.131028, consistent with the same Edena V3 release line.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream project page http://www.genomic.ch/edena.php was not retrievable, but the Bioconda recipe page independently confirms the homepage and cross-links to bio.tools:edena."
+  ],
+  "seconds": 16.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/edena/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/edena/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genomic.ch/edena.php",
+      "loaded": true,
+      "final": "http://www.genomic.ch/edena.php",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genomic.ch/edena.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/edena/README.html",
+      "final": "https://bioconda.github.io/recipes/edena/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.genomic.ch/edena.php",
+      "final": "http://www.genomic.ch/edena.php",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4636,
+    "output_tokens": 714
+  }
+}

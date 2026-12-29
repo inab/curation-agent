@@ -1,0 +1,92 @@
+{
+  "pair_id": "biocantor/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the BioCantor Python library: the InscriptaLabs/BioCantor repository (record A's web link, also A's pypi.org repository link) and ifiddes/BioCantor (record B's repository) are directly connected — the ifiddes repo is a fork of InscriptaLabs/BioCantor, 46 commits ahead, carrying the same BioCantor README, MIT license, and continued version history (1.x releases in B vs 0.x in A's PyPI package). Ian Fiddes and Joshua Shorenstein (B's authors) appear as contributors/maintainers of the InscriptaLabs repo as well. The connection is corroborating: same name, same functionality, fork lineage, and shared contributors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ifiddes/BioCantor",
+      "finding": "ifiddes/BioCantor is explicitly marked as 'forked from InscriptaLabs/BioCantor', with identical README content ('Flexible feature arithmetic, seamlessly integrated with nested coordinate systems') and a superset of the upstream commits, linking record B's repository to record A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/InscriptaLabs/BioCantor",
+      "finding": "The InscriptaLabs repository (record A's web link) hosts BioCantor, with contributors Ian Fiddes (ifiddes) and Joshua Shorenstein (squirrelo), the two authors named in record B, and versions up to 0.19.0 while B's fork reaches 1.3.1 — a continuation of the same project's version history.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/BioCantor/",
+      "finding": "The PyPI package BioCantor (record A's repository field) has its homepage at https://github.com/InscriptaLabs/BioCantor, and the ifiddes fork's README likewise instructs installation from PyPI ('pip install BioCantor'), showing both distribution channels deliver the same package.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Repository field; B Download URLs",
+      "finding": "A points to pypi.org/project/BioCantor (hosting BioCantor 0.4.5 from Inscripta, Inc.), while B's download URLs are release tags from the ifiddes fork of the same BioCantor repository — same package name and lineage, different hosting org.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists Pamela Russell as author while B lists Ian Fiddes and Joshua Shorenstein; this reflects differing metadata provenance (PyPI vs bioconda) rather than distinct software, since all three appear in the project's contributor/maintainer ecosystem.",
+    "A's repository field reverse the website/repository roles (web is the GitHub repo, repository is PyPI), but both resolve to the same BioCantor project."
+  ],
+  "seconds": 24.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/InscriptaLabs/BioCantor",
+      "loaded": true,
+      "final": "https://github.com/InscriptaLabs/BioCantor",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ifiddes/BioCantor",
+      "loaded": true,
+      "final": "https://github.com/ifiddes/BioCantor",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/BioCantor/",
+      "loaded": true,
+      "final": "https://pypi.org/project/BioCantor/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/InscriptaLabs/BioCantor",
+      "final": "https://github.com/InscriptaLabs/BioCantor",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ifiddes/BioCantor",
+      "final": "https://github.com/ifiddes/BioCantor",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pypi.org/project/BioCantor/",
+      "final": "https://pypi.org/project/BioCantor/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 13098,
+    "output_tokens": 996
+  }
+}

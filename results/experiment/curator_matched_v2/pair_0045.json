@@ -1,0 +1,69 @@
+{
+  "pair_id": "art/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same NIEHS ART page: record A's homepage URL is the plain path of record B's index.cfm page, and the retrieved page confirms ART is the Illumina/454/SOLiD NGS read simulator (Huang et al., Bioinformatics 2012) whose latest release is MountRainier 2016.06.05, matching record A's version and download artifact (artsrcmountrainier2016.06.05linux.tgz). The bioconda recipe documentation also lists the identical NIEHS homepage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Web field",
+      "finding": "Record A's homepage http://www.niehs.nih.gov/research/resources/software/biostatistics/art/ is the same NIEHS page as record B's https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/art/README.html",
+      "finding": "The Bioconda recipe for 'art' lists homepage http://www.niehs.nih.gov/research/resources/software/biostatistics/art/ and description 'Illumina, 454 and Solid read simulator', tying the Bioconda package in record A to the NIEHS ART software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm",
+      "finding": "The NIEHS ART page describes the NGS read simulator supporting Illumina, 454, and SOLiD platforms, matching both records' descriptions, and lists ART-MountRainier-2016-06-05 as the latest version, matching record A's version 2016.06.05 and its download URL artsrcmountrainier2016.06.05linux.tgz.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 28.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/art/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/art/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm",
+      "loaded": true,
+      "final": "https://www.niehs.nih.gov/research/resources/software/biostatistics/art",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/art/README.html",
+      "final": "https://bioconda.github.io/recipes/art/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm",
+      "final": "https://www.niehs.nih.gov/research/resources/software/biostatistics/art",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16133,
+    "output_tokens": 839
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "neuroml/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe NeuroML, the XML-based model description language for computational neuroscience. Record B's SourceForge project lists its external website as http://www.neuroml.org/, the same domain record A links to (neuroml.org), and the two descriptions refer to the same language/specification hosted on different platforms.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Record A describes NeuroML, a model description language for computational neuroscience, linking to neuroml.org and the GitHub NeuroML organisation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/neuroml",
+      "finding": "The SourceForge project 'NeuroML' is the XML-based description language for neuronal cell/network modeling data and lists its external 'NeuroML Web Site' as http://www.neuroml.org/ — the same domain referenced by record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://neuroml.org/schema/neuroml2 (redirected to docs.neuroml.org)",
+      "finding": "The NeuroML documentation site covers the same NeuroML specification described in both records, confirming a single underlying language/project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/neuroml",
+      "finding": "SourceForge project registered in 2005 and still updated (last update 2025-02-12), consistent with the project having moved from SourceForge-era hosting to GitHub, where record A points.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's SourceForge project page does not explicitly reference the GitHub organization or the move to GitHub; the link is inferred through the shared neuroml.org website and matching descriptions."
+  ],
+  "criterion": 2,
+  "seconds": 23.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/neuroml",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/neuroml",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/neuroml",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/neuroml/",
+      "status": 200
+    },
+    {
+      "requested": "https://neuroml.org/schema/neuroml2",
+      "loaded": true,
+      "final": "https://docs.neuroml.org/Userdocs/NeuroMLv2.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/neuroml",
+      "final": "https://sourceforge.net/projects/neuroml",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://neuroml.org/schema/neuroml2",
+      "final": "https://docs.neuroml.org/Userdocs/NeuroMLv2.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10791,
+    "output_tokens": 867
+  }
+}

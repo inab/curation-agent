@@ -1,0 +1,101 @@
+{
+  "pair_id": "alevin/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe alevin, the tool for quantification and analysis of 3' tagged-end single-cell sequencing data that is part of salmon. Record A documents it via salmon's readthedocs documentation (with salmon authors Rob Patro and A. Srivastava), and record B is the Galaxy toolshed wrapper (\"1.3.0+galaxy2\") of the same underlying alevin tool, as indicated by the identical name, label and matching description.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name, label and description",
+      "finding": "Both records are named 'alevin', carry the label 'Alevin', and describe 'quantification and analysis of 3' tagged-end single-cell sequencing data'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link https://salmon.readthedocs.io/en/latest/alevin.html",
+      "finding": "Record A's documentation points to salmon's readthedocs site, confirming alevin is the single-cell quantification tool of the salmon project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version '1.3.0+galaxy2'",
+      "finding": "Record B's version string is a Galaxy wrapper convention ('+galaxy2') around the underlying alevin tool, i.e., a distribution of the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://salmon.readthedocs.io/en/latest/",
+      "finding": "The salmon documentation site (copyright Rob Patro et al.) is active and matches the link in record A, corroborating the alevin documentation source.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The specific alevin documentation page (salmon.readthedocs.io/en/latest/alevin.html) returned a 404/does-not-exist error, so the salmon–alevin link was confirmed only via the record's own metadata and the general salmon documentation site.",
+    "Record B (Galaxy toolshed) provides no explicit homepage or repository URL linking it directly to the salmon project."
+  ],
+  "criterion": 2,
+  "seconds": 66.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "loaded": true,
+      "final": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "status": 404
+    },
+    {
+      "requested": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://salmon.readthedocs.io/en/latest/alevin.html#references",
+      "loaded": true,
+      "final": "https://salmon.readthedocs.io/en/latest/alevin.html#references",
+      "status": null
+    },
+    {
+      "requested": "https://salmon.readthedocs.io/",
+      "loaded": true,
+      "final": "https://salmon.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "final": "https://salmon.readthedocs.io/en/latest/alevin.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://salmon.readthedocs.io/en/latest/alevin.html#references",
+      "final": "https://salmon.readthedocs.io/en/latest/alevin.html#references",
+      "status": null,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://salmon.readthedocs.io/",
+      "final": "https://salmon.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 9876,
+    "output_tokens": 1312
+  }
+}

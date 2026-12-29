@@ -1,0 +1,41 @@
+{
+  "pair_id": "ppi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies PPI, a Perl module for parsing and analyzing Perl source code hosted in the Perl-Critic GitHub organization, while record B identifies HyPPI (\"ppi\"), a bioinformatics web service classifying protein-protein complexes. Their domains, functionality, authors, and websites are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository field",
+      "finding": "Record A's PPI is a Perl source-code parsing library hosted at github.com/Perl-Critic/PPI, maintained by CPAN Perl developers (e.g., BooK, Olaf Alders, Graham Knop).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web, labels",
+      "finding": "Record B's ppi (label HyPPI) is a protein-protein interaction classification web tool from University of Hamburg's ProteinsPlus service, taking PDB protein structures as input and producing interaction-type scores.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/organization",
+      "finding": "Record B is developed by University of Hamburg ZBH (ProteinsPlus), with no connection to the Perl development community of record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct statement in either record explicitly distinguishing the two; the verdict rests on their wholly different functionality, communities, and platforms despite the shared 'ppi' name."
+  ],
+  "seconds": 5.7,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2077,
+    "output_tokens": 373
+  }
+}

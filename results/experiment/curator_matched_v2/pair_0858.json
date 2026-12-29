@@ -1,0 +1,57 @@
+{
+  "pair_id": "sampler/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies merlin-sampler, a tool for selecting parameters for gene functional annotation routines in the merlin framework, while record B is a Galaxy toolshed \"sampler\" (v1.0.0) for random sampling of sequencing reads. The shared name is the only overlap; the documented functionalities are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A's GitLab project (opened) describes 'Novel strategy for selecting best parameters for gene functional annotation routines in merlin', part of merlin-sysbio at University of Minho.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "B is a Galaxy toolshed tool labeled 'Read sampling', version 1.0.0, for randomly sampling subsets of reads from a larger dataset.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.bio.di.uminho.pt/merlin-sysbio/merlin-sampler",
+      "finding": "Project page confirms A's software is tied to the merlin genomic annotation framework, with no connection to read subsampling or Galaxy.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct documentation of a relationship between the two records was found; the distinction rests on their described functionality and ecosystem (merlin functional annotation vs. Galaxy read sampling)."
+  ],
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://gitlab.bio.di.uminho.pt/merlin-sysbio/merlin-sampler",
+      "loaded": true,
+      "final": "https://gitlab.bio.di.uminho.pt/merlin-sysbio/merlin-sampler",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gitlab.bio.di.uminho.pt/merlin-sysbio/merlin-sampler",
+      "final": "https://gitlab.bio.di.uminho.pt/merlin-sysbio/merlin-sampler",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3570,
+    "output_tokens": 598
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "pair_id": "iassembler/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "The Galaxy toolshed record \"iassembler\" v1.3 describes transcriptome assembly, matching the Cornell iAssembler tool's name, version (v1.3 is a documented release) and purpose (assembly of Sanger/454 transcriptome ESTs into contigs). This is the same underlying tool distributed through a Galaxy wrapper.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "iAssembler v1.3.2 assembles ESTs from Sanger/Roche-454 into contigs, hosted at bioinfo.bti.cornell.edu",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "iassembler v1.3 described as 'assembly of transcriptomes' in a Galaxy toolshed record",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioinfo.bti.cornell.edu/tool/iAssembler/",
+      "finding": "The iAssembler homepage confirms a standalone transcriptome/EST assembly tool whose release history includes v1.3, matching the Galaxy record's version and purpose",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record contains no explicit repository or homepage link, so the link to the Cornell iAssembler is inferred from matching name, version and purpose"
+  ],
+  "criterion": 2,
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://bioinfo.bti.cornell.edu/tool/iAssembler/",
+      "loaded": true,
+      "final": "https://bioinfo.bti.cornell.edu/tool/iAssembler/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioinfo.bti.cornell.edu/tool/iAssembler/",
+      "final": "https://bioinfo.bti.cornell.edu/tool/iAssembler/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6554,
+    "output_tokens": 792
+  }
+}

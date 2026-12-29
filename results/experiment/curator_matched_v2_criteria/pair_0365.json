@@ -1,0 +1,122 @@
+{
+  "pair_id": "gepard/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Gepard (\"Genome Pair Rapid Dotter\"), the dotplot tool originally published by Krumsiek, Arnold and Rattei (Bioinformatics 2007, btm039). Record A's biotools entry lists the original Krumsiek/Arnold authors with a contact at cube.univie.ac.at, while record B's GitHub repository (univieCUBE/gepard) is maintained by Thomas Rattei and colleagues and cites the same 2007 paper, showing it is the continuation of the same tool at the University of Vienna (Criterion 2/3).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Name 'gepard', description 'Genome pair rapid dotter', dotplot output, authors Jan Krumsiek and Roland Arnold with contact at cube.univie.ac.at",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/univieCUBE/gepard",
+      "finding": "README describes Gepard 'Genome Pair Rapid Dotter' and cites Krumsiek, Arnold, Rattei 2007 (doi:10.1093/bioinformatics/btm039)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gepard/README.html",
+      "finding": "Bioconda recipe for gepard points to homepage cube.univie.ac.at/gepard and developer repo univieCUBE/gepard",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/univieCUBE/gepard",
+      "finding": "Repository contributors include rattei (Thomas Rattei), linking the Vienna group to the original authors",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's original Helmholtz-muenchen homepage link is dead, so continuity could only be established via the shared citation, tool name, purpose and author overlap"
+  ],
+  "criterion": 2,
+  "seconds": 21.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/univieCUBE/gepard/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/univieCUBE/gepard/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/univieCUBE/gepard/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.helmholtz-muenchen.de/icb/gepard",
+      "loaded": true,
+      "final": "https://www.helmholtz-munich.de/icb/gepard",
+      "status": 404
+    },
+    {
+      "requested": "http://www.helmholtz-muenchen.de/icb/gepard",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/univieCUBE/gepard",
+      "loaded": true,
+      "final": "https://github.com/univieCUBE/gepard",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/gepard/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gepard/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/univieCUBE/gepard/blob/main/README.md",
+      "final": "https://github.com/univieCUBE/gepard/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.helmholtz-muenchen.de/icb/gepard",
+      "final": "https://www.helmholtz-munich.de/icb/gepard",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/univieCUBE/gepard",
+      "final": "https://github.com/univieCUBE/gepard",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gepard/README.html",
+      "final": "https://bioconda.github.io/recipes/gepard/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 12673,
+    "output_tokens": 782
+  }
+}

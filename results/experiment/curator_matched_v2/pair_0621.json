@@ -1,0 +1,51 @@
+{
+  "pair_id": "nastiseq/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify NASTIseq v1.0 for detecting cis-NATs from ssRNA-seq, and A's official project page explicitly points to the Galaxy tools repository wrapper (bgruening/galaxytools .../rna_tools/nastiseq) and the bioconda r-nastiseq package as distribution channels of the same tool, which is the Galaxy toolshed source underlying B's record.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B: name, version, description",
+      "finding": "Both records use the name 'nastiseq' (label NASTIseq), version 1.0, and describe the same function: identifying cis-NATs using ssRNA-seq.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "finding": "The official NASTIseq page (linked from record A) distributes NASTIseq 1.0 (tar.gz/zip downloads) and explicitly documents that the source are on GitHub at bgruening/galaxytools/tree/master/tools/rna_tools/nastiseq and on bioconda (r-nastiseq), tying the Galaxy toolshed/galaxy_metadata distribution in record B to the same upstream software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no website or author details, but the shared name, version, function, and the documented Galaxy wrapper linkage make the match decisive."
+  ],
+  "seconds": 11.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "loaded": true,
+      "final": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "final": "https://ohlerlab.mdc-berlin.de/software/NASTIseq_104/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5541,
+    "output_tokens": 598
+  }
+}

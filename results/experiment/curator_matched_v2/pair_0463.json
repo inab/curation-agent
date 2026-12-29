@@ -1,0 +1,82 @@
+{
+  "pair_id": "jamm/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Galaxy wrapper (usegalaxy.eu, toolshed repo messersc/jamm, version 1.0.7) for JAMM, the peak finder for NGS replicates, and its tool page explicitly cross-references bio.tools \"jamm\" (https://bio.tools/jamm), the same bio.tools record sourced in B. Both records carry the matching name \"jamm\", identical peak-calling functionality, and the Galaxy help cites the same JAMM publication (Ibrahim et al. 2014, DOI 10.1093/bioinformatics/btu568) that anchors B's bio.tools entry.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7 (A's Galaxy tool page)",
+      "finding": "Galaxy tool 'JAMM' calls peaks on NGS data; requirements list jamm 1.0.8.0; external links point to bio.tools jamm and OpenEBench jamm.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.tools/jamm (B's bio.tools entry)",
+      "finding": "bio.tools jamm is the peak finder for NGS datasets by Mahmoud Ibrahim (github.com/mahmoudibrahim/jamm), citing DOI 10.1093/bioinformatics/btu568 — the same publication cited in the Galaxy tool help section.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description 'calls peaks on NGS data' vs B description 'JAMM is a peak finder for NGS datasets (ChIP-Seq, ATAC-Seq, DNase-Seq...)'",
+      "finding": "Both records describe the same functionality: an NGS peak caller named jamm/JAMM.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version 1.0.7 (Galaxy wrapper); B versions 1.0.7.x–1.0.8.0",
+      "finding": "Version histories overlap; the Galaxy wrapper 1.0.7 itself requires jamm 1.0.8.0, consistent with B's version set.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A is a Galaxy wrapper distribution rather than the upstream tool itself, but the wrapper is explicitly documented as wrapping the JAMM software that B describes, so identity at the software level holds."
+  ],
+  "seconds": 23.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/jamm",
+      "loaded": true,
+      "final": "https://bio.tools/jamm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "final": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/jamm",
+      "final": "https://bio.tools/jamm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/mahmoudibrahib/JAMM",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11325,
+    "output_tokens": 1023
+  }
+}

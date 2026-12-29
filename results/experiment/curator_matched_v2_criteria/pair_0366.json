@@ -1,0 +1,72 @@
+{
+  "pair_id": "getmlst/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub link points to the getmlst Galaxy tool in phac-nml/galaxy_tools, whose .shed.yml declares name \"getmlst\", owner \"nml\", and the exact description \"Download MLST datasets by species from pubmlst.org\" matching record B, the toolshed-hosted distribution of the same tool. The version difference (0.2.0 vs 0.1.4.1) does not change identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "finding": "The .shed.yml declares name: getmlst, owner: nml, and description 'Download MLST datasets by species from pubmlst.org', matching record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "finding": "The directory contains getmlst.pl and getmlst.xml, the Galaxy wrapper for downloading MLST datasets from pubmlst.org, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web URL",
+      "finding": "Record A's web link points directly to this tools/getmlst directory, linking the bio.tools record to the same tool the toolshed record B distributes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct link from the bio.tools record to the Tool Shed entry was verified, but the shared name, identical description and purpose provide strong support."
+  ],
+  "criterion": 2,
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "final": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "final": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 9288,
+    "output_tokens": 781
+  }
+}

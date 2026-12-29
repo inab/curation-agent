@@ -1,0 +1,62 @@
+{
+  "pair_id": "liquorice/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (liquorice.computational-epigenetics.org) redirects to liquorice.readthedocs.io, which is record B's documentation site and documents the same LIQUORICE tool for detecting epigenetic signatures in liquid biopsies, with source code at github.com/epigen/LIQUORICE — exactly the repository and docs linked in record B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://liquorice.computational-epigenetics.org/ (redirects to https://liquorice.readthedocs.io/en/latest/)",
+      "finding": "A's homepage redirects to the LIQUORICE readthedocs documentation describing 'Detect epigenetic signature in cell-free DNA from liquid biopsies', matching A's description and B's tool",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://liquorice.readthedocs.io/en/latest/",
+      "finding": "Documentation states source code is on GitHub at epigen/LIQUORICE, matching record B's repository link",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://liquorice.readthedocs.io/en/latest/",
+      "finding": "Documentation copyright 'Peter Peneder', who is an author listed in both records",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name/label 'LIQUORICE' and the same purpose: detecting epigenetic signatures in liquid biopsies from WGS data",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://liquorice.computational-epigenetics.org/",
+      "loaded": true,
+      "final": "https://liquorice.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://liquorice.computational-epigenetics.org/",
+      "final": "https://liquorice.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7984,
+    "output_tokens": 526
+  }
+}

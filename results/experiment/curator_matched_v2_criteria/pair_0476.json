@@ -1,0 +1,65 @@
+{
+  "pair_id": "kmerfinder/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a Galaxy wrapper for kmerfinder whose version \"3.0.2+galaxy0\" indicates the same underlying tool version as record A's bioconda package (3.0.2 / 3.0.2-0), with matching descriptions (species identification/prediction of bacterial species using k-mers). This is the same software distributed through two channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A version / B version",
+      "finding": "Both records carry base version 3.0.2; B's '+galaxy0' suffix denotes a Galaxy wrapper revision of that same tool version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Descriptions match: 'Prediction of bacterial species using a fast K-mer algorithm' vs 'Species identification using kmer'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A name / B name",
+      "finding": "Both records use the name 'kmerfinder'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "finding": "Bioconda recipe for kmerfinder version 3.0.2-0, homepage bitbucket.org/genomicepidemiology/kmerfinder, confirming record A points to the underlying KmerFinder tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (Galaxy metadata) provides no repository or homepage link, so the direct connection to the genomicepidemiology kmerfinder repository is inferred from the matching name, base version 3.0.2 and the Galaxy '+galaxy0' versioning convention rather than from an explicit cross-reference.",
+    "The Galaxy toolshed entry for record B could not be opened to confirm its description or tool dependencies."
+  ],
+  "criterion": 2,
+  "seconds": 19.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "final": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5535,
+    "output_tokens": 1031
+  }
+}

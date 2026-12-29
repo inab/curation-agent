@@ -1,0 +1,82 @@
+{
+  "pair_id": "abi2xml/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same abi2xml command-line utility for converting ABI PRISM 377 DNA sequencer trace files to XML; the SourceForge project (record A) explicitly states it was migrated to https://github.com/eriksjolund/abi2xml on 6 February 2020, and record B's homepage (abi2xml.sourceforge.net) is the same underlying SourceForge project. The migration is confirmed by the GitHub repository, which states the code was \"imported from https://sourceforge.net/projects/abi2xml/\" (version 1.2).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "SourceForge project abi2xml explicitly announces migration to GitHub: 'New project page: https://github.com/eriksjolund/abi2xml abi2xml was migrated to Github 6 February 2020.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "biotools record describes abi2xml as a command-line utility converting abi trace files from ABI PRISM 377 sequencers to XML, version 1.2, with homepage abi2xml.sourceforge.net",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/abi2xml",
+      "finding": "Live SourceForge page confirms the migration notice pointing to https://github.com/eriksjolund/abi2xml",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/eriksjolund/abi2xml",
+      "finding": "GitHub README states the source code was migrated from the original Sourceforge repository in February 2020, with commits 'Import version 1.2 from https://sourceforge.net/projects/abi2xml/'",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/eriksjolund/abi2xml",
+      "loaded": true,
+      "final": "https://github.com/eriksjolund/abi2xml",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/abi2xml",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/abi2xml",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/abi2xml",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/abi2xml/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/eriksjolund/abi2xml",
+      "final": "https://github.com/eriksjolund/abi2xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/abi2xml",
+      "final": "https://sourceforge.net/projects/abi2xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10976,
+    "output_tokens": 721
+  }
+}

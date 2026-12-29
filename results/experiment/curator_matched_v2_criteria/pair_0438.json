@@ -1,0 +1,96 @@
+{
+  "pair_id": "imagene/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (mfumagalli/ImaGene) is a CNN tool for estimating natural selection from population genomic data under GPL-3.0, while record B (skr1/ImaGene) is an unrelated radiogenomics/multi-omic ML tool with guided reports, MIT license, different authors and a different publication. They merely share a similar name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mfumagalli/ImaGene",
+      "finding": "ImaGene by Matteo Fumagalli: supervised CNN to predict natural selection and estimate selection coefficients from population genomic data; GPL-3.0 license; cited publication Torada et al. 2019 BMC Bioinformatics.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "finding": "B's Imagene is a radiogenomic analysis tool combining imaging and omics features with ML (Random Forest, regression models) and reports, by Shrey Sukhadia et al., MIT licensed, published in Bioinformatics Advances (vbac079).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B author fields",
+      "finding": "A's author is Matteo Fumagalli; B's authors are Olivier Gevaert, Shivashankar H Nagaraj and others — no author overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 14.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.imagene.pgxguide.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.imagene.pgxguide.org/"
+    },
+    {
+      "requested": "http://www.imagene.pgxguide.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mfumagalli/ImaGene",
+      "loaded": true,
+      "final": "https://github.com/mfumagalli/ImaGene",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.imagene.pgxguide.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.imagene.pgxguide.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "final": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mfumagalli/ImaGene",
+      "final": "https://github.com/mfumagalli/ImaGene",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/skr1/ImaGene",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 13887,
+    "output_tokens": 558
+  }
+}

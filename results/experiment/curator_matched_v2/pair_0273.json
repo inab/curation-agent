@@ -1,0 +1,155 @@
+{
+  "pair_id": "emma2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe EMMA 2, a web-based microarray data management/analysis platform, with nearly identical distinctive description elements (\"extensible analysis and visualization\" functions, MAGE-ML/MAGE-compliance), and record B ties the software to Bielefeld CeBiTec while the SourceForge project (record A) matches in name, function, and domain; the descriptions align too closely on distinctive phrases to be coincidental, though no direct cross-reference between the Bielefeld pages and the SourceForge project were retrievable.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/emma2",
+      "finding": "SourceForge project 'EMMA 2', administered by mdondrup, described as a web-based server application for management, annotation, and analysis of microarray data with extensible analysis and visualization functions and MAGE-ML support — matching record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B describes EMMA 2 as a MAGE-compliant microarray analysis platform with automated and extensible analysis and visualization pipelines; the phrase 'extensible analysis and visualization' and MAGE-ML/MAGE-compliance overlap verbatim with record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/contact",
+      "finding": "Record B attributes the software to Bielefeld University / CeBiTec with contact emma-service@cebitec.uni-bielefeld.de, and its web/documentation URLs are hosted at cebitec.uni-bielefeld.de, tying the biotools record to the Bielefeld EMMA 2 installation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://emma.cebitec.uni-bielefeld.de/",
+      "finding": "The Bielefeld EMMA web server redirects to a cookie/login check page, so no content directly confirming the SourceForge link could be retrieved.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license field (via SourceForge)",
+      "finding": "SourceForge lists EMMA 2 under GPLv2 while record B lists LGPL-2.1; differing licenses/distribution channels alone do not distinguish the entities.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Bielefeld wiki pages (EMMA_2_Publications, WebDocumentation) were unavailable, so no direct cross-reference (e.g., shared citations or download links) between the Bielefeld EMMA 2 and the SourceForge project could be retrieved.",
+    "The emma.cebitec.uni-bielefeld.de site only shows a login/cookie check page.",
+    "License fields differ (GPLv2 on SourceForge vs LGPL-2.1 in record B), which cannot be reconciled with the retrieved evidence but is not decisive."
+  ],
+  "seconds": 41.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://emma2.sourceforge.io/",
+      "loaded": true,
+      "final": "https://emma2.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://emma2.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/emma2/",
+      "status": 200
+    },
+    {
+      "requested": "http://emma.cebitec.uni-bielefeld.de/",
+      "loaded": true,
+      "final": "https://emma2.cebitec.uni-bielefeld.de/cgi-bin/login.cgi",
+      "status": 200
+    },
+    {
+      "requested": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMA_2_Publications",
+      "loaded": true,
+      "final": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMA_2_Publications",
+      "status": 403
+    },
+    {
+      "requested": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMA_2_Publications",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMAWiki/WebDocumentation",
+      "loaded": true,
+      "final": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMAWiki/WebDocumentation",
+      "status": 403
+    },
+    {
+      "requested": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMAWiki/WebDocumentation",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/emma2/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/emma2/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/emma2/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/emma2/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://emma2.sourceforge.io/",
+      "final": "https://emma2.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://emma.cebitec.uni-bielefeld.de/",
+      "final": "https://emma2.cebitec.uni-bielefeld.de/cgi-bin/login.cgi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMA_2_Publications",
+      "final": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMA_2_Publications",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMAWiki/WebDocumentation",
+      "final": "https://wiki.cebitec.uni-bielefeld.de/brf-software/index.php/EMMAWiki/WebDocumentation",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/emma2/files/",
+      "final": "https://sourceforge.net/projects/emma2/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 16862,
+    "output_tokens": 2128
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "pair_id": "cutefc/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's linked Zenodo record (cuteFC-v1.0.1, by Jiang Tao and Cao Shuqi) explicitly states the software is available at https://github.com/Meltpinkg/cuteFC, which is record B's repository; the descriptions, naming, version lineage, and MIT license match. The direct documented connection between A's web source and B's repository makes the match decisive, despite A listing different biotools authors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://zenodo.org/records/14671406",
+      "finding": "The Zenodo record that record A links to states 'cuteFC is available at https://github.com/Meltpinkg/cuteFC', record B's repository, directly connecting the two records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://zenodo.org/records/14671406",
+      "finding": "Zenodo version is cuteFC-v1.0.1 (published 2025-01-16, MIT license), consistent with B's listed versions cuteFC-v1.0.1/1.0.2 and MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Meltpinkg/cuteFC",
+      "finding": "The GitHub README describes 'accurate and efficient regenotyping of SVs through a force-calling approach', matching A's description of a force-calling regenotyping method, and cites the same tool name cuteFC.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A lists Guohua Wang and Yadong Wang (biotools), while the Zenodo record lists Jiang Tao and Cao Shuqi; B lists JiangTao (tjiang@hit.edu.cn), matching the Zenodo author — a metadata inconsistency in A, but not affecting the identity link.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools authors (Guohua Wang, Yadong Wang) do not match the Zenodo/GitHub authors (Jiang Tao, Cao Shuqi), suggesting biotools metadata errors; identity is nonetheless resolved via the explicit Zenodo-to-GitHub link."
+  ],
+  "seconds": 39.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://zenodo.org/records/14671406",
+      "loaded": true,
+      "final": "https://zenodo.org/records/14671406",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Meltpinkg/cuteFC",
+      "loaded": true,
+      "final": "https://github.com/Meltpinkg/cuteFC",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://zenodo.org/records/14671406",
+      "final": "https://zenodo.org/records/14671406",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Meltpinkg/cuteFC",
+      "final": "https://github.com/Meltpinkg/cuteFC",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8450,
+    "output_tokens": 862
+  }
+}

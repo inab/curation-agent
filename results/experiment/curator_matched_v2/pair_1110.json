@@ -1,0 +1,119 @@
+{
+  "pair_id": "wesa/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies WESA, a Weighted Ensemble Solvent Accessibility meta-predictor for residue solvent accessibility from protein sequences hosted at FSU, while record B identifies WeSA (weighted socioaffinity), a Russell Lab tool that ranks protein-protein interactions from bait-prey experiments — entirely different software sharing only a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web",
+      "finding": "A is WESA, a weighted ensemble meta-predictor of residue solvent accessibility from protein sequence, hosted at http://pipe.scs.fsu.edu/wesa/ (Florida State University).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/web/repository",
+      "finding": "B is WeSA (weighted socioaffinity), a statistical score to rank protein from bait-prey experiments (affinity purification, immunoprecipitation, proximity labelling), hosted at https://wesa.russelllab.org/ with GitHub repository russelllab/wesa.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://wesa.russelllab.org/",
+      "finding": "The live B website confirms WeSA is a Russell Lab (Heidelberg) interactor-ranking tool with no relation to solvent accessibility or FSU.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/russelllab/wesa/blob/main/README.md",
+      "finding": "The B repository README describes a Flask app for ranking proteomics interaction data, confirming B's identity as the socioaffinity tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The FSU WESA website (http://pipe.scs.fsu.edu/wesa/ and its helper page) is inaccessible, so A could not be corroborated from its own sources; the distinction rests on the records' descriptions and B's corroborated sources."
+  ],
+  "seconds": 49.3,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://pipe.scs.fsu.edu/wesa/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://pipe.scs.fsu.edu/wesa/"
+    },
+    {
+      "requested": "http://pipe.scs.fsu.edu/wesa/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://wesa.russelllab.org/",
+      "loaded": true,
+      "final": "https://wesa.russelllab.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/russelllab/wesa/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/russelllab/wesa/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "http://pipe.scs.fsu.edu/wesa/helper.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://pipe.scs.fsu.edu/wesa/helper.html"
+    },
+    {
+      "requested": "http://pipe.scs.fsu.edu/wesa/helper.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://pipe.scs.fsu.edu/wesa/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://pipe.scs.fsu.edu/wesa/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://wesa.russelllab.org/",
+      "final": "https://wesa.russelllab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/russelllab/wesa/blob/main/README.md",
+      "final": "https://github.com/russelllab/wesa/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://pipe.scs.fsu.edu/wesa/helper.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://pipe.scs.fsu.edu/wesa/helper.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 8882,
+    "output_tokens": 815
+  }
+}

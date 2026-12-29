@@ -1,0 +1,102 @@
+{
+  "pair_id": "rseg/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record B is firmly identified as the Smith Lab RSEG ChIP-Seq domain-finding package (confirmed live at smithlabresearch.org/software/rseg), while record A describes an Aarhus-hosted tool for calling copy-number gains/losses and correcting RMA microarray normalization artifacts — a different function, author, and website sharing only the name \"rseg\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://smithlabresearch.org/software/rseg",
+      "finding": "Live Smith Lab page describes RSEG as a ChIP-Seq analysis package for identifying genomic regions marked by diffusive histone modifications (H3K36me3, H3K27me3), matching record B's description, repository (github.com/smithlabcode/rseg), version 0.4.9, and authors (Andrew D Smith, Qiang Song).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes a tool for defining sample-specific thresholds to call gains and losses and correcting RMA-induced normalization artifacts — copy-number/microarray analysis functionality, not ChIP-Seq histone modification domain finding.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web http://www.cs.au.dk/~plamy/Rseg/",
+      "finding": "Record A points to an Aarhus University personal page (plamy@cs.au.dk); the page and its manual PDF are now inaccessible, and there is no link to Smith lab sources.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (cs.au.dk/~plamy/Rseg/) and manual PDF are inaccessible, so its identity could not be independently confirmed beyond its description.",
+    "No author name is given in record A (only an email), so no direct author-level contradiction could be established."
+  ],
+  "seconds": 23.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://smithlabresearch.org/software/rseg",
+      "loaded": true,
+      "final": "https://smithlabresearch.org/software/rseg/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.cs.au.dk/~plamy/Rseg/",
+      "loaded": true,
+      "final": "https://www.cs.au.dk/~plamy/Rseg/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.cs.au.dk/~plamy/Rseg/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.cs.au.dk/~plamy/Rseg/Rseg-manual.pdf",
+      "loaded": true,
+      "final": "https://www.cs.au.dk/~plamy/Rseg/Rseg-manual.pdf",
+      "status": 404
+    },
+    {
+      "requested": "http://www.cs.au.dk/~plamy/Rseg/Rseg-manual.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://smithlabresearch.org/software/rseg",
+      "final": "https://smithlabresearch.org/software/rseg/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.cs.au.dk/~plamy/Rseg/",
+      "final": "https://www.cs.au.dk/~plamy/Rseg/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.cs.au.dk/~plamy/Rseg/Rseg-manual.pdf",
+      "final": "https://www.cs.au.dk/~plamy/Rseg/Rseg-manual.pdf",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10769,
+    "output_tokens": 991
+  }
+}

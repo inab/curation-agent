@@ -1,0 +1,78 @@
+{
+  "pair_id": "past/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is the \"Polypeptide Angles Suffix Tree\" tool for searching 3D protein structures and structural motifs (author Täubig, TUM), while B is the Bioconductor package PAST (\"Pathway Association Study Tool\") for GWAS SNP-to-gene pathway enrichment (authors Thrash and DeOrnellis). The only overlap is the PAST acronym; functionality, authors, and distribution channels are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and author field",
+      "finding": "A is 'Polypeptide Angles Suffix Tree (PAST)', a tool for searching 3D protein structures and identifying structural motifs, authored by Hanjo Täubig at TUM",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/PAST.html",
+      "finding": "Bioconductor PAST is the 'Pathway Association Study Tool' for GWAS pathway enrichment, by Thrash Adam and DeOrnellis Mason, hosted at github.com/IGBB/past with publication in Plants 2020",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/PAST.html",
+      "finding": "No mention anywhere of protein structure/suffix tree functionality or Täubig; the package's repository, citation (doi 10.3390/plants9010058), and imports (GenomicRanges, qvalue) are all GWAS-oriented",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A record's website http://past.in.tum.de/ was unreachable, but the record's own description and author data are sufficient to distinguish the two."
+  ],
+  "seconds": 24.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://past.in.tum.de/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://past.in.tum.de/"
+    },
+    {
+      "requested": "http://past.in.tum.de/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/PAST.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/PAST.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://past.in.tum.de/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://past.in.tum.de/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/PAST.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/PAST.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7949,
+    "output_tokens": 585
+  }
+}

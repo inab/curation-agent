@@ -1,0 +1,58 @@
+{
+  "pair_id": "planttribeskaksanalysis/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the KaKsAnalysis pipeline of the PlantTribes project: the bioconda recipe packages it from the dePamphilis/PlantTribes repository, and the Galaxy toolshed wrapper (with matching name, KaKsAnalysis label, and v1.0.4.0 matching the bioconda 1.0.4 version) exposes the same pipeline, whose README confirms it estimates paralogous/orthologous pairwise synonymous/non-synonymous substitution rates.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository/homepage",
+      "finding": "Bioconda recipe plant_tribes_kaks_analysis points to https://github.com/dePamphilis/PlantTribes and its v1.0.4 tarball",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/version/label",
+      "finding": "Galaxy wrapper named plant_tribes_kaks_analysis, version 1.0.4.0, labelled KaKsAnalysis, describing Ka/Ks substitution rate estimation",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "The PlantTribes repository documents a KaKsAnalysis pipeline that estimates paralogous/orthologous pairwise synonymous/non-synonymous substitution rates, and is distributed via bioconda",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed record contains no direct link back to the PlantTribes repository, so the connection rests on matching name, version and functionality"
+  ],
+  "criterion": 2,
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9607,
+    "output_tokens": 725
+  }
+}

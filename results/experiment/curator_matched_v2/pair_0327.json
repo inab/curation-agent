@@ -1,0 +1,83 @@
+{
+  "pair_id": "fpocket/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the fpocket software: A is the original fpocket project (SourceForge, now maintained at github.com/Discngine/fpocket) and B is a Galaxy toolshed/galaxy_metadata package wrapping fpocket version 4.0.0+galaxy0, whose name (\"fpocket\") and description (\"find potential binding sites in protein structures\") exactly match fpocket' Voronoi-tessellation pocket-detection functionality. The \"+galaxy0\" suffix and distribution channel indicate B is a Galaxy packaging of the same upstream fpocket software rather than a distinct entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description/repository",
+      "finding": "Record A identifies fpocket, a fast open source protein pocket detection algorithm based on Voronoi tessellation, hosted on SourceForge and now at https://github.com/Discngine/fpocket.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Discngine/fpocket",
+      "finding": "GitHub repository confirms fpocket is a fast open source protein pocket detection algorithm based on Voronoi tessellation, with releases up to 4.2.x, matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/fpocket",
+      "finding": "The SourceForge project page states the space is no longer maintained and refers users to https://github.com/Discngine/fpocket, confirming A's SourceForge record and the GitHub repo are the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description/version",
+      "finding": "Record B, sourced from galaxy_metadata/toolshed, is named fpocket with description 'find potential binding sites in protein structures' and version 4.0.0+galaxy0, which corresponds to a Galaxy packaging of fpocket 4.0.0, a genuine fpocket release version.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct link within record B's metadata to the fpocket GitHub/SourceForge project was available; the connection is inferred from the matching name, function, and fpocket version numbering."
+  ],
+  "seconds": 22.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Discngine/fpocket",
+      "loaded": true,
+      "final": "https://github.com/Discngine/fpocket",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/fpocket",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/fpocket",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/fpocket",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/fpocket/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Discngine/fpocket",
+      "final": "https://github.com/Discngine/fpocket",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/fpocket",
+      "final": "https://sourceforge.net/projects/fpocket",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11801,
+    "output_tokens": 1048
+  }
+}

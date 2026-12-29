@@ -1,0 +1,165 @@
+{
+  "pair_id": "swalign/*",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record B is clearly the Python package mbreese/swalign (verified via GitHub and Bioconda), but record A points to a dead Google Code project described as a Smith-Waterman implementation in C under an MIT license, which conflicts with B's verified Python/BSD project. The only connections between A and B are the shared name and the general function (Smith-Waterman alignment); whether the Google Code project was an earlier incarnation of mbreese/swalign or a distinct C implementation cannot be determined because the Google Code page is unavailable.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mbreese/swalign",
+      "finding": "Record B's repository is a 100% Python Smith-Waterman local aligner by Marcus Breese (mbreese), with releases up to swalign-0.3.7, distributed via PyPI and Bioconda.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://compgen.io/projects/swalign/",
+      "finding": "The mbreese/swalign project page confirms it is a Python library and stand-alone aligner installable from PyPI, matching record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes swalign as 'a simple Smith-Waterman alignment implementation in C' with an MIT license and a Google Code homepage.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B license field / bioconda recipe",
+      "finding": "Record B is BSD-licensed and hosted on GitHub/PyPI/Bioconda, conflicting with A's MIT license and Google Code host.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://code.google.com/p/swalign/",
+      "finding": "The Google Code URL from record A is unavailable (service shut down), so the identity, author, and implementation language of the project in record A cannot be verified.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Google Code page for record A's web link is inaccessible, so A's entity cannot be independently verified.",
+    "No author, repository, or distribution channel is given in record A beyond the dead URL, precluding a documented link to mbreese/swalign.",
+    "The implementation-language and license discrepancies (C/MIT in A vs Python/BSD in B) may reflect either genuinely different software or erroneous/outdated biotools metadata; this cannot be resolved with available evidence."
+  ],
+  "seconds": 55.4,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://github.com/mbreese/swalign/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/mbreese/swalign/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/mbreese/swalign/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/mbreese/swalign/blob/main/CHANGES.txt",
+      "loaded": true,
+      "final": "https://github.com/mbreese/swalign/blob/main/CHANGES.txt",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/mbreese/swalign/blob/main/CHANGES.txt",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/mbreese/swalign",
+      "loaded": true,
+      "final": "https://github.com/mbreese/swalign",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/swalign/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/swalign/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://compgen.io/projects/swalign",
+      "loaded": true,
+      "final": "https://compgen.io/projects/swalign/",
+      "status": 200
+    },
+    {
+      "requested": "http://code.google.com/p/swalign/",
+      "loaded": true,
+      "final": "https://code.google.com/p/swalign/",
+      "status": 500
+    },
+    {
+      "requested": "http://code.google.com/p/swalign/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mbreese/swalign/blob/main/README.md",
+      "final": "https://github.com/mbreese/swalign/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/mbreese/swalign/blob/main/CHANGES.txt",
+      "final": "https://github.com/mbreese/swalign/blob/main/CHANGES.txt",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/mbreese/swalign",
+      "final": "https://github.com/mbreese/swalign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/swalign/README.html",
+      "final": "https://bioconda.github.io/recipes/swalign/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://compgen.io/projects/swalign",
+      "final": "https://compgen.io/projects/swalign/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://code.google.com/p/swalign/",
+      "final": "https://code.google.com/p/swalign/",
+      "status": 500,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_500",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 6,
+    "input_tokens": 16465,
+    "output_tokens": 2024
+  }
+}

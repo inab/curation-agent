@@ -1,0 +1,84 @@
+{
+  "pair_id": "excludonfinder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The official ExcludonFinder web server (record A) has a \"CLI Tool\" page that links directly to https://github.com/Alvarosmb/ExcludonFinder (record B), and the GitHub citation credits Iñigo Lasa (biotools author) with co-authors from the same Navarra/Navarrabiomed group; the web server is simply a hosted front-end for the CLI tool distributed via bioconda.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://excludonfinder-unavarra.com/cli-tool/",
+      "finding": "The CLI Tool page of the ExcludonFinder web server links to https://github.com/Alvarosmb/ExcludonFinder, presenting it as the CLI version of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Alvarosmb/ExcludonFinder",
+      "finding": "The GitHub README citation lists 'Alvaro Sanmartin, Pablo Iturbe, Jeronimo Rodriguez-Beltran, Iñigo Lasa. ExcludonFinder: Mapping Transcriptional Overlaps Between Neighboring Genes', tying the repo to the same Navarra/Navarrabiomed research group as record A's author Iñigo Lasa.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Alvarosmb/ExcludonFinder",
+      "finding": "The GitHub README describes 'A tool for identifying and analyzing excludons in genomic data using RNA-seq data', matching record A's description of predicting UTR overlaps via RNA-seq coverage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 19.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Alvarosmb/ExcludonFinder",
+      "loaded": true,
+      "final": "https://github.com/Alvarosmb/ExcludonFinder",
+      "status": 200
+    },
+    {
+      "requested": "https://excludonfinder-unavarra.com/",
+      "loaded": true,
+      "final": "https://excludonfinder-unavarra.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://excludonfinder-unavarra.com/cli-tool/",
+      "loaded": true,
+      "final": "https://excludonfinder-unavarra.com/cli-tool/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Alvarosmb/ExcludonFinder",
+      "final": "https://github.com/Alvarosmb/ExcludonFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://excludonfinder-unavarra.com/",
+      "final": "https://excludonfinder-unavarra.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://excludonfinder-unavarra.com/cli-tool/",
+      "final": "https://excludonfinder-unavarra.com/cli-tool/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17459,
+    "output_tokens": 968
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "pair_id": "sfold/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository in record B (RUNNING_SFOLD, version 2.2) explicitly directs users to \"visit us online at http://sfold.wadsworth.org/\" and cites the 2004 \"Sfold web server\" paper — the same Wadsworth Center site and tools described in record A. Both records identify the same Sfold statistical-folding/rational-design software by the Ding lab (Wadsworth Center, NY State DOH); record A is the web-server interface and record B is the downloadable/bioconda distribution of the same suite, which is a distribution difference, not a distinct entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Ding-RNA-Lab/Sfold/blob/main/RUNNING_SFOLD",
+      "finding": "The Sfold 2.2 executable code in the repo says 'For more information about our software, please visit us online at http://sfold.wadsworth.org/' and cites the Sfold web server papers (Ding et al. 2004), linking record B's software directly to record A's web server.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Ding-RNA-Lab/Sfold",
+      "finding": "Repo is 'the Sfold suite of tools' maintained by RennieHealth (William Rennie), including STarMir and manual files matching the Wadsworth site's toolset.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sfold.wadsworth.org/cgi-bin/index.pl",
+      "finding": "The Wadsworth sfold server (record A's site) hosts the sirna, soligo, sribo, srna and starmir tools — the same toolset as the GitHub repo — and lists publications by Ding, Rennie et al. from the Wadsworth Center, whose publications are also cited in the repo's RUNNING_SFOLD.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/sfold/README.html",
+      "finding": "Bioconda recipe for sfold 2.2 points to the Ding-RNA-Lab/Sfold GitHub repository as its homepage, confirming record B's sources all describe that repo.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "William Rennie (health.ny.gov) is the Sfold repo maintainer; the Wadsworth Center is part of the NY State Department of Health, consistent with record A's Wadsworth affiliation.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A describes the web-server interface while record B describes the downloadable executable/bioconda package — same project, but the records emphasize different distribution channels."
+  ],
+  "seconds": 34.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Ding-RNA-Lab/Sfold",
+      "loaded": true,
+      "final": "https://github.com/Ding-RNA-Lab/Sfold",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/sfold/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/sfold/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Ding-RNA-Lab/Sfold/blob/main/RUNNING_SFOLD",
+      "loaded": true,
+      "final": "https://github.com/Ding-RNA-Lab/Sfold/blob/main/RUNNING_SFOLD",
+      "status": 200
+    },
+    {
+      "requested": "http://sfold.wadsworth.org/",
+      "loaded": true,
+      "final": "https://sfold.wadsworth.org/cgi-bin/index.pl",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Ding-RNA-Lab/Sfold",
+      "final": "https://github.com/Ding-RNA-Lab/Sfold",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/sfold/README.html",
+      "final": "https://bioconda.github.io/recipes/sfold/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Ding-RNA-Lab/Sfold/blob/main/RUNNING_SFOLD",
+      "final": "https://github.com/Ding-RNA-Lab/Sfold/blob/main/RUNNING_SFOLD",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sfold.wadsworth.org/",
+      "final": "https://sfold.wadsworth.org/cgi-bin/index.pl",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 18828,
+    "output_tokens": 1550
+  }
+}

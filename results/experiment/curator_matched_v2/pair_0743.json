@@ -1,0 +1,83 @@
+{
+  "pair_id": "primer3/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Primer3 PCR primer design software: the SourceForge project (A) and the GitHub repository / Bioconda recipe (B) share identical descriptions, maintainers (steverozen, untergasser, brantfaircloth), GPLv2 license, and C/Perl implementation, with B's downloads pointing at the same SourceForge project and the GitHub repo linking the manual at primer3.org.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records share the identical description 'Design PCR primers from DNA sequence. From mispriming libraries to sequence quality data to the generation of internal oligos...'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/primer3-org/primer3",
+      "finding": "GitHub repo has essentially the same description, GPL-2.0 license, C/Perl code, contributor list including steverozen, untergasser and brantfaircloth (the SourceForge project maintainers), and links the Primer3 manual at primer3.org, matching A's website",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/primer3",
+      "finding": "SourceForge project (A's repository) is maintained by steverozen, untergasser and brantfaircloth, matching the GitHub repo contributors",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download URLs",
+      "finding": "B's downloads point to sourceforge.net/projects/primer3 files (same project as A's repository/download), linking the two records to one distribution lineage",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A and B list different version sets and distribution channels (SourceForge vs GitHub/Bioconda), consistent with project migration rather than a mismatch; no contradictory evidence found"
+  ],
+  "seconds": 13.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/primer3",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/primer3",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/primer3",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/primer3/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/primer3-org/primer3",
+      "loaded": true,
+      "final": "https://github.com/primer3-org/primer3",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/primer3",
+      "final": "https://sourceforge.net/projects/primer3",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/primer3-org/primer3",
+      "final": "https://github.com/primer3-org/primer3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9895,
+    "output_tokens": 635
+  }
+}

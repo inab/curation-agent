@@ -1,0 +1,87 @@
+{
+  "pair_id": "fpocket/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the fpocket software for detecting ligand-binding pockets in protein: record A is the bio.tools entry for the fpocket web server run by the fpocket developers (Tufféry group, RPBS), while record B is a Galaxy Tool Shed wrapper of the fpocket command-line tool (version 4.0.0+galaxy0, i.e., upstream fpocket 4.0.0). Identical name and the distinctive pocket-detection functionality tie both records to the same underlying fpocket software project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A: name 'fpocket', biotools",
+      "finding": "A identifies fpocket, a web server detecting small-molecule pockets in protein structures via alpha sphere theory, authored by Pierre Tufféry and hosted at bioserv.rpbs.univ-paris-diderot.fr.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B: name 'fpocket', galaxy_metadata/toolshed",
+      "finding": "B identifies fpocket as a Galaxy-wrapped tool to 'find potential binding sites in proteins structures', version 4.0.0+galaxy0, indicating a Galaxy wrapper of upstream fpocket 4.0.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description fields",
+      "finding": "Both records describe the same distinctive functionality—pocket/binding-site detection in protein structures—under the identical name fpocket, and version or interface differences (web server vs Galaxy wrapper) alone do not distinguish entities.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "finding": "The documentation URL for the fpocket web server was inaccessible (page content unavailable), so the direct link between the web server and the Galaxy-wrapped fpocket could not be confirmed.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The fpocket web server documentation page (Record A's only link) could not be retrieved, so no online source directly documenting the connection between the web server and the Galaxy wrapper was inspected.",
+    "The Galaxy Tool Shed wrapper metadata does not include an upstream URL or author, so the link to the fpocket project rests on the matching name, functionality, and version."
+  ],
+  "seconds": 116.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "loaded": false,
+      "error": "Page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "requested": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "loaded": false,
+      "error": "Page.goto: Timeout 30000ms exceeded."
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Timeout 30000ms exceeded.",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Timeout 30000ms exceeded.",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7463,
+    "output_tokens": 2707
+  }
+}

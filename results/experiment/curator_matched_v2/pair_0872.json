@@ -1,0 +1,92 @@
+{
+  "pair_id": "scicnv/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the sciCNV single-cell RNA-seq/CNV inference pipeline from the Tiedemann Lab: record A is the Bioconductor distribution of the tool authored by Mahdipour-Shirayeh and Tiedemann, while record B points to the upstream GitHub repository (TiedemannLab/sciCNV) whose README describes the identical paired transcriptome/CNV profiling functionality and cites the same authors (Mahdipour-Shirayeh and Rodger E. Tiedemann, amahdipo@uhnresearch.ca / Rodger.Tiedemann@uhn.ca). Identity is directly corroborated by matching name, authors, and function across the two records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconductor)",
+      "finding": "sciCNV Bioconductor package for paired RNA and DNA copy-number profiling in single cells; authors Ali Mahdipour-Shirayeh (amahdipo@uhnresearch.ca) and Rodger Tiedemann (Rodger.Tiedemann@uhn.ca).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/TiedemannLab/sciCNV (README)",
+      "finding": "GitHub repository for the sciCNV pipeline enabling profiling of RNA and DNA copy number in the same cells; reference paper by Ali Mahdipour-Shirayeh, Ines Tagoug, Natalie Erdmann, Chungyee Leung-Hagesteijn, Rodger E Tiedemann; repo structured as an R package (DESCRIPTION, NAMESPACE, vignettes, Man).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (biotool)",
+      "finding": "biotools entry points to the same GitHub URL and describes 'High-throughput paired profiling of transcriptomes and DNA copy number variations at single cell resolution', matching both record A's description and the GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/sciCNV",
+      "finding": "The Bioconductor landing page for sciCNV now redirects to the removed-packages list, indicating the package was removed from Bioconductor; the canonical Bioconductor package content could not be directly inspected.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package page redirects to the removed-packages list, so its DESCRIPTION/metadata could not be inspected directly.",
+    "The Bioconductor git repository URL returned an error and its contents could not be verified."
+  ],
+  "seconds": 33.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/sciCNV",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.github.com/TiedemannLab/sciCNV",
+      "loaded": true,
+      "final": "https://github.com/TiedemannLab/sciCNV",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/sciCNV",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/sciCNV",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/sciCNV",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.github.com/TiedemannLab/sciCNV",
+      "final": "https://github.com/TiedemannLab/sciCNV",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/sciCNV",
+      "final": "https://git.bioconductor.org/packages/sciCNV",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 34776,
+    "output_tokens": 1594
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "pair_id": "viga/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "low",
+  "why": "Record B describes \"De novo VIral Genome Annotator\", while record A points to viralInformatics/VIGA, a workflow for \"Virus Identification and Genome Assembly from NGS data\" — the two records describe different software purposes despite the same name, and the GitHub repo has no releases/tags or Galaxy wrapper matching B's version 0.10.3.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/viralInformatics/VIGA",
+      "finding": "The repo README states VIGA is 'an effective workflow for Virus Identification and Genome Assembly from NGS data'; the repo has no releases, tags, or Galaxy packaging and predates any versioned release.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.description",
+      "finding": "Record B's description is 'De novo VIral Genome Annotator', describing genome annotation, not virus identification/assembly from NGS data.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description",
+      "finding": "Record A describes 'eukaryotic virus identification and genome assembly from next-generation-sequencing data', matching the viralInformatics/VIGA GitHub repo exactly.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B provides no URLs, authors, or repository links, so its relationship to any specific VIGA codebase cannot be verified directly.",
+    "The Galaxy toolshed entry for 'viga' could not be consulted because no link was displayed and constructing/searching URLs is not permitted."
+  ],
+  "criterion": 1,
+  "seconds": 42.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/viralInformatics/VIGA",
+      "loaded": true,
+      "final": "https://github.com/viralInformatics/VIGA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/viralInformatics/VIGA",
+      "final": "https://github.com/viralInformatics/VIGA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16804,
+    "output_tokens": 2324
+  }
+}

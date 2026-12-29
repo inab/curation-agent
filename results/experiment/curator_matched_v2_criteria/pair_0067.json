@@ -1,0 +1,102 @@
+{
+  "pair_id": "bart/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is BART, a transcription factor prediction tool from the Zang lab at the University of Virginia, while record B is \"bart - a bacterial read type\", a Bioconda package by Tom Stanton and Andrea Telatin that depends on kma and refseq_masher. The two records describe unrelated software projects that merely share a name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "biotools record A: description and authors",
+      "finding": "A is a transcription factor prediction tool with query gene sets or epigenomic profiles, authored by Chongzhi Zang (zang@virginia.edu)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "bioconda/github record B: description and authors",
+      "finding": "B is 'bart - a bacterial read type' by Tom Stanton and Andrea Telatin, hosted at github.com/tomdstanton/bart with an MIT license",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bart/README.html",
+      "finding": "Bioconda recipe page confirms bart is a bacterial read-type tool whose homepage is tomdstanton/bart and which depends on kma and refseq_masher",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The bio.tools record's homepage (faculty.virginia.edu/zanglab/bart/) and the GitHub README page could not be opened, so the description of A was not independently verified; however, the differing purposes, authors and repositories are decisive on their own."
+  ],
+  "criterion": 1,
+  "seconds": 13.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/tomdstanton/bart/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/tomdstanton/bart/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/tomdstanton/bart/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://faculty.virginia.edu/zanglab/bart/",
+      "loaded": true,
+      "final": "https://faculty.virginia.edu/zanglab/bart/",
+      "status": 403
+    },
+    {
+      "requested": "http://faculty.virginia.edu/zanglab/bart/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/bart/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bart/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tomdstanton/bart/blob/main/README.md",
+      "final": "https://github.com/tomdstanton/bart/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://faculty.virginia.edu/zanglab/bart/",
+      "final": "https://faculty.virginia.edu/zanglab/bart/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bart/README.html",
+      "final": "https://bioconda.github.io/recipes/bart/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8201,
+    "output_tokens": 497
+  }
+}

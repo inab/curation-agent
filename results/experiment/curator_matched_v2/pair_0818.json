@@ -1,0 +1,81 @@
+{
+  "pair_id": "researcher/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge project \"Re-searcher,\" a Java, web-based system for recurrent psiblast searches against protein sequence databases (active 2006–2013, GPLv2), while record B identifies the GitHub project \"re-Searcher,\" a Python GUI tool for genomics data mining of VCF files created in 2019 by the Lab of Bioinformatics and Systems Biology at Nazarbayev University. Despite the similar names, the two records describe entirely different software with distinct functionality, authors, languages, licenses, and timeframes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/researcher",
+      "finding": "The SourceForge project 'Re-searcher' is described as a system for recurrent psiblast searches with a web interface, written in Java, licensed GPLv2, maintained by user 'posu', last updated 2013-04-23.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LabBandSB/re-Searcher",
+      "finding": "The GitHub repository 're-Searcher' by LabBandSB is a Python tool for genomics data mining from VCF files, GPL-3.0 licensed, copyright 2019, created at the Laboratory of Bioinformatics and Systems Biology, Center for Life Sciences, Nazarbayev University.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository field (https://sourceforge.net/projects/researcher)",
+      "finding": "Record A points to the SourceForge project with the psiblast/protein-database description.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and authors fields",
+      "finding": "Record B points to the GitHub repository LabBandSB/re-Searcher with authors Ulykbek Kairov and Daniyar Karabayev and VCF-mining functionality, matching the retrieved GitHub page.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/researcher",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/researcher",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/researcher",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/researcher/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/LabBandSB/re-Searcher",
+      "loaded": true,
+      "final": "https://github.com/LabBandSB/re-Searcher",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/researcher",
+      "final": "https://sourceforge.net/projects/researcher",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/LabBandSB/re-Searcher",
+      "final": "https://github.com/LabBandSB/re-Searcher",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9721,
+    "output_tokens": 668
+  }
+}

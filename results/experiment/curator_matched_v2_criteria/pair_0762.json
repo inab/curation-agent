@@ -1,0 +1,79 @@
+{
+  "pair_id": "proteus/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (ProTeus, Michal Linial, Hebrew University) is a database/archive of functional signatures in protein termini, whereas record B is an R package for downstream analysis of MaxQuant proteomics output developed by Marek Gierlinski at the Barton group in Dundee. Different authors, purposes, and codebases — they are unrelated projects that share only the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/authors",
+      "finding": "A is 'an archive of functional signatures in protein termini' authored by Michal Linial at Hebrew University (proteus.cs.huji.ac.il).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bartongroup/Proteus",
+      "finding": "The bartongroup/Proteus GitHub README describes an R package for downstream analysis of MaxQuant output, written in 100% R, maintained by Marek Gierlinski and Gasta88 — no connection to the Hebrew University protein-termini database.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repo",
+      "finding": "Record B's authors (Marek Gierlinski, Gasta88) and repository (bartongroup/Proteus, MIT license) are entirely disjoint from record A's authors and web resources.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The ProTeus homepage (proteus.cs.huji.ac.il) was unavailable, so A's details rest on the biotools record's description and author metadata."
+  ],
+  "criterion": 1,
+  "seconds": 12.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/bartongroup/Proteus",
+      "loaded": true,
+      "final": "https://github.com/bartongroup/Proteus",
+      "status": 200
+    },
+    {
+      "requested": "http://www.proteus.cs.huji.ac.il/index.php",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.proteus.cs.huji.ac.il/index.php"
+    },
+    {
+      "requested": "http://www.proteus.cs.huji.ac.il/index.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bartongroup/Proteus",
+      "final": "https://github.com/bartongroup/Proteus",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.proteus.cs.huji.ac.il/index.php",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.proteus.cs.huji.ac.il/index.php",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8117,
+    "output_tokens": 617
+  }
+}

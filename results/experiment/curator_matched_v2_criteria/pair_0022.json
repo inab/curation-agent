@@ -1,0 +1,131 @@
+{
+  "pair_id": "alignlib/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A (alignlib on SourceForge) explicitly states the project moved to github.com/AndreasHeger/alignlib, and record B's home, dev_url and repository all point to that same GitHub repo, where alignlib-lite 0.3 is packaged from the same codebase by the same author (Andreas Heger). The bioconda alignlib-lite recipe is a distribution of the same underlying alignlib library.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://alignlib.sourceforge.io/",
+      "finding": "The SourceForge alignlib project page states 'Alignlib has moved to github (https://github.com/AndreasHeger/alignlib)'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/alignlib-lite/meta.yaml",
+      "finding": "The alignlib-lite bioconda recipe sets home and dev_url to https://github.com/AndreasHeger/alignlib and docs_url to https://sourceforge.net/projects/alignlib, linking both records to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/AndreasHeger/alignlib",
+      "finding": "The GitHub repo AndreasHeger/alignlib is the C++ sequence-alignment library with Cython/Python bindings (commit '{AH} increase versions to 0.3' matching alignlib-lite 0.3), sole contributor Andreas Heger, GPL-2.0 license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "Record A describes alignlib as a C++ library for protein sequence alignment with Python exports, matching the GitHub repo's README and alignlib-lite's wrapper purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B is the 'alignlib-lite' Python wrapper package rather than the C++ library itself, so the two records describe related but not identically scoped artifacts; the underlying project, author, repository and purpose are shared, but no explicit author statement equating 'alignlib' and 'alignlib-lite' was found."
+  ],
+  "criterion": 2,
+  "seconds": 135.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/AndreasHeger/alignlib",
+      "loaded": true,
+      "final": "https://github.com/AndreasHeger/alignlib",
+      "status": 200
+    },
+    {
+      "requested": "https://alignlib.sourceforge.io/",
+      "loaded": true,
+      "final": "https://alignlib.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://alignlib.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/alignlib/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/alignlib-lite",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/alignlib-lite",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/alignlib-lite/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/alignlib-lite/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/AndreasHeger/alignlib",
+      "final": "https://github.com/AndreasHeger/alignlib",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://alignlib.sourceforge.io/",
+      "final": "https://alignlib.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "final": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/alignlib-lite",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/alignlib-lite",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/alignlib-lite/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/alignlib-lite/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/bioconda/bioconda-recipes/master/recipes/alignlib-lite/meta.yaml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 58834,
+    "output_tokens": 2761
+  }
+}

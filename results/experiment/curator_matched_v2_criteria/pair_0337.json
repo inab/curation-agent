@@ -1,0 +1,84 @@
+{
+  "pair_id": "fur/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A describes \"fur\" from github.com/evolbioinf/fur (Find Unique Regions for diagnostic PCR marker discovery), and the GitHub repository has release tag v4.3, exactly matching record B's Galaxy wrapper version \"4.3+galaxy0\". The \"+galaxy0\" suffix indicates a Galaxy wrapper of the same underlying tool, so the two records are the same software distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A is the bio.tools entry for fur, linking to https://github.com/evolbioinf/fur and describing a tool that finds sequence regions common to targets and absent from neighbors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/evolbioinf/fur",
+      "finding": "The GitHub repository describes fur as 'Find Unique Regions', matching record A's description, with authors Haubold et al.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EvolBioInf/fur/tags",
+      "finding": "The repository has release tags v2.4 through v4.4, including v4.3, matching record B's version 4.3+galaxy0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B is a Galaxy tool named fur at version 4.3+galaxy0; the '+galaxy0' suffix denotes a Galaxy wrapper around an underlying package version.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains only name, version and labels with no description, homepage or repository link, so identification relies on the name and matching version number.",
+    "The Galaxy toolshed entry for fur was not directly inspected, so the link between the Galaxy wrapper and evolbioinf/fur is inferred rather than directly documented."
+  ],
+  "criterion": 2,
+  "seconds": 30.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/evolbioinf/fur",
+      "loaded": true,
+      "final": "https://github.com/evolbioinf/fur",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/EvolBioInf/fur/tags",
+      "loaded": true,
+      "final": "https://github.com/EvolBioInf/fur/tags",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/evolbioinf/fur",
+      "final": "https://github.com/evolbioinf/fur",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/EvolBioInf/fur/tags",
+      "final": "https://github.com/EvolBioInf/fur/tags",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/evolbioinf/fur/tags",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 21275,
+    "output_tokens": 1517
+  }
+}

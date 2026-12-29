@@ -1,0 +1,87 @@
+{
+  "pair_id": "gnat/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Despite sharing the name \"GNAT\", record A is a Java library/web service for gene mention normalization (Hakenberg et al., SourceForge project \"gnat\"), while record B is the MATLAB-based Glycosylation Network Analysis Toolbox (Liu/Puri/Neelamegham, SourceForge project \"gnatmatlab\") for glycan network — different functionality, authors, and repositories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://gnat.sourceforge.net/",
+      "finding": "Record A's project page describes a Java library and web service for gene/protein NER and normalization linking to Entrez Gene, with publications by Hakenberg et al., hosted on SourceForge project 'gnat'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://gnatmatlab.sourceforge.net/",
+      "finding": "Record B's project page describes GNAT (Glycosylation Network Analysis Toolbox), a MATLAB/Java toolbox for glycan structures and glycosylation reaction networks, supported by Gang Liu and Sriram Neelamegham, hosted on SourceForge project 'gnatmatlab'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (repository, download)",
+      "finding": "Record A points to sourceforge.net/projects/gnat; record B points to sourceforge.net/projects/gnatmatlab — distinct SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and citation",
+      "finding": "Record B's citation is 'Glycosylation Network Analysis Toolbox (GNAT)' by Liu, Puri and Neelamegham, Bioinformatics 2013, matching the gnatmatlab page and unrelated to A's gene-normalization software.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://gnat.sourceforge.net/",
+      "loaded": true,
+      "final": "http://gnat.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://gnat.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://gnat.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://gnatmatlab.sourceforge.net/",
+      "loaded": true,
+      "final": "http://gnatmatlab.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://gnatmatlab.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://gnatmatlab.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://gnat.sourceforge.net/",
+      "final": "http://gnat.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://gnatmatlab.sourceforge.net/",
+      "final": "http://gnatmatlab.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6411,
+    "output_tokens": 622
+  }
+}

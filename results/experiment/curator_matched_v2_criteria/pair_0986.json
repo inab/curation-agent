@@ -1,0 +1,90 @@
+{
+  "pair_id": "superhirn/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SuperHirn, a label-free LC-MS quantitation tool developed in the Aebersold group; the SourceForge project (record A) and the bio.tools entry (record B) share the same name, purpose and near-identical description, and the bio.tools web link (proteomecenter wiki) is the distribution/documentation page for the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "'SuperHirn is a novel tool to quantitatively analyze LC-MS data sets in a label-free approach', developed by the group of Prof. Ruedi Aebersold at ETH Zurich.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "'The tool is a novel tool to quantitatively analyze multi dimensional LC-MS data in a label-free approach' — same tool name and purpose, matching the SourceForge description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/superhirn",
+      "finding": "SourceForge project page confirms SuperHirn is the LC-MS label-free analysis tool from the Aebersold group, registered 2010, written in C++.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web link",
+      "finding": "The bio.tools record links to the proteomecenter wiki page for SuperHirn, the tool's distribution/documentation site.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The proteomecenter.org wiki page could not be opened to directly confirm it points to the same SourceForge codebase, but the shared name, description and purpose make this a well-supported match."
+  ],
+  "criterion": 2,
+  "seconds": 13.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://superhirn.sourceforge.io/",
+      "loaded": true,
+      "final": "https://superhirn.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://superhirn.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/superhirn/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/superhirn",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/superhirn",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/superhirn",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/superhirn/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://superhirn.sourceforge.io/",
+      "final": "https://superhirn.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/superhirn",
+      "final": "https://sourceforge.net/projects/superhirn",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8777,
+    "output_tokens": 622
+  }
+}

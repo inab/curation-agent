@@ -1,0 +1,58 @@
+{
+  "pair_id": "pulchra/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PULCHRA, a tool for all-atom reconstruction and refinement of reduced protein models, at the same version (3.06, with the Galaxy record's \"+galaxy0\" suffix indicating only a wrapper revision). The Galaxy record is a wrapper of the same underlying tool distributed via Bioconda.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.pirx.com/pulchra/",
+      "finding": "The upstream PULCHRA homepage confirms it is a command-line tool for all-atom reconstruction and refinement of reduced protein models, version 3.06, distributed under the MIT license by Piotr Rotkiewicz.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A (bioconda_recipes) description",
+      "finding": "A is PULCHRA v3.06, MIT license, described as 'all-atom reconstruction and refinement of reduced protein models', matching the upstream tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B (galaxy_metadata)",
+      "finding": "B is PULCHRA v3.06+galaxy0 with label 'PULCHRA reconstruction of all atom proteins', the same tool and version wrapped for Galaxy.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy metadata record provides no explicit link back to the Bioconda recipe or upstream homepage, so the connection relies on matching name, version, purpose and label."
+  ],
+  "criterion": 2,
+  "seconds": 10.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.pirx.com/pulchra/",
+      "loaded": true,
+      "final": "https://www.pirx.com/pulchra/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.pirx.com/pulchra/",
+      "final": "https://www.pirx.com/pulchra/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4491,
+    "output_tokens": 508
+  }
+}

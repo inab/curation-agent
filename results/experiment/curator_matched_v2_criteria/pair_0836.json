@@ -1,0 +1,64 @@
+{
+  "pair_id": "rnashapes/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web link (http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes) and record B's homepage (https://bibiserv.cebitec.uni-bielefeld.de/rnashapes) both point to the RNAshapes web service at Bielefeld, and the Bioconda/Galaxy packages in B describe the same RNAshape abstraction tool with overlapping version numbers (3.3.0 appears in both records).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's homepage is http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes, the RNAshapes web service.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "B lists https://bibiserv.cebitec.uni-bielefeld.de/rnashapes as homepage, the same RNAshapes Bielefeld service.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "finding": "The Bioconda rnashapes recipe links its homepage to bibiserv.cebitec.uni-bielefeld.de/rnashapes and describes RNA shape abstraction, matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version; Record B versions",
+      "finding": "Version 3.3.0 appears in both records, consistent with the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks author and repository information; the link to bibiserv2.cebitec.uni-bielefeld.de was not directly verified (server may be retired)."
+  ],
+  "criterion": 2,
+  "seconds": 12.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "final": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6888,
+    "output_tokens": 619
+  }
+}

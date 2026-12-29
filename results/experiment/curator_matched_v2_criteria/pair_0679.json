@@ -1,0 +1,94 @@
+{
+  "pair_id": "pdbtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Mike Harms' pdbtools (code.google.com/p/pdb-tools, moved to github.com/harmslab/pdbtools), authored by Mike Harms with a description and version history matching that project. Record B is the separate haddocking/pdb-tools project (Bonvin/Rodrigues et al., Utrecht), which is an independent codebase for PDB manipulation despite the similar name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://code.google.com/p/pdb-tools/",
+      "finding": "The Google Code project is Mike Harms' pdbTools; archive notes it moved to github.com/harmslab/pdbtools; project owner Mike Harms, GPL v3.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/harmslab/pdbtools",
+      "finding": "Harmslab/pdbtools is Mike Harms' toolset for manipulating wwPDB macromolecule structure files (Python/Fortran, GPL-3.0); Record A's description and version 0.2.1 match this project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository/authors",
+      "finding": "Record B is haddocking/pdb-tools with authors Brian Jiménez-García, Alexandre Bonvin, João Rodrigues, etc., Apache-2.0 license, web at haddocking.github.io/pdb-tools — a distinct project and development team.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools metadata mixes Harms' project with an unknown author, but its web and documentation links unambiguously point to the Harms project, which shares no repository, authors, or code with the haddocking project."
+  ],
+  "criterion": 1,
+  "seconds": 24.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://code.google.com/p/pdb-tools/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/pdb-tools/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/harmslab/pdbtools",
+      "loaded": true,
+      "final": "https://github.com/harmslab/pdbtools",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/haddocking/pdb-tools/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/haddocking/pdb-tools/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/haddocking/pdb-tools/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://code.google.com/p/pdb-tools/",
+      "final": "https://code.google.com/archive/p/pdb-tools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/harmslab/pdbtools",
+      "final": "https://github.com/harmslab/pdbtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/haddocking/pdb-tools/blob/main/README.md",
+      "final": "https://github.com/haddocking/pdb-tools/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 12759,
+    "output_tokens": 1057
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "tttrlib/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The PyPI package tttrlib (record A's primary URL) explicitly lists github.com/fluorescence-tools/tttrlib (and the case-variant Fluorescence-Tools) as its repository, which is exactly the repository of record B; the PyPI/GitHub pages share the same description, docs (docs.peulen.xyz/tttrlib), maintainer tpeulen (Thomas-Otavio Peulen), and citation of the Bioinformatics btaf025 paper matching record A's description. Both records identify the same tttrlib project by Thomas-Otavio Peulen.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web: https://pypi.org/project/tttrlib/; Record B repository: https://github.com/fluorescence-tools/tttrlib",
+      "finding": "The PyPI page for tttrlib lists repository github.com/fluorescence-tools/tttrlib and github.com/Fluorescence-Tools/tttrlib — identical to record B's repositories, linking A's PyPI package directly to B's GitHub project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/tttrlib/",
+      "finding": "PyPI page describes tttrlib as a file-agnostic library for TTTR data, cites 'tttrlib: modular software for integrating fluorescence spectroscopy, imaging, and molecular modeling' (Bioinformatics 41(2): btaf025, 2025) — matching record A's description and authors (Thomas-Otavio Peulen, Katrin G. Heinze).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fluorescence-tools/tttrlib",
+      "finding": "GitHub repo (both case variants resolve to the same repository) contains the identical README text as the PyPI description, license BSD-3-Clause, maintainer tpeulen, docs at docs.peulen.xyz/tttrlib, and mirrors the same citation — matching both record A's biotools description and record B's content.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/tttrlib/",
+      "finding": "PyPI record 0.26.2 has tpeulen as sole maintainer, consistent with record B's author 'tpeulen' and record A's Thomas-Otavio Peulen.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 95.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/tttrlib/",
+      "loaded": true,
+      "final": "https://pypi.org/project/tttrlib/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/fluorescence-tools/tttrlib",
+      "loaded": true,
+      "final": "https://github.com/fluorescence-tools/tttrlib",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/tttrlib/",
+      "final": "https://pypi.org/project/tttrlib/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/fluorescence-tools/tttrlib",
+      "final": "https://github.com/fluorescence-tools/tttrlib",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14794,
+    "output_tokens": 893
+  }
+}

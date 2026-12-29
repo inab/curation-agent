@@ -1,0 +1,46 @@
+{
+  "pair_id": "sidr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same readthedocs.io documentation site, describe the same tool (classification of NGS/DNA reads using decision tree models), and share the author Janna Fierst (jlfierst@ua.edu). Record B is the bioconda/GitHub packaging of the tool that record A describes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.web / B.web",
+      "finding": "Both records link to https://sidr.readthedocs.io/ as the tool's documentation site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description / B.description",
+      "finding": "Both describe a tool that classifies NGS/DNA reads using Decision Tree models (A: filters NGS data by target organism via Decision Tree classification; B: 'Sequence Idenification using Decision tRees; classify DNA reads using machine learning').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.authors / B.authors",
+      "finding": "Both records list Janna L. Fierst (jlfierst@ua.edu) as an author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.repository",
+      "finding": "Record B's GitHub repository (github.com/damurdock/SIDR) hosts the source code distributed via bioconda and PyPI, matching record A's bio.tools entry for the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 8.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2233,
+    "output_tokens": 432
+  }
+}

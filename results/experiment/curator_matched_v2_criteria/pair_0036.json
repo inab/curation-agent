@@ -1,0 +1,78 @@
+{
+  "pair_id": "antarna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe AntaRNA, the ant-colony-optimization RNA inverse folding tool by Robert Kleinkauf and the Backofen group at University Freiburg. Record B's toolshed/bioconda/GitHub versions include the 1.1.x series matching record A's version 1.1.2, and the GitHub repository (RobertKleinkauf/antarna) presents v2.0 \"antaRNAdp\" as an extension of the same antaRNA codebase, with matching purpose, authors, and publications.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/RobertKleinkauf/antarna",
+      "finding": "The GitHub repository is authored by Robert Kleinkauf (record B's author and contributor to record A), describes antaRNA/antaRNAdp as an ant-colony-optimization RNA inverse folding tool extended from antaRNA, and cites the same publications referenced by record A's web server.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://rna.informatik.uni-freiburg.de/AntaRNA/",
+      "finding": "The Freiburg web server (record A's web link) states it computes results with AntaRNA version 1.1.2 and cites the Kleinkauf/Backofen publications also listed in the GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version list",
+      "finding": "Record B lists versions v1.1, v1.1.4–v1.1.8 and v2.0.x, so the 1.1.2 version in record A falls within the same version series of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A and B describe the same purpose: multi-objective / ant-colony-optimization-based RNA inverse folding and sequence design.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists only the web-server version (1.1.2) without a direct code repository link, so the identity of the underlying source distributions relies on matching name, purpose, authors, and version series."
+  ],
+  "criterion": 3,
+  "seconds": 17.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/RobertKleinkauf/antarna",
+      "loaded": true,
+      "final": "https://github.com/RobertKleinkauf/antarna",
+      "status": 200
+    },
+    {
+      "requested": "http://rna.informatik.uni-freiburg.de/AntaRNA/",
+      "loaded": true,
+      "final": "http://rna.informatik.uni-freiburg.de/AntaRNA/Input.jsp;jsessionid=03EEB9500C98EAEB181C0EC7E5BA237F",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/RobertKleinkauf/antarna",
+      "final": "https://github.com/RobertKleinkauf/antarna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/AntaRNA/",
+      "final": "http://rna.informatik.uni-freiburg.de/AntaRNA/Input.jsp;jsessionid=03EEB9500C98EAEB181C0EC7E5BA237F",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10731,
+    "output_tokens": 942
+  }
+}

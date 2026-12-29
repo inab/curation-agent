@@ -1,0 +1,121 @@
+{
+  "pair_id": "ngsrelate/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub ANGSD/NgsRelate README (record B) explicitly links to the old popgen.dk NgsRelate wiki page (record A's web URL, http://www.popgen.dk/software/index.php?title=NgsRelate&oldid=694) as \"the old version\" of the same tool, and both records give the same purpose (relatedness inference from NGS data using genotype likelihoods) with Ida Moltke as a shared author/contact. The popgen.dk page is simply the original hosting of the same software now hosted on GitHub and distributed via Bioconda.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ANGSD/NgsRelate",
+      "finding": "README states 'For the old version please use this link: http://www.popgen.dk/software/index.php?title=NgsRelate&oldid=694', i.e., the popgen.dk page listed in record A is the original wiki of the same tool now hosted at ANGSD/NgsRelate.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ANGSD/NgsRelate",
+      "finding": "README describes NgsRelate as used 'to infer relatedness... from low coverage Next Generation Sequencing (NGS) data by using genotype likelihoods instead of called genotypes', matching record A's description word-for-word.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ANGSD/NgsRelate",
+      "finding": "Contacts thorfinn@binf.ku.dk, k.hanghoej@snm.ku.dk, and ida@binf.ku.dk include Ida Moltke (ida@binf.ku.dk), the author listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ngsrelate/README.html",
+      "finding": "Bioconda package ngsrelate links to doi:10.1093/gigascience/giz034, the same v2 publication referenced in the GitHub README, confirming the GitHub/bioconda records concern the same NgsRelate project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The popgen.dk URL in record A is dead/unavailable, so its exact page content could not be directly inspected; the link is instead established via the GitHub README's reference to the same URL."
+  ],
+  "criterion": 2,
+  "seconds": 38.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.popgen.dk/software/index.php/NgsRelate",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.popgen.dk/software/index.php/NgsRelate"
+    },
+    {
+      "requested": "http://www.popgen.dk/software/index.php/NgsRelate",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ANGSD/NgsRelate/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ANGSD/NgsRelate/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ANGSD/NgsRelate/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ANGSD/NgsRelate",
+      "loaded": true,
+      "final": "https://github.com/ANGSD/NgsRelate",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/ngsrelate/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ngsrelate/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.popgen.dk/software/index.php/NgsRelate",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.popgen.dk/software/index.php/NgsRelate",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ANGSD/NgsRelate/blob/main/README.md",
+      "final": "https://github.com/ANGSD/NgsRelate/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ANGSD/NgsRelate",
+      "final": "https://github.com/ANGSD/NgsRelate",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ngsrelate/README.html",
+      "final": "https://bioconda.github.io/recipes/ngsrelate/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 19395,
+    "output_tokens": 1174
+  }
+}

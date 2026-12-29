@@ -1,0 +1,118 @@
+{
+  "pair_id": "selenoprofiles/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the selenoprofiles software by Marco Mariotti: record B points to the GitHub repo for selenoprofiles v3, whose README explicitly states \"this software is deprecated. Use its latest version: selenoprofiles4\" (https://github.com/marco-mariotti/selenoprofiles4), while record A's documentation points to selenoprofiles4.readthedocs.io and its web link hosts predictions generated with selenoprofiles v4.5.7. This is a directly documented version-succession relationship within the same software entity, so the v3/v4 version difference does not distinguish them.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/marco-mariotti/selenoprofiles (README)",
+      "finding": "The README for record B's repository states: 'NOTE this software is deprecated. Use its latest version: https://github.com/marco-mariotti/selenoprofiles4', directly documenting that B's selenoprofiles3 is an earlier version of the same selenoprofiles software as v4 (record A's docs).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://selenoprofiles4.readthedocs.io/",
+      "finding": "Record A's documentation site describes 'Selenoprofiles ... a profile-based gene finding pipeline specialized in selenoprotein and selenocysteine machinery', copyright 2023 Marco Mariotti — matching B's author and functionality ('pipeline for profile-based protein finding in genomes').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://mariottigenomicslab.bio.ub.edu/selenoprofiles_data/selenoprofiles_predictions/",
+      "finding": "Record A's web link is a directory of selenoprofiles selenoprotein predictions generated with SP_v4.5.7 (folder name 'Ensembl_v108.SP_v4.5.7.141125'), tying A to the v4 tool referenced by B's repository README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and authors",
+      "finding": "B's repository README cites Santesmasses, Mariotti & Guigó (2018) 'Selenoprofiles: A Computational Pipeline for Annotation of Selenoproteins' and Mariotti & Guigó (2010), the same software lineage documented at A's readthedocs site.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks an explicit repository or version field, so its tie to the selenoprofiles4/v4 tool rests on its documentation URL (selenoprofiles4.readthedocs.io) and the v4 predictions hosted at its web link rather than on an explicit version statement within the record itself."
+  ],
+  "seconds": 170.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://selenoprofiles4.readthedocs.io/",
+      "loaded": true,
+      "final": "https://selenoprofiles4.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/marco-mariotti/selenoprofiles/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/marco-mariotti/selenoprofiles/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/marco-mariotti/selenoprofiles/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/marco-mariotti/selenoprofiles",
+      "loaded": true,
+      "final": "https://github.com/marco-mariotti/selenoprofiles",
+      "status": 200
+    },
+    {
+      "requested": "https://mariottigenomicslab.bio.ub.edu/selenoprofiles_data/selenoprofiles_predictions/",
+      "loaded": true,
+      "final": "https://mariottigenomicslab.bio.ub.edu/selenoprofiles_data/selenoprofiles_predictions/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://selenoprofiles4.readthedocs.io/",
+      "final": "https://selenoprofiles4.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/marco-mariotti/selenoprofiles/blob/main/README.md",
+      "final": "https://github.com/marco-mariotti/selenoprofiles/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/marco-mariotti/selenoprofiles",
+      "final": "https://github.com/marco-mariotti/selenoprofiles",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://mariottigenomicslab.bio.ub.edu/selenoprofiles_data/selenoprofiles_predictions/",
+      "final": "https://mariottigenomicslab.bio.ub.edu/selenoprofiles_data/selenoprofiles_predictions/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/marco-mariotti/selenoprofiles/main/README.md",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 19999,
+    "output_tokens": 2020
+  }
+}

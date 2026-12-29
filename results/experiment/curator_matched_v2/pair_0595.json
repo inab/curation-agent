@@ -1,0 +1,107 @@
+{
+  "pair_id": "msdb/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a microsatellite/MLVA/CRISPR database suite hosted at minisatellites.u-psud.fr, while record B describes MSdb, a human musculoskeletal expression atlas at msdb.org.cn with a WanluLiuLab GitHub repository — different software with different domains, websites, and purposes despite the shared \"MSdb\" label.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is an annotated database of bacterial microsatellites tools: MICAS Microsatellite Analysis Server, MLVA databases, CRISPRCasdb, with focus on viruses of microbes and bacterial pathogen epidemiology.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is an integrated expression atlas of the human musculoskeletal system hosted at https://www.msdb.org.cn/.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/WanluLiuLab/MSdb",
+      "finding": "The B repository wanluliuLab/MSdb exists and is a Python code repo tied to the WanluLiuLab/MSdb name; no connection to microsatellites or A's u-psud.fr site.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://minisatellites.u-psud.fr/",
+      "finding": "A's website was unreachable, but the metadata's domain (u-psud.fr, a French university) and content (microsatellites) bear no overlap with B's Chinese musculoskeletal atlas.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's website (minisatellites.u-psud.fr) could not be accessed.",
+    "B's website (msdb.org.cn) could not be accessed; B's content is confirmed via metadata and its GitHub repository only."
+  ],
+  "seconds": 48.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://minisatellites.u-psud.fr/",
+      "loaded": true,
+      "final": "http://minisatellites.u-psud.fr/",
+      "status": 502
+    },
+    {
+      "requested": "http://minisatellites.u-psud.fr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.msdb.org.cn/",
+      "loaded": false,
+      "error": "Page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "requested": "https://www.msdb.org.cn/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/wanluliuLab/MSdb",
+      "loaded": true,
+      "final": "https://github.com/wanluliuLab/MSdb",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://minisatellites.u-psud.fr/",
+      "final": "http://minisatellites.u-psud.fr/",
+      "status": 502,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_502",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.msdb.org.cn/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Timeout 30000ms exceeded.",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/wanluliuLab/MSdb",
+      "final": "https://github.com/wanluliuLab/MSdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 6460,
+    "output_tokens": 702
+  }
+}

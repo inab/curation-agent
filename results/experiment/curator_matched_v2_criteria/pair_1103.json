@@ -1,0 +1,72 @@
+{
+  "pair_id": "vsolassobag/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same VSOLassoBag R package: record A is the Bioconductor package and record B is its bio.tools entry, whose homepage (seqworld.com/VSOLassoBag) documents the identical variable-selection LASSO bagging tool with the same version (0.99.0), overlapping authors (Liang, Wang, Zhao, Zhang), GPL-3 license, and the same publication, with source at github.com/likelet/VSOLassoBag.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://seqworld.com/VSOLassoBag/",
+      "finding": "The seqworld homepage describes VSOLassoBag, a variable-selection oriented LASSO bagging algorithm for omics biomarker discovery, matching the Bioconductor record's description; session info shows VSOLassoBag_0.99.0, the same version as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://seqworld.com/VSOLassoBag/",
+      "finding": "Page cites Liang J, Wang C, Zhang D, ... Zhao Q (2023) VSOLassoBag, matching the author lists in both records, and links to the GitHub source github.com/likelet/VSOLassoBag.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors/Description/Version fields of records A and B",
+      "finding": "Both records share the VSOLassoBag name, GPL-3 license, same description purpose, and overlapping authors including Qi Zhao and Jiaqi Liang; record A version 0.99.0 matches the version used on the seqworld homepage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor landing page for VSOLassoBag was not directly accessible (redirected to a removed-packages page), so the Bioconductor record's content was confirmed via the shared homepage rather than Bioconductor itself."
+  ],
+  "criterion": 2,
+  "seconds": 25.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/VSOLassoBag",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://seqworld.com/VSOLassoBag/",
+      "loaded": true,
+      "final": "https://seqworld.com/VSOLassoBag/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/VSOLassoBag",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://seqworld.com/VSOLassoBag/",
+      "final": "https://seqworld.com/VSOLassoBag/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16141,
+    "output_tokens": 693
+  }
+}

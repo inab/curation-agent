@@ -1,0 +1,89 @@
+{
+  "pair_id": "lisica/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the ligand-based virtual screening software LiSiCA (\"lisica\"): record A is the SourceForge distribution and record B is the Galaxy toolshed wrapper/metadata of the same tool, with matching names (lisica / LiSiCA) and matching functionality (ligand-based virtual screening). This is an inferred match based on corroborating, distinctive details across the records, since the project pages could not be retrieved directly.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "A is named 'lisica' and described as software for 2D and 3D ligand-based virtual screening using a fast maximum clique algorithm, distributed on SourceForge.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/labels/description",
+      "finding": "B is named 'lisica' with label 'LiSiCA' (sources galaxy_metadata and tool), described as 'A Software for Ligand-Based Virtual Screening', version 1.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository vs Record B sources",
+      "finding": "A's repository is the SourceForge project 'lisica'; B is a Galaxy toolheed wrapper record for the same-named tool, i.e., a distribution channel for the same software rather than a distinct entity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The supplied URLs (https://lisica.sourceforge.io/ and https://sourceforge.net/projects/lisica) redirected to SourceForge's generic Bio-Informatics Software browse listing, so the project page itself (authors, versions, repository links) could not be inspected.",
+    "No direct cross-reference (e.g., a Galaxy toolshed page or tool description citing the SourceForge project) could be retrieved to explicitly connect the two records."
+  ],
+  "seconds": 35.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://lisica.sourceforge.io/",
+      "loaded": true,
+      "final": "https://lisica.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://lisica.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lisica",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/lisica",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lisica",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://lisica.sourceforge.io/",
+      "final": "https://lisica.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/lisica",
+      "final": "https://sourceforge.net/projects/lisica",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://sourceforge.net/projects/lisica/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 26726,
+    "output_tokens": 1672
+  }
+}

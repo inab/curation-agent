@@ -1,0 +1,79 @@
+{
+  "pair_id": "xs/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe XS, a FASTQ read simulator by Diogo Pratas. The GitHub repository pratas/xs (record B) cites \"Pratas, D., Pinho, A. J., & Rodrigues, J. M. R. (2014). XS: a FASTQ read simulator\", matching record A's tool name, description and author; record A's homepage points to the same software hosted at the University of Avebioinformatics UA page, while record B packages it via Bioconda. Both are the same tool distributed through different channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/pratas/xs",
+      "finding": "GitHub repository 'xs' by user 'pratas' is described as 'A FASTQ read simulator', cites Pratas et al. 2014 'XS: a FASTQ read simulator' and is written in C with GPL-3.0 license",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools)",
+      "finding": "Name 'xs', description 'FASTQ read simulator', author Diogo Pratas, web link http://bioinformatics.ua.pt/software/xs/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (bioconda/github)",
+      "finding": "Name 'xs-sim', description 'A FASTQ read simulator', author Pratas, repository https://github.com/pratas/xs",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The homepage http://bioinformatics.ua.pt/software/xs/ from record A is inaccessible, so no direct cross-link between the two records could be verified."
+  ],
+  "criterion": 2,
+  "seconds": 17.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/pratas/xs",
+      "loaded": true,
+      "final": "https://github.com/pratas/xs",
+      "status": 200
+    },
+    {
+      "requested": "http://bioinformatics.ua.pt/software/xs/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://bioinformatics.ua.pt/software/xs/"
+    },
+    {
+      "requested": "http://bioinformatics.ua.pt/software/xs/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/pratas/xs",
+      "final": "https://github.com/pratas/xs",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioinformatics.ua.pt/software/xs/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://bioinformatics.ua.pt/software/xs/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8520,
+    "output_tokens": 617
+  }
+}

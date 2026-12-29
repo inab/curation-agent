@@ -1,0 +1,78 @@
+{
+  "pair_id": "riblast/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RIblast, the ultrafast RNA-RNA interaction prediction software: A's documentation links directly to fukunagatsu/RIblast (B's repository), the GitHub README matches A's description and authors (Fukunaga/Hamada publication), and both list MIT license with overlapping author sets (Tsukasa Fukunaga; amatria appears as a contributor on the repo).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "A cites https://github.com/fukunagatsu/RIblast as its documentation, the same repository B identifies as its repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fukunagatsu/RIblast",
+      "finding": "README describes RIblast as ultrafast RNA-RNA interaction prediction software using seed-and-extension, citing Fukunaga & Hamada, Bioinformatics 2017 (btx287), matching A's description and authors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/riblast/README.html",
+      "finding": "Bioconda riblast package have fukunagatsu/RIblast as homepage and MIT license, matching both records' license and B's recipe source.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the name riblast/RIblast, describe identical functionality, share the MIT license, and list Tsukasa Fukunaga (Waseda) among authors; B additionally lists amatria, who is a contributor on the fukunagatsu/RIblast repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's Web field points to https://funpopgen.github.io/veqtl-mapper/, an unrelated project page (apparent metadata error), which was not resolvable as evidence for either identity.",
+    "Minor spelling discrepancies in A's author names ('Tsukasa Fukunag') appear to be typographical errors."
+  ],
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/fukunagatsu/RIblast",
+      "loaded": true,
+      "final": "https://github.com/fukunagatsu/RIblast",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/riblast/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/riblast/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fukunagatsu/RIblast",
+      "final": "https://github.com/fukunagatsu/RIblast",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/riblast/README.html",
+      "final": "https://bioconda.github.io/recipes/riblast/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10744,
+    "output_tokens": 787
+  }
+}

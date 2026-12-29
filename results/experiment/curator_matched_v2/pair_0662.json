@@ -1,0 +1,78 @@
+{
+  "pair_id": "pandora/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the PANDORA web server at the Hebrew University of Jerusalem for biological analysis of gene, protein, or peptide sets, whereas record B is the Pandora command-line tool for pan-genome inference and genotyping with long/short reads (rmcolq/iqbal-lab-org, MIT-licensed, distributed via Bioconda). They share only the name \"pandora\" and differ in function, authors, platform, and distribution.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A identifies a web server integrating annotations for analysis of sets of genes, proteins or peptides, hosted at pandora.cs.huji.ac.il (Hebrew University).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repositories, license",
+      "finding": "B identifies a pan-genome inference and genotyping tool built in C++ (CMakeLists), MIT-licensed, from GitHub repos rmcolq/pandora and iqbal-lab-org/pandora with authors Zamin Iqbal and Leandro Ishi.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pandora/README.html",
+      "finding": "Bioconda recipe for 'pandora' describes 'Pan-genome inference and genotyping with long noisy or short accurate reads' with homepage rmcolq/pandora, matching record B's description and repositories.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The PANDORA web server site (http://www.pandora.cs.huji.ac.il/) was inaccessible, but record A's own description and host domain are sufficient to distinguish it from record B's genomics genotyping tool."
+  ],
+  "seconds": 14.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/pandora/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pandora/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.pandora.cs.huji.ac.il/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.pandora.cs.huji.ac.il/"
+    },
+    {
+      "requested": "http://www.pandora.cs.huji.ac.il/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/pandora/README.html",
+      "final": "https://bioconda.github.io/recipes/pandora/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.pandora.cs.huji.ac.il/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.pandora.cs.huji.ac.il/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5948,
+    "output_tokens": 652
+  }
+}

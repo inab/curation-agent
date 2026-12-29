@@ -1,0 +1,93 @@
+{
+  "pair_id": "steps/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the STEPS (STochastic Engine for Pathway Simulation) project: A's website http://steps.sourceforge.net/STEPS/default.php is a page of the same project whose root http://steps.sourceforge.net/ is B's web URL, and B's SourceForge project (sourceforge.net/projects/steps) links back to that site and describes the same stochastic reaction-diffusion simulator on 3D tetrahedral meshes. A is simply a version-agnostic record while B is the same tool pinned at version 4.0.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://steps.sourceforge.net/",
+      "finding": "The STEPS project site describes 'exact stochastic simulation of reaction-diffusion systems in arbitrarily complex 3D geometries' (matching A's description verbatim) and is titled 'STochastic Engine for Pathway Simulation', with version history spanning 3.0.0 through 5.x and a GitHub repository at CNS-OIST/STEPS.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/steps",
+      "finding": "The SourceForge project 'STochastic Engine for Pathway Simulation' carries B's exact description text ('Stochastic simulator for signaling pathways... 3D tetrahedral meshes'), links to the new GitHub repository CNS-OIST/STEPS, and points its web site to http://steps.sourceforge.net/ — the same site A references.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/download fields",
+      "finding": "B lists https://sourceforge.net/projects/steps as repository and download, which is the same STEPS SourceForge project whose site A's web/documentation URLs belong to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A labels; Record B labels 'STEPS 4.0'",
+      "finding": "A is labeled 'STEPS' (version unspecified) while B is 'steps_4.0', i.e., a specific release of the same tool — a version difference alone does not distinguish entities.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://steps.sourceforge.net/",
+      "loaded": true,
+      "final": "https://steps.sourceforge.net/STEPS/default.php.html",
+      "status": 200
+    },
+    {
+      "requested": "http://steps.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://steps.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://steps.sourceforge.net/STEPS/default.php.html",
+      "method": "plain_http",
+      "final": "https://steps.sourceforge.net/STEPS/default.php.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/steps",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/steps",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/steps",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/steps/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://steps.sourceforge.net/",
+      "final": "https://steps.sourceforge.net/STEPS/default.php.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/steps",
+      "final": "https://sourceforge.net/projects/steps",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7359,
+    "output_tokens": 706
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pair_id": "svviz/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's GitHub repository (svviz/svviz) explicitly links to svviz.github.io/svviz — the exact website record A lists — as the project's home page, and both records describe the same tool: a read visualizer for structural variants by Noah Spies with matching readthedocs documentation.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/svviz/svviz",
+      "finding": "The repository README names the project svviz, 'Read visualizer for structural variants', by Noah Spies, and links to http://svviz.github.io/svviz/ as the project site and http://svviz.readthedocs.io/ for documentation — the same web and documentation URLs used in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A description: 'Visualizes high-throughput sequencing data relevant to a structural variant. Only reads supporting the variant or the reference allele will be shown.' This matches the GitHub README text in record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B lists Noah Spies (nspies) as author, matching the GitHub contributors (nspies, apregier, gatoravi) and the project site developer 'Noah Spies'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/svviz/svviz",
+      "loaded": true,
+      "final": "https://github.com/svviz/svviz",
+      "status": 200
+    },
+    {
+      "requested": "http://svviz.github.io/svviz/",
+      "loaded": true,
+      "final": "http://svviz.github.io/svviz/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/svviz/svviz",
+      "final": "https://github.com/svviz/svviz",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://svviz.github.io/svviz/",
+      "final": "http://svviz.github.io/svviz/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7392,
+    "output_tokens": 515
+  }
+}

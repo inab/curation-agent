@@ -1,0 +1,61 @@
+{
+  "pair_id": "sspace/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a Galaxy toolshed wrapper named \"sspace\" (version 1.0.7) described simply as \"Scaffolder\", which matches record A's SSPACE scaffolding tool from Baseclear; a Galaxy wrapper of the same tool is the same software distributed via a different channel.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "SSPACE is a stand-alone scaffolder of pre-assembled contigs using paired-read data.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description/label",
+      "finding": "Galaxy tool 'sspace' v1.0.7 described as 'Scaffolder', labeled SSPACE, consistent with a Galaxy wrapper of the SSPACE scaffolder.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Baseclear SSPACE webpage listed in record A is no longer accessible, so the tool's current identity could not be independently confirmed.",
+    "Record B lacks documentation or homepage links that would confirm it wraps the Baseclear SSPACE tool rather than a similarly named scaffolder."
+  ],
+  "criterion": 2,
+  "seconds": 15.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "loaded": true,
+      "final": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "status": 404
+    },
+    {
+      "requested": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "final": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3540,
+    "output_tokens": 727
+  }
+}

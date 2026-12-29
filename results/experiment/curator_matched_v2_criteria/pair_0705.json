@@ -1,0 +1,42 @@
+{
+  "pair_id": "picardaddorreplacereadgroups/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Picard's AddOrReplaceReadGroups command: record A is the bio.tools entry for the Picard tool (documented at the Broad Institute GATK/Picard page), and record B is the Galaxy/ToolShed wrapper (devteam/picard repository) exposing the same Picard command with matching description and tool name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name and description",
+      "finding": "Both records use the identical tool name picard_AddOrReplaceReadGroups and describe the same function: adding/replacing read-group information in SAM/BAM files.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web link",
+      "finding": "Record A points to the Broad Institute's Picard documentation for AddOrReplaceReadGroups, identifying the underlying tool as Picard's command.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Web link",
+      "finding": "Record B is a Galaxy ToolShed wrapper (devteam/picard repository) for picard_AddOrReplaceReadGroups, i.e., a Galaxy interface to the same Picard command.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy wrapper page was not opened to verify its dependency on the Broad Picard suite; however, the matching tool name, description, and wrapper naming conventions make the identity clear."
+  ],
+  "criterion": 2,
+  "seconds": 8.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1961,
+    "output_tokens": 537
+  }
+}

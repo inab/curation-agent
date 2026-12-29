@@ -1,0 +1,52 @@
+{
+  "pair_id": "gprofiler/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the g:Profiler web service itself, while record B (gProfileR) is an R client package described on CRAN as an \"Interface to the 'g:Profiler' Toolkit\" — a separate codebase that queries the web service, not the service hosted elsewhere. Although both come from the same BIIT/University of Tartu group and B wraps A's functionality, they are distinct software artifacts.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/gProfileR/index.html",
+      "finding": "gProfileR is titled 'Interface to the g:Profiler Toolkit' and accesses the g:Profiler service at https://biit.cs.ut.ee/gprofiler/, i.e. it is a client of the web service described in record A, not the web service itself.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (Name, Description, Web)",
+      "finding": "Record A describes the public web server g:Profiler at biit.cs.ut.ee, whereas record B describes an R package distributed on CRAN with GPL-2.0 license, version 0.6.1/0.7.0 — different distributions and codebases.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The two projects share the same developer group and purpose (both deliver g:Profiler enrichment analysis), which could argue for treating them as parts of one toolkit; however, record A is the web service and record B is a standalone R client package, so they remain distinct software projects."
+  ],
+  "criterion": 1,
+  "seconds": 14.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cran.r-project.org/web/packages/gProfileR/index.html",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/gProfileR/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cran.r-project.org/web/packages/gProfileR/index.html",
+      "final": "https://cran.r-project.org/web/packages/gProfileR/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7340,
+    "output_tokens": 824
+  }
+}

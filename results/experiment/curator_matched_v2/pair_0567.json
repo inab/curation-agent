@@ -1,0 +1,91 @@
+{
+  "pair_id": "miner/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies the SourceForge \"Miner\" project, a C++ command-line tool for calculating the distribution of transcription factor pairs across a genome, while record B describes a University of North Carolina at Charlotte tool for identifying and visualizing phylogenetic motifs within multiple sequence alignments. The two descriptions point to entirely different functionalities and platforms despite the shared name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://miner.sourceforge.io/",
+      "finding": "The SourceForge project page confirms record A's tool: 'A tool to calculate distribution of transcription factor pairs across a genome', written in C++, command-line interface, maintained by morganx, last updated 2013.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's description ('calculate distribution of transcription factor pairs across a genome') matches the SourceForge Miner project exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description concerns phylogenetic motif identification and visualization within multiple sequence alignments — a distinct function from genome-wide transcription factor pair distribution.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "B links to a UNCC web server (coit-apple01.uncc.edu/MINER/), unrelated to the SourceForge project that A references.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The B record's website (http://coit-apple01.uncc.edu/MINER/) was inaccessible, so its hosting institution and tool details could not be directly verified.",
+    "No publication, author, or version information is available for either record to explicitly confirm or refute a connection beyond the shared name."
+  ],
+  "seconds": 29.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://miner.sourceforge.io/",
+      "loaded": true,
+      "final": "https://miner.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://miner.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/miner/",
+      "status": 200
+    },
+    {
+      "requested": "http://coit-apple01.uncc.edu/MINER/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://coit-apple01.uncc.edu/MINER/"
+    },
+    {
+      "requested": "http://coit-apple01.uncc.edu/MINER/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://miner.sourceforge.io/",
+      "final": "https://miner.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://coit-apple01.uncc.edu/MINER/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://coit-apple01.uncc.edu/MINER/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5311,
+    "output_tokens": 896
+  }
+}

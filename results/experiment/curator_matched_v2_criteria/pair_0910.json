@@ -1,0 +1,76 @@
+{
+  "pair_id": "sincei/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web link (https://sincei.readthedocs.io/) resolves to documentation for the sincei toolkit, whose source repository is github.com/bhardwaj-lab/sincei — the same repository and project as in record B (bioconda recipe / GitHub record). Descriptions, name and purpose all match.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Web field",
+      "finding": "Record A lists https://sincei.readthedocs.io/ as the project web page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sincei.readthedocs.io/en/stable/",
+      "finding": "The sincei documentation explicitly identifies its source repository as https://github.com/bhardwaj-lab/sincei and its installation channel as bioconda, and describes it as a user-friendly toolkit for QC, counting, clustering and plotting of single-cell (epi)genomics data — matching record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Repository/Web fields",
+      "finding": "Record B points to github.com/bhardwaj-lab/sincei, PyPI, bioconda and the readthedocs documentation, i.e. the same project pages.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description field",
+      "finding": "Record A describes sincei as a command-line toolkit for exploring single-cell epigenomic data from aligned reads, installable via Bioconda — consistent with record B's description and packaging.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sincei.readthedocs.io/",
+      "loaded": true,
+      "final": "https://sincei.readthedocs.io/en/stable/",
+      "status": 200
+    },
+    {
+      "requested": "http://sincei.rtfd.io/",
+      "loaded": true,
+      "final": "https://sincei.readthedocs.io/en/stable/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sincei.readthedocs.io/",
+      "final": "https://sincei.readthedocs.io/en/stable/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sincei.rtfd.io/",
+      "final": "https://sincei.readthedocs.io/en/stable/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8922,
+    "output_tokens": 572
+  }
+}

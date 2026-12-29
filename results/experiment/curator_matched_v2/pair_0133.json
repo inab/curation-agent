@@ -1,0 +1,63 @@
+{
+  "pair_id": "cdi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the CDC Chronic Disease Indicators (CDI) surveillance web tool, while record B describes the Bioconductor R package \"CDI\" (Clustering Deviation Index) for evaluating scRNA-seq clustering. They share only the coincidental acronym \"CDI\" and differ in authors, hosts, and functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is the CDC Chronic Disease Indicators tool providing national/state surveillance estimates for chronic diseases and risk factors, hosted at cdc.gov/cdi.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and repository fields",
+      "finding": "B is the Bioconductor R package CDI (bioconductor-cdi), versioned 1.0.2–1.9.3, hosted at git.bioconductor.org/packages/CDI and github.com/jichunxie/CDI.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "finding": "The Bioconductor page for CDI confirms it is 'Clustering Deviation Index (CDI)', an unsupervised metric for evaluating clustering of single-cell RNA-seq data, maintained by Jiyuan Fang with authors from Duke — unrelated to CDC chronic disease surveillance.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs. Record B authors",
+      "finding": "A lists Kathleen B. Watson (CDC) as author, whereas B lists Jiyuan Fang, Jichun Xie, Cliburn Chan, and other Duke/CUNY authors — no author overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's link (http://www.cdc.gov/cdi) was not independently opened; the identity of A as the CDC CDI tool rests on its own record metadata, which is unambiguous."
+  ],
+  "seconds": 13.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7643,
+    "output_tokens": 721
+  }
+}

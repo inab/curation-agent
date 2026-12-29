@@ -1,0 +1,72 @@
+{
+  "pair_id": "domino/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is DOMINO from the Universitat de Barcelona (Sánchez-Gracia/Rozas), a pipeline for developing informative molecular markers from NGS data, while record B is DOMINO from Shamir-Lab, an active module identification (AMI) algorithm for network omics analysis written in Python. They share only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.ub.edu/softevol/domino/",
+      "finding": "A's homepage describes DOMINO as a tool for informative molecular marker development from NGS data and alignments, by authors at Universitat de Barcelona, with a different GitHub repository (molevol-ub/DOMINO) and a Bioinformatics 2016 publication.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Shamir-Lab/DOMINO",
+      "finding": "B's repository describes DOMINO as an active module identification algorithm that takes a gene network and activity scores as input, developed by Shamir-Lab and associated with an MSB 2020 publication.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B author and description fields",
+      "finding": "The two records list entirely different author teams and purposes (marker development vs. AMI algorithm), with no overlapping repository, homepage or publication.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both projects use the same name DOMINO, which could cause confusion, but descriptions, authors and publications are fully distinct."
+  ],
+  "criterion": 1,
+  "seconds": 13.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Shamir-Lab/DOMINO",
+      "loaded": true,
+      "final": "https://github.com/Shamir-Lab/DOMINO",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ub.edu/softevol/domino/",
+      "loaded": true,
+      "final": "https://www.ub.edu/softevol/domino/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Shamir-Lab/DOMINO",
+      "final": "https://github.com/Shamir-Lab/DOMINO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ub.edu/softevol/domino/",
+      "final": "https://www.ub.edu/softevol/domino/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8831,
+    "output_tokens": 553
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "pair_id": "atlas2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records reference the same SourceForge project (https://sourceforge.net/projects/atlas2) — record A as repository/download, record B as documentation — and carry near-identical descriptions of the Atlas2 variant analysis suite. The live SourceForge page confirms this project, its description, and its \"Atlas2 Web Site\" link to the HGSC page (https://www.hgsc.bcm.edu/content/atlas2) that appears in record A, tying both records to the same entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/atlas2",
+      "finding": "The SourceForge project 'Atlas2' has the exact description quoted in both records (variant analysis for SNPs/indels in WECS data), is written in C and Ruby, and links its web site to https://www.hgsc.bcm.edu/content/atlas2, the URL listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B documentation field",
+      "finding": "Record B's documentation link https://sourceforge.net/projects/atlas2/file/ points to the same SourceForge project that record A lists as its repository and download source.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same software functionality in nearly identical wording ('suite of variant analysis tools specializing in the separation of true SNPs and insertions and deletions (indels) from sequencing and mapping errors in Whole Exome Capture Sequencing data').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The HGSC web pages listed in both records (https://www.hgsc.bcm.edu/content/atlas2 and https://www.hgsc.bcm.edu/software/atlas-2) were inaccessible, so identity rests on the shared SourceForge project and matching descriptions."
+  ],
+  "seconds": 14.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/atlas2",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/atlas2",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/atlas2",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/atlas2/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.hgsc.bcm.edu/software/atlas-2",
+      "loaded": true,
+      "final": "https://www.hgsc.bcm.edu/software/atlas-2",
+      "status": 404
+    },
+    {
+      "requested": "https://www.hgsc.bcm.edu/software/atlas-2",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.hgsc.bcm.edu/content/atlas2",
+      "loaded": true,
+      "final": "https://www.hgsc.bcm.edu/content/atlas2",
+      "status": 404
+    },
+    {
+      "requested": "https://www.hgsc.bcm.edu/content/atlas2",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/atlas2",
+      "final": "https://sourceforge.net/projects/atlas2",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://www.hgsc.bcm.edu/software/atlas-2",
+      "final": "https://www.hgsc.bcm.edu/software/atlas-2",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.hgsc.bcm.edu/content/atlas2",
+      "final": "https://www.hgsc.bcm.edu/content/atlas2",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10179,
+    "output_tokens": 686
+  }
+}

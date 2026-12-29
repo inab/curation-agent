@@ -1,0 +1,75 @@
+{
+  "pair_id": "haphpipe/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe HAPHPIPE, the viral haplotype/phylodynamics assembly pipeline from GW's Computational Biology Institute (gwcbi). The GitHub repository (record B) links its full User Guide to the docs site listed as record A's web URL, and the docs site explicitly points back to https://github.com/gwcbi/haphpipe, so the connection is directly documented.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://gwcbi.github.io/haphpipe_docs/",
+      "finding": "HAPHPIPE docs describe 'HAplotype and PHylodynamics pipeline for viral assembly, population genetics, and phylodynamics' (identical to B's description) and instruct users to reference the GitHub site https://github.com/gwcbi/haphpipe; the site is hosted under the gwcbi GitHub org, same as B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gwcbi/haphpipe README",
+      "finding": "The repository README states 'Our full User Guide is available here' linking to https://gwcbi.github.io/haphpipe_docs/, which is exactly record A's Web field.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records list Keylie M. Gibson (kmgibson@gwu.edu) among the people associated with the software, and B's contributor list (Maggie Steiner, Matthew Bendall) matches the User Guide contributors named on the docs site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://doi.org/10.3390/v12070758 linked from docs",
+      "finding": "The docs site links a validation paper, consistent with A's description of a validation study comparing HAPHPIPE with HyDRA and Geneious on HIV/HCV/SARS-CoV-2 data.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://gwcbi.github.io/haphpipe_docs/",
+      "loaded": true,
+      "final": "https://gwcbi.github.io/haphpipe_docs/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/gwcbi/haphpipe",
+      "loaded": true,
+      "final": "https://github.com/gwcbi/haphpipe",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gwcbi.github.io/haphpipe_docs/",
+      "final": "https://gwcbi.github.io/haphpipe_docs/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/gwcbi/haphpipe",
+      "final": "https://github.com/gwcbi/haphpipe",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11138,
+    "output_tokens": 695
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pair_id": "phosr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository linked from record A (PYangLab/PhosR) explicitly describes PhosR as a Bioconductor package and instructs installation via BiocManager::install(\"PhosR\"), the same package that record B distributes. The authors, license (GPL-3), descriptions, and citations are identical between the two records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/PYangLab/PhosR",
+      "finding": "README states PhosR is a Bioconductor package for comprehensive analysis of phosphoproteomic data, with identical functionality description, and provides BiocManager::install(\"PhosR\") installation instructions; author contact emails match (pengyi.yang@sydney.edu.au).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/PhosR",
+      "finding": "Bioconductor page for PhosR lists Pengyi Yang and Di Xiao as authors, GPL-3 license, and the same Cell Reports/STAR Protocols citations referenced in the GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name PhosR, GPL-3 license, author Pengyi Yang, and near-identical descriptions of processing and downstream analysis of phosphoproteomic data.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/PYangLab/PhosR",
+      "loaded": true,
+      "final": "https://github.com/PYangLab/PhosR",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/PhosR",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/PhosR.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/PYangLab/PhosR",
+      "final": "https://github.com/PYangLab/PhosR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/PhosR",
+      "final": "https://bioconductor.org/packages/release/bioc/html/PhosR.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13594,
+    "output_tokens": 499
+  }
+}

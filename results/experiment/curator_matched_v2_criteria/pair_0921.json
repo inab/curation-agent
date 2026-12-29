@@ -1,0 +1,64 @@
+{
+  "pair_id": "smalt/*__pair_3",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a Galaxy toolshed wrapper named \"smalt\" with version 0.7.6+galaxy1, i.e. a Galaxy packaging of SMALT 0.7.6, matching the SMALT aligner described in record A (SourceForge project \"smalt\", \"A mapper for DNA sequencing reads\", aligning reads to reference sequences).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record B version field",
+      "finding": "Version string 0.7.6+galaxy1 follows the Galaxy wrapper convention of underlying tool version 0.7.6 plus wrapper revision, indicating a Galaxy wrapper around SMALT.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B description fields",
+      "finding": "Both describe a read-mapping/alignment tool: A says SMALT aligns DNA sequencing reads with genomic reference sequences; B says it maps query reads (FASTA/FASTQ) onto reference sequences.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/smalt",
+      "finding": "SourceForge project smalt is 'A mapper for DNA sequencing reads' hosted at the Sanger Institute, matching the same tool and homepage link given in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no explicit link back to the SourceForge or Sanger SMALT project, so the connection is inferred from the matching name, purpose, and Galaxy version convention rather than a direct cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/smalt",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/smalt",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/smalt",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/smalt/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/smalt",
+      "final": "https://sourceforge.net/projects/smalt",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5839,
+    "output_tokens": 797
+  }
+}

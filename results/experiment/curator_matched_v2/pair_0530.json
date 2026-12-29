@@ -1,0 +1,106 @@
+{
+  "pair_id": "mdust/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify a tool named \"mdust\" implementing symmetric DUST masking of low-complexity DNA, which matches the DFCI Gene Indices mdust tool described in record A; record B appears to be a Galaxy ToolShed packaging of the same DFCI mdust software. The identity is inferred from the shared, distinctive name and functional description, since the upstream DFCI pages are unavailable.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and name",
+      "finding": "Record A identifies mdust, the DFCI Gene Indices Software Tools DUST implementation (version 2006.10.17).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and name",
+      "finding": "Record B identifies mdust, described as a fast and symmetric DUST implementation to mask low-complexity DNA sequences (version 1.0) — the exact function and self-description associated with the DFCI TGI mdust tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mdust/README.html",
+      "finding": "The bioconda package page confirms A's mdust is the DFCI Gene Indices tool with homepage compbio.dfci.harvard.edu/tgi and The Artistic License; versions are date-stamped (2006.10.17).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "B's version 1.0 differs from A's 2006.10.17, consistent with B being a Galaxy ToolShed wrapper/packaging version rather than a different underlying tool.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The DFCI TGI homepage (https://compbio.dfci.harvard.edu/tgi) and the source tarball download are unavailable, so the upstream documentation describing mdust could not be directly inspected.",
+    "No Galaxy ToolShed record details beyond the supplied metadata were retrievable, so the wrapper-to-tool relationship of B's 'mdust 1.0' to the DFCI mdust could not be directly confirmed."
+  ],
+  "seconds": 79.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mdust/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mdust/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://compbio.dfci.harvard.edu/tgi",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://compbio.dfci.harvard.edu/tgi"
+    },
+    {
+      "requested": "https://compbio.dfci.harvard.edu/tgi",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://depot.galaxyproject.org/software/mdust/mdust_2006.10.17_src_all.tar.gz",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "https://depot.galaxyproject.org/software/mdust/mdust_2006.10.17_src_all.tar.gz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mdust/README.html",
+      "final": "https://bioconda.github.io/recipes/mdust/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://compbio.dfci.harvard.edu/tgi",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://compbio.dfci.harvard.edu/tgi",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://depot.galaxyproject.org/software/mdust/mdust_2006.10.17_src_all.tar.gz",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8238,
+    "output_tokens": 1881
+  }
+}

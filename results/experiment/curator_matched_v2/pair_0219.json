@@ -1,0 +1,77 @@
+{
+  "pair_id": "dante/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is DAnTE/DanteR, the PNNL proteomics statistical analysis tool (omics.pnl.gov), while record B is DANTE, the domain-based transposable element annotator from RepeatExplorer/ELIXIR-CZ (repeatexplorer.org, github.com/kavonrtep/dante). The two records share only the lowercase name \"dante\"; their functions, websites, repositories, and author communities are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A describes protein quantitation/statistical analysis software hosted at omics.pnl.gov (PNNL proteomics suite).",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "http://omics.pnl.gov/software/DAnTE.php (redirects to PNNL Comp Mass Spec software page)",
+      "finding": "The PNNL site lists DanteR, an R-based proteomics front-end and successor to DAnTE, confirming A's identity as the PNNL proteomics DAnTE tool.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "http://repeatexplorer.org/?page_id=832 (redirects to https://repeatexplorer.org/tools/dante/)",
+      "finding": "The page describes DANTE as domain-based annotation of transposable elements using REXdb, from the Institute of Plant Molecular Biology, Biology Centre CAS / ELIXIR CZ, matching record B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B's repository is github.com/kavonrtep/dante with authors Novak, Macas, Neumann, Hostakova (ELIXIR-CZ), distinct from PNNL's proteomics group.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's original biotools entry only captures the name, description, and PNNL web link; the PNNL DAnTE pages have been consolidated into the current PNNL Comp Mass Spec site, but this does not affect the distinct-function conclusion."
+  ],
+  "seconds": 17.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://omics.pnl.gov/software/DAnTE.php",
+      "loaded": true,
+      "final": "https://pnnl-comp-mass-spec.github.io/",
+      "status": 200
+    },
+    {
+      "requested": "http://repeatexplorer.org/?page_id=832",
+      "loaded": true,
+      "final": "https://repeatexplorer.org/tools/dante/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://omics.pnl.gov/software/DAnTE.php",
+      "final": "https://pnnl-comp-mass-spec.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://repeatexplorer.org/?page_id=832",
+      "final": "https://repeatexplorer.org/tools/dante/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8754,
+    "output_tokens": 658
+  }
+}

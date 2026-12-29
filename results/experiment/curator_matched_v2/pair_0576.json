@@ -1,0 +1,109 @@
+{
+  "pair_id": "mobster/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Mobster, the mobile element insertion detection tool from Thung et al., Genome Biology 2014: record A's SourceForge page (\"Mobster: a robust tool for Mobile Element Insertion detection in NGS\") shares the tool name, Java implementation, and identical MEI-detection description with record B's GitHub repository jyhehir/mobster, which cites that same paper and is packaged in bioconda. The SourceForge project admin (djieth/Djie Thung) and record A's author Jayne Hehir-Kwa appear among the GitHub contributors in record B, corroborating that the SourceForge project and the GitHub repository host the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/mobster/",
+      "finding": "SourceForge 'Mobster' project summary is the same description as record A's biotools description, describes MEI detection in BAM files using discordant read pairs and split reads, Java, registered 2014-04-13.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jyhehir/mobster",
+      "finding": "GitHub README describes Mobster as an NGS tool for detecting MEI and gene retrotransposition events, cites Thung et al. Genome Biol. 2014, written in Java — matching record A's tool description and platform.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/mobster/ (Brought to you by: djieth)",
+      "finding": "SourceForge project admin 'djieth' (Djie Thung) matches contributor 'Djie Twjan Thung' in record B's author list, linking the original hosting to the GitHub repo in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field; Record B authors field",
+      "finding": "Record A's author Jayne Y Hehir-Kwa corresponds to GitHub users 'jyhehir' and 'Jayne' listed in record B's authors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mobster/README.html",
+      "finding": "Bioconda packages mobster (record B distribution channel), confirming the GitHub repo is the canonical source of the Mobster tool distributed as mobster 0.2.4.1.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project was last updated 2016-11-25 while the GitHub repo is actively maintained; no direct cross-reference (e.g., GitHub README linking to the SourceForge project) was found, but overlapping authors, publication, and identical functionality establish the match."
+  ],
+  "seconds": 28.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/mobster/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/mobster/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mobster/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mobster/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jyhehir/mobster",
+      "loaded": true,
+      "final": "https://github.com/jyhehir/mobster",
+      "status": 200
+    },
+    {
+      "requested": "https://mobster.sourceforge.io/",
+      "loaded": true,
+      "final": "https://mobster.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://mobster.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mobster/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/mobster/",
+      "final": "https://sourceforge.net/projects/mobster/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jyhehir/mobster",
+      "final": "https://github.com/jyhehir/mobster",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://mobster.sourceforge.io/",
+      "final": "https://mobster.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 19434,
+    "output_tokens": 1328
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "pair_id": "mulea/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The CRAN page for mulea (record A's web link) lists https://github.com/ELTEbioinformatics/mulea as its development repository and bugReports URL — the exact repository given in record B. Both records describe the same R package for enrichment analysis using multiple ontologies with an empirical FDR method, and the CRAN author list (including Eszter Ari, Tamas Stirling, Cezary Turek, etc.) matches B's author list.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/mulea/",
+      "finding": "CRAN mulea page lists https://github.com/ELTEbioinformatics/mulea as URL and issue tracker, the same repository as record B",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/mulea/",
+      "finding": "CRAN mulea version (1.1.1) and authors overlap with record B's versions and authors",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/mulea/",
+      "finding": "Description matches: enrichment analysis using multiple ontologies and empirical FDR",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools metadata lists only Eszter Ari as author, while CRAN lists the full author team; this is a metadata discrepancy but not one of identity. The GitHub README was unavailable for direct confirmation."
+  ],
+  "criterion": 2,
+  "seconds": 12.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://cran.r-project.org/web/packages/mulea/",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/mulea/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cran.r-project.org/web/packages/mulea/",
+      "final": "https://cran.r-project.org/web/packages/mulea/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "final": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7113,
+    "output_tokens": 630
+  }
+}

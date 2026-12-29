@@ -1,0 +1,77 @@
+{
+  "pair_id": "cgv/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Comparative Genomics Vocabulary, a 2008 SKOS vocabulary project on SourceForge maintained by andrewgibson, while record B identifies a cancer genome/pharmacogenomic web service (cgv.sysmed.kr, now redirecting to contextBio) developed by Hyun Goo Woo; they share only the \"cgv\" name and a genomics domain. The functionality, authors, and websites are entirely distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cgv.sourceforge.io/",
+      "finding": "Record A's website is the SourceForge project 'Comparative Genomics Vocabulary', a SKOS representation of comparative genomics, maintained by andrewgibson, registered 2008-06-03, LGPLv2 license.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://cgv.sysmed.kr/",
+      "finding": "Record B's website redirects to contextBio (cgv.sysmed.kr / sysmed.co.kr), a biomedical data analysis platform with services like AURORA and PepDesigner, unrelated to a SKOS comparative genomics vocabulary.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/description",
+      "finding": "Record B lists Hyun Goo Woo and Ji-Hye Choi as authors of an integrative cancer genome/pharmacogenomic analysis web service; Record A has no authors listed and describes a structured vocabulary, not a web service.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The original CGV web service page at cgv.sysmed.kr has been replaced by the contextBio site, so the exact historical content of record B's website could not be inspected directly."
+  ],
+  "seconds": 19.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cgv.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cgv.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cgv.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cgv/",
+      "status": 200
+    },
+    {
+      "requested": "http://cgv.sysmed.kr/",
+      "loaded": true,
+      "final": "https://contextbio.ai/en/home",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cgv.sourceforge.io/",
+      "final": "https://cgv.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://cgv.sysmed.kr/",
+      "final": "https://contextbio.ai/en/home",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6929,
+    "output_tokens": 577
+  }
+}

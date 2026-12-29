@@ -1,0 +1,79 @@
+{
+  "pair_id": "rvs/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe unrelated tools that merely share the acronym RVS. Record A is a likelihood-based association method for NGS data with external control groups from Lisa Strug's lab (SickKids), while record B is Bioconductor's \"Rare Variant Sharing\" package by Bureau, Ruczinski et al. for family-based rare-variant sharing tests — different methods, authors, and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's RVS is a likelihood-based association method for NGS data with external control groups that substitutes genotype calls with expected values and uses a robust variance score statistic; hosted at strug.ccb.sickkids.ca with contact lisa.strug@utoronto.ca.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/release/bioc/html/RVS.html",
+      "finding": "The Bioconductor RVS package computes probabilities of related individuals sharing a rare variant; authors are Alexandre Bureau, Ingo Ruczinski, Samuel Younkin and Thomas Sherman, with publication Sherman et al. 2019 Bioinformatics — no overlap in methodology, authors, or hosting with record A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description/authors",
+      "finding": "B's authors (Bureau, Ruczinski) and repository (git.bioconductor.org/packages/RVS) are completely distinct from A's Strug.ccb.sickkids.ca site and Lisa Strug authorship.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's homepage (strug.ccb.sickkids.ca/rvs/index.html) was unavailable, so A's content was assessed from its bio.tools description only."
+  ],
+  "criterion": 1,
+  "seconds": 14.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://strug.ccb.sickkids.ca/rvs/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://strug.ccb.sickkids.ca/rvs/index.html"
+    },
+    {
+      "requested": "http://strug.ccb.sickkids.ca/rvs/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/release/bioc/html/RVS.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/RVS.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://strug.ccb.sickkids.ca/rvs/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://strug.ccb.sickkids.ca/rvs/index.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/RVS.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/RVS.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9129,
+    "output_tokens": 713
+  }
+}

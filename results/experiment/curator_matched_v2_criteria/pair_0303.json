@@ -1,0 +1,84 @@
+{
+  "pair_id": "famseq/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe FamSeq, the family-based rare variant caller from MD Anderson (Wenyi Wang / Gang Peng). The SourceForge project (A) carries the same description and points to the MD Anderson lab page, and the bioconda recipe (B) downloads the FamSeq tarballs hosted on bioinformatics.mdanderson.org; both share the same authors and publication (PNAS 2013).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioinformatics.mdanderson.org/public-software/famseq",
+      "finding": "MD Anderson public software page for FamSeq by Wenyi Wang's group, with downloads FamSeq1.0.2/1.0.3 tarballs matching the bioconda recipe download URL",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/famseq",
+      "finding": "SourceForge FamSeq project maintained by gang-peng (Gang Peng, co-author of the FamSeq PNAS paper) with the identical description text about family-based variant calling, GPU parallelization, Bayesian network/Elston-Stewart/MCMC algorithms",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioinformatics.mdanderson.org/public-software/famseq",
+      "finding": "MD Anderson page cites Peng et al., PNAS 2013, the same FamSeq publication underlying both records; GitHub repo wwylab/FamSeq listed as development site",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Record B's short description ('calculating probability of variants in family-based sequencing data') is a condensed form of Record A's description",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original lab homepage odin.mdacc.tmc.edu/~wwang7/FamSeqIndex.html was not directly opened; however the MD Anderson public software page and shared publication provide sufficient evidence."
+  ],
+  "criterion": 2,
+  "seconds": 18.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioinformatics.mdanderson.org/public-software/famseq",
+      "loaded": true,
+      "final": "https://bioinformatics.mdanderson.org/public-software/famseq/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/famseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/famseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/famseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/famseq/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioinformatics.mdanderson.org/public-software/famseq",
+      "final": "https://bioinformatics.mdanderson.org/public-software/famseq/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/famseq",
+      "final": "https://sourceforge.net/projects/famseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9580,
+    "output_tokens": 626
+  }
+}

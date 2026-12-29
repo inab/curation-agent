@@ -1,0 +1,78 @@
+{
+  "pair_id": "piranha/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Piranha, a CLIP-/RIP-Seq peak-caller from the Smith lab (smithlabresearch.org, C++ with bamtools/gsl dependencies), while record B is \"Poliovirus Investigation Resource Automating Nanopore Haplotype Analysis\" from github.com/polio-nanopore/piranha, a distinct Python/Snakemake tool with entirely different purpose, authors and repositories. Despite the shared name and coincidentally overlapping version numbers, these are clearly unrelated tools.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/piranha/README.html",
+      "finding": "Bioconda recipe 'piranha' is the CLIP-/RIP-Seq peak-caller from smithlabresearch.org with C++ dependencies (bamtools, gsl), matching record A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "finding": "Bioconda recipe 'piranha-polio' is hosted at github.com/polio-nanopore/piranha and describes 'Poliovirus Investigation Resource Automating Nanopore Haplotype Analysis', matching record B but not A's description or homepage.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description/web",
+      "finding": "A's description ('peak-caller for CLIP- and RIP-Seq data') and homepage (smithlabresearch.org) share nothing with B's purpose or repository besides the name 'piranha'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B repository/authors",
+      "finding": "B's repository is polio-nanopore/piranha maintained by a distinct set of authors (O'Toole, Colquhoun et al.) for poliovirus nanopore haplotype analysis.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "smithlabresearch.org pages were not directly opened; however the two Bioconda recipes (piranha vs piranha-polio) are distinct packages with different descriptions, homepages, dependencies and author sets, which is sufficient to conclude they are different projects."
+  ],
+  "criterion": 1,
+  "seconds": 18.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/piranha/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/piranha/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "final": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/piranha/README.html",
+      "final": "https://bioconda.github.io/recipes/piranha/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8842,
+    "output_tokens": 751
+  }
+}

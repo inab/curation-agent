@@ -1,0 +1,58 @@
+{
+  "pair_id": "inforna/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe INFO-RNA, a tool for inverse RNA folding; record A points to the Freiburg web server, and record B's GitHub repository (BackofenLab/INFO-RNA) contains the official INFO-RNA 2.1.2 source and links directly to the original Freiburg downloads (bioinf.uni-freiburg.de/Software/INFO-RNA/versions/...), showing it is the same underlying software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records carry the identical description: 'a server for the design of RNA sequences that fold into a given pseudo-knot free RNA secondary structure'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/INFO-RNA",
+      "finding": "The GitHub repository README links the INFO-RNA-2.1.2 tarball and older versions at http://www.bioinf.uni-freiburg.de/Software/INFO-RNA/versions/..., the same host as record A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/INFO-RNA",
+      "finding": "The repo is maintained in the BackofenLab organisation by Freiburg researchers (Florian Eggenhofer, Björn Grüning), consistent with the Freiburg-hosted INFO-RNA server in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web link (bioinf.uni-freiburg.de INFO-RNA page) was not directly opened; the connection is established via the GitHub repository's own references to that same Freiburg download location."
+  ],
+  "criterion": 2,
+  "seconds": 11.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/BackofenLab/INFO-RNA",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/INFO-RNA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BackofenLab/INFO-RNA",
+      "final": "https://github.com/BackofenLab/INFO-RNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9063,
+    "output_tokens": 584
+  }
+}

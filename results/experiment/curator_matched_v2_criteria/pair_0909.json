@@ -1,0 +1,106 @@
+{
+  "pair_id": "simupop/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe simuPOP, a general-purpose individual-based forward-time population genetics simulation environment under GPL-2.0. The SourceForge project (record A) is maintained by \"bpeng2000\" — Bo Peng — and the GitHub repository (record B) is maintained by Bo Peng himself, with identical descriptions; this is the same software hosted in two places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/simupop",
+      "finding": "SourceForge project simuPOP: 'A general-purpose individual-based forward-time population genetics simulation environment', GPL v2, maintainers bpeng2000 and simupop.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BoPeng/simuPOP",
+      "finding": "GitHub repo simuPOP by BoPeng: 'A general-purpose forward-time population genetics simulation environment', GPL-2.0 license, C++/Python, homepage bopeng.github.io/simuPOP/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Descriptions match nearly verbatim: 'A general-purpose individual-based forward-time population genetics simulation environment'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BoPeng/simuPOP (AUTHORS)",
+      "finding": "The GitHub repo's history includes 'import version 0.6.8 from cvs as a starting point' and continuous releases up to simuPOP 1.1.18, consistent with a long-running project formerly hosted on SourceForge (last update 2016-06-23).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The historical SourceForge pages do not explicitly state a move to GitHub, but matching name, description, author (Bo Peng / bpeng2000) and license strongly indicate a shared identity."
+  ],
+  "criterion": 2,
+  "seconds": 18.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/simupop",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/simupop",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/simupop",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/simupop/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BoPeng/simuPOP/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/BoPeng/simuPOP/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/BoPeng/simuPOP/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/BoPeng/simuPOP",
+      "loaded": true,
+      "final": "https://github.com/BoPeng/simuPOP",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/simupop",
+      "final": "https://sourceforge.net/projects/simupop",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BoPeng/simuPOP/blob/main/README.md",
+      "final": "https://github.com/BoPeng/simuPOP/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/BoPeng/simuPOP",
+      "final": "https://github.com/BoPeng/simuPOP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18271,
+    "output_tokens": 762
+  }
+}

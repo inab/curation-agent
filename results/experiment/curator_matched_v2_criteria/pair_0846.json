@@ -1,0 +1,101 @@
+{
+  "pair_id": "rseg/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A's description is about calling copy-number gains and losses and correcting RMA normalization artifacts, and its homepage is at cs.au.dk/~plamy, while record B (and its live homepage and GitHub repo) is RSEG by the Smith Lab for identifying ChIP-seq histone modification regions. The two records describe tools with different purposes, authors, and hosting; the shared name is only weak evidence.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (http://www.cs.au.dk/~plamy/Rseg/)",
+      "finding": "A describes a tool for defining sample-specific thresholds to call gains/losses and correcting RMA normalization artifacts, hosted at Aarhus (plamy@cs.au.dk)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository and homepage links",
+      "finding": "B is RSEG for ChIP-seq histone modification region finding, by Andrew D Smith / Song Qiang (USC), hosted at smithlabresearch.org and github.com/smithlabcode/rseg",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smithlabcode/rseg",
+      "finding": "GitHub repo README confirms B's tool is ChIP-seq analysis software; unrelated to gains/losses or RMA normalization",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://smithlabresearch.org/software/rseg",
+      "finding": "Live RSEG homepage describes the same ChIP-seq tool by the Smith Lab; no mention of copy-number gains/losses",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage and manual at cs.au.dk are no longer accessible, so its content could not be verified directly",
+    "The two tools share the name 'rseg'; if the bio.tools record A were a mis-annotated entry for the ChIP-seq RSEG, the verdict could differ, but the described functionality is unrelated"
+  ],
+  "criterion": 1,
+  "seconds": 40.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.cs.au.dk/~plamy/Rseg/",
+      "loaded": true,
+      "final": "https://www.cs.au.dk/~plamy/Rseg/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.cs.au.dk/~plamy/Rseg/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/smithlabcode/rseg",
+      "loaded": true,
+      "final": "https://github.com/smithlabcode/rseg",
+      "status": 200
+    },
+    {
+      "requested": "http://smithlabresearch.org/software/rseg",
+      "loaded": true,
+      "final": "http://smithlabresearch.org/software/rseg/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.cs.au.dk/~plamy/Rseg/",
+      "final": "https://www.cs.au.dk/~plamy/Rseg/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/smithlabcode/rseg",
+      "final": "https://github.com/smithlabcode/rseg",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://smithlabresearch.org/software/rseg",
+      "final": "http://smithlabresearch.org/software/rseg/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14161,
+    "output_tokens": 1841
+  }
+}

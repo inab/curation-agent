@@ -1,0 +1,78 @@
+{
+  "pair_id": "estscan/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same ESTScan tool: record A's bio.tools description (\"detects coding regions in DNA sequences, even if they are of low quality... detects/corrects sequencing errors that lead to frameshifts\") matches the SourceForge/Bioconda ESTScan project description almost verbatim, and the Bioconda recipe points to the same SourceForge homepage (http://estscan.sourceforge.net) recorded in B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description vs B description",
+      "finding": "Both records use near-identical descriptions of a tool detecting coding regions in low-quality DNA sequences and correcting frameshift-inducing sequencing errors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/estscan/README.html",
+      "finding": "The Bioconda estscan package's homepage is http://estscan.sourceforge.net, the same project URL given in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/estscan",
+      "finding": "The SourceForge ESTScan project summary mirrors the description: detects coding regions in low-quality DNA/RNA sequences and corrects frameshift errors.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's myhits.isb-sib.ch web link is a Swiss Institute of Bioinformatics web-service entry rather than a repository link; no direct cross-reference between the myhits page and the SourceForge project was verified."
+  ],
+  "criterion": 2,
+  "seconds": 15.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/estscan/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/estscan/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/estscan",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/estscan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/estscan",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/estscan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/estscan/README.html",
+      "final": "https://bioconda.github.io/recipes/estscan/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/estscan",
+      "final": "https://sourceforge.net/projects/estscan",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9096,
+    "output_tokens": 597
+  }
+}

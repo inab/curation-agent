@@ -1,0 +1,95 @@
+{
+  "pair_id": "pivot/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies a Circos-based protein interaction visualization tool by ckhobbs and herberttsang on SourceForge (registered 2013), while record B identifies the Tel Aviv University (acgt.cs.tau.ac.il) PIVOT with graph-theory algorithms and four-species homolog annotations; the descriptions' distinguishing technical bases and provenance mark them as different tools sharing a name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pivot.sourceforge.io/",
+      "finding": "A's project page confirms PIVOT is based on Circos (Krzywinski et al., 2009), is a Java tool maintained by SourceForge users ckhobbs and herberttsang, registered 2013-01-10, last updated 2014-04-21, GPL v3.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes a Java-based PIVOT with graph-theory algorithms for connecting remote proteins, configured for four species with functional annotations and homolog designations — features absent from A's description, which instead emphasizes its Circos foundation.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "B's canonical website is http://acgt.cs.tau.ac.il/pivot/ (Tel Aviv University), a different origin from A's SourceForge project; the page itself was inaccessible during this check.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's full expansion 'Protein Interaction Visualization and Observation Tool' differs from B's 'Protein Interactions VisualizatiOn Tools', indicating two independently named tools with convergent abbreviations.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The TAU PIVOT website (acgt.cs.tau.ac.il/pivot/) was inaccessible, so B's tool could not be directly inspected; the distinction rests on A's verified SourceForge page and the two records' divergent descriptions and provenance."
+  ],
+  "seconds": 27.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pivot.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pivot.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pivot.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pivot/",
+      "status": 200
+    },
+    {
+      "requested": "http://acgt.cs.tau.ac.il/pivot/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://acgt.cs.tau.ac.il/pivot/"
+    },
+    {
+      "requested": "http://acgt.cs.tau.ac.il/pivot/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pivot.sourceforge.io/",
+      "final": "https://pivot.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://acgt.cs.tau.ac.il/pivot/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://acgt.cs.tau.ac.il/pivot/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://acgt.cs.tau.ac.il/pivot/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10638,
+    "output_tokens": 1524
+  }
+}

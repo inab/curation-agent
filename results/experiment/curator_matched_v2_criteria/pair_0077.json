@@ -1,0 +1,78 @@
+{
+  "pair_id": "bellerophon/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Bellerophon chimera-removal transcriptome pipeline by Jesse Kerkvliet (repo JesseKerkvliet/Bellerophon), while record B is Dave Bouvier's davebx/bellerophon, a tool that filters mapped reads spanning junctions. Different repositories, authors and purposes — they only share the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/JesseKerkvliet/Bellerophon",
+      "finding": "Described as a 'Chimera removal pipeline' for removing falsely assembled chimeric transcripts in de novo transcriptome assemblies; author Jesse Kerkvliet.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/davebx/bellerophon/blob/main/README.md",
+      "finding": "README states 'Filter mapped reads where the mapping spans a junction, retaining the 5-prime read'; author davebx (Dave Bouvier).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A record",
+      "finding": "A's author is Arthur de Fouchier and web link is github.com/JesseKerkvliet/Bellerophon.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B record",
+      "finding": "B's author is Dave Bouvier with repository github.com/davebx/bellerophon and versions 1.0/1.0rc4.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Neither repository indicates any relationship to the other (no fork, no shared history mentioned); only the shared name links them."
+  ],
+  "criterion": 1,
+  "seconds": 14.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/JesseKerkvliet/Bellerophon",
+      "loaded": true,
+      "final": "https://github.com/JesseKerkvliet/Bellerophon",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/davebx/bellerophon/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/davebx/bellerophon/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/JesseKerkvliet/Bellerophon",
+      "final": "https://github.com/JesseKerkvliet/Bellerophon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/davebx/bellerophon/blob/main/README.md",
+      "final": "https://github.com/davebx/bellerophon/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8232,
+    "output_tokens": 601
+  }
+}

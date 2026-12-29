@@ -1,0 +1,77 @@
+{
+  "pair_id": "bedops/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the BEDOPS genomic-operations toolkit: record A's website (https://bedops.readthedocs.io/en/latest/) is the official documentation whose content matches A's description verbatim, and record B's GitHub repository (github.com/bedops/bedops) links back to the same bedops.readthedocs.io documentation with the same name, description (\"high-performance genomic feature operations\"), authors (Shane Neph, M. Scott Kuehn, Alex Reynolds), and version series (v2.3.0–v2.4.42). The shared identity is corroborated by directly inspected sources.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A field 'Web'",
+      "finding": "Record A's website is https://bedops.readthedocs.io/en/latest/, the same documentation site that Record B lists.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bedops.readthedocs.io/en/latest/",
+      "finding": "The official BEDOPS documentation confirms BEDOPS as an open-source command-line toolkit for Boolean/set operations and management of genomic data, matching A's description verbatim and B's description 'high-performance genomic feature operations'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bedops/bedops",
+      "finding": "The GitHub repository listed by B describes 'BEDOPS: high-performance genomic feature operations', is copyrighted by Shane Neph, M. Scott Kuehn and Alex Reynolds (B's listed authors), links to https://bedops.readthedocs.io/ as its documentation, and releases versions v2.4.41/v2.4.42 matching B's version list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bedops.readthedocs.io/en/latest/",
+      "finding": "The documentation names Shane Neph, M. Scott Kuehn and Alex P. Reynolds as citation authors and lists Bioconda/Homebrew installation, consistent with B's bioconda_recipes source and A's author emails (sjn@u.washington.edu, jstam related UW contacts).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists GPL-3.0 as license while the GitHub repository states GPL v2; this discrepancy does not affect entity identity but is a metadata inconsistency."
+  ],
+  "seconds": 16.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bedops.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://bedops.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bedops/bedops",
+      "loaded": true,
+      "final": "https://github.com/bedops/bedops",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bedops.readthedocs.io/en/latest/",
+      "final": "https://bedops.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bedops/bedops",
+      "final": "https://github.com/bedops/bedops",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 18148,
+    "output_tokens": 701
+  }
+}

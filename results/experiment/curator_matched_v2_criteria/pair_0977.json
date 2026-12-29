@@ -1,0 +1,76 @@
+{
+  "pair_id": "strainseeker/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (jiangweiyao/StrainSeeker) is explicitly a fork of bioinfo-ut/StrainSeeker \"modified to be wrapped into Bioconda\", and record B (the Bioconda recipe) packages that forked version, downloading its v1.5.1 tarball directly from the jiangweiyao repository. Both are the same underlying StrainSeeker tool, packaged in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jiangweiyao/StrainSeeker",
+      "finding": "The jiangweiyao repo is forked from bioinfo-ut/StrainSeeker, only 2 commits ahead; its README states 'This is a forked version of StrainSeeker that is modified to be wrapped into Bioconda' and points to the same project homepage and PeerJ publication as the original.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioinfo-ut/StrainSeeker",
+      "finding": "The bioinfo-ut original repo has identical description, README content, homepage (bioinfo.ut.ee/strainseeker) and BSD license, and is the same tool referenced by the Bioconda recipe.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.download",
+      "finding": "The Bioconda recipe's download URL points to https://github.com/jiangweiyao/StrainSeeker/archive/v1.5.1.tar.gz, i.e. the very repo in record A, showing the recipe packages A's code.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Both records give identical descriptions: 'A bacterial identification program for fast identification of bacterial strains from raw sequencing reads.'",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jiangweiyao/StrainSeeker",
+      "loaded": true,
+      "final": "https://github.com/jiangweiyao/StrainSeeker",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioinfo-ut/StrainSeeker.git",
+      "loaded": true,
+      "final": "https://github.com/bioinfo-ut/StrainSeeker",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jiangweiyao/StrainSeeker",
+      "final": "https://github.com/jiangweiyao/StrainSeeker",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioinfo-ut/StrainSeeker.git",
+      "final": "https://github.com/bioinfo-ut/StrainSeeker",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8275,
+    "output_tokens": 733
+  }
+}

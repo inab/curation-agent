@@ -1,0 +1,62 @@
+{
+  "pair_id": "snakemake/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web link (snakemake.readthedocs.io) is the official Snakemake documentation, which explicitly points to snakemake.github.io and github.com/snakemake/snakemake — the exact homepage and repository in record B. Both records describe the same workflow management system with matching descriptions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A: Web (https://snakemake.readthedocs.io/en/stable/index.html)",
+      "finding": "A's documentation link is the official Snakemake readthedocs page for the workflow management system.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: Web / Repository",
+      "finding": "B's homepage is https://snakemake.github.io/ and repository is https://github.com/snakemake/snakemake.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "finding": "The Snakemake documentation links its homepage to https://snakemake.github.io and its source to github.com/snakemake/snakemake, matching record B; the tool described matches both records' descriptions (workflow management system in python style).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Both descriptions describe the same tool: 'aims to reduce the complexity of creating workflows by providing a fast and comfortable execution environment ... python style'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "loaded": true,
+      "final": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "final": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11536,
+    "output_tokens": 523
+  }
+}

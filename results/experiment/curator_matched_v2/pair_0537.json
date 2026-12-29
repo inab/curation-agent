@@ -1,0 +1,75 @@
+{
+  "pair_id": "memote/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe memote, the genome-scale metabolic model test suite hosted at github.com/opencobra/memote. The opencobra repository confirms the name, Apache-2.0 license, documentation at memote.readthedocs.io, and a latest release of 0.17.0 (matching record B's version and PyPI download link), while record A's GitHub URL and description match this same project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, description, license, web URL)",
+      "finding": "Record A identifies memote, 'Testing of metabolic models', Apache-2.0, with GitHub repo https://github.com/opencobra/memote and docs at memote.readthedocs.io.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, description, version, license, download URL)",
+      "finding": "Record B identifies memote, 'The genome-scale metabolic model test suite', version 0.17.0, Apache-2.0, with docs at memote.readthedocs.io and PyPI source tarball memote-0.17.0.tar.gz.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/opencobra/memote",
+      "finding": "The opencobra/memote repository is titled 'MEMOTE - the genome-scale metabolic model test suite', is Apache-2.0 licensed, documents at memote.readthedocs.io, and lists 0.17.0 as the latest release — connecting both records' shared name, license, docs site, and version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/memote/README.html",
+      "finding": "The Bioconda recipe page for memote confirms the same homepage (memote.readthedocs.io), Apache-2.0 license, and version including 0.17.0, showing record B is a Bioconda distribution of the same project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/opencobra/memote",
+      "loaded": true,
+      "final": "https://github.com/opencobra/memote",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/memote/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/memote/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/opencobra/memote",
+      "final": "https://github.com/opencobra/memote",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/memote/README.html",
+      "final": "https://bioconda.github.io/recipes/memote/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9626,
+    "output_tokens": 642
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "pair_id": "conifer/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records share only the name \"conifer\": A describes CoNIFER, a Python tool for copy-number analysis of exome sequencing data (GPLv3, maintained by nkrumm99 on SourceForge), while B is Ivarz/Conifer, a C program by Ivars Silamiķelis for calculating confidence scores from Kraken2 output (BSD-2-Clause, distributed via Bioconda). Their descriptions, authors, licenses, languages, and distribution channels all diverge.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/conifer",
+      "finding": "CoNIFER (Copy Number Inference From Exome Reads) finds copy number variants from exome sequencing data; Python, GPLv3, maintainer nkrumm99, last updated 2012.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Ivarz/Conifer/",
+      "finding": "Ivarz/Conifer is a C tool by Ivars Silamiķelis that calculates confidence scores from Kraken2 output, BSD-2-Clause licensed, with releases v1.0.x.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/conifer/README.html",
+      "finding": "The Bioconda package 'conifer' is the Kraken2 confidence-score tool linked to github.com/Ivarz/Conifer, unrelated to the CoNIFER CNV tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Record A's description (CNV detection from exome data) describes a different function than Record B's (confidence scores from Kraken2 output).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/conifer/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/conifer/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Ivarz/Conifer/",
+      "loaded": true,
+      "final": "https://github.com/Ivarz/Conifer/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/conifer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/conifer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/conifer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/conifer/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/conifer/README.html",
+      "final": "https://bioconda.github.io/recipes/conifer/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Ivarz/Conifer/",
+      "final": "https://github.com/Ivarz/Conifer/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/conifer",
+      "final": "https://sourceforge.net/projects/conifer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18225,
+    "output_tokens": 671
+  }
+}

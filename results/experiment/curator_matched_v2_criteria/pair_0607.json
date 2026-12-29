@@ -1,0 +1,52 @@
+{
+  "pair_id": "multigps/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MultiGPS version 0.74 with matching descriptions (analysis of multi-condition ChIP-seq data / differential binding). The Galaxy record (B) wraps the same MultiGPS tool that bioconda packages (A), just distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name, description and version fields",
+      "finding": "Both records are named 'multigps', describe analysis of multi-condition ChIP-seq data, and are version 0.74 / 0.74.0 (same version, formatting differs only).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/multigps/README.html",
+      "finding": "Bioconda recipe for multigps packages the MultiGPS framework (homepage http://mahonylab.org/software/multigps/), confirming the upstream tool identity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed record does not display an explicit link to the MultiGPS homepage or its wrapper source, so the connection relies on identical name, version and description."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/multigps/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/multigps/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/multigps/README.html",
+      "final": "https://bioconda.github.io/recipes/multigps/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5418,
+    "output_tokens": 556
+  }
+}

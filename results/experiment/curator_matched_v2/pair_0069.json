@@ -1,0 +1,85 @@
+{
+  "pair_id": "basilisk/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes BASILISK, a probabilistic model of amino acid side-chain conformations by Thomas Hamelryck hosted on SourceForge, while record B describes the Bioconductor \"basilisk\" R package that manages self-contained Python/conda environments, authored by Aaron Lun. They share only the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a probabilistic model of side-chain chi angles in proteins (bio.tools record, v0.1, Thomas Hamelryck, binf.ku.dk).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "A's project site is http://sourceforge.net/projects/basilisk-dbn/, distinct from B's Bioconductor/GitHub locations.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repository",
+      "finding": "B's maintainers include Aaron Lun (LTLA) and its repository is github.com/LTLA/basilisk / git.bioconductor.org/packages/basilisk.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/devel/bioc/html/basilisk.html",
+      "finding": "Bioconductor page confirms basilisk 'Installs a self-contained conda instance ... managed by the r/Bioconductor installation machinery' (Freezing Python Dependencies Inside Bioconductor Packages), authored by Aaron Lun, citing Lun 2022 JOSS — unrelated to side-chain conformational modeling.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge page for A (basilisk-dbn) was not retrieved, but the Bioconductor page sufficiently establishes B's distinct identity; no A-specific lookup was needed beyond its supplied metadata."
+  ],
+  "seconds": 14.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/LTLA/basilisk/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/LTLA/basilisk/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/LTLA/basilisk/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/devel/bioc/html/basilisk.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/devel/bioc/html/basilisk.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LTLA/basilisk/blob/main/README.md",
+      "final": "https://github.com/LTLA/basilisk/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/devel/bioc/html/basilisk.html",
+      "final": "https://bioconductor.org/packages/devel/bioc/html/basilisk.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11596,
+    "output_tokens": 600
+  }
+}

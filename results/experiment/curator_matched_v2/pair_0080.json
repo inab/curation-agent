@@ -1,0 +1,83 @@
+{
+  "pair_id": "biobase/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a SourceForge project \"BioBase\" — a biological sample supervisor for plant material (cellular, genetics), GPL-2, last updated 2013 — while record B is the Bioconductor \"Biobase\" R package providing base functions for other Bioconductor packages. Despite the similar names, they are distinct software: no shared authors, repositories, distribution channels, or functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository fields",
+      "finding": "A points to the SourceForge 'biobase' project and its own website http://dageou.free.fr/?biobase; this identifies A as the standalone BioBase sample supervisor, not any Bioconductor artifact.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/biobase",
+      "finding": "The SourceForge project is 'BioBase', a 'Biological sample supervisor. Plant material and more (cellular, genetics)', registered 2006, last updated 2013-03-08, licensed GPLv2.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://dageou.free.fr/?biobase",
+      "finding": "A's website resolves to a DokuWiki site (dageou.free.fr) with no Bioconductor or R content, and the page fails to load its wiki content.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/repository/author fields",
+      "finding": "B is the Bioconductor Biobase R package (bioconductor.org, git.bioconductor.org, github.com/Bioconductor/Biobase), with Bioconductor maintainers and R/Bioconductor authors (Wolfgang Huber, R. Gentleman, V. Carey, M. Morgan), versions 2.34–2.71 and Artistic-2.0 license.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The dageou.free.fr wiki site was only partially accessible (DokuWiki PHP errors), but the SourceForge page fully confirms record A's identity as the sample-supervisor tool, sufficient to distinguish it from the Bioconductor package."
+  ],
+  "seconds": 17.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/biobase",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/biobase",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/biobase",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/biobase/",
+      "status": 200
+    },
+    {
+      "requested": "http://dageou.free.fr/?biobase",
+      "loaded": true,
+      "final": "http://dageou.free.fr/doku.php",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/biobase",
+      "final": "https://sourceforge.net/projects/biobase",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://dageou.free.fr/?biobase",
+      "final": "http://dageou.free.fr/doku.php",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8551,
+    "output_tokens": 668
+  }
+}

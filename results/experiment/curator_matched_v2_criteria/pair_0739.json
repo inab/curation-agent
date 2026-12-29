@@ -1,0 +1,56 @@
+{
+  "pair_id": "preseq/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation URL and homepage (the Smith Lab preseq page) both point to the GitHub repository smithlabcode/preseq, which is exactly the repository and package distributed via Bioconda in record B; both describe the same library-complexity prediction tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "Record A's documentation links to https://github.com/smithlabcode/preseq, the same repo as record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://smithlabresearch.org/software/preseq/",
+      "finding": "The Smith Lab preseq homepage links to the Github repository https://github.com/smithlabcode/preseq and describes the same tool (predicting sequencing library complexity), with contact Andrew D Smith, matching B's author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records describe preseq as software for predicting library complexity / distinct reads in sequencing experiments.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://smithlabresearch.org/software/preseq/",
+      "loaded": true,
+      "final": "http://smithlabresearch.org/software/preseq/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://smithlabresearch.org/software/preseq/",
+      "final": "http://smithlabresearch.org/software/preseq/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6912,
+    "output_tokens": 400
+  }
+}

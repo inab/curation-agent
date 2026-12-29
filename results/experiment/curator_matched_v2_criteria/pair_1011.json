@@ -1,0 +1,65 @@
+{
+  "pair_id": "tax2tree/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe tax2tree, a tool for decorating taxonomy information onto a phylogenetic tree, with essentially identical descriptions and shared links: the bio.tools record's documentation points to the same tax2tree.sourceforge.net web page that record A's homepage and repository use.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B name/description fields",
+      "finding": "Both records are named 'tax2tree' and describe decorating taxonomy information onto a phylogenetic tree (B additionally references the improved Greengenes taxonomy paper associated with tax2tree).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/tax2tree",
+      "finding": "The SourceForge project summary reads 'Tools for decorating taxonomy information on to a phylogenetic tree' and its web site is http://tax2tree.sourceforge.net/, the same URL listed as documentation in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Documentation field",
+      "finding": "Record B's general documentation URL (http://tax2tree.sourceforge.net/) matches record A's web field, linking the two records to the same project homepage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Knight lab webpage (https://knightlab.ucsd.edu/wordpress/?p=194) was not opened, but shared homepage and matching descriptions already establish identity.",
+    "Author attribution in B is 'Unknown', so authorship cannot be cross-checked."
+  ],
+  "criterion": 2,
+  "seconds": 12.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/tax2tree",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/tax2tree",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tax2tree",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tax2tree/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/tax2tree",
+      "final": "https://sourceforge.net/projects/tax2tree",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6119,
+    "output_tokens": 615
+  }
+}

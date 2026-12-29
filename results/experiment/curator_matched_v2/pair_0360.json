@@ -1,0 +1,103 @@
+{
+  "pair_id": "genomedata/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (noble.gs.washington.edu/proj/genomedata) describes the same Genomedata project as record B's website (genomedata.hoffmanlab.org) and GitHub repository (hoffmangroup/genomedata): both use identical description text (\"format for efficient storage of multiple tracks of numeric data anchored to a genome\"), cite the same 2010 Bioinformatics paper (Hoffman, Buske & Noble), and show overlapping version histories (e.g., matching 1.3.x changelogs) that continue into B's 1.5–1.7.4 versions. A's documentation link (hoffmanlab.org/proj/genomedata) is also on the same domain family as B's web links, confirming the project relocated from the UW Noble lab page to the Hoffman lab page.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://noble.gs.washington.edu/proj/genomedata/ (A's web field)",
+      "finding": "A's project page describes Genomedata with the same description text as A's metadata, cites Hoffman MM, Buske OJ, Noble WS 2010 Bioinformatics, and lists version history up to 1.3.3.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://genomedata.hoffmanlab.org/ (B's web field)",
+      "finding": "B's project page has the identical description text, the same 2010 Bioinformatics citation, and a changelog whose 1.2.x–1.3.3 entries match A's page verbatim, continuing through 1.7.4 (B's latest version).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hoffmangroup/genomedata (B's repository)",
+      "finding": "The GitHub repository is authored by Michael Hoffman, licenses under GPL-2.0, and links to https://hoffmanlab.org/proj/genomedata/ and https://genomedata.hoffmanlab.org/, the same domains as A's documentation and B's web links.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "A's documentation URL is https://hoffmanlab.org/proj/genomedata/doc/1.4.0/genomedata.pdf, on the hoffmanlab.org domain also used by B's website, indicating the same project's documentation hosting.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A lists Jay Hesselberth as author; the hoffmangroup/genomedata GitHub contributor list includes jayhesselberth alongside michaelmhoffman, consistent with the same contributor community.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "License fields of A and B",
+      "finding": "A lists GPL-3.0 while B lists GPL-2.0; the GitHub history shows the LICENSE was corrected 'from GPLv3 to GPLv2', so this is a metadata discrepancy about licensing version, not a distinct-software signal.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The license discrepancy (A: GPL-3.0 vs B: GPL-2.0) reflects inconsistent licensing records over time; the GitHub commit history explicitly notes correcting the license from GPLv3 to GPLv2, so it does not indicate different software."
+  ],
+  "seconds": 22.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://noble.gs.washington.edu/proj/genomedata/",
+      "loaded": true,
+      "final": "https://noble.gs.washington.edu/proj/genomedata/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/hoffmangroup/genomedata",
+      "loaded": true,
+      "final": "https://github.com/hoffmangroup/genomedata",
+      "status": 200
+    },
+    {
+      "requested": "http://genomedata.hoffmanlab.org/",
+      "loaded": true,
+      "final": "https://genomedata.hoffmanlab.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://noble.gs.washington.edu/proj/genomedata/",
+      "final": "https://noble.gs.washington.edu/proj/genomedata/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/hoffmangroup/genomedata",
+      "final": "https://github.com/hoffmangroup/genomedata",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://genomedata.hoffmanlab.org/",
+      "final": "https://genomedata.hoffmanlab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 12756,
+    "output_tokens": 960
+  }
+}

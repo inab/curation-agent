@@ -1,0 +1,78 @@
+{
+  "pair_id": "sylph/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same sylph tool: record A's documentation URL is https://github.com/bluenote-1577/sylph, which is exactly record B's repository, and A's web page (sylph-docs.github.io) is the official documentation site of that repository with matching purpose (species-level metagenomic profiling with ANIs / taxonomic profiling).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Documentation field",
+      "finding": "Record A documents the tool at https://github.com/bluenote-1577/sylph, the same repository as record B",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bluenote-1577/sylph",
+      "finding": "Repository README describes sylph as fast and precise species-level metagenomic/taxonomic profiling, matching both records' descriptions, and directs users to https://sylph-docs.github.io/ for documentation",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sylph-docs.github.io/",
+      "finding": "Record A's web page is the documentation site for the bluenote-1577/sylph project, citing Jim Shaw and Yun William Yu's sylph paper",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Repository field",
+      "finding": "Record B's repository and download links all point to github.com/bluenote-1577/sylph, matching record A's linked documentation",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Version lists differ (A lists v0.4.1; B lists many versions), but version differences alone do not distinguish software identity"
+  ],
+  "criterion": 2,
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bluenote-1577/sylph",
+      "loaded": true,
+      "final": "https://github.com/bluenote-1577/sylph",
+      "status": 200
+    },
+    {
+      "requested": "https://sylph-docs.github.io/",
+      "loaded": true,
+      "final": "https://sylph-docs.github.io/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bluenote-1577/sylph",
+      "final": "https://github.com/bluenote-1577/sylph",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sylph-docs.github.io/",
+      "final": "https://sylph-docs.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10035,
+    "output_tokens": 626
+  }
+}

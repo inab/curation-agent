@@ -1,0 +1,72 @@
+{
+  "pair_id": "fastqsplitter/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A points to biopet/fastqsplitter, a Scala tool in the BIOPET suite, while record B points to LUMC/fastqsplitter, a standalone Python package (also on PyPI/Bioconda). Despite the same name, similar purpose and an overlapping author (Ruben Vorderman), they are separate codebases in separate repositories — an independent reimplementation of the same idea rather than the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/biopet/fastqsplitter",
+      "finding": "Scala (100%) repository, part of the BIOPET tool suite at LUMC; contributors ffinfo (Peter van 't Hof), rhpvorderman and DavyCats; latest release v0.1.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LUMC/fastqsplitter",
+      "finding": "Python (100%) repository by rhpvorderman (Ruben Vorderman) and sndrtj (Sander Bollen); packaged on PyPI and Bioconda with version 1.2.0; no reference to the BIOPET Scala tool or a migration from it.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A authors / record B repository",
+      "finding": "The two projects share only the fastq-splitting purpose and author Ruben Vorderman; the LUMC Python repo is not described as a port of the Scala tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No explicit statement in either README about whether the Python version is a rewrite of the Scala tool; the relationship is inferred from the differing languages, repositories and packaging ecosystems."
+  ],
+  "criterion": 6,
+  "seconds": 17.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/LUMC/fastqsplitter",
+      "loaded": true,
+      "final": "https://github.com/LUMC/fastqsplitter",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/biopet/fastqsplitter",
+      "loaded": true,
+      "final": "https://github.com/biopet/fastqsplitter",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LUMC/fastqsplitter",
+      "final": "https://github.com/LUMC/fastqsplitter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/biopet/fastqsplitter",
+      "final": "https://github.com/biopet/fastqsplitter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10445,
+    "output_tokens": 808
+  }
+}

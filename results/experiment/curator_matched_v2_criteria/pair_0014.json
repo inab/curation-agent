@@ -1,0 +1,59 @@
+{
+  "pair_id": "admixture/cmd__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's Galaxy wrapper is described as \"A population structure from large SNP genotype datasets,\" which matches the well-known ADMIXTURE tool packaged in Record A's Bioconda recipe (\"maximum likelihood estimation of individual ancestries from multilocus SNP genotype datasets\", homepage at genetics.ucla.edu/software/admixture). Both records are packaging of the same underlying ADMIXTURE software, just hosted in different registries.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda admixture 1.3.0)",
+      "finding": "ADMIXTURE is a software tool for maximum likelihood estimation of individual ancestries from multilocus SNP genotype datasets; homepage http://www.genetics.ucla.edu/software/admixture/index.html",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/admixture/README.html",
+      "finding": "Bioconda recipe 'admixture' packages the ADMIXTURE ancestry estimation tool, linked to biotools:admixture and doi 10.1101/gr.094052.109",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (Galaxy/toolshed admixture 1.23)",
+      "finding": "Galaxy wrapper named 'admixture' with description 'A population structure from large SNP genotype datasets', matching ADMIXTURE's purpose",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no explicit homepage or repository link to directly confirm the underlying tool; the identification rests on matching name, description and purpose.",
+    "Version numbering differs (1.3.0 vs 1.23), but this is only a version difference and not evidence of distinct software."
+  ],
+  "criterion": 2,
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/admixture/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/admixture/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/admixture/README.html",
+      "final": "https://bioconda.github.io/recipes/admixture/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5199,
+    "output_tokens": 937
+  }
+}

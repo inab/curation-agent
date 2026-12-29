@@ -1,0 +1,76 @@
+{
+  "pair_id": "enrichdo/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub repository (liangcheng-hrbmu/EnrichDO) is the upstream source of the Bioconductor EnrichDO package described in record B: the repo README describes the identical double-weighted DO enrichment model and points to Bioconductor installation of \"EnrichDO\", and Bioconductor lists the same authors (Liang Cheng, Haixiu Yang, Hongyu Fu), MIT license, and matching descriptions and versions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/liangcheng-hrbmu/EnrichDO",
+      "finding": "README describes the same double-weighted Disease Ontology enrichment model as both records and instructs BiocManager::install(\"EnrichDO\"), tying the repo to the Bioconductor package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "finding": "Bioconductor package EnrichDO has the same description as both records, lists authors Liang Cheng, Haixiu Yang and Hongyu Fu, and is the package referenced by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B versions",
+      "finding": "Version 1.1.1 appears in both records; B additionally lists 1.0.0 and 1.5.0 of the same package, consistent with version progression of the same codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A documentation link",
+      "finding": "Record A links to Bioconductor's EnrichDO page for installation documentation, matching record B's Bioconductor identity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/liangcheng-hrbmu/EnrichDO",
+      "loaded": true,
+      "final": "https://github.com/liangcheng-hrbmu/EnrichDO",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/liangcheng-hrbmu/EnrichDO",
+      "final": "https://github.com/liangcheng-hrbmu/EnrichDO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11428,
+    "output_tokens": 601
+  }
+}

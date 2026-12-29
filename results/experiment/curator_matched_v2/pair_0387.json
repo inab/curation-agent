@@ -1,0 +1,69 @@
+{
+  "pair_id": "gsearch/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Both records are named \"gsearch,\" but A identifies gSearch from Soongsil University (ml.ssu.ac.kr), a \"fast and flexible general search tool for whole-genome sequencing\" by Kyu-Baek Hwang and Taemin Song, while B identifies the Rust-based GSearch (MinHash/HNSW microbial genome search) by Jianshu Zhao and Jean-Pierre Both. Distinct authors, institutions, and codebases under the same name distinguish the entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "finding": "The A-linked gSearch site describes a fast and flexible general search tool for whole-genome sequencing, with contacts Kyu-Baek Hwang and Taemin Song, © Children's Hospital Boston & Soongsil University. No mention of Rust, MinHash, or HNSW.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jean-pierreBoth/gsearch",
+      "finding": "The B-linked repository describes 'GSearch: Ultra-fast and Scalable Genome Search based on Various MinHash-like Metrics and HNSW', authored by Jean-Pierre Both and Jianshu Zhao (Zhao et al. 2024, Nucleic Acids Research), installed via bioconda, with no connection to ml.ssu.ac.kr or Hwang/Song.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A's authors (Kyu-Baek Hwang, Taemin Song) and web links (ml.ssu.ac.kr) share no overlap with B's authors (Jianshu Zhao, Jean-Pierre Both) and links (GitHub jean-pierreBoth/gsearch, bioconda recipes).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "loaded": true,
+      "final": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jean-pierreBoth/gsearch",
+      "loaded": true,
+      "final": "https://github.com/jean-pierreBoth/gsearch",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "final": "http://ml.ssu.ac.kr/gSearch/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jean-pierreBoth/gsearch",
+      "final": "https://github.com/jean-pierreBoth/gsearch",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12118,
+    "output_tokens": 628
+  }
+}

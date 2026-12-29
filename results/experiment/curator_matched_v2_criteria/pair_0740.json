@@ -1,0 +1,58 @@
+{
+  "pair_id": "presto/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (pRESTO) is a Python package for processing lymphocyte repertoire NGS reads, while record B (presto/r-presto) is an R/C++ package for fast Wilcoxon rank-sum tests and auROC in single-cell differential expression. They share only the name \"presto\" — purposes, languages, and codebases are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is an integrated collection of platform-independent Python modules for processing raw reads from high-throughput sequencing of lymphocyte repertoires (pRESTO).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/immunogenomics/presto README",
+      "finding": "B's repository describes presto as 'Fast differential expression and marker discovery for single-cell data', built around wilcoxauc() and pseudobulk_deseq2(), written in R (75.6%) and C++ (24.4%).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/immunogenomics/presto contributors",
+      "finding": "B's contributors (slowkow, AustinHartman, ilyakorsunsky, igordot, innesbre) match the authors listed in record B and are unrelated to pRESTO's immunology-repertoire processing scope.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A has no author or repository metadata, but its description and purpose (Python lymphocyte repertoire read processing) are unambiguous and match pRESTO, a distinct project from the immunogenomics/presto R package."
+  ],
+  "criterion": 1,
+  "seconds": 13.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/immunogenomics/presto",
+      "loaded": true,
+      "final": "https://github.com/immunogenomics/presto",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/immunogenomics/presto",
+      "final": "https://github.com/immunogenomics/presto",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9895,
+    "output_tokens": 567
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "pair_id": "ucscmafaddirows/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the UCSC Kent-tools utility mafAddIRows: A is the Bioconda package ucsc-mafaddirows built from the UCSC userApps/kent sources, and B (galaxy metadata, label mafAddIRows, version 482+galaxy0) is the Galaxy wrapper of the same UCSC tool. The Bioconda recipe confirms the package builds from ucscGenomeBrowser/kent at v482 and produces the mafAddIRows binary, matching B's label and version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A: name 'ucsc-mafaddirows', description \"Add 'i' rows to a maf.\", version 377",
+      "finding": "A is the Bioconda conda package for the UCSC utility mafAddIRows, built from UCSC kent sources (userApps.v377).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B: name 'ucsc_mafaddirows', version 482+galaxy0, label: mafAddIRows",
+      "finding": "B is a Galaxy wrapper record whose label mafAddIRows matches A's underlying UCSC tool name, with version 482 (kent release) and a galaxy0 wrapper revision.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-mafaddirows/README.html",
+      "finding": "The Bioconda recipe page for ucsc-mafaddirows confirms the package are builds of UCSC kent sources (developer docs at ucscGenomeBrowser/kent, v482 base), that upstream versions 482-0 and 377-x exist, and the tool is mafAddIRows ('Add i rows to a maf').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains only name, version, and labels; no direct Galaxy wrapper source link was available to inspect the underlying tool it wraps, but the mafAddIRows label and 482 version match A's upstream tool and version series."
+  ],
+  "seconds": 296.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-mafaddirows/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-mafaddirows/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-mafaddirows/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-mafaddirows/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5305,
+    "output_tokens": 1176
+  }
+}

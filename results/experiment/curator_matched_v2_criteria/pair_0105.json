@@ -1,0 +1,76 @@
+{
+  "pair_id": "boss/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge \"Batch Oligo Selection Script (BOSS)\", a Perl primer/oligo selection tool for genome gap closure, while record B is a GitHub machine-learning codebase for \"Building One-Shot Semi-supervised (BOSS) Learning\" on CIFAR-10/SVHN. Despite the shared BOSS acronym, purpose, authors, hosting and domains are entirely unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a batch primer selection program for PCR oligos for gap closure, hosted on SourceForge, written in Perl.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/lnsmith54/BOSS",
+      "finding": "B's repository is ML code for one-shot semi-supervised deep learning (TensorFlow/PyTorch) replicating the paper 'Building One-Shot Semi-supervised (BOSS) Learning up to Fully Supervised Performance' by Leslie N. Smith and Adam Conovaloff.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B's authors (Leslie N. Smith, Adam Conovaloff, NRL) have no connection to A's SourceForge project (osiris1975).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/lnsmith54/BOSS",
+      "loaded": true,
+      "final": "https://github.com/lnsmith54/BOSS",
+      "status": 200
+    },
+    {
+      "requested": "https://b-o-s-s.sourceforge.io/",
+      "loaded": true,
+      "final": "https://b-o-s-s.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://b-o-s-s.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/b-o-s-s/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/lnsmith54/BOSS",
+      "final": "https://github.com/lnsmith54/BOSS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://b-o-s-s.sourceforge.io/",
+      "final": "https://b-o-s-s.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8091,
+    "output_tokens": 527
+  }
+}

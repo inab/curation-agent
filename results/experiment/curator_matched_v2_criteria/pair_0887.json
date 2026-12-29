@@ -1,0 +1,70 @@
+{
+  "pair_id": "segtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's Hoffman Lab project page (https://hoffmanlab.org/proj/segtools/) describes Segtools as \"a Python package for analyzing genomic segmentations\" and explicitly recommends installing it from Bioconda, while record B is the Bioconda recipe for that same package (homepage segtools.hoffmanlab.org, version 1.3.0, matching changelog). Both records describe the same tool hosted/documented in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://hoffmanlab.org/proj/segtools/",
+      "finding": "The Hoffman Lab Segtools project page describes it as 'a Python package for analyzing genomic segmentations' and recommends installing it via Bioconda ('conda install segtools'), with version 1.3.0 source available.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/segtools/README.html",
+      "finding": "The Bioconda segtools recipe homepage is http://segtools.hoffmanlab.org/ and description 'a python package for analyzing genomic segmentations', linking to the same publication DOI 10.1186/1471-2105-12-415 cited on the Hoffman Lab page.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/Documentation fields and Record B Web field",
+      "finding": "Record A points to pmgenomics.ca/hoffmanlab and hoffmanlab.org pages for segtools; Record B points to segtools.hoffmanlab.org — all Hoffman Lab sites for the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/segtools/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/segtools/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://hoffmanlab.org/proj/segtools/",
+      "loaded": true,
+      "final": "https://hoffmanlab.org/proj/segtools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/segtools/README.html",
+      "final": "https://bioconda.github.io/recipes/segtools/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://hoffmanlab.org/proj/segtools/",
+      "final": "https://hoffmanlab.org/proj/segtools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11993,
+    "output_tokens": 635
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "pair_id": "proteomiqonpsmstatistics/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the ProteomIQon PSMStatistics tool: identical name (modulo hyphen/underscore normalization), identical version 0.0.8, and B's description is a verbatim excerpt of A's longer description of the semi-supervised consensus score tool. The shared upstream project (CSBiology/ProteomIQon) confirms the parent suite of which PSMStatistics is a tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/version",
+      "finding": "A is 'proteomiqon-psmstatistics' v0.0.8 from the bioconda recipe, part of the ProteomIQon suite (repository CSBiology/ProteomIQon).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/version/labels",
+      "finding": "B is 'proteomiqon_psmstatistics' v0.0.8 from Galaxy toolshed metadata, labeled 'ProteomIQon PSMStatistics' — same tool name and version match.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Description fields of A and B",
+      "finding": "B's description ('Utilizes semi supervised machine learning techniques to integrate search engines scores... into one single consensus score') is a direct excerpt of A's description of PSMStatistics.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/CSBiology/ProteomIQon",
+      "finding": "The GitHub repository confirmed in both records describes ProteomIQon, 'a collection of open source computational proteomics tools' including PSMStatistics as one of its tools, with MIT license matching A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/CSBiology/ProteomIQon",
+      "loaded": true,
+      "final": "https://github.com/CSBiology/ProteomIQon",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/CSBiology/ProteomIQon",
+      "final": "https://github.com/CSBiology/ProteomIQon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8363,
+    "output_tokens": 659
+  }
+}

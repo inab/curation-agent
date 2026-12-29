@@ -1,0 +1,104 @@
+{
+  "pair_id": "scangrow/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"scangrow\" (admin username \"lespina\", i.e., Laura Espina, a Windows/.NET bio-informatics tool for bacterial growth analysis), and record B is Laura Espina's GitHub repository for the identically named ScanGrow, whose README describes the same software (bacterial growth curves from images of microplate cultures, C#/.NET Windows standalone app, Espina & Worth 2022 paper). The distinctive name, shared author, and matching platform/function corroborate a shared identity, though no page directly cross-links the two repositories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/scangrow",
+      "finding": "SourceForge project 'ScanGrow' is 'Brought to you by: lespina' — matching Laura Espina, the author and repo owner of record B. Categories Scientific/Engineering, Bio-Informatics; Windows; .NET/Mono; GPLv3; registered 2020-10-02.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/lauraespina/ScanGrow",
+      "finding": "GitHub repository lauraespina/ScanGrow is a C# (100%) Windows standalone app for creating bacterial growth curves from images of bacterial cultures in microplates, with sole contributor lauraespina, matching record A's SourceForge project's owner, platform (Windows/.NET) and domain (bio-informatics).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/lauraespina/ScanGrow (README)",
+      "finding": "README cites Worth RM and Espina L (2022) 'ScanGrow: Deep Learning-Based Live Tracking of Bacterial Growth in Broth', confirming the ScanGrow name and authorship (Espina, Worth) that match record B's author list and record A's 'lespina' admin.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'Description' and 'Authors' fields",
+      "finding": "Record B's description ('Standalone software application to create bacterial growth curves based on the classification of acquired images of bacterial cultures in microplates') is identical to the GitHub README description, tying record B to the lauraespina/ScanGrow repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct cross-link (e.g., the SourceForge project/scangrow.sourceforge.io pages do not reference the GitHub repository, and the GitHub README does not reference SourceForge), so the shared identity is inferred from matching name, author, platform and function rather than an explicit documented connection.",
+    "The scangrow.sourceforge.io page is only a SourceForge project mirror and contains no additional identifying content about the software itself."
+  ],
+  "seconds": 26.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/scangrow",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/scangrow",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/scangrow",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/scangrow/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/lauraespina/ScanGrow",
+      "loaded": true,
+      "final": "https://github.com/lauraespina/ScanGrow",
+      "status": 200
+    },
+    {
+      "requested": "https://scangrow.sourceforge.io/",
+      "loaded": true,
+      "final": "https://scangrow.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://scangrow.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/scangrow/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/scangrow",
+      "final": "https://sourceforge.net/projects/scangrow",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/lauraespina/ScanGrow",
+      "final": "https://github.com/lauraespina/ScanGrow",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://scangrow.sourceforge.io/",
+      "final": "https://scangrow.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15531,
+    "output_tokens": 1277
+  }
+}

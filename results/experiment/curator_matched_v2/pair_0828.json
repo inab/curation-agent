@@ -1,0 +1,124 @@
+{
+  "pair_id": "rmir/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the RmiR R package for merging microRNA and gene expression data using target databases, and the SourceForge project website explicitly documents the connection: \"RmiR was accepted to be part of BioConductor 2.5,\" tying the SourceForge project (record A) to the Bioconductor package (record B).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://rmir.sourceforge.net/",
+      "finding": "The SourceForge RmiR project news states 'RmiR was accepted to be part of BioConductor 2.5', directly linking the sourceforge project to the Bioconductor distribution channel of record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/RmiR (redirects to https://bioconductor.org/about/Removed-packages/)",
+      "finding": "Bioconductor's removed-packages page lists RmiR among software packages removed with Bioconductor 3.16, confirming a Bioconductor package named RmiR existed as described in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same functionality: an R package coupling microRNA and gene expression using target databases (TargetScan, miRBase, picTar, TarBase in A; merging microRNA and targets using different databases in B).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "Record B lists Francesco Favero as author, consistent with the RmiR package historically maintained by Favero on both SourceForge and Bioconductor.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package landing page (http://bioconductor.org/packages/release/bioc/html/RmiR.html) is no longer available because the package was removed; the git repository link also fails, so direct confirmation of the Bioconductor package's sourceforge origin or author could not be retrieved."
+  ],
+  "seconds": 28.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/RmiR.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/RmiR.html",
+      "status": 404
+    },
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/RmiR.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://rmir.sourceforge.net/",
+      "loaded": true,
+      "final": "http://rmir.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://rmir.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://rmir.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/RmiR",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/RmiR",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/RmiR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/RmiR.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/RmiR.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://rmir.sourceforge.net/",
+      "final": "http://rmir.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/RmiR",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/RmiR",
+      "final": "https://git.bioconductor.org/packages/RmiR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bioconductor.org/packages/3.16/bioc/html/RmiR.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 34773,
+    "output_tokens": 1318
+  }
+}

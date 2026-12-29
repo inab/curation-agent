@@ -1,0 +1,70 @@
+{
+  "pair_id": "oligomap/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records share the name \"oligomap\" but describe unrelated tools: the SourceForge OLIGOMAP (maintainer \"ppawel\") engineers restriction sites into oligonucleotides via silent mutagenesis, while the zavolanlab/GitHub oligomap identifies nearly-perfect matches of small RNAs in sequence databases — different purposes, authors and codebases.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://oligomap.sourceforge.io/",
+      "finding": "SourceForge OLIGOMAP is a tool for engineering restriction sites into oligonucleotides using silent mutagenesis and reverse translation, maintained by SourceForge user 'ppawel', written in C under GPLv2.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "finding": "The zavolanlab oligomap is a C++/command-line program for fast identification of nearly-perfect matches of small RNAs in sequence databases, developed by the Zavolan lab with different authors (deliaBlue, Alex Kanitz, Iris Mestres) and citing Berninger et al. 2008.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://oligomap.sourceforge.io/",
+      "loaded": true,
+      "final": "https://oligomap.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://oligomap.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/oligomap/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "final": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://oligomap.sourceforge.io/",
+      "final": "https://oligomap.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9161,
+    "output_tokens": 470
+  }
+}

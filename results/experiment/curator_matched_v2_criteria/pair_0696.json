@@ -1,0 +1,79 @@
+{
+  "pair_id": "phaistos/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same software: the descriptions in records A (SourceForge) and B (bio.tools) are word-for-word identical (\"framework for all-atom Monte Carlo simulations of proteins... OPLS and PROFASI forcefields\"), and the SourceForge project page confirms the same description for the tool named Phaistos.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Description field",
+      "finding": "The descriptions are identical word-for-word: both describe an all-atom Monte Carlo protein simulation framework with OPLS and PROFASI forcefields.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/phaistos",
+      "finding": "SourceForge page for Phaistos shows the exact same summary text as record B's description, confirming the record A page is the same project as the one described in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "http://www.phaistos.org/ could not be retrieved, so the homepage link of record B could not be directly verified as pointing to the SourceForge project."
+  ],
+  "criterion": 2,
+  "seconds": 12.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.phaistos.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.phaistos.org/"
+    },
+    {
+      "requested": "http://www.phaistos.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://phaistos.sourceforge.net/",
+      "loaded": true,
+      "final": "http://phaistos.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://phaistos.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/phaistos/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.phaistos.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.phaistos.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://phaistos.sourceforge.net/",
+      "final": "http://phaistos.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6631,
+    "output_tokens": 540
+  }
+}

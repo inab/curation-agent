@@ -1,0 +1,129 @@
+{
+  "pair_id": "assemblystats/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the phac-nml Galaxy tool \"assemblystats\" (Python/Perl scripts originating from Konrad Paszkiewicz, University of Exeter), while Record B identifies the Sanger Pathogens C++ program \"assembly-stats\" — different repositories, codebases, languages, and author groups that merely share similar functionality (computing assembly statistics on FASTA files).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "finding": "Record A's tool is a Galaxy wrapper containing assembly_stats_txt.py and fasta_summary.pl, README credits 'Konrad Paszkiewicz, University of Exeter', modified by Mariam Iskander and Matthew Gopez, version 1.1.0",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sanger-pathogens/assembly-stats",
+      "finding": "Record B's repository is a C++ program (assembly-stats.cpp, fasta.cpp, fastq.cpp, CMakeLists.txt) by Sanger Pathogens contributors (martinghunt, tmaklin, ssjunnebo, dkj, aslett1, tnngh, flass), GPL v3, releases v1.0.0/v1.0.1",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/assembly-stats/README.html",
+      "finding": "The bioconda package assembly-stats (matching Record B) corresponds to the sanger-pathogens/assembly-stats C++ project, with no trace of the phac-nml Python/Perl scripts",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B's aggregated version list includes values (e.g. 17.02+galaxy0) that appear to come from Galaxy wrapper metadata, but none of the inspected sources link Record A's phac-nml tool to the sanger-pathogens project"
+  ],
+  "seconds": 43.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/assembly-stats/blob/main/CHANGELOG.md",
+      "loaded": true,
+      "final": "https://github.com/sanger-pathogens/assembly-stats/blob/main/CHANGELOG.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/assembly-stats/blob/main/CHANGELOG.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/assembly-stats",
+      "loaded": true,
+      "final": "https://github.com/sanger-pathogens/assembly-stats",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/assembly-stats/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/assembly-stats/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "final": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sanger-pathogens/assembly-stats/blob/main/CHANGELOG.md",
+      "final": "https://github.com/sanger-pathogens/assembly-stats/blob/main/CHANGELOG.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "final": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/sanger-pathogens/assembly-stats",
+      "final": "https://github.com/sanger-pathogens/assembly-stats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/assembly-stats/README.html",
+      "final": "https://bioconda.github.io/recipes/assembly-stats/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 22398,
+    "output_tokens": 1937
+  }
+}

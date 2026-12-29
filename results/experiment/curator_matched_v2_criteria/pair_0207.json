@@ -1,0 +1,58 @@
+{
+  "pair_id": "ctdpathsim/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe CTDPathSim by the same authors (Bose, Bozdag, Moravec) with an identical description and purpose; record B's GitHub page (bozdaglab/CTDPathSim) is the source repository for the R package distributed via Bioconductor, so the records are the same software hosted in different places.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B description and authors fields",
+      "finding": "Identical descriptions and matching author sets (Banabithi Bose, Serdar Bozdag, and Moravec) across both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bozdaglab/CTDPathSim",
+      "finding": "The bozdaglab/CTDPathSim repository is an R package for computing similarity scores between patient samples and cell lines using a pathway activity-based approach, matching the description in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bozdaglab/CTDPathSim README",
+      "finding": "README notes the latest version was developed as an R package, consistent with the Bioconductor distribution; a version difference alone is not a difference in identity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor record's repository link is the Bioconductor git mirror rather than GitHub, but this is expected hosting redundancy, not a contradiction."
+  ],
+  "criterion": 2,
+  "seconds": 11.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bozdaglab/CTDPathSim",
+      "loaded": true,
+      "final": "https://github.com/bozdaglab/CTDPathSim",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bozdaglab/CTDPathSim",
+      "final": "https://github.com/bozdaglab/CTDPathSim",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6171,
+    "output_tokens": 554
+  }
+}

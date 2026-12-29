@@ -1,0 +1,77 @@
+{
+  "pair_id": "amica/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (AMIC@) is a microarray gene-expression clustering web tool at bioalgo.iit.cnr.it built by the IIT-CNR AMICa team, while record B is the Shiny-based proteomics analysis platform \"amica\" (github.com/tbaccata/amica) at bioapps.maxperutzlabs.ac.at with different authors (Didusch, Ahel), so the two describe distinct software despite the similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a microarray gene-expression clustering web application at http://bioalgo.iit.cnr.it/amica, authored by the 'AMICa Team' (bioalgo@iit.cnr.it)",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioalgo.iit.cnr.it/amica/",
+      "finding": "The AMIC@ site is a microarray clustering wizard (Cho/Eisen/Spellman data sets, k-means options) from the BioAlgo Group at IIT-CNR",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tbaccata/amica",
+      "finding": "The B repository README describes 'amica' as a GPL-3.0 R/Shiny web-based platform for proteomics data analysis (MaxQuant, FragPipe, Spectronaut, DIA-NN inputs), hosted at https://bioapps.maxperutzlabs.ac.at/app/amica, with contributors Sebastian Didusch and Juraj Ahel",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/web fields",
+      "finding": "B's web URL (bioapps.maxperutzlabs.ac.at/app/amica) and GitHub repo have no overlap with A's IIT-CNR site, and the author teams and functionalities are entirely disjoint",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A has no version, publication, or repository details, but the distinctive difference in domain (microarray clustering vs proteomics analysis), hosting site, and author teams is decisive"
+  ],
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/tbaccata/amica",
+      "loaded": true,
+      "final": "https://github.com/tbaccata/amica",
+      "status": 200
+    },
+    {
+      "requested": "http://bioalgo.iit.cnr.it/amica",
+      "loaded": true,
+      "final": "http://bioalgo.iit.cnr.it/amica/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tbaccata/amica",
+      "final": "https://github.com/tbaccata/amica",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioalgo.iit.cnr.it/amica",
+      "final": "http://bioalgo.iit.cnr.it/amica/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9057,
+    "output_tokens": 747
+  }
+}

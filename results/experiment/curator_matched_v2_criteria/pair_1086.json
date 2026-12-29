@@ -1,0 +1,82 @@
+{
+  "pair_id": "vcake/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same SourceForge project \"vcake\": record A is the SourceForge project itself, and record B's web, documentation, and download links all resolve to that same SourceForge project, whose description matches A's verbatim and whose maintainer list (wjeck) matches B's author William Jeck.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/vcake",
+      "finding": "SourceForge project VCAKE, maintained by jreinhar, nnassar, wjeck, with description identical to record A's and matching B's subject (de novo short-read assembly with error correction, geared to Illumina/Solexa data).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://vcake.sourceforge.io/",
+      "finding": "The project homepage (linked as 'VCAKE Web Site' by the SourceForge project) serves the same project page, confirming A's homepage belongs to this project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B's web (https://sourceforge.net/projects/vcake/files/), documentation (sourceforge vcake wiki) and author William Jeck all point to the same SourceForge project as record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/vcake",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/vcake",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vcake",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/vcake/",
+      "status": 200
+    },
+    {
+      "requested": "https://vcake.sourceforge.io/",
+      "loaded": true,
+      "final": "https://vcake.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://vcake.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/vcake/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/vcake",
+      "final": "https://sourceforge.net/projects/vcake",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://vcake.sourceforge.io/",
+      "final": "https://vcake.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9128,
+    "output_tokens": 453
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "pair_id": "lipidwrapper/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe LipidWrapper, a tool by Jacob Durrant in Rommie E. Amaro's UCSD lab for generating curved lipid-bilayer membrane models; A's SourceForge project (confirmed live) points to the NBCR website for the software, and B's biotools record lists Amaro as author with the NBCR-hosted (rocce-vm0.ucsd.edu) page — matching names, authors, and functionality connect them to the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/lipidwrapper",
+      "finding": "SourceForge project 'LipidWrapper' by jdurrant (Jacob Durrant), summary describes creating curved lipid-bilayer membrane models, references the NBCR website http://www.nbcr.net/lipidwrapper as the project website, and redirects latest version to git.durrantlab.com/jdurrant/lipidwrapper.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes LipidWrapper written by Jacob Durrant in Rommie E. Amaro's lab, creating curved membrane models from various geometries, matching B's description of generating large-scale membrane models of arbitrary geometry.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B lists Rommie E. Amaro (ramaro@ucsd.edu) as author, consistent with A's attribution of LipidWrapper to the Amaro lab at UCSD.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/documentation URL",
+      "finding": "B's website, http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/, is the NBCR (ucsd.edu) hosted-software server, corresponding to A's NBCR web presence (www.nbcr.net/lipidwrapper).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Both the NBCR website (http://www.nbcr.net/lipidwrapper) and the rocce-vm0.ucsd.edu hosted page were inaccessible (page content unavailable), so the link between A's nbcr.net URL and B's rocce-vm0.ucsd.edu URL rests on NBCR being the UCSD hosting infrastructure rather than direct page confirmation.",
+    "The biotools record lists Rommie E. Amaro as author while the software is written by Jacob Durrant in Amaro's lab; this is an attribution difference but not a distinguishing one given both records share the same software name, lab, and function."
+  ],
+  "seconds": 35.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.nbcr.net/lipidwrapper",
+      "loaded": true,
+      "final": "https://nbcr.net/lipidwrapper",
+      "status": 404
+    },
+    {
+      "requested": "http://www.nbcr.net/lipidwrapper",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/"
+    },
+    {
+      "requested": "http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lipidwrapper",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/lipidwrapper",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lipidwrapper",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/lipidwrapper/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.nbcr.net/lipidwrapper",
+      "final": "https://nbcr.net/lipidwrapper",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/lipidwrapper",
+      "final": "https://sourceforge.net/projects/lipidwrapper",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "http://www.nbcr.net/lipidswrapper",
+      "offset": 0
+    },
+    {
+      "url": "http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidswrapper/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 9869,
+    "output_tokens": 1134
+  }
+}

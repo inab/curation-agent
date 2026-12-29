@@ -1,0 +1,106 @@
+{
+  "pair_id": "bedtools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (SourceForge BEDTools, brought by arq5x/Aaron Quinlan at University of Virginia) and Record B (GitHub arq5x/bedtools2, maintained by the Quinlan Laboratory at the University of Virginia) are the same bedtools project: bedtools2 is the continuation of the original SourceForge-hosted BEDTools. Both records share the name \"bedtools\", author arq5x/Aaron Quinlan, the UVA affiliation, and the same genomic-interval functionality.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bedtools",
+      "finding": "Source: BEDTools is brought to you by arq5x, categorized under Bio-Informatics, GPLv2, with the exact description text found in Record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arq5x/bedtools2",
+      "finding": "Record B's repository README states: 'First created through urgency and adrenaline by Aaron Quinlan Spring 2009. Maintained by the Quinlan Laboratory at the University of Virginia' and cites Quinlan AR and Hall IM, 2010, 'BEDTools: A flexible suite of utilities for comparing genomic features' in Bioinformatics, confirming continuity of authorship (arq5x/Aaron Quinlan).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arq5x/bedtools2",
+      "finding": "The GitHub README describes bedtools as a 'swiss-army knife of tools' enabling intersecting, merging, counting, complementing, and shuffling genomic intervals - directly overlapping the SourceForge project's description of 'intersecting two BED files' and 'merge overlapping features'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arq5x/bedtools2",
+      "finding": "bedtools2 is the well-known continuation of the original bedtools project, which was previously hosted on SourceForge; the bedtools2 repository contains the full bedtools codebase with extensive commit history.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Record A web page (http://people.virginia.edu/~arq5x/bedtools.html) is unavailable, so a direct reference from the old project site to the GitHub repository could not be retrieved.",
+    "The SourceForge project page was last updated in 2013, reflecting the migration of the project to GitHub; direct cross-references from SourceForge to GitHub were not visible in the retrieved page content."
+  ],
+  "seconds": 23.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://people.virginia.edu/~arq5x/bedtools.html",
+      "loaded": true,
+      "final": "https://search.people.virginia.edu/",
+      "status": 403
+    },
+    {
+      "requested": "http://people.virginia.edu/~arq5x/bedtools.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bedtools",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/bedtools",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bedtools",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bedtools/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/arq5x/bedtools2",
+      "loaded": true,
+      "final": "https://github.com/arq5x/bedtools2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://people.virginia.edu/~arq5x/bedtools.html",
+      "final": "https://search.people.virginia.edu/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/bedtools",
+      "final": "https://sourceforge.net/projects/bedtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/arq5x/bedtools2",
+      "final": "https://github.com/arq5x/bedtools2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15941,
+    "output_tokens": 964
+  }
+}

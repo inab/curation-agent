@@ -1,0 +1,70 @@
+{
+  "pair_id": "mykrobeparser/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B (mykrobe_parser, version 0.1.4.1+galaxy2) is a Galaxy Tool Shed wrapper of the same upstream tool as record A: the \"+galaxy2\" suffix denotes a Galaxy revision of underlying version 0.1.4.1 (matching A exactly), and B's label \"mykrobe_parseR\" matches the mykrobe_parser.R script in the phac-nml/mykrobe-parser repository that record A points to. This is an inferred match based on corroborating, distinctive details (name, version string convention, and script name), with the caveat that B is the Galaxy wrapper/distribution of the tool rather than a fully independent entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A version field",
+      "finding": "A identifies mykrobe-parser at version 0.1.4.1, an R script for parsing mykrobe predictor results.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "B's version 0.1.4.1+galaxy2 uses the Galaxy convention of '<upstream version>+galaxy<revision>', tying it to the same upstream 0.1.4.1 release as A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels field",
+      "finding": "B's label 'mykrobe_parseR' matches the script name mykrobe_parser.R documented in the phac-nml/mykrobe-parser repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/mykrobe-parser (README)",
+      "finding": "The repository A points to describes 'Mykrobe Parser', R scripts running mykrobe_parser.R to parse Mykrobe predictor results, and its history includes a commit 'align with galaxy tools', showing the tool is distributed/aligned with Galaxy tooling.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/mykrobe-parser",
+      "finding": "Repository is authored by PHAC NML (National Microbiology Laboratory, Public Health Agency of Canada), consistent with both records' common origin for a Canadian public-health lab tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no direct URL to the Tool Shed package or its contents, so the wrapper's provenance could not be verified directly; the match rests on the name, version-string convention, and label correspondence.",
+    "The Tool Shed package could not be inspected to confirm it bundles the phac-nml/mykrobe-parser scripts rather than an unrelated tool sharing the name."
+  ],
+  "seconds": 27.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/phac-nml/mykrobe-parser",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/mykrobe-parser",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phac-nml/mykrobe-parser",
+      "final": "https://github.com/phac-nml/mykrobe-parser",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6494,
+    "output_tokens": 1565
+  }
+}

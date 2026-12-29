@@ -1,0 +1,77 @@
+{
+  "pair_id": "hmmratac/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Bioconductor R package HMMRATAC, which its own description calls \"an R implementation of the original java package,\" while record B is that original Java package itself (GitHub LiuLabUB/HMMRATAC, Java-language, distributed as an executable JAR under GPL-3.0). They are related implementations of the same algorithm but distinct software entities, and the shared name alone does not make them identical.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A identifies an R/Bioconductor implementation: 'This package is an R implementation of the original java package meant to function within Bioconductor.'",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository/version/license",
+      "finding": "A points to git.bioconductor.org/packages/HMMRATAC at version 0.99.0 under Artistic-2.0, a distinct codebase and license from B.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LiuLabUB/HMMRATAC (languages and README)",
+      "finding": "B's repository is 99.4% Java, distributed as HMMRATAC_V*_exe.jar executables under GPL-3.0 — this is the original Java package that A's description references, not A itself.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LiuLabUB/HMMRATAC README",
+      "finding": "B's README cites Tarbell & Liu (2019) NAR paper and authors EvanTarbell and Tao Liu, matching B's metadata authors; the Bioconductor R package is a separate reimplementation by different authors (Bioconductor Package Maintainer).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package landing page (https://bioconductor.org/packages/HMMRATAC) redirected to a removed-packages listing and could not be inspected directly; the record's own description supplies the necessary relationship."
+  ],
+  "seconds": 21.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/LiuLabUB/HMMRATAC",
+      "loaded": true,
+      "final": "https://github.com/LiuLabUB/HMMRATAC",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/HMMRATAC",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LiuLabUB/HMMRATAC",
+      "final": "https://github.com/LiuLabUB/HMMRATAC",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/HMMRATAC",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16376,
+    "output_tokens": 932
+  }
+}

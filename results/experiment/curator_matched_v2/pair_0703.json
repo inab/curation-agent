@@ -1,0 +1,111 @@
+{
+  "pair_id": "phycas/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe software named \"Phycas\" as a Python/C++ framework for (Bayesian) phylogenetic analysis, and the SourceForge maintainers (davidswofford, mholder, polewis) correspond to the documented Phycas authors (Swofford, Holder, Lewis), whose lab site (hydrodictyon.eeb.uconn.edu) hosts record B's documentation. The match is inferred from these corroboring details since the B website itself is inaccessible.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description",
+      "finding": "phycas: 'A python/C++ framework for Bayesian phylogenetic analysis'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "phycas: 'Python application for carrying out phylogenetic analyses... also a C++ and Python library'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://phycas.sourceforge.io/",
+      "finding": "SourceForge project 'Phycas' maintained by davidswofford, mholder, and polewis, described as 'A python/C++ framework for Bayesian phylogenetic analysis' with GPL license",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+      "finding": "Record B's website/manual are hosted on Paul Lewis's UConn lab server for the same 'phycas' project (v2.2), consistent with maintainer 'polewis' on SourceForge",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's web page (hydrodictyon.eeb.uconn.edu) and manual PDF were inaccessible, so the connection via the documentation link could not be directly verified"
+  ],
+  "seconds": 23.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://phycas.sourceforge.io/",
+      "loaded": true,
+      "final": "https://phycas.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://phycas.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/phycas/",
+      "status": 200
+    },
+    {
+      "requested": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home"
+    },
+    {
+      "requested": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/downloads/v2.2/phycas-manual-2.2.0.pdf",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hydrodictyon.eeb.uconn.edu/projects/phycas/downloads/v2.2/phycas-manual-2.2.0.pdf"
+    },
+    {
+      "requested": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/downloads/v2.2/phycas-manual-2.2.0.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://phycas.sourceforge.io/",
+      "final": "https://phycas.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/downloads/v2.2/phycas-manual-2.2.0.pdf",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hydrodictyon.eeb.uconn.edu/projects/phycas/downloads/v2.2/phycas-manual-2.2.0.pdf",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10261,
+    "output_tokens": 1346
+  }
+}

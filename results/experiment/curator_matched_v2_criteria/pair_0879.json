@@ -1,0 +1,79 @@
+{
+  "pair_id": "sctype/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ScType, a tool for fully-automated cell type identification from single-cell RNA-seq data. Record A's name and description (\"ScType\", \"fully-automated cell type identification from single-cell RNA-seq data\") match record B's underlying software, which the GitHub repository (IanevskiAleksandr/sc-type) identifies as ScType, referencing the Nature Communications paper and the sctype.app web portal.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description",
+      "finding": "Record A is named 'sctype' and described as 'a tool for fully-automated cell type identification from single-cell RNA-seq data' including clustering and cell-type annotation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "Record B describes 'fully-automated and ultra-fast cells-types identification using specific marker combinations from single-cell transcriptomic data' and points to github.com/IanevskiAleksandr/sc-type and sctype.app.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/IanevskiAleksandr/sc-type (README)",
+      "finding": "The repository README titles the software 'ScType: Fully-automated and ultra-fast cell-type identification...' and links the open-source portal http://sctype.app, matching both records' descriptions; the repository is maintained by Aleksandr Ianevski, one of ScType's authors.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (http://session.asuscomm.com:8080/) is inaccessible/dead, so A's original web location could not be directly verified; the identification rests on the matching name, description and the B record's repository evidence."
+  ],
+  "criterion": 2,
+  "seconds": 13.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/IanevskiAleksandr/sc-type",
+      "loaded": true,
+      "final": "https://github.com/IanevskiAleksandr/sc-type",
+      "status": 200
+    },
+    {
+      "requested": "http://session.asuscomm.com:8080/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://session.asuscomm.com:8080/"
+    },
+    {
+      "requested": "http://session.asuscomm.com:8080/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/IanevskiAleksandr/sc-type",
+      "final": "https://github.com/IanevskiAleksandr/sc-type",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://session.asuscomm.com:8080/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://session.asuscomm.com:8080/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11376,
+    "output_tokens": 702
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pair_id": "bmtagger/cmd__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's NCBI FTP page confirms bmtagger (BMTagger) is at \"Version 3.101\", and record B's version string \"3.101+galaxy0\" carries that same underlying version, with the \"+galaxy0\" suffix merely indicating the Galaxy distribution/wrapper. The identical name, matching contaminant-read-removal function, and exact version alignment connect both records to the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes 'Best Match Tagger for removing contaminant reads from metagenomics datasets' and links to the NCBI FTP distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/README.bmtagger.txt",
+      "finding": "The README in A's linked FTP directory identifies BMTagger as 'Best Match Tagger for removing human reads from metagenomics datasets', NCBI/NLM/NIH, dated 2011, 'Version 3.101'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version",
+      "finding": "B's version is 3.101+galaxy0, whose base 3.101 exactly matches the underlying BMTagger version documented in A's linked source, with +galaxy0 denoting the Galaxy wrapper revision.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/",
+      "loaded": true,
+      "final": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/",
+      "status": 200
+    },
+    {
+      "requested": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/README.bmtagger.txt",
+      "loaded": true,
+      "final": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/README.bmtagger.txt",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/",
+      "final": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/README.bmtagger.txt",
+      "final": "https://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/README.bmtagger.txt",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7855,
+    "output_tokens": 789
+  }
+}

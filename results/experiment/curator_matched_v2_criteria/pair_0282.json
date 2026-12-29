@@ -1,0 +1,72 @@
+{
+  "pair_id": "esco/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ESCO, an R package simulating single-cell RNA-seq data with gene co-expression built on the splatter infrastructure, and record B's link JINJINT/SplatterESCO resolves to the GitHub repository JINJINT/ESCO whose README and purpose exactly match the Bioconductor ESCO package (same name, GPL-3, splatter-based simulator with gene co-expression).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/JINJINT/ESCO",
+      "finding": "The URL from record B (SplatterESCO) resolves to JINJINT/ESCO, an R package 'for the simulation of single-cell RNA sequencing data with special consideration of gene co-expression, built utilizing the infrastructure in the splatter package' with GPL-3.0 license, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/JINJINT/ESCO",
+      "finding": "Repo commits include 'prepare to submit to bioconductor', directly linking the GitHub repo to the Bioconductor ESCO package in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records: name ESCO, GPL-3 license, R package for simulation of single-cell RNA-seq data with gene co-expression/correlation, borrowing splatter infrastructure.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists Kathryn Roeder as author while record A lists Jinjin Tian; both are Carnegie Mellon (andrew.cmu.edu) addresses and likely co-authors of the ESCO paper, but this discrepancy was not independently verified."
+  ],
+  "criterion": 2,
+  "seconds": 18.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/JINJINT/SplatterESCO",
+      "loaded": true,
+      "final": "https://github.com/JINJINT/ESCO",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/ESCO",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/JINJINT/SplatterESCO",
+      "final": "https://github.com/JINJINT/ESCO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/ESCO",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14708,
+    "output_tokens": 720
+  }
+}

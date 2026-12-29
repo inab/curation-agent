@@ -1,0 +1,74 @@
+{
+  "pair_id": "acdc/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the EMBOSS utility \"acdc\" that tests application ACD files (GPL-3.0, EMBOSS project), while record B is a standalone tool for contamination detection and confidence estimation in single-cell genome data (MIT, Markus Lux's GitHub repository). They share only the name \"acdc\" but have entirely different purposes, authors, licenses, and hosting.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://emboss.open-bio.org/rel/rel6/apps/acdc.html",
+      "finding": "EMBOSS acdc reads and processes an ACD file to test the command-line behaviour of EMBOSS applications; authored by Peter Rice (EMBOSS/EBI), GPL-3.0 licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "acdc is '(a)utomated (c)ontamination (d)etection and (c)onfidence estimation for single-cell genome data', MIT licensed, authored by Markus Lux and Bill Andreopoulos.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The GitHub README for record B's tool could not be opened, but the bio.tools description of record A and the Bioconda/GitHub description of record B are sufficient to distinguish them."
+  ],
+  "criterion": 1,
+  "seconds": 11.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/mlux86/acdc/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/mlx404/acdc/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/mlux86/acdc/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://emboss.open-bio.org/rel/rel6/apps/acdc.html",
+      "loaded": true,
+      "final": "http://emboss.open-bio.org/rel/rel6/apps/acdc.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mlux86/acdc/blob/main/README.md",
+      "final": "https://github.com/mlx404/acdc/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://emboss.open-bio.org/rel/rel6/apps/acdc.html",
+      "final": "http://emboss.open-bio.org/rel/rel6/apps/acdc.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6728,
+    "output_tokens": 532
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pair_id": "memo/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A links to the MEMO-toolbox MATLAB toolbox (multi-experiment mixture model analysis of censored data, by E-M-Geissen et al.), while record B is the mandelbrot-project Python package for MS2-based metabolomics sample vectorization by Gaudry, Huber et al. They are unrelated projects that merely share the short name \"MEMO/memo\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A predicts arginine/lysine methylation sites with an SVM and links to https://github.com/MEMO-toolbox/MEMO.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/MEMO-toolbox/MEMO",
+      "finding": "The repository backing record A is a MATLAB toolbox for 'Multi-Experiment mixture MOdel analysis of censored data', by E-M-Geissen — a different tool from A's stated purpose, and entirely distinct from record B's project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mandelbrot-project/memo",
+      "finding": "The repository backing record A and B are different codebases, languages (MATLAB vs Python), authors, and purposes; record B is the MEMO metabolomics package (memo-ms on PyPI).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's stated purpose (methylation-site prediction) does not match the repository it links to, but neither interpretation matches record B, so the verdict is unaffected."
+  ],
+  "criterion": 1,
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/MEMO-toolbox/MEMO",
+      "loaded": true,
+      "final": "https://github.com/MEMO-toolbox/MEMO",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mandelbrot-project/memo",
+      "loaded": true,
+      "final": "https://github.com/mandelbrot-project/memo",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/MEMO-toolbox/MEMO",
+      "final": "https://github.com/MEMO-toolbox/MEMO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mandelbrot-project/memo",
+      "final": "https://github.com/mandelbrot-project/memo",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11376,
+    "output_tokens": 549
+  }
+}

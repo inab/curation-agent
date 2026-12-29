@@ -1,0 +1,64 @@
+{
+  "pair_id": "msstats/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MSstats, the statistical tool for relative protein quantification in mass spectrometry-based proteomics (Vitek lab). Record B is a Galaxy wrapper (version 4.0.0+galaxy1) around the same MSstats tool, matching MSstats v4 on Bioconductor; record A's bio.tools entry points to the same project via msstats.org.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://msstats.org/",
+      "finding": "The MSstats homepage describes an R package for statistical relative quantification of proteins in mass spectrometry proteomics, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://msstats.org/",
+      "finding": "MSstats v4.x is available on Bioconductor, consistent with the Galaxy wrapper version 4.0.0+galaxy1 being the same underlying tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A (bio.tools) describes MSstats as a statistical tool for quantitative MS-based proteomics.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B (Galaxy) describes statistical relative protein significance analysis in DDA/SRM/DIA mass spectrometry, matching MSstats' purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct URL in record B linking the Galaxy wrapper to the MSstats repository, but the name, purpose and version scheme strongly match."
+  ],
+  "criterion": 2,
+  "seconds": 15.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.msstats.org/",
+      "loaded": true,
+      "final": "https://msstats.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.msstats.org/",
+      "final": "https://msstats.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6126,
+    "output_tokens": 685
+  }
+}

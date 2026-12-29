@@ -1,0 +1,94 @@
+{
+  "pair_id": "iadhore/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a Galaxy ToolShed wrapper (\"i_adhore\", label \"i-adhore\", \"Detect genomic homology\") whose name and function match the i-ADHoRe tool from PSB-UGent described in record A (detects degenerated homology relations within and between genomes); the wrapper is the same software exposed through Galaxy. The version 0.1 in B is evidently the Galaxy wrapper's version, not the tool version (3.0 in A).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/labels vs Record B name/labels",
+      "finding": "Both records use the i-adhore name (i-ADHoRe in A, i_adhore/i-adhore in B), and B's labels field explicitly contains 'i-adhore'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A detects degenerated homology relations within and between genomes; B's 'Detect genomic homology' describes the same functionality",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'Sources of records: galaxy_metadata, toolshed'",
+      "finding": "B is a Galaxy ToolShed wrapper around a command-line tool, which is consistent with it packaging the i-ADHoRe software from record A",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version 3.0; Record B version 0.1",
+      "finding": "Version mismatch alone is not distinguishing; 0.1 is the wrapper/repository version, while the underlying tool is at 3.0",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The project website http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe could not be opened to verify the tool details.",
+    "No direct documentation of the Galaxy wrapper's underlying software was retrieved to conclusively tie the toolshed record to the PSB-UGent i-ADHoRe distribution."
+  ],
+  "seconds": 17.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "loaded": true,
+      "final": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "status": 404
+    },
+    {
+      "requested": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://edamontology.org/data_0868",
+      "loaded": true,
+      "final": "http://bioportal.bioontology.org/ontologies/EDAM?p=classes&conceptid=data_0868",
+      "status": 403
+    },
+    {
+      "requested": "http://edamontology.org/data_0868",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "final": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://edamontology.org/data_0868",
+      "final": "http://bioportal.bioontology.org/ontologies/EDAM?p=classes&conceptid=data_0868",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 4964,
+    "output_tokens": 887
+  }
+}

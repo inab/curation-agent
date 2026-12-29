@@ -1,0 +1,104 @@
+{
+  "pair_id": "sbgn/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "A is the SourceForge project for the Systems Biology Graphical Notation (SBGN) standard itself, while B identifies concrete software tools (ySBGN, krayon4sbgn, libsbgn) that implement or support the SBGN notation — an editor/converter rather than the standard project. The official SBGN portal confirms ySBGN and KrayonForSbgn are distinct ecosystem tools, not the SBGN standard project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and SourceForge summary",
+      "finding": "A's SourceForge project 'sbgn' is the international SBGN project to standardize graphical notation for biological network diagrams — a specification/standard, not an editor tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is described as 'A yFiles-based editor for SBGN diagrams written in Kotlin' with version milestones, pointing to the krayon4sbgn/ySBGN tool repositories — a concrete software tool, not the notation standard.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://sbgn.org/ (SBGN portal)",
+      "finding": "The SBGN community portal lists ySBGN, KrayonForSbgn, libSBGN and many other tools as separate items within the SBGN ecosystem, distinct from the SBGN standard itself.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sbgn/ySBGN",
+      "finding": "ySBGN is a bidirectional translator between GraphML (yEd) and SBGN-ML written in Java, with its own contributors (Irina Balaur, Alexander Mazein) — a tool implementing the SBGN standard, not the standard project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/sbgn",
+      "finding": "The SourceForge project 'sbgn' hosts the SBGN notation specification (last updated 2016, no software downloads), under maintainers amazein, cannin, huaiyumi, lenov — distinct from the editor tooling in B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B appears to be an aggregate of multiple related but distinct GitHub repositories (ySBGN, libsbgn, krayon4sbgn), so B's precise identity is itself ambiguous; however, none of these correspond to the SBGN standard project in A.",
+    "B links to the SBGN community site (sbgn.org), which is the successor of the SourceForge site in A, but community sites are not sufficient to equate a standard project with a specific editor tool."
+  ],
+  "seconds": 36.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sbgn.sourceforge.net/",
+      "loaded": true,
+      "final": "http://sbgn.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://sbgn.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/sbgn/",
+      "status": 200
+    },
+    {
+      "requested": "http://sbgn.org/",
+      "loaded": true,
+      "final": "https://sbgn.github.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sbgn/ySBGN",
+      "loaded": true,
+      "final": "https://github.com/sbgn/ySBGN",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sbgn.sourceforge.net/",
+      "final": "http://sbgn.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://sbgn.org/",
+      "final": "https://sbgn.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sbgn/ySBGN",
+      "final": "https://github.com/sbgn/ySBGN",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 20473,
+    "output_tokens": 1731
+  }
+}

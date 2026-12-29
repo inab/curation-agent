@@ -1,0 +1,106 @@
+{
+  "pair_id": "selenoprofiles/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is the selenoprofiles v3 repository, whose README explicitly deprecates itself and directs users to \"its latest version\", selenoprofiles4 — the tool documented by record A's documentation link (selenoprofiles4.readthedocs.io). Both records cover the same selenoprotein/profile-based gene-finding pipeline by the same author (Marco Mariotti), sharing the same publication lineage.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/marco-mariotti/selenoprofiles (README)",
+      "finding": "The selenoprofiles v3 repo README states: 'NOTE this software is deprecated. Use its latest version: https://github.com/marco-mariotti/selenoprofiles4' — authors present v4 as the latest version of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://selenoprofiles4.readthedocs.io/",
+      "finding": "selenoprofiles4 documentation describes the same tool: 'profile-based gene finding pipeline specialized in selenoprotein and selenocysteine machinery' combining blast, exonerate and genewise — matching record B's 'Pipeline for profile-based protein finding in genomes'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marco-mariotti/selenoprofiles4",
+      "finding": "selenoprofiles4 cites the same foundational publications (Mariotti & Guigó 2010; Santesmasses et al. 2018) as record B's repository, confirming a shared software lineage and author (Marco Mariotti).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://selenoprofiles4.readthedocs.io/en/latest/citation.html",
+      "finding": "Citation list matches the publications cited in the v3 repository, linking the two versions as one continuous project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit statement of whether selenoprofiles4 was written as a new codebase or a direct continuation of the v3 code, but the authors present it as the same tool's latest version, which is decisive here."
+  ],
+  "criterion": 3,
+  "seconds": 55.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marco-mariotti/selenoprofiles",
+      "loaded": true,
+      "final": "https://github.com/marco-mariotti/selenoprofiles",
+      "status": 200
+    },
+    {
+      "requested": "https://selenoprofiles4.readthedocs.io/",
+      "loaded": true,
+      "final": "https://selenoprofiles4.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/marco-mariotti/selenoprofiles4",
+      "loaded": true,
+      "final": "https://github.com/mariottigenomicslab/selenoprofiles4",
+      "status": 200
+    },
+    {
+      "requested": "https://selenoprofiles4.readthedocs.io/en/latest/citation.html",
+      "loaded": true,
+      "final": "https://selenoprofiles4.readthedocs.io/en/latest/citation.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marco-mariotti/selenoprofiles",
+      "final": "https://github.com/marco-mariotti/selenoprofiles",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://selenoprofiles4.readthedocs.io/",
+      "final": "https://selenoprofiles4.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/marco-mariotti/selenoprofiles4",
+      "final": "https://github.com/mariottigenomicslab/selenoprofiles4",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://selenoprofiles4.readthedocs.io/en/latest/citation.html",
+      "final": "https://selenoprofiles4.readthedocs.io/en/latest/citation.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 32196,
+    "output_tokens": 2846
+  }
+}

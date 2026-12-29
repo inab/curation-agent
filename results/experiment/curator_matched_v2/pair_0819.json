@@ -1,0 +1,86 @@
+{
+  "pair_id": "reveal/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a viewer for automated active-site predictions for polypeptides hosted at a Jagiellonian University bioinformatics site, while record B is REVEAL (REcursiVe Exact-matching ALigner), a graph-based multi-genome aligner by Jasper Linthorst — entirely different software despite the same name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a viewer for automated active-site predictions for polypeptides hosted at bioinformatics.cm-uj.krakow.pl (a Krakow university bioinformatics site).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web and repository fields",
+      "finding": "B is a graph-based multi genome aligner hosted at github.com/jasperlinthorst/reveal.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jasperlinthorst/reveal (README)",
+      "finding": "The repository confirms B is REVEAL (REcursiVe Exact-matching ALigner), a Python/C tool for whole-genome multiple alignment, written by Jasper Linthorst — matching B's metadata and having no connection to active-site prediction for polypeptides.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A's contact (myroterm@cyf-kr.edu.pl) and B's authors (Linthorst, Kubica, Schilder) show no author overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (bioinformatics.cm-uj.krakow.pl/reveal) is no longer accessible, so A could only be identified from its biotools metadata.",
+    "No lookup could identify any overlap or relationship between the two projects; the evidence distinguishing them comes from the record descriptions and B's repository."
+  ],
+  "seconds": 12.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.bioinformatics.cm-uj.krakow.pl/reveal/",
+      "loaded": true,
+      "final": "https://www.bioinformatics.cm-uj.krakow.pl/reveal/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.bioinformatics.cm-uj.krakow.pl/reveal/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/jasperlinthorst/reveal",
+      "loaded": true,
+      "final": "https://github.com/jasperlinthorst/reveal",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinformatics.cm-uj.krakow.pl/reveal/",
+      "final": "https://www.bioinformatics.cm-uj.krakow.pl/reveal/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/jasperlinthorst/reveal",
+      "final": "https://github.com/jasperlinthorst/reveal",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7897,
+    "output_tokens": 638
+  }
+}

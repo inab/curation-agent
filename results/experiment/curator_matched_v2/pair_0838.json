@@ -1,0 +1,68 @@
+{
+  "pair_id": "rnasnp/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RNAsnp (efficient detection of local RNA secondary structure changes induced by SNPs), and the Galaxy tool page for record B explicitly requires \"rnasnp (Version 1.2)\", matching record A's bioconda recipe of RNAsnp 1.2 — the Galaxy record is a wrapper around the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description field",
+      "finding": "Identical descriptions: 'Efficient detection of local RNA secondary structure changes induced by SNPs.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Brnateam%2Frnasnp%2Frnasnp%2F1.2.0 (Requirements section)",
+      "finding": "The Galaxy tool states its requirement as 'rnasnp (Version 1.2)', which is the software packaged in record A (RNAsnp-1.2 from rth.dk); the Galaxy wrapper wraps the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "Galaxy tool help section",
+      "finding": "The tool's help names it 'RNAsnp' and cites the canonical publication Sabarinadh et al. 2013, Human Mutation (RNAsnp), and links to bio.tools rnasnp.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Version fields of A and B",
+      "finding": "Version 1.2 (A) vs 1.2.0 (B) — equivalent version numbers.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The rth.dk project page was not directly verified (not opened in this run), but the Galaxy page and matching description/version provide sufficient corroboration."
+  ],
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frnasnp%2Frnasnp%2F1.2.0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frnasnp%2Frnasnp%2F1.2.0",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frnasnp%2Frnasnp%2F1.2.0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frnasnp%2Frnasnp%2F1.2.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frnasnp%2Frnasnp%2F1.2.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7021,
+    "output_tokens": 728
+  }
+}

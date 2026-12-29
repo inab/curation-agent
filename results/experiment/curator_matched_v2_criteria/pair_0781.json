@@ -1,0 +1,58 @@
+{
+  "pair_id": "pyrx/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same PyRx Virtual Screening software for computational drug discovery hosted on SourceForge; record B's web link resolves to the same project homepage as record A's, and the descriptions match verbatim.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Repository and B Web",
+      "finding": "Record B's web link (http://pyrx.sourceforge.net/) and record A's links (https://pyrx.sourceforge.io/, https://sourceforge.net/projects/pyrx) point to the same SourceForge-hosted PyRx project; opening the homepage confirms 'PyRx – Python Prescription, Virtual Screening Tool'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description and B Description",
+      "finding": "Both records describe PyRx as virtual screening software for computational drug discovery that screens libraries of compounds against potential drug targets; B's description is a verbatim subset of A's.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks repository and version-matching metadata; the exact version 0.9.2 correspondence could not be verified, but this does not affect the identity decision."
+  ],
+  "criterion": 2,
+  "seconds": 21.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pyrx.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pyrx.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pyrx.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://pyrx.sourceforge.io/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pyrx.sourceforge.io/",
+      "final": "https://pyrx.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11818,
+    "output_tokens": 430
+  }
+}

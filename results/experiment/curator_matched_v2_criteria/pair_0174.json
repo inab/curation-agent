@@ -1,0 +1,64 @@
+{
+  "pair_id": "cohcap/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (SourceForge COHCAP) explicitly states that the SourceForge version is no longer updated, points to a GitHub version (cwarden45/COHCAP), and notes that this GitHub code \"was the source repository for the Bioconductor version,\" which is exactly the COHCAP package described in Record B. Both describe the same methylation-analysis pipeline, differing only in hosting/distribution channel.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "The SourceForge COHCAP record states it is no longer updated, directs users to the GitHub version (https://github.com/cwarden45/COHCAP), and says that repository was the source for the Bioconductor version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same pipeline: analysis of single-nucleotide resolution methylation data (Illumina 450k/EPIC arrays, targeted BS-Seq), including differential methylation of CpG sites/islands and integration with gene expression.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "The Bioconductor record lists Charles Warden as author, consistent with the GitHub account name cwarden45 referenced in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/about/removed-packages/",
+      "finding": "COHCAP was a Bioconductor package (removed in the 3.19 release at the maintainer' request), confirming Record B corresponds to the Bioconductor COHCAP package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor landing page for COHCAP is no longer live (package removed), so its current package page could not be inspected; the connection relies on the explicit statement in the SourceForge record and the shared description/author evidence."
+  ],
+  "criterion": 2,
+  "seconds": 15.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/COHCAP",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/COHCAP",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 13800,
+    "output_tokens": 697
+  }
+}

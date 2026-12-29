@@ -1,0 +1,99 @@
+{
+  "pair_id": "musket/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Musket, a multistage k-mer spectrum based corrector for Illumina reads, with nearly identical descriptions. Their web links resolve to the same project homepage (musket.sourceforge.net / musket.sourceforge.io/homepage.htm), which also links back to the SourceForge project A lists, and B's version 1.1 matches the site's current release.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://musket.sourceforge.net/homepage.htm",
+      "finding": "The Musket homepage states 'Latest source code (release 1.1)' and lists the SF project page http://sourceforge.net/projects/musket/, matching record A's repository and record B's version 1.1.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records contain the same description of Musket as a multistage k-mer based corrector for Illumina short read data using a master-slave multithreading model.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://musket.sourceforge.io/ (redirects to https://musket.sourceforge.net/homepage.htm)",
+      "finding": "Record A's web URL and record B's web URL resolve to the same project homepage, confirming both records reference the same site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://musket.sourceforge.net/homepage.htm#citation",
+      "finding": "The project's citation (Liu et al., Bioinformatics 2013, Musket: a multistage k-mer spectrum based error corrector) identifies the software both records describe.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://musket.sourceforge.io/",
+      "loaded": true,
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://musket.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://musket.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://musket.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200
+    },
+    {
+      "requested": "http://musket.sourceforge.net/",
+      "loaded": true,
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200
+    },
+    {
+      "requested": "http://musket.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://musket.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://musket.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://musket.sourceforge.io/",
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://musket.sourceforge.net/",
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8488,
+    "output_tokens": 542
+  }
+}

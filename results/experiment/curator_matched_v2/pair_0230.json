@@ -1,0 +1,77 @@
+{
+  "pair_id": "deepmicro/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's repository (paulzierep/DeepMicro) is explicitly a GitHub fork of minoh0201/DeepMicro — the repository referenced by record A — and its README states \"Modified from https://github.com/minoh0201/DeepMicro\", with identical name, description, and MIT license. B describes a maintained fork/distribution of the same DeepMicro software that A identifies, so both records resolve to the same software entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/paulzierep/DeepMicro",
+      "finding": "Repository header states 'forked from minoh0201/DeepMicro'; README states 'Modified from https://github.com/minoh0201/DeepMicro'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/paulzierep/DeepMicro",
+      "finding": "Fork is 17 commits ahead of minoh0201/DeepMicro:master, adding model export, requirements.txt, and packaging tags (v1.0–v1.4) used for bioconda/Galaxy distribution",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field; Record B Repository/Authors fields",
+      "finding": "Both records share identical name (deepmicro), identical description ('Deep representation learning for disease prediction based on microbiome data'), and MIT license; B also lists minoh0201 as an author alongside paulzierep",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/minoh0201/DeepMicro",
+      "finding": "Upstream repo by minoh0201 (Oh & Zhang, Sci Rep 2020) containing DM.py, DNN_models.py, data/ folders also present in the fork",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A and B point to different repository URLs (upstream original vs. fork); the fork adds features beyond upstream, but this reflects a fork/distribution relationship of the same software rather than distinct tools."
+  ],
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/minoh0201/DeepMicro",
+      "loaded": true,
+      "final": "https://github.com/minoh0201/DeepMicro",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/paulzierep/DeepMicro",
+      "loaded": true,
+      "final": "https://github.com/paulzierep/DeepMicro",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/minoh0201/DeepMicro",
+      "final": "https://github.com/minoh0201/DeepMicro",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/paulzierep/DeepMicro",
+      "final": "https://github.com/paulzierep/DeepMicro",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11935,
+    "output_tokens": 816
+  }
+}

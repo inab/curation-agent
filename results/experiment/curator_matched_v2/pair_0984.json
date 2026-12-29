@@ -1,0 +1,97 @@
+{
+  "pair_id": "subhmm/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify an R package named subHMM implementing the same method from the same publication — the descriptions in A and B are the identical paper title \"A Hidden Markov Modeling Approach for Identifying Tumor Subclones in Next-Generation Sequencing Studies\" (Choo-Wosoba, Albert, Zhu, Biostatistics 2020), and the DCEG page confirms its subHMM is that R package. The Bioconductor landing page has been removed, so the connection is inferred from matching name, description, and R-package functionality rather than a direct cross-reference.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://dceg.cancer.gov/tools/analysis/subhmm",
+      "finding": "DCEG page (record B's web link) describes the subHMM R package for the Choo-Wosobia/Albert/Zhu Biostatistics 2020 paper 'A Hidden Markov modeling approach for identifying tumor subclones in next-generation sequencing studies', with downloadable subHMM_0.1.3 R package and contact Bin Zhu — matching record B's author and description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, description)",
+      "finding": "Record A names a Bioconductor R package 'subHMM' with the exact same description (the Biostatistics paper title) and version 0.99.0, the typical Bioconductor new-package pre-release version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, description)",
+      "finding": "Record B explicitly identifies 'subHMM hidden Markov model-based' R package for identifying tumor subclones, aligning with record A's name and functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/subHMM",
+      "finding": "The Bioconductor landing page now redirects to the removed-packages page, and subHMM does not appear in the removal lists shown; the package's Bioconductor page is no longer accessible for direct confirmation.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor subHMM package page is no longer accessible (redirects to the removed-packages page), preventing confirmation of its authors, citation, or direct cross-reference to the DCEG distribution.",
+    "Record A lists Bill Wheeler as author while record B lists Bin Zhu; no retrieved source documents the relationship between the Bioconductor package and the DCEG download, so the link relies on identical name, identical paper-title description, and both being R implementations of the same method."
+  ],
+  "seconds": 58.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/subHMM",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://dceg.cancer.gov/tools/analysis/subhmm",
+      "loaded": true,
+      "final": "https://dceg.cancer.gov/tools/analysis/subhmm",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/subHMM",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/subHMM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/subHMM",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://dceg.cancer.gov/tools/analysis/subhmm",
+      "final": "https://dceg.cancer.gov/tools/analysis/subhmm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/subHMM",
+      "final": "https://git.bioconductor.org/packages/subHMM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/subHMM.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 34710,
+    "output_tokens": 3121
+  }
+}

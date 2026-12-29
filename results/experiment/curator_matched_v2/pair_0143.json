@@ -1,0 +1,92 @@
+{
+  "pair_id": "cgatools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Complete Genomics Analysis Tools (cgatools) hosted at cgatool.sourceforge.net / SourceForge project 'cgatools', with matching scope (tools for analyzing Complete Genomics data) and Apache-2.0 license, and record B's documentation URL (version 1.8.0) resolves within the same project website.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web/Repository fields (http://cgatool.sourceforge.net/, sourceforge.net/projects/cgatools)",
+      "finding": "Record A identifies the SourceForge project 'cgatools', the Complete Genomics Analysis Tools for analyzing Complete Genomics data.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Documentation fields (http://cgatool.sourceforge.net/doc/1.8.0/ and README.txt)",
+      "finding": "Record B's website and documentation both point to the cgatool.sourceforge.net site, the same domain as record A's project web field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://cgatool.sourceforge.net/docs/1.8.0/",
+      "finding": "The documentation page confirms 'cgatools 1.8.0', the Complete Genomics Analysis Tools project, Apache License 2.0, copyright 2013 Complete Genomics, Inc., matching record B's version and license and record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cgatools",
+      "finding": "The SourceForge project page for 'cgatools' (Complete Genomics Analysis Tools, Bio-Informatics, Apache License V2.0) links to 'Complete Genomics Analysis Tools Web Site' at http://cgatools.sourceforge.net/, connecting both records' URLs to the same project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://cgatools.sourceforge.net/docs/1.8.0/",
+      "loaded": true,
+      "final": "http://cgatools.sourceforge.net/docs/1.8.0/",
+      "status": 200
+    },
+    {
+      "requested": "http://cgatools.sourceforge.net/docs/1.8.0/",
+      "method": "plain_http",
+      "final": "https://cgatools.sourceforge.net/docs/1.8.0/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cgatools",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/cgatools",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cgatools",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cgatools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cgatools.sourceforge.net/docs/1.8.0/",
+      "final": "http://cgatools.sourceforge.net/docs/1.8.0/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/cgatools",
+      "final": "https://sourceforge.net/projects/cgatools",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "http://cgatool.sourceforge.net/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9116,
+    "output_tokens": 655
+  }
+}

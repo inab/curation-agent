@@ -1,0 +1,85 @@
+{
+  "pair_id": "coprarna/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A describes the CopraRNA web server at Freiburg and record B the CopraRNA standalone software on GitHub/bioconda; these are the same CopraRNA software, directly connected by the web server page which links to record B's GitHub repository for local installation and states the server runs CopraRNA version 2.1.4, matching B's bioconda versions. Both records also share author Patrick R. Wright and the same functionality (sRNA target prediction).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://rna.informatik.uni-freiburg.de/CopraRNA/",
+      "finding": "The CopraRNA web server page links to https://github.com/PatrickRWright/CopraRNA#installs for installing CopraRNA locally, directly connecting A's website to B's GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://rna.informatik.uni-freiburg.de/CopraRNA/",
+      "finding": "The server states 'Results are computed with CopraRNA version 2.1.4', and 2.1.4 is among B's listed versions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://rna.informatik.uni-freiburg.de/CopraRNA/",
+      "finding": "The web server cites CopraRNA publications authored by Patrick R. Wright, Jens Georg, Martin Raden, Rolf Backofen; record B's authors include Patrick R. Wright, and A's author list includes Patrick Wright and Rolf Backofen.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A labels/description vs Record B description",
+      "finding": "Both records identify software named CopraRNA for sRNA target prediction, with identical functionality descriptions (A: 'sRNA target prediction'; B: 'Target prediction for prokaryotic small RNAs'; web server: 'a tool for sRNA target prediction').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub README page could not be opened directly; however, the web server page provided by record A explicitly links to the exact GitHub repository named in record B."
+  ],
+  "seconds": 15.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://rna.informatik.uni-freiburg.de/CopraRNA/",
+      "loaded": true,
+      "final": "http://rna.informatik.uni-freiburg.de/CopraRNA/Input.jsp;jsessionid=A3BFC8BE352BE4F9111F16EA38BDBD74",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/PatrickRWright/CopraRNA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/PatrickRWright/CopraRNA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/PatrickRWright/CopraRNA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/CopraRNA/",
+      "final": "http://rna.informatik.uni-freiburg.de/CopraRNA/Input.jsp;jsessionid=A3BFC8BE352BE4F9111F16EA38BDBD74",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/PatrickRWright/CopraRNA/blob/main/README.md",
+      "final": "https://github.com/PatrickRWright/CopraRNA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10362,
+    "output_tokens": 819
+  }
+}

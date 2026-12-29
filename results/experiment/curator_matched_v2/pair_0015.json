@@ -1,0 +1,61 @@
+{
+  "pair_id": "affy/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Python/DCOM wrapper for scripting Affymetrix GeneChip Operating Software on SourceForge, while record B is the Bioconductor R package 'affy' for exploratory oligonucleotide array analysis. They share only the name and a broad Affymetrix microarray domain, with distinct implementations, languages, ecosystems, and authors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://affy.sourceforge.io/",
+      "finding": "A is the SourceForge project 'Affymetrix/GCOS Python Integration' (Python, BSD license, Windows), providing programmatic scripting of Affymetrix GCOS via the DCOM API; it does not analyze array data.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository https://git.bioconductor.org/packages/affy and https://github.com/rafalab/affy",
+      "finding": "B is the Bioconductor 'affy' R package containing functions for exploratory oligonucleotide array analysis, maintained by Irizarry et al., with no connection to GCOS scripting or the SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version list (1.52.0–1.89.0) and download URLs",
+      "finding": "B's release history, distribution channels (Bioconductor, Bioconda, Galaxy), and LGPL/GPL licensing have no overlap with A's SourceForge Python distribution and BSD license.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://affy.sourceforge.io/",
+      "loaded": true,
+      "final": "https://affy.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://affy.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/affy/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://affy.sourceforge.io/",
+      "final": "https://affy.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8063,
+    "output_tokens": 532
+  }
+}

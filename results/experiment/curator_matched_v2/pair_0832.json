@@ -1,0 +1,75 @@
+{
+  "pair_id": "rnasamba/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify RNAsamba by Antônio Camargo: the GitHub repository linked in record B (github.com/apcamargo/RNAsamba) hosts the documentation at apcamargo.github.io/RNAsamba/ — record A's web field — distributes it via PyPI and bioconda/conda, matching record A's bioconda/PyPI sourcing, and shares the identical description, GPL-3.0 license, version 0.2.5, and web version at rnasamba.lge.ibi.unicamp.br. The connection is directly documented and corroborated across both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/apcamargo/RNAsamba",
+      "finding": "README states RNAsamba is installable via bioconda and pip, has documentation at apcamargo.github.io/RNAsamba/ (record A's web field), and web version at rnasamba.lge.ibi.unicamp.br (record B's web field); the repo is the source for both records' software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/apcamargo/RNAsamba",
+      "finding": "Repo lists release 0.2.5 as latest (with a setup.py commit 'Bump to 0.2.6'), matching version 0.2.5 in record A and version list in record B which includes 0.2.5.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://apcamargo.github.io/RNAsamba/",
+      "finding": "Documentation site describes RNAsamba as 'a tool for computing the coding potential of RNA sequences using a neural network classification model', matching both records' descriptions; GPL-3.0 license; author Antônio Camargo matches record B's author field.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the name rnasamba, describe the same coding-potential deep-learning tool, list GPL-3 license, and include the shared documentation site apcamargo.github.io/RNAsamba.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://apcamargo.github.io/RNAsamba/",
+      "loaded": true,
+      "final": "https://apcamargo.github.io/RNAsamba/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/apcamargo/RNAsamba",
+      "loaded": true,
+      "final": "https://github.com/apcamargo/RNAsamba",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://apcamargo.github.io/RNAsamba/",
+      "final": "https://apcamargo.github.io/RNAsamba/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/apcamargo/RNAsamba",
+      "final": "https://github.com/apcamargo/RNAsamba",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10372,
+    "output_tokens": 758
+  }
+}

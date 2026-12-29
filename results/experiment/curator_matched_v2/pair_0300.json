@@ -1,0 +1,98 @@
+{
+  "pair_id": "facets/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MSKCC's FACETS allele-specific copy-number analysis software: record A is the bio.tools entry, and record A and B share the same authors (Venkatraman E. Seshan, Ronglai Shen), the same MSKCC/facets development project, and matching functionality. The bioconda r-facets recipe page linked to B explicitly cross-references biotools: facets (bio.tools/facets), which is record A, directly connecting the two.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mskcc/facets",
+      "finding": "The mskcc/facets repository is 'Algorithm to implement Fraction and Allele specific Copy number Estimate from Tumor/normal Sequencing' — the FACETS R package, matching record A's description of 'FacETS is an ASCN tool...' and matching record B and B repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/r-facets/README.html",
+      "finding": "The r-facets Bioconda package, cited by record B, lists its homepage as mskcc/facets and provides a link 'biotools: facets' pointing to bio.tools/facets, directly connecting the bioconda distribution (record B) to the bio.tools entry (record A).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mskcc/facets",
+      "finding": "Contributors include veseshan (Venkatraman E. Seshan) and shenmskcc (Ronglai Shen), matching both records A and B authors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mskcc/facets/blob/master/README.md",
+      "finding": "Citation 'Shen R, Seshan VE. FACETS: allele-specific copy number and clonal heterogeneity analysis tool...' confirms this is the FACETS software described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sites.google.com/site/mskfacets/",
+      "finding": "Record A's linked site is behind Google sign-in and could not be directly inspected.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Google Sites page for FACETS (record A's web link) requires sign-in and could not be verified directly.",
+    "Record B's description (SNP pileup output ready for the R package facets) reflects the snp-pileup component within the same repository rather than the R package itself, but both trace to the same mskcc/facets project."
+  ],
+  "seconds": 30.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/mskcc/facets",
+      "loaded": true,
+      "final": "https://github.com/mskcc/facets",
+      "status": 200
+    },
+    {
+      "requested": "https://sites.google.com/site/mskfacets/",
+      "loaded": true,
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/mskfacets/&followup=https://sites.google.com/site/mskfacets/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-852505308:1797898000486351",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/r-facets/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/r-facets/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mskcc/facets",
+      "final": "https://github.com/mskcc/facets",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sites.google.com/site/mskfacets/",
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/mskfacets/&followup=https://sites.google.com/site/mskfacets/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-852505308:1797898000486351",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/r-facets/README.html",
+      "final": "https://bioconda.github.io/recipes/r-facets/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17480,
+    "output_tokens": 1284
+  }
+}

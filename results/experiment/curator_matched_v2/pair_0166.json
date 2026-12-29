@@ -1,0 +1,75 @@
+{
+  "pair_id": "clipkit/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The browser app at clipkit.genomelybio.com (record A) and the ClipKIT package on GitHub/PyPI/bioconda (record B) are distributions/interfaces of the same software project: ClipKIT's official documentation (record B's web link) links \"Run in your browser\" to clipkit.genomelybio.com, and the browser site links its \"CLI Docs\" to jlsteenwyk.com/ClipKIT, with the same author (Jacob L. Steenwyk) and the same publication (Steenwyk et al., PLOS Biology, doi:10.1371/journal.pbio.3001007).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://jlsteenwyk.com/ClipKIT/",
+      "finding": "ClipKIT's official documentation (web link in record B) contains a 'Run in your browser' link pointing to https://clipkit.genomelybio.com/, the web app identified in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://clipkit.genomelybio.com/",
+      "finding": "The browser app's site links 'CLI Docs' to https://jlsteenwyk.com/ClipKIT/ (record B's web link) and cites the same publication, Steenwyk et al. PLoS Biology doi:10.1371/journal.pbio.3001007.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list Jacob L. Steenwyk as author, and the browser app exposes the same trimming modes (smart-gap, gappy, kpi, etc.) as the ClipKIT package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://clipkit.genomelybio.com/#/",
+      "finding": "The browser app describes itself as 'ClipKIT: a multiple sequence alignment trimming software for accurate phylogenomic inference', the same name and function as the package in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 20.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://clipkit.genomelybio.com/",
+      "loaded": true,
+      "final": "https://clipkit.genomelybio.com/#/",
+      "status": 200
+    },
+    {
+      "requested": "https://jlsteenwyk.com/ClipKIT/",
+      "loaded": true,
+      "final": "https://jlsteenwyk.com/ClipKIT/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://clipkit.genomelybio.com/",
+      "final": "https://clipkit.genomelybio.com/#/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://jlsteenwyk.com/ClipKIT/",
+      "final": "https://jlsteenwyk.com/ClipKIT/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7528,
+    "output_tokens": 1047
+  }
+}

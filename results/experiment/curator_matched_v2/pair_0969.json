@@ -1,0 +1,71 @@
+{
+  "pair_id": "sshmm/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconda recipe for ssHMM (v1.0.7), which packages the upstream ssHMM repository at github.molgen.mpg.de/heller/ssHMM; record B is a Galaxy ToolShed entry with the same name, the label \"ssHMM\", version 1.0.7, and a description matching ssHMM's distinctive function (RNA sequence-structure motif finder from RBP/CLIP-Seq data). The matching name, version, and verbatim function description connect both records to the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.molgen.mpg.de/heller/ssHMM",
+      "finding": "Upstream repository README describes ssHMM as an RNA motif finder recovering sequence-structure motifs from RNA-binding protein data such as CLIP-Seq, matching both records' descriptions; releases include v1.0.7 and license GPL-3.0, matching record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/sshmm/README.html",
+      "finding": "Bioconda recipe 'sshmm' points to the same homepage (github.molgen.mpg.de/heller/ssHMM) with version 1.0.7 and GPL-3.0, confirming record A identifies this software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolsshed)",
+      "finding": "Record B lists name sshmm, label ssHMM, version 1.0.7, and description 'RNA sequence-structure motif finder', which matches the ssHMM software's name, version, and distinctive function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no homepage or repository URL, so the connection rests on the shared name, version, and matching functional description rather than an explicit documented link."
+  ],
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/sshmm/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/sshmm/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.molgen.mpg.de/heller/ssHMM",
+      "loaded": true,
+      "final": "https://github.molgen.mpg.de/heller/ssHMM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/sshmm/README.html",
+      "final": "https://bioconda.github.io/recipes/sshmm/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.molgen.mpg.de/heller/ssHMM",
+      "final": "https://github.molgen.mpg.de/heller/ssHMM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7024,
+    "output_tokens": 701
+  }
+}

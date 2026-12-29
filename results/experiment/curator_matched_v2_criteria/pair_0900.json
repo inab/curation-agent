@@ -1,0 +1,72 @@
+{
+  "pair_id": "sfold/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The sfold.wadsworth.org server (record A) and the Ding-RNA-Lab/Sfold GitHub repository (record B) are the same Sfold software suite from Y. Ding's lab: the website is the Sfold 2.2 application server whose publications (Ding, Rennie, et al.) match the tools in the GitHub repo, which contains the \"Sfold current release\" v2.2 including STarMir, the same tools described on the server.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://sfold.wadsworth.org/ (index.pl)",
+      "finding": "The site is the 'Sfold 2.2 application server' offering siRNA design, antisense oligonucleotide and ribozyme tools, Srna, and STarMir, from Ding's lab at Wadsworth.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Ding-RNA-Lab/Sfold",
+      "finding": "The GitHub repository hosts the 'Sfold suite of tools', includes the 'Sfold current release' (v2.2), STarMir scripts, Sfold manual and RUNNING_SFOLD, authored by William Rennie/Ding-RNA-Lab.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sfold.wadsworth.org/cgi-bin/index.pl Selected Publications",
+      "finding": "Publications by Rennie, W. and Ding, Y. (e.g. STarMir web server, Sfold web server for statistical folding of nucleic acids) link the web server and the GitHub code distribution to the same research group and tool set.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit cross-reference (e.g. the sfold.wadsworth.org site linking to the GitHub repo) was found, so the connection relies on matching group, tool names, and version 2.2."
+  ],
+  "criterion": 2,
+  "seconds": 18.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Ding-RNA-Lab/Sfold",
+      "loaded": true,
+      "final": "https://github.com/Ding-RNA-Lab/Sfold",
+      "status": 200
+    },
+    {
+      "requested": "http://sfold.wadsworth.org/",
+      "loaded": true,
+      "final": "https://sfold.wadsworth.org/cgi-bin/index.pl",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Ding-RNA-Lab/Sfold",
+      "final": "https://github.com/Ding-RNA-Lab/Sfold",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sfold.wadsworth.org/",
+      "final": "https://sfold.wadsworth.org/cgi-bin/index.pl",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9801,
+    "output_tokens": 730
+  }
+}

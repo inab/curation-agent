@@ -1,0 +1,93 @@
+{
+  "pair_id": "readseq/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is Don Gilbert's classic readseq (SourceForge, public domain, last updated 2014), while record B is the RDP/IU \"rdp-readseq\", a GPL-3.0 Java library developed by Qiong Wang and Santosh Kumar G at the Ribosomal Database Project with its own feature set (fastq/sff/QSeq handling, random sampling, duplicate removal) and no attribution to Gilbert's project. The only shared element is the name and the general domain of sequence format handling.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://readseq.sourceforge.io/",
+      "finding": "ReadSeq on SourceForge is maintained by Don Gilbert, written in Java, licensed Public Domain, last updated 2014-08-05.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rdpstaff/ReadSeq",
+      "finding": "The GitHub README describes a 'Sequence reading library developed by the Ribosomal Database Project', GPL-3.0, with contributors Qiong Wang and Santosh Kumar G and features such as fastq/sff handling, random sampling, and duplicate-sequence removal — a different scope, codebase and authorship from Gilbert's readseq, with no stated derivation from it.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web links",
+      "finding": "Record B's EBI link (http://www.ebi.ac.uk/Tools/sfc/readseq/) resolves to EBI's generic Job Dispatcher page and provides no code connection between the two projects.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "No explicit statement of code lineage between rdpstaff/ReadSeq and Don Gilbert's readseq was found; the verdict rests on the absence of any attribution and the distinct authors, license, and feature set.",
+    "The historical relationship (whether RDP's library was inspired by or reuses code from Gilbert's readseq) could not be verified from the accessed sources."
+  ],
+  "criterion": 6,
+  "seconds": 45.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/rdpstaff/ReadSeq",
+      "loaded": true,
+      "final": "https://github.com/rdpstaff/ReadSeq",
+      "status": 200
+    },
+    {
+      "requested": "https://readseq.sourceforge.io/",
+      "loaded": true,
+      "final": "https://readseq.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://readseq.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/readseq/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rdpstaff/ReadSeq",
+      "final": "https://github.com/rdpstaff/ReadSeq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://readseq.sourceforge.io/",
+      "final": "https://readseq.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 21752,
+    "output_tokens": 2046
+  }
+}

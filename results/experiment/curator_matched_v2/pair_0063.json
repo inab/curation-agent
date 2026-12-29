@@ -1,0 +1,77 @@
+{
+  "pair_id": "b2btools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B (bioconda recipe) explicitly cross-references the bio.tools entry \"b2btools\" (link: biotools: b2btools → https://bio.tools/b2btools), and both records describe the same Bio2Byte group's suite of predictors (DynaMine, DisoMine, EFoldMine, AgMata, PSPer) at the same bio2byte.be website, confirming they identify the same software entity despite being the web interface and the Python package distribution of the same tool suite.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/b2btools/README.html",
+      "finding": "The bioconda recipe for b2btools lists a link to the bio.tools entry 'b2btools' (https://bio.tools/b2btools), directly connecting record B to record A's source registry.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.bio2byte.be/b2btools/",
+      "finding": "The b2btools website describes both the web interface and the b2BTools Python package (on PyPI) with all the same tools, stating 'we provide a Python Package with all our tools ... visit our site on the Python Package Index: b2BTools package' — confirming the web server (record A) and the pip/bioconda package (record B) are distributions of the same software suite.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same predictor suite (DynaMine, DisoMine/DisoMine, EFoldMine, AgMata, PSPer, MSA tools) attributed to the Bio2Byte group, at the same website https://bio2byte.be/b2btools.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.bio2byte.be/b2btools/",
+      "finding": "The site is copyright Wim Vranken, Bio2Byte, VUB, and links to Bio2Byte's GitHub/Bitbucket (https://bitbucket.org/bio2byte), matching record B's repository https://bitbucket.org/bio2byte/b2btools_releases.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A describes the web server/tool interface while record B describes the installable Python package; they are related but distinct distribution forms of the same underlying tool suite, connected by the bio.tools cross-reference and the project's own website."
+  ],
+  "seconds": 20.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.bio2byte.be/b2btools/",
+      "loaded": true,
+      "final": "https://www.bio2byte.be/b2btools/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/b2btools/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/b2btools/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.bio2byte.be/b2btools/",
+      "final": "https://www.bio2byte.be/b2btools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/b2btools/README.html",
+      "final": "https://bioconda.github.io/recipes/b2btools/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8447,
+    "output_tokens": 952
+  }
+}

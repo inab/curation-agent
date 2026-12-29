@@ -1,0 +1,57 @@
+{
+  "pair_id": "bmtagger/cmd__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records refer to BMTagger: record A is the Bioconda package for bmtagger 3.101, and record B is Galaxy wrapper metadata for bmtagger at version 3.101+galaxy0, where the \"+galaxy0\" suffix is Galaxy's convention for a wrapper around the underlying tool at version 3.101. The match is inferred from the identical name and underlying version plus the Galaxy versioning convention; the Bioconda README confirms bmtagger is BMTagger (Best Match Tagger) at that version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda_recipes)",
+      "finding": "A identifies the bmtagger package, version 3.101, described as BMTagger (Best Match Tagger) for removing human reads from metagenomics datasets.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "finding": "The Bioconda recipe page confirms bmtagger is BMTagger for removing human reads from metagenomics datasets, with package versions 3.101-5 through 3.101-1 (upstream version 3.101), depending on tools such as bmfilter, bmtool, srprism.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata)",
+      "finding": "B is a Galaxy toolshed record for bmtagger at version 3.101+galaxy0, i.e., a Galaxy wrapper around bmtagger 3.101 (same underlying name and version).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed entry for record B was not directly accessible, so the specific toolshed wrapper and its underlying package link could not be inspected; the identity rests on matching name and version plus the Galaxy versioning convention."
+  ],
+  "seconds": 17.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "final": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4223,
+    "output_tokens": 895
+  }
+}

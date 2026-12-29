@@ -1,0 +1,70 @@
+{
+  "pair_id": "velvetoptimiser/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe VelvetOptimiser, the Perl wrapper for the Velvet assembler by Simon Gladman (Slugger70) and Torsten Seemann. The Slugger70/VelvetOptimiser repo in record A is an explicit fork of tseemann/VelvetOptimiser (record B), shares identical commit messages, README content, authors, license (GPL-2.0) and version lineage (2.2.5 → 2.2.6), differing only in version and hosting location.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Slugger70/VelvetOptimiser",
+      "finding": "Slugger70/VelvetOptimiser is marked 'forked from tseemann/VelvetOptimiser', confirming both repositories host the same codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tseemann/VelvetOptimiser",
+      "finding": "tseemann/VelvetOptimiser is the same tool (version 2.2.6) with the same description 'Automatically optimise three of Velvet's assembly parameters', same GPL-2.0 license, and contributors including Slugger70 (Simon Gladman).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A / Record B",
+      "finding": "Both records share the name velvetoptimiser, overlapping authors (Torsten Seemann, Simon Gladman), identical purpose (optimising Velvet assemblies) and license; versions differ only slightly (2.2.5 vs 2.2.6).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Slugger70/VelvetOptimiser",
+      "loaded": true,
+      "final": "https://github.com/Slugger70/VelvetOptimiser",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/tseemann/VelvetOptimiser",
+      "loaded": true,
+      "final": "https://github.com/tseemann/VelvetOptimiser",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Slugger70/VelvetOptimiser",
+      "final": "https://github.com/Slugger70/VelvetOptimiser",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/tseemann/VelvetOptimiser",
+      "final": "https://github.com/tseemann/VelvetOptimiser",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17836,
+    "output_tokens": 672
+  }
+}

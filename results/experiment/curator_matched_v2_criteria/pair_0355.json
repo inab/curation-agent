@@ -1,0 +1,91 @@
+{
+  "pair_id": "geneview/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Java visualization tool for displaying genetic sequence data from GenBank, hosted on SourceForge by developers krunte and mhoehl (Bielefeld), while record B is a literature-search webserver with biological entity recognition hosted at HU Berlin (bc3.informatik.hu-berlin.de). They share only the name; purpose, authors, hosting and functionality are all distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository",
+      "finding": "A is a GenBank sequence-data visualization tool at SourceForge, written in Java, authors krunte and mhoehl, last updated 2013",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/geneview",
+      "finding": "SourceForge project 'Geneview - Genbank Visualisation Tool', Java, Bio-Informatics/Data Visualization category",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web link",
+      "finding": "B is a webserver for searching scientific articles with biological entity recognition (genes, SNPs), hosted at bc3.informatik.hu-berlin.de",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B's authors are the GeneView Team at Humboldt University Berlin, unrelated to Bielefeld's Java visualization project",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The B homepage http://bc3.informatik.hu-berlin.de/ could not be opened, so B's functionality was assessed from its record description alone"
+  ],
+  "criterion": 1,
+  "seconds": 26.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/geneview",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/geneview",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/geneview",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/geneview/",
+      "status": 200
+    },
+    {
+      "requested": "http://bc3.informatik.hu-berlin.de/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bc3.informatik.hu-berlin.de/"
+    },
+    {
+      "requested": "http://bc3.informatik.hu-berlin.de/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/geneview",
+      "final": "https://sourceforge.net/projects/geneview",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://bc3.informatik.hu-berlin.de/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bc3.informatik.hu-berlin.de/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6754,
+    "output_tokens": 692
+  }
+}

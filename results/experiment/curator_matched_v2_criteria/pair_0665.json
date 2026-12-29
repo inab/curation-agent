@@ -1,0 +1,92 @@
+{
+  "pair_id": "pars/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Java/Python cis-regulatory DNA sequence analysis tool with GUI hosted on SourceForge, while record B is a protein-structure allosteric/regulatory site prediction server by Xavier Daura (UAB) — entirely different purposes, authors and hosting despite the shared name \"pars\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "PARS is a tool for analysis of cis-regulatory DNA sequences (predicting cis-binding sites) with a GUI, hosted on SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a server for prediction of allosteric and regulatory sites on protein structures, by Xavier Daura at UAB.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://pars.sourceforge.io/",
+      "finding": "SourceForge page confirms PARS is a 'Regulatory sequence analysis tool' written in Java/Python, last updated 2014.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "finding": "The bio.tools record's website for the protein-structure prediction server is hosted at bioinf.uab.cat, a completely separate site and purpose from the SourceForge project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The B record's website (bioinf.uab.cat) was inaccessible, but the record's own description and authors already establish it as a protein-structure server."
+  ],
+  "criterion": 1,
+  "seconds": 12.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pars.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pars.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pars.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pars/",
+      "status": 200
+    },
+    {
+      "requested": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "loaded": true,
+      "final": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "status": 401
+    },
+    {
+      "requested": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pars.sourceforge.io/",
+      "final": "https://pars.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "final": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "status": 401,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_401",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6825,
+    "output_tokens": 545
+  }
+}

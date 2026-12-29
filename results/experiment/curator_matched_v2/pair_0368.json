@@ -1,0 +1,90 @@
+{
+  "pair_id": "ghmm/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B (a Bioconda recipe for ghmm 0.9) downloads its source tarball directly from the SourceForge \"ghmm\" project (downloads.sourceforge.net/project/ghmm/...), which is exactly the repository named in record A, and both records give near-identical descriptions of the GHMM C library (discrete/continuous emissions, Python bindings, HMM algorithms). The match is documented via B's download URL and corroborated by matching descriptions and the SourceForge homepage.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ghmm/README.html",
+      "finding": "Bioconda recipe page for 'ghmm' describes the GHMM C library for basic and extended HMMs with discrete and continuous emissions, matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Download field",
+      "finding": "B's download URL is https://downloads.sourceforge.net/project/ghmm/ghmm/ghmm%200.9-rc3/ghmm-0.9-rc3.tar.gz, i.e. the tarball is hosted on the same SourceForge 'ghmm' project that record A lists as its repository (https://sourceforge.net/projects/ghmm).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://ghmm.sourceforge.net/",
+      "finding": "The SourceForge GHMM homepage describes the same library (C library, HMMs with discrete and continuous emissions, Python wrappers) developed by Schliep's group, hosted at sourceforge.net/projects/ghmm.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description fields",
+      "finding": "Both records share the name 'ghmm' and near-identical descriptions of the General Hidden Markov Model library.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://ghmm.sourceforge.net/",
+      "finding": "GHMM homepage states the library is licensed under LGPL, while record B lists GPL2; however, GHMM was dual-licensed and this does not contradict the identity match.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "B's homepage URL http://ghmm.org/ was not directly verified; the connection was established via the SourceForge download URL and matching descriptions.",
+    "Minor license discrepancy (LGPL on the project homepage vs GPL2 in the bioconda recipe) was noted but not investigated further."
+  ],
+  "seconds": 17.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://ghmm.sourceforge.net/",
+      "loaded": true,
+      "final": "http://ghmm.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://ghmm.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://ghmm.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/ghmm/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ghmm/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ghmm.sourceforge.net/",
+      "final": "http://ghmm.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ghmm/README.html",
+      "final": "https://bioconda.github.io/recipes/ghmm/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6153,
+    "output_tokens": 840
+  }
+}

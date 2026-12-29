@@ -1,0 +1,77 @@
+{
+  "pair_id": "pythia/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a CRISPR integration/editing web tool (Pythia at pythia-editing.org, from the Liebkamplab), while record B identifies a thermodynamics-based PCR primer design program hosted on SourceForge — fundamentally different software that happens to share the name \"Pythia\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pythia",
+      "finding": "Record B's SourceForge project is a thermodynamically based PCR primer design program written in C and Python, maintained by tobiaspmann, last updated 2013, with its website at pythia.sourceforge.net.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://pythia-editing.org/ (redirects to https://pythia-lienkamplab.pythonanywhere.com/)",
+      "finding": "Record A's website hosts the Pythia CRISPR integration/editing platform (Lienkamp lab), a web tool for CRISPR integration, tagging, and editing strategies — no relation to primer design.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "The two descriptions report entirely different functionality (CRISPR genome editing vs. PCR primer), different codebases (web platform vs. C/Python desktop program), and different websites/hosts (pythia-editing.org vs. sourceforge.net).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records are named 'pythia'; the name overlap is a common classical reference (Oracle of Pythia/Delphi) and does not connect them."
+  ],
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://pythia-editing.org/",
+      "loaded": true,
+      "final": "https://pythia-lienkamplab.pythonanywhere.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pythia",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/pythia",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pythia",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pythia/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://pythia-editing.org/",
+      "final": "https://pythia-lienkamplab.pythonanywhere.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/pythia",
+      "final": "https://sourceforge.net/projects/pythia",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5480,
+    "output_tokens": 581
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "pair_id": "openpepxl/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe OpenPepXL, the protein-protein cross-link identification tool that is part of OpenMS. The Galaxy record (B) is a wrapper repository of galaxyp's \"OpenPepXL\" tool that exposes the same OpenMS OpenPepXL tool (versions 2.3.0, 2.8, 3.1) in Galaxy, i.e. the same software distributed through a different channel.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description",
+      "finding": "Record A describes OpenPepXL, a protein-protein cross-link identification tool implemented in C++ as part of OpenMS",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and description",
+      "finding": "Record B is the Galaxy toolshed wrapper 'OpenPepXL' for protein-protein cross-linking identification, with versions tied to OpenMS releases (2.3.0, 3.1, 2.8)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://openms.org/openpepxl",
+      "finding": "The OpenMS site hosts an OpenPepXL page, confirming it is an official OpenMS tool page corresponding to the bio.tools record",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The usegalaxy.eu tool page did not open directly (link redirection), so the wrapper's exact tool details were not independently verified"
+  ],
+  "criterion": 2,
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://openms.org/openpepxl",
+      "loaded": true,
+      "final": "https://openms.org/webapps/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://openms.org/openpepxl",
+      "final": "https://openms.org/webapps/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolhed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fopenms_openpepxl%2FOpenPepXL%2F2.3.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5657,
+    "output_tokens": 720
+  }
+}

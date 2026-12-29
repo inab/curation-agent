@@ -1,0 +1,84 @@
+{
+  "pair_id": "cudaec/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe cuda-ec, a fast parallel error-correction tool for short reads developed for NVIDIA GPUs. The biotools record points to the NVIDIA Tesla Bio Workbench page, which is precisely the NVIDIA listing that the SourceForge project's summary says the tool was added to, and both descriptions match the same CUDA-based error correction algorithm.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description; B name/description",
+      "finding": "Both records are named cuda-ec and describe a fast parallel error-correction tool for short read sequencing data",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link http://www.nvidia.com/object/ec_on_tesla.html; B web link http://www.nvidia.com/object/bio_info_life_sciences.html",
+      "finding": "The SourceForge summary notes the tool was added to the NVIDIA Tesla Bio Workbench, and the biotools record links to NVIDIA's life-sciences/Bio Workbench page — the same NVIDIA ecosystem context",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cuda-ec",
+      "finding": "The SourceForge project CUDA-EC is a C-based Bio-Informatics tool for parallel error correction of short reads, matching the biotools description",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The NVIDIA Tesla Bio Workbench pages referenced by both records are effectively dead or inaccessible, so the link between the biotools record and the SourceForge project is inferred from matching name, purpose, and NVIDIA context rather than a direct cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 17.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/cuda-ec",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/cuda-ec",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cuda-ec",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cuda-ec/",
+      "status": 200
+    },
+    {
+      "requested": "https://cuda-ec.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cuda-ec.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cuda-ec.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cuda-ec/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/cuda-ec",
+      "final": "https://sourceforge.net/projects/cuda-ec",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://cuda-ec.sourceforge.io/",
+      "final": "https://cuda-ec.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9092,
+    "output_tokens": 675
+  }
+}

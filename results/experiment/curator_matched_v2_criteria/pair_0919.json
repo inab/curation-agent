@@ -1,0 +1,42 @@
+{
+  "pair_id": "smalt/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SMALT, a short-read mapper against a reference genome, at version 0.7.6 (B's \"+galaxy1\" suffix merely marks the Galaxy wrapper revision). The Galaxy record is a wrapper around the same underlying tool packaged by Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B version fields",
+      "finding": "Both records specify version 0.7.6; B adds '+galaxy1' which is a Galaxy wrapper revision tag, not a different codebase version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B name and description fields",
+      "finding": "Both are named 'smalt' and describe aligning/map DNA sequencing reads to a reference genome, matching SMALT's purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web/download fields",
+      "finding": "Record A links to the Sanger SMALT tool page and SourceForge download, confirming the same SMALT project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record does not include repository or homepage links, so the connection is inferred from matching name, version and function rather than an explicit cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 6.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1889,
+    "output_tokens": 400
+  }
+}

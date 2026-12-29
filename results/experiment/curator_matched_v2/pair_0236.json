@@ -1,0 +1,69 @@
+{
+  "pair_id": "denim/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the R package \"denim\" for deterministic compartmental models with dwell-time distributions (CRAN, MIT, drthinhong.com), while record B is the Nextflow pipeline \"DEN-IM\" for dengue virus genotyping from metagenomic sequencing data (B-UMMI GitHub, GPL-3.0). Their functionality, licenses, languages, and communities are entirely distinct;",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://drthinhong.com/denim/",
+      "finding": "A's website confirms denim is an R package for building and simulating deterministic compartmental models (SIR example), MIT license, authors Thinh Ong, Anh Phan, Marc Choisy.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/B-UMMI/DEN-IM",
+      "finding": "B's repository confirms DEN-IM is a containerised Nextflow pipeline (Python/Nextflow) for DENV sequencing analysis and genotyping, GPL-3.0, developed by the Molecular Microbiology and Infection Unit.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (License MIT, R package, CRAN repository)",
+      "finding": "A's metadata (MIT license, R package on CRAN) is inconsistent with B's GPL-3.0 Nextflow pipeline.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://drthinhong.com/denim/",
+      "loaded": true,
+      "final": "https://drthinhong.com/denim/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/B-UMMI/DEN-IM",
+      "loaded": true,
+      "final": "https://github.com/B-UMMI/DEN-IM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://drthinhong.com/denim/",
+      "final": "https://drthinhong.com/denim/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/B-UMMI/DEN-IM",
+      "final": "https://github.com/B-UMMI/DEN-IM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8654,
+    "output_tokens": 512
+  }
+}

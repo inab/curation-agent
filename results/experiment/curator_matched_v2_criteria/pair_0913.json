@@ -1,0 +1,67 @@
+{
+  "pair_id": "sipros/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records carry the exact name \"sipros\", and the Galaxy wrapper versioning (5.0.1+galaxy0) is consistent with a Galaxy packaging of the Sipros proteomics/metaproteomics database-search tool described in record A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name field",
+      "finding": "Record A's software name is 'sipros', a database-searching algorithm for peptide/protein identification in shotgun proteomics/metaproteomics.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name field",
+      "finding": "Record B's Galaxy tool is named 'sipros' with version 5.0.1+galaxy0, matching A's name exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://siprosensemble.omicsbio.org/",
+      "finding": "The Sipros Ensemble homepage listed in record A was inaccessible (dead link), providing no additional information.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B contains no description, authors or repository links, so the purpose cannot be directly verified against record A.",
+    "The Sipros Ensemble homepage is unavailable, so no cross-check of version or tool identity was possible.",
+    "Record A's version field is empty, so versions cannot be compared."
+  ],
+  "criterion": 2,
+  "seconds": 16.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://siprosensemble.omicsbio.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://siprosensemble.omicsbio.org/"
+    },
+    {
+      "requested": "http://siprosensemble.omicsbio.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://siprosensemble.omicsbio.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://siprosensemble.omicsbio.org/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3497,
+    "output_tokens": 949
+  }
+}

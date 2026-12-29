@@ -1,0 +1,92 @@
+{
+  "pair_id": "cleanifier/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool \"cleanifier\": a fast, lightweight k-mer-based contamination remover distributed via Bioconda and PyPI, with record B's repository linking to PyPI's cleanifier project and record A's GitLab repo (rahmannlab/cleanifier, MIT license) confirmed live and matching record B's author Sven Rahmann (rahmannlab).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Repository / A.Download",
+      "finding": "Record A points to gitlab.com/rahmannlab/cleanifier and the PyPI source tarball cleanifier-1.2.0.tar.gz.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Repository / B.Description",
+      "finding": "Record B's repository is pypi.org/project/cleanifier and its description says it is available via Anaconda, PyPI and Bioconda with k-mer indexing options.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Authors",
+      "finding": "Record B lists author Sven Rahmann, consistent with record A's rahmannlab GitLab namespace.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/rahmannlab/cleanifier",
+      "finding": "The GitLab page confirms an active 'cleanifier' project (rahmannlab/cleanifier) with an MIT license and README, matching record A's repository and license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Both describe a fast, lightweight tool removing contamination using k-mers, matching purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "PyPI project page could not be retrieved, so the direct link between record B and the gitlab repository via PyPI was not verified from the page itself."
+  ],
+  "criterion": 2,
+  "seconds": 12.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/cleanifier/",
+      "loaded": true,
+      "final": "https://pypi.org/project/cleanifier/",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/cleanifier/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://gitlab.com/rahmannlab/cleanifier",
+      "loaded": true,
+      "final": "https://gitlab.com/rahmannlab/cleanifier",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/cleanifier/",
+      "final": "https://pypi.org/project/cleanifier/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://gitlab.com/rahmannlab/cleanifier",
+      "final": "https://gitlab.com/rahmannlab/cleanifier",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4979,
+    "output_tokens": 665
+  }
+}

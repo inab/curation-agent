@@ -1,0 +1,67 @@
+{
+  "pair_id": "tepeaks/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe TEpeaks, a ChIP-seq peak-calling package for repetitive regions, with identical descriptions and GPL3 license. The Bioconda recipe's homepage points to the Hammell lab software page, and record A's repository (mhammell-laboratory/TEpeaks) belongs to the same Hammell lab (CSHL) — the underlying tool distributed via both GitHub and Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Both records give the identical description: 'Package for including repetitive regions in peak calling from ChIP-seq datasets.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "finding": "Bioconda recipe 'tepeaks' homepage is http://hammelllab.labsites.cshl.edu/software/#TEpeaks, the same Hammell lab the GitHub repo belongs to (mhammell-laboratory/TEpeaks).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Authors / A.Repository",
+      "finding": "GitHub repository mhammell-laboratory/TEpeaks authored by the Hammell lab members (Oliver Tam, Francesco Tabaro, Ying Jin), matching the lab homepage in the Bioconda recipe.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.License / B.License",
+      "finding": "Both records list GPL3 licensing.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "final": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/bioconda/bioconda-recipes/master/recipes/tepeaks/meta.yaml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 9438,
+    "output_tokens": 751
+  }
+}

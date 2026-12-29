@@ -1,0 +1,77 @@
+{
+  "pair_id": "evoker/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge project (record A) explicitly redirects to the GitHub repository wtsi-medical-genomics/evoker as the latest version of the same tool, and record B's documentation field points to that same GitHub repository (releases). Both records describe the same Sanger Evoker genotype-intensity visualization tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/evoker",
+      "finding": "The SourceForge Evoker project summary states 'See the github link above for the latest version', which is https://github.com/wtsi-medical-genomics/evoker — establishing record A as the same project as the GitHub repo cited in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "finding": "The evoker_2.2 release notes state: 'This release is the latest version (v2.2) of Evoker available from the now inactive sourceforge repository. The binaries in this release are copies from that sourceforge repository' — explicitly linking the GitHub project (record B) to the SourceForge project (record A).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B, descriptions",
+      "finding": "Both records describe the same tool: a graphical tool for plotting genotype intensity data to assess genotype calls (GWAS QC), developed/hosted at the Sanger Institute.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Sanger web URLs (resources/software vs science/tools) could not be opened directly, but their content is not needed given the explicit repository-to-repository link."
+  ],
+  "seconds": 12.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/evoker",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/evoker",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/evoker",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/evoker/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "loaded": true,
+      "final": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/evoker",
+      "final": "https://sourceforge.net/projects/evoker",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "final": "https://github.com/wtsi-medical-genomics/evoker/releases",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7892,
+    "output_tokens": 533
+  }
+}

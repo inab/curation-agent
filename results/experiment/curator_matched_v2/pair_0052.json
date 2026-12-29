@@ -1,0 +1,123 @@
+{
+  "pair_id": "atlas/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the HGSC/Baylor Atlas whole-genome shotgun assembly suite from 2005, whereas record B describes mykatlas, a Python/Bioconda tool by Phelim Bradley et al. for antibiotic-resistance discovery with mykrobe. They share only the name \"atlas\" and differ in authors, functionality, distribution channel, and era.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a genome assembly suite from Baylor HGSC (2005) for whole genome shotgun read assembly.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "finding": "Bioconda page states mykatlas 'Assists in discoveries of antibiotic-resistance with mykrobe'; recipe homepage phelimb/atlas, MIT license, version 0.6.1.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B's authors are Phelim Bradley, Robyn Ffrancon, Torsten Seemann, and B is distributed via PyPI/bioconda — no relation to A's authors (unknown) or HGSC distribution.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The HGSC Atlas webpage and readme, and the mykatlas GitHub README, were inaccessible during this run; the verdict rests on the Bioconda recipe page and the records' own metadata."
+  ],
+  "seconds": 18.3,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.hgsc.bcm.edu/software/atlas-whole-genome-assembly-suite",
+      "loaded": true,
+      "final": "https://www.hgsc.bcm.edu/software/atlas-whole-genome-assembly-suite",
+      "status": 404
+    },
+    {
+      "requested": "https://www.hgsc.bcm.edu/software/atlas-whole-genome-assembly-suite",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.hgsc.bcm.edu/sites/default/files/software/Atlas/atlas_readme.txt",
+      "loaded": true,
+      "final": "https://www.hgsc.bcm.edu/sites/default/files/software/Atlas/atlas_readme.txt",
+      "status": 404
+    },
+    {
+      "requested": "https://www.hgsc.bcm.edu/sites/default/files/software/Atlas/atlas_readme.txt",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "final": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.hgsc.bcm.edu/software/atlas-whole-genome-assembly-suite",
+      "final": "https://www.hgsc.bcm.edu/software/atlas-whole-genome-assembly-suite",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.hgsc.bcm.edu/sites/default/files/software/Atlas/atlas_readme.txt",
+      "final": "https://www.hgsc.bcm.edu/sites/default/files/software/Atlas/atlas_readme.txt",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "final": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 7948,
+    "output_tokens": 607
+  }
+}

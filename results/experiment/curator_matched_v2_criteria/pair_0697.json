@@ -1,0 +1,76 @@
+{
+  "pair_id": "phantompeakqualtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) pointssto the original Google Code project, and record B (bioconda/GitHub) points to kundajelab/phantompeakqualtools. Both records share the name, author Anshul Kundaje, near-identical description and documentation content (run_spp.R, same usage, same citations), showing they are the same tool simply distributed through different hosts (Google Code archive vs. GitHub/Bioconda).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/kundajelab/phantompeakqualtools",
+      "finding": "GitHub repo under kundajelab with the same name and essentially the same description as the biotools record, listing Anshul Kundaje as main contributor.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "finding": "Archived original project authored by Anshul Kundaje (2012, version 1.1) with matching description and the same run_spp.R tool/purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/phantompeakqualtools/ and https://github.com/kundajelab/phantompeakqualtools",
+      "finding": "Both sources' documentation (usage of run_spp.R, output columns, NSC/RSC measures, citations) is nearly verbatim identical, confirming a single underlying tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "biotools record A",
+      "finding": "Version 1.2, MIT license, description nearly identical to record B's GitHub/bioconda description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/kundajelab/phantompeakqualtools",
+      "loaded": true,
+      "final": "https://github.com/kundajelab/phantompeakqualtools",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/kundajelab/phantompeakqualtools",
+      "final": "https://github.com/kundajelab/phantompeakqualtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "final": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15511,
+    "output_tokens": 631
+  }
+}

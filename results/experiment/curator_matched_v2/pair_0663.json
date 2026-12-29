@@ -1,0 +1,75 @@
+{
+  "pair_id": "pangolin/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the splice-site prediction tool at github.com/tkzeng/Pangolin (Zeng & Li, Genome Biology 2022), while record B identifies the SARS-CoV-2 lineage assignment tool at github.com/cov-lineages/pangolin. Despite sharing the name \"pangolin,\" the two records point to entirely different repositories, authors, functions, and publications.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/tkzeng/Pangolin",
+      "finding": "A's repository is a deep-learning splice site prediction tool by Tony Zeng and Yang Li, citing Zeng & Li, Genome Biology 2022 (doi 10.1186/s13059-022-02664-4).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cov-lineages/pangolin",
+      "finding": "B's repository is 'Phylogenetic Assignment of Named Global Outbreak LINeages', a SARS-CoV-2 genome lineage assignment package from the cov-lineages organization.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A lists Yang I Li and Tony Zeng; B lists Hinrichs, O'Toole, Colquhoun, Maier, etc. — completely disjoint author sets.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A input/output vs Record B input/output",
+      "finding": "A works on VCF/CSV variant files for splice scores; B takes FASTA DNA sequences and outputs taxonomic lineage classification — distinct functionality and I/O.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/tkzeng/Pangolin",
+      "loaded": true,
+      "final": "https://github.com/tkzeng/Pangolin",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/cov-lineages/pangolin",
+      "loaded": true,
+      "final": "https://github.com/cov-lineages/pangolin",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tkzeng/Pangolin",
+      "final": "https://github.com/tkzeng/Pangolin",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/cov-lineages/pangolin",
+      "final": "https://github.com/cov-lineages/pangolin",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14515,
+    "output_tokens": 522
+  }
+}

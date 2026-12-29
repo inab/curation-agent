@@ -1,0 +1,105 @@
+{
+  "pair_id": "neuroml/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the NeuroML model description language: the SourceForge project in record B lists http://www.neuroml.org/ — the same domain as record A's neuroml.org links — as its website, and both records describe the same XML-based computational neuroscience standard. Record B is the same entity distributed via an older SourceForge channel, which describes the same NeuroML language/initiative.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/neuroml",
+      "finding": "The SourceForge 'neuroml' project page lists 'NeuroML Web Site (external site): http://www.neuroml.org/', the same site as record A's neuroml.org links, and describes NeuroML as an XML-based language for neuronal cell, networks and modeling — matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://docs.neuroml.org/NeuroMLOrg/History.html",
+      "finding": "NeuroML's official documentation describes its history from v1.x (with XSD schema files available since 2006, the era of the SourceForge project) through NeuroML2 with development on GitHub — the GitHub organization referenced by record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository fields",
+      "finding": "Record A points to https://neuroml.org/schema/neuroml2 and GitHub organizations NeuroML/neuroml, identifying the current NeuroML language/ecosystem.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge page shows an older channel of NeuroML development (v1.x-era schema files); no direct page was found explicitly stating that the SourceForge project is the official NeuroML repository, but the shared neuroml.org website link and identical language description connect them."
+  ],
+  "seconds": 24.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/neuroml",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/neuroml",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/neuroml",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/neuroml/",
+      "status": 200
+    },
+    {
+      "requested": "https://neuroml.org/schema/neuroml2",
+      "loaded": true,
+      "final": "https://docs.neuroml.org/Userdocs/NeuroMLv2.html",
+      "status": 200
+    },
+    {
+      "requested": "https://docs.neuroml.org/NeuroMLOrg/History.html",
+      "loaded": true,
+      "final": "https://docs.neuroml.org/NeuroMLOrg/History.html",
+      "status": 200
+    },
+    {
+      "requested": "https://docs.neuroml.org/NeuroMLOrg/Repositories.html",
+      "loaded": true,
+      "final": "https://docs.neuroml.org/NeuroMLOrg/Repositories.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/neuroml",
+      "final": "https://sourceforge.net/projects/neuroml",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://neuroml.org/schema/neuroml2",
+      "final": "https://docs.neuroml.org/Userdocs/NeuroMLv2.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://docs.neuroml.org/NeuroMLOrg/History.html",
+      "final": "https://docs.neuroml.org/NeuroMLOrg/History.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://docs.neuroml.org/NeuroMLOrg/Repositories.html",
+      "final": "https://docs.neuroml.org/NeuroMLOrg/Repositories.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 29596,
+    "output_tokens": 947
+  }
+}

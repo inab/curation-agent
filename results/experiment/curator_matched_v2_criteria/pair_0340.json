@@ -1,0 +1,72 @@
+{
+  "pair_id": "gambit/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is \"gambit-viewer\", a cross-platform GUI for sequence visualization and analysis of next-generation sequencing data (BAM viewing, annotations), hosted on Google Code. Record B is jlumpe/gambit (GAMBIT), a Python/Cython command-line tool for rapid taxonomic identification of bacterial pathogens. They share the name \"gambit\" but have entirely different purposes, authors, licenses (GPL v2/v3 vs AGPL-3.0) and codebases.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/gambit-viewer/",
+      "finding": "Gambit (gambit-viewer) is a cross-platform GUI viewer/analysis workbench for next-generation sequencing data, GPL v2, SVN-based Google Code project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jlumpe/gambit",
+      "finding": "GAMBIT (Genomic Approximation Method for Bacterial Identification and Tracking) is a Python/Cython CLI tool for taxonomic identification of microbial pathogens, AGPL-3.0, by Jared Lumpe.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description ('A cross-platform GUI for sequence visualization and analysis') vs record B description ('A methodology to rapidly leverage whole genome sequencing of bacterial isolates for clinical identification')",
+      "finding": "The two records describe software with different purposes, and no shared authors, repositories, publications or license.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No connection between the two projects is documented in either source; the records only share the name 'gambit'."
+  ],
+  "criterion": 1,
+  "seconds": 14.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://code.google.com/archive/p/gambit-viewer/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/gambit-viewer/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jlumpe/gambit",
+      "loaded": true,
+      "final": "https://github.com/jlumpe/gambit",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://code.google.com/archive/p/gambit-viewer/",
+      "final": "https://code.google.com/archive/p/gambit-viewer/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jlumpe/gambit",
+      "final": "https://github.com/jlumpe/gambit",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10569,
+    "output_tokens": 652
+  }
+}

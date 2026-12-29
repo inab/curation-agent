@@ -1,0 +1,70 @@
+{
+  "pair_id": "atlasdb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is ATLAS, a molecular dynamics simulation database of protein structures from DSIMB/Inserm (Gelly and Galochkina), while record B is AtlasDB, a UBC biological data warehouse for storing sequences, interactions and annotations written in C++/Java/Perl. They serve entirely different purposes, come from different authors and institutions, and share only a similar name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.dsimb.inserm.fr/ATLAS",
+      "finding": "ATLAS is an atlas of protein molecular dynamics simulations with interactive diagrams and trajectory visualization, by Gelly and Galochkina (Vander Meersche et al. 2024, NAR).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://atlasdb.sourceforge.io/",
+      "finding": "AtlasDB is a UBC 'Atlas Biological Database': a data warehouse storing biological sequences, molecular interactions, homology information and ontologies, implemented in C++/Java/Perl with a MySQL backend.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.dsimb.inserm.fr/ATLAS",
+      "loaded": true,
+      "final": "https://www.dsimb.inserm.fr/ATLAS",
+      "status": 200
+    },
+    {
+      "requested": "https://atlasdb.sourceforge.io/",
+      "loaded": true,
+      "final": "https://atlasdb.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://atlasdb.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/atlasdb/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.dsimb.inserm.fr/ATLAS",
+      "final": "https://www.dsimb.inserm.fr/ATLAS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://atlasdb.sourceforge.io/",
+      "final": "https://atlasdb.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7062,
+    "output_tokens": 394
+  }
+}

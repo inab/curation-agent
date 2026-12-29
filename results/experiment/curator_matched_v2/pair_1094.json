@@ -1,0 +1,141 @@
+{
+  "pair_id": "virannot/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A identifies the INRAE/UMR1332 VirAnnot pipeline (bio.tools entry pointing to github.com/marieBvr/virAnnot and its readthedocs documentation), confirmed by repository inspection. Record B (\"virannot\", Galaxy metadata/ToolShed, \"De novo viral genome annotator\", version 0.7.1) matches A's distinctive coined name \"VirAnnot\" exactly (case-insensitive) and its short description (\"de novo viral genome annotator\") corresponds to A's functionality (de novo assembly of metagenomic reads and taxonomic annotation of viral genomes); this is inferred from corroborating, distinctive details (the identical coined tool name and matching function) rather than a direct cross-reference, since B lists no URLs.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name field (VirAnnot) vs Record B name field (virannot)",
+      "finding": "Both records use the identical coined tool name virAnnot/virannot (case-insensitive), a distinctive name unlikely to arise independently for unrelated tools.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A describes assembly, BLAST search and taxonomic annotation of viral metagenomic HTS data; B describes 'De novo viral genome annotator' — both denote annotation of viral genomes after de novo assembly, so the functional scope is consistent.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marieBvr/virAnnot (README)",
+      "finding": "VirAnnot was built to ease assembly, BLAST search and taxonomic annotation of metagenomic NGS data, designed to identify viruses in plant metagenomic data — matching B's short description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marieBvr/virAnnot/tags",
+      "finding": "The marieBvr/virAnnot repository only has tag v1.0 (matching A's version 1.0), not 0.7.1; the 0.7.1 version in B does not correspond to an upstream tag, but differing version alone do not distinguish two records.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://virannot-docs.readthedocs.io/en/latest/",
+      "finding": "The official VirAnnot documentation confirms a pipeline of assembly/BLASTs/annotation with modules like Blast2ecsv, Rps2tree, etc., consistent with the scope implied by B's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no URLs, repository references, or author information, so its ToolShed wrapper could not be directly inspected.",
+    "The Galaxy ToolShed entry for virannot (version 0.7.1) was not accessible via permitted tools, so the wrapper's upstream tool could not be verified directly.",
+    "Version 0.7.1 in B does not match any tag in the upstream VirAnnot repositories, leaving open whether it refers to a wrapper version or a different release line."
+  ],
+  "seconds": 765.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marieBvr/virAnnot",
+      "loaded": true,
+      "final": "https://github.com/marieBvr/virAnnot",
+      "status": 200
+    },
+    {
+      "requested": "https://virannot-docs.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://virannot-docs.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/marieBvr/virAnnot/tree/master/tools",
+      "loaded": true,
+      "final": "https://github.com/marieBvr/virAnnot/tree/master/tools",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/stheil15/virAnnot",
+      "loaded": true,
+      "final": "https://github.com/stheil15/virAnnot",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/marieBvr/virAnnot/tags",
+      "loaded": true,
+      "final": "https://github.com/marieBvr/virAnnot/tags",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/marieBvr/virAnnot",
+      "loaded": true,
+      "final": "https://github.com/marieBvr/virAnnot",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marieBvr/virAnnot",
+      "final": "https://github.com/marieBvr/virAnnot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://virannot-docs.readthedocs.io/en/latest/",
+      "final": "https://virannot-docs.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/marieBvr/virAnnot/tree/master/tools",
+      "final": "https://github.com/marieBvr/virAnnot/tree/master/tools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/stheil15/virAnnot",
+      "final": "https://github.com/stheil15/virAnnot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/marieBvr/virAnnot/tags",
+      "final": "https://github.com/marieBvr/virAnnot/tags",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/marieBvr/virAnnot",
+      "final": "https://github.com/marieBvr/virAnnot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 7,
+    "tool_calls": 6,
+    "input_tokens": 87891,
+    "output_tokens": 10209
+  }
+}

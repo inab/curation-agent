@@ -1,0 +1,79 @@
+{
+  "pair_id": "mugsy/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"mugsy\", a multiple whole genome aligner; record A's homepage (mugsy.sourceforge.net) confirms this is the Mugsy tool by Angiuoli & Salzberg, and record B is a Galaxy toolshed metadata entry with the same distinctive name and purpose, i.e. a distribution/wrapper of the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Bioconda package 'mugsy' described as 'Mugsy is a multiple whole genome aligner', homepage mugsy.sourceforge.net.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Galaxy toolshed record 'mugsy' described as 'Multiple whole genome aligner'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://mugsy.sourceforge.net/",
+      "finding": "The Mugsy homepage confirms Mugsy is a multiple whole genome aligner (Angiuoli & Salzberg, Bioinformatics 2011), with release Mugsy 1.2.3 hosted on SourceForge.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no homepage, repository or author links to directly verify it wraps the SourceForge Mugsy; the match rests on identical name and identical distinctive purpose.",
+    "Version numbers differ (1.0.1 in the Galaxy record vs 1.2.3 in bioconda), but per criterion 3 this alone does not indicate a different project."
+  ],
+  "criterion": 2,
+  "seconds": 19.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://mugsy.sourceforge.net/",
+      "loaded": true,
+      "final": "http://mugsy.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://mugsy.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://mugsy.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "final": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://mugsy.sourceforge.net/",
+      "final": "http://mugsy.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6252,
+    "output_tokens": 914
+  }
+}

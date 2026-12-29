@@ -1,0 +1,42 @@
+{
+  "pair_id": "maxquant/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy wrapper for MaxQuant: its version string 1.6.10.43+galaxy3 encodes MaxQuant version 1.6.10.43 plus a Galaxy wrapper revision, and both records carry the MaxQuant name/label. This matches criterion 2: the same underlying software (MaxQuant) distributed through different channels (Bioconda recipe vs Galaxy Tool Shed).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "Record A is the MaxQuant quantitative proteomics package distributed via Bioconda, version 2.0.3.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version field",
+      "finding": "B's version 1.6.10.43+galaxy3 follows the Galaxy wrapper convention of <tool version>+galaxy<revision>, indicating it wraps MaxQuant 1.6.10.43, an earlier version of the same codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B labels",
+      "finding": "B's label 'MaxQuant' matches the A software name.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no description or links, so the exact Galaxy wrapper contents were not directly inspected."
+  ],
+  "criterion": 2,
+  "seconds": 9.7,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1881,
+    "output_tokens": 613
+  }
+}

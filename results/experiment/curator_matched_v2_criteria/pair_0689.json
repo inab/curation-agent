@@ -1,0 +1,70 @@
+{
+  "pair_id": "peptideprophet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same SourceForge-hosted PeptideProphet project (peptideprophet.sourceforge.net), a tool for validating peptide identifications from MS/MS database searches developed at ISB, and both reference obtaining it as part of the Trans-Proteomic Pipeline (sashimi) — the same software described in two registries.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A web / record B web",
+      "finding": "Both records list the same homepage domain (http://peptideprophet.sourceforge.net/ vs .../index.html), the official PeptideProphet project site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://peptideprophet.sourceforge.net/",
+      "finding": "The homepage describes PeptideProphet as a tool that 'automatically validates peptide assignments to MS/MS spectra' developed at ISB, matching record B's description 'Validation of peptide identifications by MS/MS and database searches'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://peptideprophet.sourceforge.net/",
+      "finding": "The project page notes PeptideProphet is a component of the open source ISB LC/MS/MS pipeline, consistent with record A's note that the latest version is obtained via the Trans-Proteomic Pipeline (sashimi) package.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A repository",
+      "finding": "Record A's SourceForge repository https://sourceforge.net/projects/peptideprophet corresponds to the homepage both records share.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists no version or repository, so the exact versions covered by each record cannot be compared, but this does not affect identity."
+  ],
+  "criterion": 2,
+  "seconds": 11.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://peptideprophet.sourceforge.net/",
+      "loaded": true,
+      "final": "http://peptideprophet.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://peptideprophet.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://peptideprophet.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://peptideprophet.sourceforge.net/",
+      "final": "http://peptideprophet.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5529,
+    "output_tokens": 538
+  }
+}

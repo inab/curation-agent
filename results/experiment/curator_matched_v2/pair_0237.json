@@ -1,0 +1,84 @@
+{
+  "pair_id": "denovogear/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same software, DeNovoGear: record A's biotools entry (name \"denovogear\", weebly project site) matches record B's GitHub/bioconda entry in name, description, and function (detecting de novo SNPs/indels in trios, phasing, paired-sample analysis), and the GitHub repo's own \"About\" text matches B's description verbatim.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description",
+      "finding": "A describes 'denovogear', a tool to detect de novo SNP's and INDEL's in trios, phase de novo mutations, and analyze paired samples.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository https://github.com/denovogear/denovogear",
+      "finding": "B's description 'A program to detect denovo-variants using next-generation sequencing data' is identical to the GitHub repository's About text for denovogear.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://denovogear.weebly.com/",
+      "finding": "The weebly site (A's web link) is the DeNovoGear project homepage describing the same functionality as the GitHub README (de novo SNPs/INDELs in trios, phasing via genotype information at neighboring SNP sites, paired-sample analysis).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ultimatesource/denovogear (README)",
+      "finding": "The GitHub README for DeNovoGear describes the same functionality (dng dnm for de novo mutations in trios and pairs, dng phaser for phasing de novo mutations) and cites the Nature Methods paper (Ramu et al. 2013, doi:10.1038/nmeth.2611) that is also listed as B's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://denovogear.weebly.com/ Download section",
+      "finding": "The weebly page points to SourceForge for downloads, a distribution-channel difference only; the project identity, name, and functionality match B's GitHub repo.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The weebly homepage directs downloads to SourceForge rather than GitHub; this is a distribution-channel difference that does not affect identity.",
+    "The record A entry provides no version or author information to cross-check directly."
+  ],
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://denovogear.weebly.com/",
+      "loaded": true,
+      "final": "https://denovogear.weebly.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/denovogear/denovogear",
+      "loaded": true,
+      "final": "https://github.com/ultimatesource/denovogear",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://denovogear.weebly.com/",
+      "final": "https://denovogear.weebly.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/denovogear/denovogear",
+      "final": "https://github.com/ultimatesource/denovogear",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12011,
+    "output_tokens": 851
+  }
+}

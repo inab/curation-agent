@@ -1,0 +1,86 @@
+{
+  "pair_id": "bioclipse/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Bioclipse project: the SourceForge record hosts the project whose summary is \"An open source workbench for chemo- and bioinformatics built on the Eclipse Rich Client Platform (RCP)\" and lists http://www.bioclipse.net/ as its external web site, while the bio.tools record describes the same life-sciences workbench at bioclipse.net with the same matching name and purpose.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioclipse",
+      "finding": "SourceForge project 'Bioclipse' summary matches record A's description verbatim and lists http://www.bioclipse.net/ as the project's external web site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioclipse",
+      "finding": "The project is written in Java/SWT on the Eclipse RCP, matching the chemo-/bioinformatics workbench described in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field and Record B Web/Documentation fields",
+      "finding": "Both records point to bioclipse.net (http://www.bioclipse.net/ and http://bioclipse.net/) as the project web site.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "http://bioclipse.net/ and its documentation page are currently unavailable, so the live web site could not be inspected to further corroborate the link."
+  ],
+  "criterion": 2,
+  "seconds": 34.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bioclipse.net/",
+      "loaded": true,
+      "final": "http://bioclipse.net/",
+      "status": 522
+    },
+    {
+      "requested": "http://bioclipse.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioclipse",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/bioclipse",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioclipse",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioclipse/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioclipse.net/",
+      "final": "http://bioclipse.net/",
+      "status": 522,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_522",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/bioclipse",
+      "final": "https://sourceforge.net/projects/bioclipse",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 9110,
+    "output_tokens": 617
+  }
+}

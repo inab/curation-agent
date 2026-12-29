@@ -1,0 +1,81 @@
+{
+  "pair_id": "needle/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is the EMBOSS \"needle\" program (Needleman-Wunsch global sequence alignment, GPL-3.0, part of the EMBOSS suite), while B is SeqAn's \"Needle\" (a pre-filter for estimating quantification of large nucleotide sequence collections using interleaved Bloom filters, BSD-3-Clause, Darvish et al. 2022). Despite sharing a name, the two records identify entirely different software packages with different functions, authors, licenses, and distributions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is described as Needleman-Wunsch global alignment of two sequences, the EMBOSS needle application (version r6).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository links",
+      "finding": "A's web and repository URLs point to emboss.open-bio.org (EMBOSS project), authors are EMBOSS contributors/EMBL-EBI/MRC/Wellcome Trust/BBSRC.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/seqan/needle",
+      "finding": "B's repository is the SeqAn Needle tool for semi-quantitative analysis of large nucleotide sequence collections using Interleaved Bloom Filters; published by Darvish, Seiler, Mehringer, Rahn, Reinert (Bioinformatics 2022, doi:10.1093/bioinformatics/btac492).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/needle/README.html",
+      "finding": "B's bioconda recipe confirms it is the SeqAn needle package (homepage www.seqan.de/apps/needle, BSD-3-Clause license, versions 1.0.x), distinct from EMBOSS.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license vs Record B license",
+      "finding": "A is GPL-3.0 (EMBOSS); B is BSD-3-Clause (SeqAn).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/seqan/needle",
+      "loaded": true,
+      "final": "https://github.com/seqan/needle",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/needle/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/needle/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/seqan/needle",
+      "final": "https://github.com/seqan/needle",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/needle/README.html",
+      "final": "https://bioconda.github.io/recipes/needle/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10996,
+    "output_tokens": 703
+  }
+}

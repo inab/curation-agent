@@ -1,0 +1,75 @@
+{
+  "pair_id": "lca1/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Galaxy tool with id \"lca1\" (\"Find lowest diagnostic rank\"), version 1.0.1, hosted in the devteam lca_wrapper repository on the main Galaxy Tool Shed. Record A's GitHub URL points to tool_collections/taxonomy/lca_wrapper, and its description and label match the lca.xml help text exactly, confirming they are the same tool distributed via different sources (bio.tools record vs Galaxy Tool Shed / usegalaxy.eu).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "finding": "The lca.xml file defines tool id=\"lca1\" name=\"Find lowest diagnostic rank\" version=\"1.0.1\", and its help text state it identifies the lowest taxonomic rank for which a metagenomic sequencing read is diagnostic, taking Taxonomy-format datasets as input — matching both records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "finding": "Record A's GitHub URL points to the devteam tools repository that contains the lca_wrapper tool suite, the same source published to the Tool Shed as devteam/lca_wrapper, which is the repository in record B's toolshed URL.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B tool_id / web link",
+      "finding": "Record B's URL is toolshed.g2.bx.psu.edu/repos/devteam/lca_wrapper/lca1/1.0.1, the same tool id, name, and version found in lca.xml.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 18.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/galaxyproject/tools-devteam/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 14869,
+    "output_tokens": 811
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "pair_id": "viralrecall/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ViralRecall, and the upstream repo faylward/viralrecall explicitly states that v3.0 (in abdealijivaji/ViralRecall_3.0) is a new version of the same tool, while the v3 repo states it is an update of the original tool by Dr. Aylward using the same GVOG HMM database. The two records are successive versions of the same software, not different entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/abdealijivaji/ViralRecall_3.0 README",
+      "finding": "The v3 repo README states: 'The current version is an update on the original tool by Dr. Aylward and uses the same GVOG HMM database'; the old version by Dr. Aylward is deprecated but still available on GitHub.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/abdealijivaji/ViralRecall_3.0 README",
+      "finding": "v3 is written by Abdeali Jivaji, PhD candidate in Aylward Lab with the help of Dr. Frank Aylward, and performs the same core function: identifying giant viruses / GEVEs in genomic data.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/faylward/viralrecall README",
+      "finding": "The v2 repo README explicitly states: 'a new and better version of this tool (v3.0) has been written by the intrepid Abdeali Jivaji and can be found here: https://github.com/abdealijivaji/ViralRecall_3.0'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B",
+      "finding": "Both records describe a tool named viralrecall for detecting giant virus signatures in genomic data; A is v2.0 from faylward, B is v3.x from abdealijivaji — matching the version lineage described in both READMEs.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The v3 README contains an ambiguous disclaimer ('in no way not affiliated') that may relate to licensing/attribution rather than software identity, but the explicit cross-references between the two repos as versions of the same tool override this ambiguity.",
+    "The v3 repo has been renamed (ViralRecall_3.0 redirects to ViralRecall), which matches the bioconda recipe URL but may cause temporary URL inconsistencies."
+  ],
+  "seconds": 98.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/abdealijivaji/ViralRecall_3.0",
+      "loaded": true,
+      "final": "https://github.com/abdealijivaji/ViralRecall",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/abdealijivaji/ViralRecall_3.0/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/abdealijivaji/ViralRecall/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/abdealijivaji/ViralRecall_3.0/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/faylward/viralrecall",
+      "loaded": true,
+      "final": "https://github.com/faylward/viralrecall",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/abdealijivaji/ViralRecall_3.0",
+      "final": "https://github.com/abdealijivaji/ViralRecall",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/abdealijivaji/ViralRecall_3.0/blob/main/README.md",
+      "final": "https://github.com/abdealijivaji/ViralRecall/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/faylward/viralrecall",
+      "final": "https://github.com/faylward/viralrecall",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 21208,
+    "output_tokens": 2184
+  }
+}

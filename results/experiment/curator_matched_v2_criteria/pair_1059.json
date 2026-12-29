@@ -1,0 +1,79 @@
+{
+  "pair_id": "ucscgenomebrowser/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the UCSC Genome Browser. Record A points to the project's sequence and annotation downloads page (hgdownload.soe.ucsc.edu), while record B points to the main site (genome.ucsc.edu); the downloads page is part of the same UCSC Genome Browser project, and both records describe the same database/tool set.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "Record A describes the UCSC Genome Browser database and its sequence/annotation downloads.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description",
+      "finding": "Record B describes the UCSC Genome Browser database of sequence and annotation data with an integrated tool set.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://genome.ucsc.edu/",
+      "finding": "genome.ucsc.edu is the main UCSC Genome Browser site, hosting the browser, Table Browser, BLAT and other tools described in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "finding": "The downloads page is part of the UCSC Genome Browser project and provides the same sequence/annotation downloads and tools referenced in Record A's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The two biotools records list different contact authors (Jairo Navarro Gonzalez vs Brooke Rhead), but both are UCSC Genome Browser staff and author metadata alone is weak evidence.",
+    "No explicit statement from either source linking the two records was found; the conclusion rests on the shared project identity, URLs and descriptions."
+  ],
+  "criterion": 2,
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://genome.ucsc.edu/",
+      "loaded": true,
+      "final": "https://genome.ucsc.edu/",
+      "status": 200
+    },
+    {
+      "requested": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "loaded": true,
+      "final": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://genome.ucsc.edu/",
+      "final": "https://genome.ucsc.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "final": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13606,
+    "output_tokens": 634
+  }
+}

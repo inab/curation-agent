@@ -1,0 +1,64 @@
+{
+  "pair_id": "scbio/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same R package scBio by Amit Frishberg: record B's repository and download URLs (github.com/amitfrish/scBio, release 0.1.4) are the same GitHub repository referenced by record A's documentation links, with matching descriptions, GPL license, and author.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Repository/Documentation fields",
+      "finding": "Record A points to github.com/amitfrish/scBio and CRAN package scBio",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Repository/Download fields",
+      "finding": "Record B's repository is github.com/amitfrish/scBio with a release tarball scBio_0.1.4.tar.gz",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/amitfrish/scBio",
+      "finding": "The GitHub repo is the R package scBio by amitfrish, containing the CPM method matching both records' descriptions, with release 0.1.4 and versions up to 0.1.5",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B author fields",
+      "finding": "Both records list Amit Frishberg (amfrishberg@gmail.com) as author",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Versions differ slightly (A: 0.1.5 from CRAN; B: 0.1.4 from Bioconda), but per criterion 3 this is not a difference"
+  ],
+  "criterion": 2,
+  "seconds": 10.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/amitfrish/scBio",
+      "loaded": true,
+      "final": "https://github.com/amitfrish/scBio",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/amitfrish/scBio",
+      "final": "https://github.com/amitfrish/scBio",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8104,
+    "output_tokens": 528
+  }
+}

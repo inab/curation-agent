@@ -1,0 +1,42 @@
+{
+  "pair_id": "sampler/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a parameter-selection method for gene functional annotation routines in Merlin, while record B is a Galaxy tool that randomly samples reads from a dataset. Despite the identical name, the two records describe tools with entirely different purposes and distribution contexts.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Description",
+      "finding": "A is a method for selecting parameters for gene functional annotation routines in merlin, linked to a GitLab project at a systems biology group.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Description",
+      "finding": "B is a Galaxy toolshed tool for random sampling of subsets of reads from larger datasets, version 1.0.0.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Authors / B.Labels",
+      "finding": "A is attributed to Oscar Dias (merlin-sysbio); B is labelled 'Read sampling' with no shared authorship or repository link.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No access to the Galaxy toolshed repository for B to confirm its developers, but the stated purpose is unambiguously distinct from A's."
+  ],
+  "criterion": 1,
+  "seconds": 5.8,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1727,
+    "output_tokens": 397
+  }
+}

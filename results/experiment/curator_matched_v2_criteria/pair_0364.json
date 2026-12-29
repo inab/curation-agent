@@ -1,0 +1,85 @@
+{
+  "pair_id": "geoss/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GEOSS (Gene Expression Open Source System), which both descriptions state was formerly called GeneX Va. The SourceForge pages confirm the two project URLs are the same software: the va-genex project page is titled \"GEOSS Gene Expression Open Source System\", both projects are maintained by the same developers (jlk3x, tdj4m, twl8n), are Perl web-based gene expression databases, and the va-genex page even links to va-genex/gene-related content identical to geoss's recommended projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "GEOSS 'formerly known as GeneX Va' — same rename history as record B",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/va-genex",
+      "finding": "Project page titled 'GEOSS Gene Expression Open Source System (used to be called Genex Va)', maintained by jlk3x, tdj4m, twl8n; last update 2013-02-27",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/geoss",
+      "finding": "Project page titled 'GEOSS', same maintainers jlk3x, tdj4m, twl8n, same purpose (Perl, web-based gene expression database), last update 2013-03-08",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Both projects appear dormant (last updates in 2013), so limited recent activity to cross-check",
+    "Exact relationship between the two SourceForge projects (whether va-genex is the original registration later re-hosted as geoss) is inferred from identical maintainers, name, and purpose rather than an explicit statement"
+  ],
+  "criterion": 2,
+  "seconds": 18.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/va-genex",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/va-genex",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/va-genex",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/va-genex/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/geoss",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/geoss",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/geoss",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/geoss/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/va-genex",
+      "final": "https://sourceforge.net/projects/va-genex",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/geoss",
+      "final": "https://sourceforge.net/projects/geoss",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8948,
+    "output_tokens": 682
+  }
+}

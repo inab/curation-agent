@@ -1,0 +1,114 @@
+{
+  "pair_id": "acid/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe entirely different software: A is the Array Clone Information Database, a searchable resource of cDNA clone/gene annotation data, while B is the ACID consensus inverse docking web server for drug repurposing. The shared name/label \"ACID\" is coincidental, and their functionality, websites, and maintainers are unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a searchable database of human, mouse and rat cDNA clones with UniGene, gene ontology, and genome position information.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a web server for drug repurposing via consensus inverse docking, evaluating protein-ligand binding affinities.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's website is hosted at bioinfo.thep.lu.se (Lund University), whereas B's site and repository are at chemyang.ccnu.edu.cn and github.com/fwangccnu/ACID (Central China Normal University).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B's authors are CCNU chemistry researchers (Ge-Fei Hao, Guang-Fu Yang), with no overlap with A's biology/cloning focus.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The websites for both records (bioinfo.thep.lu.se/acid.html, chemyang.ccnu.edu.cn/ccb/server/ACID, and the GitHub README) were inaccessible, so external confirmation could not be retrieved; the decision rests on the record descriptions."
+  ],
+  "seconds": 13.4,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "http://bioinfo.thep.lu.se/acid.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.thep.lu.se/acid.html"
+    },
+    {
+      "requested": "http://bioinfo.thep.lu.se/acid.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://chemyang.ccnu.edu.cn/ccb/server/ACID",
+      "loaded": true,
+      "final": "http://chemyang.ccnu.edu.cn/ccb/server/ACID",
+      "status": 404
+    },
+    {
+      "requested": "http://chemyang.ccnu.edu.cn/ccb/server/ACID",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/fwangccnu/ACID/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/fwangccnu/ACID/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/fwangccnu/ACID/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioinfo.thep.lu.se/acid.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.thep.lu.se/acid.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://chemyang.ccnu.edu.cn/ccb/server/ACID",
+      "final": "http://chemyang.ccnu.edu.cn/ccb/server/ACID",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/fwangccnu/ACID/blob/main/README.md",
+      "final": "https://github.com/fwangccnu/ACID/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 5043,
+    "output_tokens": 567
+  }
+}

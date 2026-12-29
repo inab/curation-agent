@@ -1,0 +1,107 @@
+{
+  "pair_id": "repeatscout/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe page for repeatscout explicitly cross-references the bio.tools entry \"RepeatScout\" (biotools:RepeatScout), which is the same registry record shown as record A (both list the bix.ucsd.edu/repeatscout/ homepage). The package name, description and distributed tool tarball from repeatmasker.org correspond to the same RepeatScout codebase (Price et al., 2005), now maintained under the Dfam-consortium GitHub repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "finding": "The Bioconda repeatscout recipe page lists 'biotools: RepeatScout' as a link, and links to https://bio.tools/RepeatScout, tying the conda package to the same bio.tools entry as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.tools/RepeatScout",
+      "finding": "The bio.tools page (matching record A: name, description and homepage http://bix.ucsd.edu/repeatscout/) is titled RepeatScout, a tool to discover repetitive substrings in DNA, i.e., the same software packaged by Bioconda.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A web field / record B download field",
+      "finding": "Record B's download URL (repeatmasker.org/RepeatScout-1.0.6.tar.gz) and description ('de novo identification of repeat families in large genomes', matching the RepeatScout publication) are consistent with the same tool as record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The record A homepage (bix.ucsd.edu/repeatscout/) and record B homepage (repeatscout.bioprojects.org) are both dead/inaccessible, so identity was established via the Bioconda page cross-reference and matching names/descriptions rather than direct homepage confirmation."
+  ],
+  "criterion": 2,
+  "seconds": 25.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bix.ucsd.edu/repeatscout/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bix.ucsd.edu/repeatscout/"
+    },
+    {
+      "requested": "http://bix.ucsd.edu/repeatscout/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://repeatscout.bioprojects.org/",
+      "loaded": true,
+      "final": "http://repeatscout.bioprojects.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/RepeatScout",
+      "loaded": true,
+      "final": "https://bio.tools/RepeatScout",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bix.ucsd.edu/repeatscout/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bix.ucsd.edu/repeatscout/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://repeatscout.bioprojects.org/",
+      "final": "http://repeatscout.bioprojects.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "final": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/RepeatScout",
+      "final": "https://bio.tools/RepeatScout",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 10516,
+    "output_tokens": 922
+  }
+}

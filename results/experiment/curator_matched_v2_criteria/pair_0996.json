@@ -1,0 +1,78 @@
+{
+  "pair_id": "swissmodel/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the Structure Assessment web service (a tool for evaluating and benchmarking macromolecular model quality), while record B describes the SWISS-MODEL homology-modelling server that builds protein structures from templates. The two pages confirm these are distinct services with different purposes and separate publications (Structure Assessment: Waterhouse et al., NAR 2024; SWISS-MODEL: Waterhouse et al., NAR 2018), even though both are developed by the same Schwede group and hosted under swissmodel.expasy.org.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://swissmodel.expasy.org/assess",
+      "finding": "The Structure Assessment service integrates tools and viewers to assess quality and structural features of macromolecular models; separate publication 'The structure assessment web server' (NAR 2024).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://swissmodel.expasy.org/",
+      "finding": "SWISS-MODEL is a fully automated homology-modelling server for building protein structures; cited publications describe modelling (Waterhouse et al. 2018), not model assessment.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's purpose is evaluation and benchmarking of structural models (stereochemistry, quality assessment metrics).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B's purpose is fully automated protein structure homology modelling from sequences (FASTA/UniProt inputs).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both services share the same domain (swissmodel.expasy.org) and overlapping authors (Schwede group), which could cause the records to be mistaken for one another."
+  ],
+  "criterion": 1,
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://swissmodel.expasy.org/assess",
+      "loaded": true,
+      "final": "https://swissmodel.expasy.org/assess",
+      "status": 200
+    },
+    {
+      "requested": "https://swissmodel.expasy.org/",
+      "loaded": true,
+      "final": "https://swissmodel.expasy.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://swissmodel.expasy.org/assess",
+      "final": "https://swissmodel.expasy.org/assess",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://swissmodel.expasy.org/",
+      "final": "https://swissmodel.expasy.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10989,
+    "output_tokens": 859
+  }
+}

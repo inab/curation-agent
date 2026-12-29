@@ -1,0 +1,42 @@
+{
+  "pair_id": "proteomiqonmzmltomzlite/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool: a ProteomIQon MzMLToMzLite converter for converting mzML files to mzLite files, at the same version 0.0.8, one as a Bioconda package and the other as a Galaxy ToolShed wrapper. Record B's label \"ProteomIQon MzMLToMzLite\" ties it to the same ProteomIQon project as record A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name and version",
+      "finding": "Both records are named proteomiqon-mzmltomzlite (with punctuation variant) and carry version 0.0.8.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description and labels",
+      "finding": "B describes 'Converts mzML files to mzLite files' and is labeled 'ProteomIQon MzMLToMzLite', matching A's ProteomIQon tool MzMLToMzLite.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web/repository",
+      "finding": "A's repository and web point to the CSBiology ProteomIQon project, of which MzMLToMzLite is a module; B's Galaxy wrapper targets the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no explicit repository or homepage link, so the link to the ProteomIQon project is inferred from name, label, description and matching version."
+  ],
+  "criterion": 2,
+  "seconds": 8.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2164,
+    "output_tokens": 566
+  }
+}

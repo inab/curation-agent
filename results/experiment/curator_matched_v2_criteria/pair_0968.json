@@ -1,0 +1,80 @@
+{
+  "pair_id": "ssake/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SSAKE, the short-read genome assembly tool by Rene L. Warren (BC GSC), under GPL-2.0. The biotools record's purpose (assembling short DNA sequences via k-mer search) matches the GitHub/Bioconda/Galaxy packaging of the same tool, and record B's versions (v3.8.5, v4.0, etc.) correspond to SSAKE's release history in the warrenlr/SSAKE repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A authors/description",
+      "finding": "Record A lists Rene Warren (rwarren@bcgsc.ca) and describes a short-DNA-sequence assembly program using k-mer/prefix tree search.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B authors/web",
+      "finding": "Record B lists RL Warren (warrenlr@gmail.com), GPL-2.0 license, and repositories warrenlr/SSAKE and BirolLab/SSAKE with versions v3.8.5–v4.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/warrenlr/SSAKE (readme.md)",
+      "finding": "The repository readme describes SSAKE (Short Sequence Assembly by K-mer search and 3' Read Extension) by Rene L Warren, GPL-2.0, with the same algorithm (hash table of reads, prefix tree k-mer search) and Conda installation via bioconda, matching both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The biotools homepage link (bcgsc.ca) could not be directly verified, but the shared author, purpose, license and name provide strong evidence."
+  ],
+  "criterion": 2,
+  "seconds": 14.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/warrenlr/SSAKE/blob/main/readme.md",
+      "loaded": true,
+      "final": "https://github.com/BirolLab/SSAKE/blob/main/readme.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/warrenlr/SSAKE/blob/main/readme.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/warrenlr/SSAKE",
+      "loaded": true,
+      "final": "https://github.com/BirolLab/SSAKE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/warrenlr/SSAKE/blob/main/readme.md",
+      "final": "https://github.com/BirolLab/SSAKE/blob/main/readme.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/warrenlr/SSAKE",
+      "final": "https://github.com/BirolLab/SSAKE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 15707,
+    "output_tokens": 571
+  }
+}

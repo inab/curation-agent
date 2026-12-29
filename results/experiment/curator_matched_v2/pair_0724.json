@@ -1,0 +1,77 @@
+{
+  "pair_id": "plasmidfinder/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconda recipe for the CGE PlasmidFinder tool (bitbucket.org/genomicepidemiology/plasmidfinder) at version 2.1.6, and Record B is a Galaxy Tool Shed wrapper whose versions (2.1.6+galaxy1/2) encode the same underlying tool version 2.1.6, with the same name and the same function (plasmid identification in bacteria). The '+galaxy' suffix is the standard convention for Galaxy wrappers of an upstream tool release, so B is the Galaxy packaging of the same software as A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/version",
+      "finding": "A identifies plasmidfinder version 2.1.6 with the description 'identification of plasmids in total or partial sequenced isolates of bacteria'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version/description",
+      "finding": "B's versions 2.1.6+galaxy1 and 2.1.6+galaxy2 embed the upstream version 2.1.6, and the description 'Plasmid identification in bacteria' matches A's functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plasmidfinder/README.html",
+      "finding": "The Bioconda plasmidfinder package links to 'usegalaxy-eu: plasmidfinder' (https://usegalaxy.eu/?tools_id=plasmidfinder), confirming that the Galaxy-deployed plasmidfinder and the Bioconda plasmidfinder are the same underlying tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/genomicepidemiology/plasmidfinder",
+      "finding": "The upstream repository confirms PlasmidFinder is the CGE tool that identifies plasmids in total or partial sequenced isolates of bacteria, matching both records' descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy Tool Shed record itself was not directly accessible from the supplied metadata, so the connection relies on the version-scheme convention and the shared upstream identity rather than a direct link in B."
+  ],
+  "seconds": 24.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/genomicepidemiology/plasmidfinder",
+      "loaded": true,
+      "final": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/plasmidfinder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/plasmidfinder/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/genomicepidemiology/plasmidfinder",
+      "final": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/plasmidfinder/README.html",
+      "final": "https://bioconda.github.io/recipes/plasmidfinder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9998,
+    "output_tokens": 1088
+  }
+}

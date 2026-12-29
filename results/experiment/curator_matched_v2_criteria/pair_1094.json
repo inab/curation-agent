@@ -1,0 +1,73 @@
+{
+  "pair_id": "virannot/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a Galaxy ToolShed wrapper named virAnnot for de novo viral genome annotation, matching the name, function and domain of the VirAnnot pipeline in record A (a viral metagenomic HTS annotation suite on GitHub). A Galaxy wrapper of the same tool is the same software (criterion 2), and the description and version differences alone are not evidence of distinct projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "VirAnnot is a pipeline for assembly, BLAST search and taxonomic annotation of viral metagenomic HTS data, hosted at github.com/marieBvr/virAnnot.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name/description",
+      "finding": "Galaxy ToolShed record 'virannot' described as 'De novo viral genome annotator' — a concise summary consistent with VirAnnot's purpose (VirAnnot performs de novo assembly of reads and annotation of viral sequences).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version / B version",
+      "finding": "Versions 1.0 (A) and 0.7.1 (B) differ, but version differences alone do not distinguish projects.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B provides no repository or homepage URL, so the link between the Galaxy wrapper and the marieBvr/virAnnot repository could not be verified directly.",
+    "The ToolShed page for the virannot wrapper was not accessible via the displayed links."
+  ],
+  "criterion": 2,
+  "seconds": 50.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marieBvr/virAnnot",
+      "loaded": true,
+      "final": "https://github.com/marieBvr/virAnnot",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/marieBvr/virAnnot/tree/master/tools",
+      "loaded": true,
+      "final": "https://github.com/marieBvr/virAnnot/tree/master/tools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marieBvr/virAnnot",
+      "final": "https://github.com/marieBvr/virAnnot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/marieBvr/virAnnot/tree/master/tools",
+      "final": "https://github.com/marieBvr/virAnnot/tree/master/tools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 17119,
+    "output_tokens": 2482
+  }
+}

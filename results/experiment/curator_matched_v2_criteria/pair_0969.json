@@ -1,0 +1,42 @@
+{
+  "pair_id": "sshmm/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ssHMM, an RNA sequence-structure motif finder, at the same version 1.0.7; the bioconda package and the Galaxy wrapper are two distributions of the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B name and version fields",
+      "finding": "Both records are named 'sshmm' (labelled ssHMM) at version 1.0.7.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both describe an RNA motif finder recovering sequence-structure motifs from RNA-binding protein data (B's short description 'RNA sequence-structure motif-finder' is consistent with A's fuller description).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web field",
+      "finding": "The bioconda recipe points to the upstream GitHub repository https://github.molgen.mpg.de/heller/ssHMM, the single source of the ssHMM tool that the Galaxy wrapper also uses.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed page for record B was not opened, so direct confirmation of the upstream repository link in the Galaxy wrapper is based on matching name, version and purpose rather than an explicit URL."
+  ],
+  "criterion": 2,
+  "seconds": 7.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1880,
+    "output_tokens": 457
+  }
+}

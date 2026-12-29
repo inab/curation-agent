@@ -1,0 +1,92 @@
+{
+  "pair_id": "suppa/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation field points directly to the GitHub repository comprna/SUPPA, which is the repository identified by record B, and both records describe the same splicing-analysis tool SUPPA with the same support google-group (suppa-users@googlegroups.com), so the records describe the same software entity at different versions/hosts (SUPPA v1 on Bitbucket vs SUPPA v2 on GitHub).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Documentation field",
+      "finding": "A's General documentation URL is https://github.com/comprna/SUPPA, the exact repository B identifies.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Description/Name fields",
+      "finding": "Both records are named 'suppa' and describe generation of alternative splicing events and PSI calculation from transcript abundances, with B describing the extended differential-splicing functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, License fields",
+      "finding": "Both records list the MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/comprna/SUPPA (README)",
+      "finding": "The repository README references the SUPPA google-group suppa-users@googlegroups.com, matching A's 'SUPPA Users group' author entry, and cites both the 2015 SUPPA paper and the 2018 SUPPA2 paper.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "finding": "The Bitbucket page content is unavailable, so A's original SUPPA v1 host could not be inspected directly.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The BitBucket repository cited in record A (regulatorygenomicsupf/suppa) is no longer accessible, so the SUPPA v1 code itself could not be compared directly.",
+    "A lists authors not present in B and vice versa (v1-era vs v2-era contributor lists), reflecting version-era differences rather than distinct software."
+  ],
+  "seconds": 23.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "loaded": true,
+      "final": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "status": 410
+    },
+    {
+      "requested": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/comprna/SUPPA",
+      "loaded": true,
+      "final": "https://github.com/comprna/SUPPA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "final": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/comprna/SUPPA",
+      "final": "https://github.com/comprna/SUPPA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12236,
+    "output_tokens": 1028
+  }
+}

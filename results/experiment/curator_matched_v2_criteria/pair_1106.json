@@ -1,0 +1,80 @@
+{
+  "pair_id": "wasabi/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Wasabi, a browser-based environment for evolutionary sequence analysis and MSA visualisation from wasabiapp.org (Ari Löytynoja), while record B (r-wasabi from COMBINE-lab) is an R package that prepares Sailfish/salmon output for downstream analysis. They share only a name; purpose, authors, and repositories all differ.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Wasabi is a tool for visualisation and manipulation of rich MSAs and a graphical interface to command-line programs; author linked to ari.loytynoja@helsinki.fi",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "r-wasabi is an R package hosted at COMBINE-lab/wasabi that prepares Sailfish and salmon output for downstream analysis, by Rob Patro and colleagues",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://wasabiapp.org/about/",
+      "finding": "The Wasabi on wasabiapp.org is 'a browser-based environment for evolutionary sequence analysis', unrelated to RNA-seq quantification",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The GitHub README for COMBINE-lab/wasabi could not be accessed, but the bioconda metadata description is sufficient to establish the distinction."
+  ],
+  "criterion": 1,
+  "seconds": 13.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/COMBINE-lab/wasabi/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/COMBINE-lab/wasabi/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/COMBINE-lab/wasabi/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://wasabiapp.org/about/",
+      "loaded": true,
+      "final": "http://wasabiapp.org/about/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/COMBINE-lab/wasabi/blob/main/README.md",
+      "final": "https://github.com/COMBINE-lab/wasabi/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://wasabiapp.org/about/",
+      "final": "http://wasabiapp.org/about/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5223,
+    "output_tokens": 601
+  }
+}

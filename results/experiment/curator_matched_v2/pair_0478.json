@@ -1,0 +1,79 @@
+{
+  "pair_id": "konezumiaid/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web link is the PyPI page for KOnezumiAID, and the GitHub repository named in record B explicitly documents installing that same package via PyPI (\"pip install KOnezumiAID\") as well as Bioconda distribution, and its README functionality (gRNA design for Target-AID multiplex KO, batch processing) matches A's description.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aki2274/KOnezumi-AID (README)",
+      "finding": "The repository README describes KOnezumi-AID as a command-line tool for automated gRNA design for multiplex KO using Target-AID, with batch processing — matching record A's description; installation via Bioconda and PyPI ('pip install KOnezumiAID') is documented, tying B's repo to A's PyPI web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "A's web link https://pypi.org/project/KOnezumiAID/ is the PyPI distribution of the tool, which B's GitHub README lists as an installation channel for the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (repository, labels, versions)",
+      "finding": "B identifies the GitHub repo aki2274/KOnezumi-AID with PyPI download URL konezumiaid-0.3.6.1.tar.gz and labels KOnezumi-AID/konezumiaid, consistent with A's name and web link.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The PyPI page itself could not be retrieved directly (page content unavailable), but the GitHub README independently confirms the PyPI package name and installation channel."
+  ],
+  "seconds": 12.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/KOnezumiAID/",
+      "loaded": true,
+      "final": "https://pypi.org/project/KOnezumiAID/",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/KOnezumiAID/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/aki2274/KOnezumi-AID",
+      "loaded": true,
+      "final": "https://github.com/aki2274/KOnezumi-AID",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/KOnezumiAID/",
+      "final": "https://pypi.org/project/KOnezumiAID/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/aki2274/KOnezumi-AID",
+      "final": "https://github.com/aki2274/KOnezumi-AID",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9324,
+    "output_tokens": 566
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "pair_id": "seuratintegrate/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A resolves clearly to the CBiB SeuratIntegrate R package ( v0.4.1, MIT, cbib/Seurat-Integrate), an extension of Seurat bundling many third-party integration methods. Record B is a Galaxy tools entry \"seurat_integrate\" with version \"5.0+galaxy0\"; under the standard Galaxy convention (\"<wrapped tool version>+galaxy<N>\"), B wraps a tool versioned 5.0 — matching Seurat v5 (whose IntegrateLayers functionality SeuratIntegrate builds on), not SeuratIntegrate, which has never released a 5.0 version. The records share only a similar name and broad single-cell integration function.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cbib/Seurat-Integrate/blob/main/DESCRIPTION",
+      "finding": "SeuratIntegrate is an R package by CBiB (Specque, Chalopin, Nikolski; MIT license) with version 0.4.1, depending on Seurat (>= 5.0.0) and intended for 'Seurat V5 objects bearing multiple layers'. It is not itself Seurat the package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbib/Seurat-Integrate/",
+      "finding": "A record's URL (github.com/cbib/Seurat-Integrate) confirms A identifies the SeuratIntegrate R package that expands Seurat's integrative analysis capabilities with multiple integration methods (R- and Python-based) and a benchmarking toolkit.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version field",
+      "finding": "B's version '5.0+galaxy0' follows the Galaxy wrapper convention of <upstream tool version>+galaxy<N>. SeuratIntegrate has never had a 5.0 release (current 0.4.1), so a Galaxy wrapper of SeuratIntegrate would be versioned 0.x; '5.0' instead matches Seurat v5.0, a distinct upstream software.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/Seurat/index.html",
+      "finding": "Seurat (Satija Lab, satijalab.org) is a separate, actively developed toolkit with a 5.x version lineage (now 6.x); it is the dependency of SeuratIntegrate, not the same software. B's '5.0' version points to this distinct Seurat lineage rather than cbib's package.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B record (galaxy_metadata)",
+      "finding": "B's galaxy_metadata record contains no description, repository, author, or publication linking it to the cbib/SeuratIntegrate repository; the only overlap with A is the similar name and the broad 'integrate single-cell data with Seurat' function.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Galaxy tools underlying record B could not be directly inspected: the galaxy_metadata record provides no URL or description, and no search tool is available in this run.",
+    "The inference that '5.0+galaxy0' refers to a Galaxy wrapper around Seurat v5's integration functionality rests on Galaxy versioning conventions rather than direct documentation of B's wrapped tool.",
+    "It remains possible that B is a Galaxy wrapper of SeuratIntegrate whose developer chose to version it by the underlying Seurat major version (Seurat >= 5.0.0), in which case B would be a distribution of the software in A; this cannot be excluded with the available evidence."
+  ],
+  "seconds": 489.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cbib/Seurat-Integrate/",
+      "loaded": true,
+      "final": "https://github.com/cbib/Seurat-Integrate/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/cbib/Seurat-Integrate/blob/main/DESCRIPTION",
+      "loaded": true,
+      "final": "https://github.com/cbib/Seurat-Integrate/blob/main/DESCRIPTION",
+      "status": 200
+    },
+    {
+      "requested": "https://cran.r-project.org/web/packages/Seurat/index.html",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/Seurat/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cbib/Seurat-Integrate/",
+      "final": "https://github.com/cbib/Seurat-Integrate/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/cbib/Seurat-Integrate/blob/main/DESCRIPTION",
+      "final": "https://github.com/cbib/Seurat-Integrate/blob/main/DESCRIPTION",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/Seurat/index.html",
+      "final": "https://cran.r-project.org/web/packages/Seurat/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 54700,
+    "output_tokens": 21642
+  }
+}

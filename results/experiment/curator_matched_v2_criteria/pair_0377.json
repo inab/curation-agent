@@ -1,0 +1,42 @@
+{
+  "pair_id": "gotohscan/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GotohScan with identical descriptions and matching version 2.0, and the Bioconda recipe downloads the tool from the same upstream homepage (bioinf.uni-leipzig.de/Software/GotohScan/) listed in record A. This is the same software packaged for Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Descriptions are essentially identical: a search tool finding shorter sequences in large database sequences via semi-global Gotoh alignments.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version / B version",
+      "finding": "Both list version 2.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B download URLs",
+      "finding": "Bioconda recipe downloads GotohScan tarballs directly from the same Leipzig upstream (http://www.bioinf.uni-leipzig.de/Software/GotohScan/...) referenced by record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream Leipzig links may be outdated, but this does not affect the identity judgement."
+  ],
+  "criterion": 2,
+  "seconds": 4.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2257,
+    "output_tokens": 334
+  }
+}

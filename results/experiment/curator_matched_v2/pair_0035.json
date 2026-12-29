@@ -1,0 +1,77 @@
+{
+  "pair_id": "anndata/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Python anndata package (github.com/scverse/anndata), while record B is r-anndata, a separate R package (github.com/dynverse/anndata) that is a reticulate wrapper for the Python package — a documented wrapper relationship, not the same software entity. Distinct repos, languages, licenses (BSD-3-Clause vs MIT), authors, and version histories all distinguish them.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/description",
+      "finding": "A points to the Python anndata package at github.com/scverse/anndata, documented at anndata.readthedocs.io, described as a Python package positioned between pandas and xarray.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://anndata.scverse.org/en/latest/",
+      "finding": "The Python anndata is maintained by the scverse project with authors Virshup, Rybakov, Theis, Angerer, Wolf (JOSS 2024), i.e., A's identity is the scverse Python package.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dynverse/anndata",
+      "finding": "B's repository is an R package (100% R language) by dynverse; its README states 'anndata for R is a reticulate wrapper for the Python anndata package', confirming B is a wrapper around A's software rather than A itself.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B fields",
+      "finding": "A uses BSD-3-Clause license with scverse repository, while B is MIT-licensed R package by Robrecht Cannoodt and Michael Chirico distributed via CRAN/bioconda as r-anndata — distinct distribution channels, maintainers, and version sets.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The dynverse/anndata README previously contained an external link to anndataR (anndatar.scverse.org), but the underlying package there could not be inspected from the retrieved content; it does not affect the verdict since the wrapper relationship between B and A is already documented."
+  ],
+  "seconds": 19.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dynverse/anndata",
+      "loaded": true,
+      "final": "https://github.com/dynverse/anndata",
+      "status": 200
+    },
+    {
+      "requested": "https://anndata.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://anndata.scverse.org/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dynverse/anndata",
+      "final": "https://github.com/dynverse/anndata",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://anndata.readthedocs.io/en/latest/",
+      "final": "https://anndata.scverse.org/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11334,
+    "output_tokens": 787
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "pair_id": "hyphy/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the original HyPhy project hosted on SourceForge (maintained by Sergei Kosakovsky Pond, \"sergeilkp\"), last updated there in 2014, while record B points to the project's current home at github.com/veg/hyphy and hyphy.org. Both describe the same tool — HyPhy (Hypothesis Testing using Phylogenies) for maximum-likelihood/phylogenetic analysis of genetic sequence data — so this is one project distributed across multiple hosting sites.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "SourceForge 'HyPhy' project: 'comprehensive environment for maximum likelihood statistical analysis of genetic sequence data... GUI... scripting language', registered 2006, last updated 2014, maintained by sergeilkp (Sergei Kosakovsky Pond).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hyphy.org/",
+      "finding": "Current HyPhy site describes the same software (Hypothesis Testing using Phylogenies, selection and recombination analyses) and links to github.com/veg/hyphy as the repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/veg/hyphy",
+      "finding": "The GitHub repository README describes HyPhy as 'an open-source software package for the analysis of genetic sequences using techniques in phylogenetics, molecular evolution, and machine learning' — matching both records' descriptions — with hyphy.org as homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B lists Sergei L Kosakovsky Pond as lead author, matching the SourceForge maintainer 'sergeilkp', and the GitHub contributor list includes spond.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page itself does not explicitly point to the GitHub repository, so the link between the old SourceForge hosting and the current GitHub/hyphy.org home rests on the matching name, description and lead author rather than an explicit 'moved to' statement."
+  ],
+  "criterion": 2,
+  "seconds": 29.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://hyphy.org/",
+      "loaded": true,
+      "final": "https://hyphy.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/hyphy",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/hyphy",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/hyphy",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/hyphy/",
+      "status": 200
+    },
+    {
+      "requested": "https://hyphy.sourceforge.io/",
+      "loaded": true,
+      "final": "https://hyphy.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://hyphy.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/hyphy/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/veg/hyphy",
+      "loaded": true,
+      "final": "https://github.com/veg/hyphy",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://hyphy.org/",
+      "final": "https://hyphy.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/hyphy",
+      "final": "https://sourceforge.net/projects/hyphy",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://hyphy.sourceforge.io/",
+      "final": "https://hyphy.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/veg/hyphy",
+      "final": "https://github.com/veg/hyphy",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 39482,
+    "output_tokens": 1191
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pair_id": "tips/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes TiPs, a database of predicted drug and drug targets in pathogen proteins from Sapienza University of Rome. Record B describes TIPS (tips.trajectory_inference), an R/Shiny tool for trajectory inference of pathway significance in single-cell RNA-seq data. The two have entirely different functionality, authors, and web presences, sharing only the name/label \"TIPS\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a database of predicted drugs/targets in 150 pathogen species, produced at Sapienza University of Rome (biocomputing.it), with authors ELIXIR-ITA-SAPIENZA and Rosalba Lepore.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/qingshanni/TIPS",
+      "finding": "The GitHub repository linked by B is 'TIPS: Trajectory Inference of Pathway Significance through Pseudotime Comparison for Functional Assessments of single-cell RNAseq Data' (Zheng et al., Brief Bioinform 2021), an R/Shiny app by Chinese authors (qingshanni et al.), distinct functionality from A's pathogen drug database.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/website/repository",
+      "finding": "B's identifier 'tips.trajectory_inference', web app at 118.24.236.198:3838/TIPS/ and repository github.com/qingshanni/TIPS connect B to the single-cell RNA-seq tool, not to biocomputing.it/tips.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A website http://www.biocomputing.it/tips could not be inspected in this run, but its recorded description and authors are fully distinct from B's tool, so it is not needed to establish the difference."
+  ],
+  "seconds": 47.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/qingshanni/TIPS/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/qingshanni/TIPS/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/qingshanni/TIPS/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/qingshanni/TIPS",
+      "loaded": true,
+      "final": "https://github.com/qingshanni/TIPS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/qingshanni/TIPS/blob/main/README.md",
+      "final": "https://github.com/qingshanni/TIPS/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/qingshanni/TIPS",
+      "final": "https://github.com/qingshanni/TIPS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7519,
+    "output_tokens": 569
+  }
+}

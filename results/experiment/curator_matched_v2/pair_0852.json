@@ -1,0 +1,118 @@
+{
+  "pair_id": "sadic/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's biotools entry for \"Sadic\" describes atom depth calculation over every atom of a protein structure — precisely SADIC's documented function — and lists the author contact neri.niccolai@unisi.it, matching Prof. Neri Niccolai of the University of Siena, who is credited on the SADIC SourceForge site (record A). The identity is inferred from these corroboring, distinctive details (name, function, author/institution), since B's own web page is dead.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://sadic.sourceforge.net/",
+      "finding": "SADIC is 'Simple Atom Depth Index Calculator', developed at the University of Siena by Daniele Varrazzo, crediting Prof. Neri Niccolai for the original idea; it calculates atom depth/exposure in 3D molecular structures.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/sadic",
+      "finding": "SourceForge project 'Simple Atom Depth Index Calculator' (repo 'sadic') is administered by dvarrazzo, matching record A's sourceforge provenance.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (biotools) authors field",
+      "finding": "Author contact is neri.niccolai@unisi.it, matching Prof. Neri Niccolai of the University of Siena credited on SADIC's SourceForge site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (biotools) description",
+      "finding": "B's description — calculating atom depth values for every atom of a protein structure and intrinsic 3D composition of the macromolecule — paraphrases SADIC's documented purpose (atom depth index / exposure of atoms in a molecule).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.sbl.unisi.it/prococoa/",
+      "finding": "B's listed web page is inaccessible, so no direct cross-link between B and the SourceForge project could be retrieved.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "B's web URL (sbl.unisi.it/prococoa) is dead/unavailable, so the identity link rests on inferred correspondence (name, author, functionality) rather than a documented cross-reference.",
+    "B lists no version or repository, so it cannot be confirmed whether B describes the underlying SADIC package or a hosted web-server front end."
+  ],
+  "seconds": 33.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://sadic.sourceforge.net/",
+      "loaded": true,
+      "final": "http://sadic.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://sadic.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sadic.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/sadic",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/sadic",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/sadic",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/sadic/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.sbl.unisi.it/prococoa/",
+      "loaded": true,
+      "final": "https://andreaberninilab.unisi.it/prococoa/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.sbl.unisi.it/prococoa/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sadic.sourceforge.net/",
+      "final": "http://sadic.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/sadic",
+      "final": "https://sourceforge.net/projects/sadic",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.sbl.unisi.it/prococoa/",
+      "final": "https://andreaberninilab.unisi.it/prococoa/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 6979,
+    "output_tokens": 1758
+  }
+}

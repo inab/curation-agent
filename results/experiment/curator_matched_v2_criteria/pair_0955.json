@@ -1,0 +1,59 @@
+{
+  "pair_id": "spectralhk/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe a tool named spectral_hk (version 0.1 / 0.1.0) for converting InChIs/chemical structures to spectral hashkeys from NCGC; the Galaxy toolshed record is a wrapper of the same underlying tool that the Bioconda recipe packages.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name and version fields",
+      "finding": "Both records use the name spectral_hk and version 0.1 / 0.1.0",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description (bioconda)",
+      "finding": "A is 'NCGC Spectral HashKey', B 'convert InChIs to spectral hashkeys' with label 'Spectra hashkey' — identical function",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "finding": "Bioconda package page confirms spectral_hk from NCGC, versions 0.1-0 through 0.1-2",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The B record provides no repository or homepage URL, so the link to the NCGC bitbucket repository cannot be verified directly",
+    "The bitbucket repository (https://bitbucket.org/ncgc/spectral_hk) is no longer accessible to confirm project details"
+  ],
+  "criterion": 2,
+  "seconds": 14.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "final": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5496,
+    "output_tokens": 692
+  }
+}

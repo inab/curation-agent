@@ -1,0 +1,57 @@
+{
+  "pair_id": "magicblast/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe NCBI's Magic-BLAST: A is the Bioconda package and B is a Galaxy toolshed wrapper of version 1.7.0 (\"1.7.0+galaxy2\" indicating the Galaxy wrapper revision of the same upstream release), with B's description and label matching the upstream project website that both records reference. B is thus a Galaxy distribution of the same software A packages.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Web field",
+      "finding": "A is the Bioconda package for Magic-BLAST 1.7.0, with description matching the upstream NCBI project website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, version and labels",
+      "finding": "B is a Galaxy toolshed wrapper with version 1.7.0+galaxy2 and label 'Magic-BLAST: map large RNA or DNA sequences', matching the upstream tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ncbi.github.io/magicblast/",
+      "finding": "The upstream project site confirms Magic-BLAST is NCBI's RNA-seq/DNA mapping tool, matching both records' descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed page itself was not directly inspected; only the referenced upstream site was verified."
+  ],
+  "seconds": 11.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ncbi.github.io/magicblast/",
+      "loaded": true,
+      "final": "https://ncbi.github.io/magicblast/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ncbi.github.io/magicblast/",
+      "final": "https://ncbi.github.io/magicblast/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4410,
+    "output_tokens": 639
+  }
+}

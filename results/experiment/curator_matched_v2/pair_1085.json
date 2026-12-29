@@ -1,0 +1,47 @@
+{
+  "pair_id": "vasp/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Vienna Ab initio Simulation Package (VASP), a materials-physics/DFT simulation tool from the University of Vienna, while record B is VaSP, an R/Bioconductor package for \"Quantification and Visualization of Variations of Splicing in Population\" by Huihui Yu et al. The names collide, but functionality, authors, and repositories are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web",
+      "finding": "A is VASP (Vienna Ab initio Simulation Package), a quantum-mechanical simulation tool from vasp.at with the VASP Manual at cms.mpi.univie.ac.at; its website and documentation are physics/DFT-oriented.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/web/repository",
+      "finding": "B is VaSP, a Bioconductor package for quantification and visualization of variations of splicing in population, hosted at git.bioconductor.org/packages/VaSP and github.com/yuhuihui2011/VaSP.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A's contact is vasp.materialphysik@univie.ac.at (Vienna materials physics group); B's authors are Huihui Yu, Qian Du, Chi Zhang, Hervé Pagès, Nitesh Turaga — Bioconductor maintainers of an R package.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A versions vs Record B versions",
+      "finding": "A lists version 5.4.4; B lists Bioconductor versions 1.14.0, 1.18.0, 1.19.0, 1.23.0 with GPL license and R-package tarballs.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Shared short name \"vasp\" is the only overlap; descriptions, authors, distribution channels, and functionality are entirely distinct, so no further lookup was needed."
+  ],
+  "seconds": 45.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2773,
+    "output_tokens": 571
+  }
+}

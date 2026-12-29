@@ -1,0 +1,141 @@
+{
+  "pair_id": "diseaseontology/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the SourceForge project \"Disease Ontology,\" which explicitly redirected to the GitHub organisation DiseaseOntology (and repo HumanDiseaseOntology) as of 2019-04-18, while record B is the Disease Ontology (DO) at its official website disease-ontology.org with the matching scope of a standardized human disease ontology. Both records describe the same well-known Disease Ontology project, connected by matching name, purpose (a structured controlled vocabulary/standardized ontology for human disease), and continuity of the project's hosting lineage (SourceForge → GitHub / disease-ontology.org).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository field",
+      "finding": "A points to https://sourceforge.net/projects/diseaseontology, a 'Disease Ontology' project for a structured controlled vocabulary of diseases.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/diseaseontology",
+      "finding": "The SourceForge page confirms the project moved to GitHub (https://github.com/DiseaseOntology, repo HumanDiseaseOntology) and lists maintainers including lynn_schriml; its summary describes a structured controlled vocabulary for subsumptive disease relationships.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/web fields",
+      "finding": "B describes the Disease Ontology (DO), a standardized ontology for human disease, hosted at http://disease-ontology.org/ with label 'DO' — the same project name, domain, and scope as the SourceForge/GitHub Disease Ontology.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://disease-ontology.org/ (attempted)",
+      "finding": "The official site could not be retrieved with the available tool (page content unavailable), so the cross-link from B's website to the GitHub organisation could not be directly confirmed.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Disease Ontology website (disease-ontology.org) and its about/tutorial pages were inaccessible, so no direct statement tying disease-ontology.org to the GitHub DiseaseOntology organisation was retrieved; the identity match rests on the distinctive name, matching descriptions, and the documented SourceForge-to-GitHub move."
+  ],
+  "seconds": 62.5,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "http://disease-ontology.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/"
+    },
+    {
+      "requested": "http://disease-ontology.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/diseaseontology",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/diseaseontology",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/diseaseontology",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/diseaseontology/",
+      "status": 200
+    },
+    {
+      "requested": "http://disease-ontology.org/about/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/about/"
+    },
+    {
+      "requested": "http://disease-ontology.org/about/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://disease-ontology.org/tutorial/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/tutorial/"
+    },
+    {
+      "requested": "http://disease-ontology.org/tutorial/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://disease-ontology.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/diseaseontology",
+      "final": "https://sourceforge.net/projects/diseaseontology",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://disease-ontology.org/about/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/about/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://disease-ontology.org/tutorial/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/tutorial/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://disease-ontology.org/",
+      "offset": 0
+    },
+    {
+      "url": "https://disease-ontology.org/about/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 6,
+    "input_tokens": 15598,
+    "output_tokens": 1281
+  }
+}

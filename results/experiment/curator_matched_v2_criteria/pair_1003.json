@@ -1,0 +1,42 @@
+{
+  "pair_id": "tagcleaner/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same SourceForge-hosted project (tagcleaner.sourceforge.net) and describe the same tool for detecting and removing tag sequences from metagenomic datasets, so they are the same software recorded from two sources.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Repository field",
+      "finding": "A's repository is the SourceForge project https://sourceforge.net/projects/tagscleaner, which hosts the site tagcleaner.sourceforge.net also given as B's web link",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Both descriptions state the tool automatically detects and removes tag sequences from metagenomic datasets, matching wording",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web field vs B Web field",
+      "finding": "A's web link http://tagcleaner.sourceforge.net/ and B's web link http://tagcleaner.sourceforge.net/index.html resolve to the same site homepage",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The linked pages (project homepage) were not opened; however, the metadata itself is decisive"
+  ],
+  "criterion": 2,
+  "seconds": 5.5,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1923,
+    "output_tokens": 360
+  }
+}

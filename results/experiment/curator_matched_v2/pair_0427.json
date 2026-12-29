@@ -1,0 +1,78 @@
+{
+  "pair_id": "hydra/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes Minji Kim's HyDRA, a genomic data aggregation method combining score-based and combinatorial techniques hosted at an illinois.edu personal page, while record B describes Aaron Quinlan's Hydra/Hydra-Multi structural variation breakpoint detection tool on github.com/arq5x/Hydra — distinct functionality, authors, and hosting with no shared identity beyond the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web",
+      "finding": "A is 'hydra' (HyDRA) by Minji Kim (mkim158@illinois.edu), described as a genomic data aggregation approach combining score-based and combinatorial aggregation, hosted at web.engr.illinois.edu/~mkim158/.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arq5x/Hydra (record B repository)",
+      "finding": "Record B's repository is Hydra-Multi by arq5x (Aaron Quinlan) and ml4wc, 'an SV discovery tool that incorporates hundreds of samples' — a paired-end read structural variant discovery tool, entirely different functionality and authors from record A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repo",
+      "finding": "B's authors (arq5x/Aaron Quinlan, Mike Lindberg) and repository (github.com/arq5x/Hydra) show no overlap with A's author Minji Kim or her Illinois page.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's documentation page (http://mkim158.web.engr.illinois.edu/hydra.html) was inaccessible, but the record's own metadata (author, description, hosting) sufficiently distinguishes the two entities."
+  ],
+  "seconds": 12.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://mkim158.web.engr.illinois.edu/hydra.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mkim158.web.engr.illinois.edu/hydra.html"
+    },
+    {
+      "requested": "http://mkim158.web.engr.illinois.edu/hydra.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/arq5x/Hydra",
+      "loaded": true,
+      "final": "https://github.com/arq5x/Hydra",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://mkim158.web.engr.illinois.edu/hydra.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mkim158.web.engr.illinois.edu/hydra.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/arq5x/Hydra",
+      "final": "https://github.com/arq5x/Hydra",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7284,
+    "output_tokens": 611
+  }
+}

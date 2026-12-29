@@ -1,0 +1,72 @@
+{
+  "pair_id": "irma/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the Bioconda recipe for the CDC's IRMA RNA virus meta-assembler (versions 1.0.3 through 1.4.0, including 1.2.0). Record B is a Galaxy wrapper record \"irma\" whose version 1.2.0+galaxy3 follows the standard Galaxy convention of \"underlying tool version + galaxy wrapper revision\", indicating it wraps IRMA 1.2.0 — the same tool distributed via a different channel.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Bioconda recipe 'irma' for the CDC IRMA Iterative Refinement Meta-Assembler",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/irma/README.html",
+      "finding": "The bioconda irma recipe lists versions including 1.2.0-0 and 1.0.3-0, confirming 1.2.0 is a real IRMA release version",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Galaxy record name 'irma' (label IRMA) with version 1.2.0+galaxy3, matching IRMA version 1.2.0 with a Galaxy wrapper revision",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record provides no homepage, repository or author links, so it cannot be directly verified which tool it wraps; the conclusion rests on the exact name match and the version' consistency with the underlying IRMA release line."
+  ],
+  "criterion": 2,
+  "seconds": 29.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/irma/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/irma/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://wonder.cdc.gov/amd/flu/irma/",
+      "loaded": true,
+      "final": "https://wonder.cdc.gov/amd/flu/irma/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/irma/README.html",
+      "final": "https://bioconda.github.io/recipes/irma/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wonder.cdc.gov/amd/flu/irma/",
+      "final": "https://wonder.cdc.gov/amd/flu/irma/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7784,
+    "output_tokens": 1081
+  }
+}

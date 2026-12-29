@@ -1,0 +1,98 @@
+{
+  "pair_id": "tcoffee/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify T-Coffee, the multiple sequence alignment software that combines several alignment methods. Record A describes EMBL-EBI's hosted T-Coffee service, and record B describe the upstream T-Coffee project (github.com/cbcrg/tcoffee, tcoffee.org, bioconda, Galaxy); both lists name Cedric Notredame (and A also credits CRG, his institution, where cbcrg is based) as author. The connection is corroborated by matching name, functionality, and original author across both records, since distribution channel (web service vs. source/bioconda) alone does not distinguish entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Authors field",
+      "finding": "A credits Cedric Notredame, CRG, and EMBL-EBI, identifying A as the EBI-hosted T-Coffee service built on Notredame's T-Coffee algorithm.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Authors/Repository fields",
+      "finding": "B credits Cedric Notredame and JoseEspinosa, maintainers of the upstream T-Coffee project at github.com/cbcrg/tcoffee.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbcrg/tcoffee",
+      "finding": "B's repository is the official T-Coffee source: 'T-Coffee is a collection of tools for Computing, Evaluating and Manipulating Multiple Alignments of DNA, RNA, Protein Sequences and Structures', homepage tcoffee.org, with contributor @cnotred (Cedric Notredame).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.ebi.ac.uk/Tools/msa/tcoffee/ (redirects to EMBL-EBI Job Dispatcher)",
+      "finding": "The EBI site hosts T-Coffee among its Multiple Sequence Alignment tools alongside Clustal Omega, MAFFT, MUSCLE, consistent with A describing EBI's hosted deployment of the same T-Coffee software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B, Description/labels",
+      "finding": "Both records use the name 't-coffee' with variants (T-COFFEE, T-Coffee) and describe the same distinctive function: multiple sequence alignment that combines several alignment methods.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's URLs now redirect to the EBI Job Dispatcher portal, so the original T-Coffee service page (which explicitly stated it runs T-Coffee by Cedric Notredame) could not be retrieved to directly document the upstream relationship.",
+    "Record A gives no version, repository, or upstream link, so the connection rests on shared name, function, and authorship rather than a documented dependency."
+  ],
+  "seconds": 227.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.ebi.ac.uk/Tools/msa/tcoffee/",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/cbcrg/tcoffee",
+      "loaded": true,
+      "final": "https://github.com/cbcrg/tcoffee",
+      "status": 200
+    },
+    {
+      "requested": "https://www.ebi.ac.uk/Tools/msa/tcoffee/help/",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.ebi.ac.uk/Tools/msa/tcoffee/",
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/cbcrg/tcoffee",
+      "final": "https://github.com/cbcrg/tcoffee",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.ebi.ac.uk/Tools/msa/tcoffee/help/",
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 25972,
+    "output_tokens": 2098
+  }
+}

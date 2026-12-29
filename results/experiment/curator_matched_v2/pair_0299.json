@@ -1,0 +1,77 @@
+{
+  "pair_id": "ezclermont/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe EzClermont, the Clermont 2013 E. coli phylotyping tool by Nick Waters: A's web address (ezclermont.hutton.ac.uk) is the EzClermont webapp and links to the same GitHub/PyPI project that B records, and both share the author email and identical functionality.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ezclermont.hutton.ac.uk/",
+      "finding": "A's website is the 'In Silico Clermont Phylotyper' (EzClermont) webapp, linking to the nickp60 GitHub project and the pip-installable command-line tool — the same software B's repositories and PyPI package provide.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nickp60/ezclermont",
+      "finding": "README states the repo/Pypi package name was changed from ClermontPCR to EzClermont, confirming the hutton.ac.uk webapp (which links to nickp60/clermontpcr) and the ezclermont package are one project; webapp made Apr 2018 per changelog.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list author Nick Waters with the same contact email (nickp60@gmail.com); the GitHub repo confirms nickp60 (Nick Waters) as creator, with Leighton Pritchard as co-contributor as in B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "A's description (determining the Clermont 2013 phylotype of an E. coli isolate) matches B's (Clermont 2013 phylotype of E. coli via in silico quadriplex PCR), consistent with the README's Clermont 2013 PCR typing description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's hutton.ac.uk webapp links to the older 'clermontpcr' repository name, but the project README documents this as the same package renamed on April 21 to EzClermont, so this is not a contradiction."
+  ],
+  "seconds": 18.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/nickp60/ezclermont",
+      "loaded": true,
+      "final": "https://github.com/nickp60/ezclermont",
+      "status": 200
+    },
+    {
+      "requested": "http://ezclermont.hutton.ac.uk/",
+      "loaded": true,
+      "final": "https://ezclermont.hutton.ac.uk/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/nickp60/ezclermont",
+      "final": "https://github.com/nickp60/ezclermont",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://ezclermont.hutton.ac.uk/",
+      "final": "https://ezclermont.hutton.ac.uk/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8858,
+    "output_tokens": 752
+  }
+}

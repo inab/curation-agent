@@ -1,0 +1,85 @@
+{
+  "pair_id": "cytofworkflow/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's GitHub repository (markrobinsonuzh/cytofWorkflow) is the source of the Bioconductor cytofWorkflow package, and its README title exactly the description record A uses (\"CyTOF workflow: differential discovery in high-throughput high-dimensional cytometry datasets\"), with both records linked to Mark D. Robinson's lab — the imlspenticton.uzh.ch/robinson_lab/cytofWorkflow URL in A and markrobinsonuzh in B. Both records describe the Robinson-lab cytofWorkflow differential-analysis pipeline for high-dimensional cytometry.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description field",
+      "finding": "A's description 'Differential discovery in high-throughput high-dimensional cytometry datasets' matches the title/abstract of B's GitHub repository: 'CyTOF workflow: differential discovery in high-throughput high-dimensional cytometry datasets'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/markrobinsonuzh/cytofWorkflow",
+      "finding": "The repository README describes the same HDCyto differential-analysis pipeline described in B's description and states the workflow is available on Bioconductor, connecting B's Bioconductor and GitHub sources.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/web vs Record B authors",
+      "finding": "Both records list Mark D. Robinson as an author; A's web URL points to the Robinson lab (robinson_lab/cytofWorkflow), and B's GitHub repo belongs to markrobinsonuzh, Robinson's account.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/markrobinsonuzh/cytofWorkflow",
+      "finding": "Contributors to the GitHub repo (lmweber/Lukas Weber, hpages/Hervé Pagès, nturaga/Nitesh Turaga, jwokaty/J Wokaty, gosianow/Malgorzata Nowicka's fork gosianow/cytofWorkflow referenced in README) overlap with the authors listed in B, corroborating B's identity as the same Robinson-lab workflow.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's listed website http://imlspenticton.uzh.ch/robinson_lab/cytofWorkflow is no longer accessible, so the historical content of that page could not be directly verified."
+  ],
+  "seconds": 18.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/markrobinsonuzh/cytofWorkflow",
+      "loaded": true,
+      "final": "https://github.com/markrobinsonuzh/cytofWorkflow",
+      "status": 200
+    },
+    {
+      "requested": "http://imlspenticton.uzh.ch/robinson_lab/cytofWorkflow",
+      "loaded": true,
+      "final": "http://imlspenticton.uzh.ch/robinson_lab/cytofWorkflow",
+      "status": 403
+    },
+    {
+      "requested": "http://imlspenticton.uzh.ch/robinson_lab/cytofWorkflow",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/markrobinsonuzh/cytofWorkflow",
+      "final": "https://github.com/markrobinsonuzh/cytofWorkflow",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://imlspenticton.uzh.ch/robinson_lab/cytofWorkflow",
+      "final": "http://imlspenticton.uzh.ch/robinson_lab/cytofWorkflow",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7424,
+    "output_tokens": 1045
+  }
+}

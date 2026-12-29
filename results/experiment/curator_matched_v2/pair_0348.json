@@ -1,0 +1,99 @@
+{
+  "pair_id": "gedas/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A resolves to the SourceForge project \"GEDAS\" = \"Gene Expression Data Analysis Studio\" (C++/Qt, admin phoolimin, registered 2007), while record B resolves to Prasad et al.'s \"Gene Expression Data Analysis Suite\" (GEDAS, 2004, tvprasad2002@yahoo.com). The two expand the same acronym differently and have entirely different authors, platforms and release channels, indicating distinct software despite sharing a name and broad function (microarray data analysis).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gedas",
+      "finding": "A's repository is the SourceForge project 'GEDAS', full name 'Gene Expression Data Analysis Studio', maintained by phoolimin, written in C++ with a Qt UI, GPLv2, registered 2007-01-02. Identifies A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://gedas.bizhat.com/gedas.htm",
+      "finding": "B's website describes 'Gene Expression Data Analysis Suite (GEDAS)' by T. V. Prasad, P. Ravindra Babu and S. I. Ahson (2004), freeware with source obtained by contacting tvprasad2002@yahoo.com. Identifies B.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://gedas.bizhat.com/motiv.htm",
+      "finding": "B's software implements SOM, LVQ, k-means, hierarchical clustering, SVM, PCA with emphasis on LVQ and visualization standardization — a distinct feature set and lineage from A's Qt/C++ clustering tool; no mention of or link to the SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B fields",
+      "finding": "Both records share only the name 'gedas' and the general function 'microarray data analysis'; authorship (phoolimin vs Prasad et al.) and acronym expansion (Studio vs Suite) diverge.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No page on either site explicitly states whether the two projects are related or separate.",
+    "The SourceForge admin 'phoolimin' gives no contact details that could be cross-checked with the bizhat authors.",
+    "B's download page (gedas.bizhat.com/download.htm) was not inspected; it is unlikely to alter the authorship-based distinction."
+  ],
+  "seconds": 28.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://gedas.sourceforge.net/",
+      "loaded": true,
+      "final": "http://gedas.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://gedas.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gedas/",
+      "status": 200
+    },
+    {
+      "requested": "http://gedas.bizhat.com/gedas.htm",
+      "loaded": true,
+      "final": "https://gedas.bizhat.com/gedas.htm",
+      "status": 200
+    },
+    {
+      "requested": "http://gedas.bizhat.com/motiv.htm",
+      "loaded": true,
+      "final": "https://gedas.bizhat.com/motiv.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://gedas.sourceforge.net/",
+      "final": "http://gedas.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://gedas.bizhat.com/gedas.htm",
+      "final": "https://gedas.bizhat.com/gedas.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://gedas.bizhat.com/motiv.htm",
+      "final": "https://gedas.bizhat.com/motiv.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11805,
+    "output_tokens": 1391
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "pair_id": "pcasuite/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools, pcasuite, MMB Barcelona) describes PCA-based compression of MD trajectories, and record B's Bioconda/GitHub content describes the same tool (pcazip/pcaunzip/pczdump) hosted under the mmb-irb GitHub organization of the same Barcelona research group, with matching functionality. This is the same software distributed through different channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mmb-irb/pcasuite",
+      "finding": "GitHub repository mmb-irb/pcasuite contains pcazip, pcaunzip and pczdump source code for compressing MD trajectories with PCA, matching record A's described purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "finding": "Bioconda recipe for pcasuite describes PCAzip trajectory compression, PCAunzip decompression and PCZdump analysis, consistent with record A's description, and links to the mmb-irb/pcasuite repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B repository organization",
+      "finding": "Both records are tied to the same group: record A credits the IRB Barcelona MMB institute, while record B is hosted under the GitHub organization mmb-irb (Molecular Modeling and Bioinformatics, IRB Barcelona).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original MMB website linked in record A (http://mmb.pcb.ub.edu/software/pcasuite/) is no longer accessible, so no direct cross-link from the original homepage to the GitHub repository could be verified."
+  ],
+  "criterion": 2,
+  "seconds": 30.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/mmb-irb/pcasuite",
+      "loaded": true,
+      "final": "https://github.com/mmb-irb/pcasuite",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://mmb.pcb.ub.edu/software/pcasuite/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mmb.pcb.ub.edu/software/pcasuite/"
+    },
+    {
+      "requested": "http://mmb.pcb.ub.edu/software/pcasuite/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mmb-irb/pcasuite",
+      "final": "https://github.com/mmb-irb/pcasuite",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "final": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://mmb.pcb.ub.edu/software/pcasuite/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mmb.pcb.ub.edu/software/pcasuite/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 24988,
+    "output_tokens": 790
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "pair_id": "varcon/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools VarCon) and Record B (Bioconductor VarCon) describe the same R package for retrieving SNV nucleotide neighborhoods with HEXplorer and splice-site scores; the descriptions match nearly verbatim, and A's GitHub link (VarConTables) is the companion data repository supplying the transcript tables the tool uses.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description vs B description",
+      "finding": "Both describe VarCon, an R package retrieving the sequence neighborhood of an SNV, reporting HEXplorer scores and splice site strengths — essentially identical text.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/caggtaagtat/VarConTables",
+      "finding": "VarConTables is a companion data repository (transcript coordinate tables for GRCh37/GRCh38) referenced by the VarCon package, not a separate tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/VarCon.html",
+      "finding": "The Bioconductor VarCon package description matches record A's bio.tools description word-for-word, including HEXplorer and splice site strengths.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools record (A) and Bioconductor record (B) list different author names (Heiner Schaal vs Johannes Ptok), which cannot be reconciled from available sources but likely reflects curator-level metadata (PI vs package maintainer).",
+    "The original VarCon source repository is not directly visible; only the companion data repo VarConTables."
+  ],
+  "criterion": 2,
+  "seconds": 24.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/caggtaagtat/VarConTables",
+      "loaded": true,
+      "final": "https://github.com/caggtaagtat/VarConTables",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/VarCon.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/VarCon.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/caggtaagtat/VarConTables",
+      "final": "https://github.com/caggtaagtat/VarConTables",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/VarCon.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/VarCon.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9420,
+    "output_tokens": 1122
+  }
+}

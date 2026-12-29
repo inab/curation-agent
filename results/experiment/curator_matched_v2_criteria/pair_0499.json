@@ -1,0 +1,72 @@
+{
+  "pair_id": "logomaker/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Python package \"logomaker\" by Ammar Tareen and Justin Kinney: the Bioconda recipe's homepage is logomaker.readthedocs.io, whose documentation points back to github.com/jbkinney/logomaker and PyPI — the same project, author list, MIT license and purpose (creating sequence logos in Python) as record A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/logomaker/README.html",
+      "finding": "The Bioconda recipe 'logomaker' (package for making sequence logos, MIT license) lists http://logomaker.readthedocs.io as homepage",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://logomaker.readthedocs.io/",
+      "finding": "The logomaker documentation links to GitHub repository github.com/jbkinney/logomaker and PyPI, names authors Ammar Tareen and Justin Kinney, and describes the same sequence-logo tool with MIT license",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B records",
+      "finding": "Both records share the name logomaker, MIT license, purpose of making sequence logos, and reference logomaker.readthedocs.io documentation",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Version 0.8 of the Bioconda recipe is slightly older than the current 0.8.7 documented on readthedocs, but version difference alone is not a reason to treat the records as different"
+  ],
+  "criterion": 2,
+  "seconds": 16.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/logomaker/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/logomaker/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://logomaker.readthedocs.io/",
+      "loaded": true,
+      "final": "https://logomaker.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/logomaker/README.html",
+      "final": "https://bioconda.github.io/recipes/logomaker/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://logomaker.readthedocs.io/",
+      "final": "https://logomaker.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7175,
+    "output_tokens": 578
+  }
+}

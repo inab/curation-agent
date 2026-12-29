@@ -1,0 +1,64 @@
+{
+  "pair_id": "planttribesgenefamilyaligner/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the GeneFamilyAligner pipeline from the PlantTribes project (github.com/dePamphilis/PlantTribes): record A is the Bioconda recipe and record B is the Galaxy/Tool Shed wrapper of the same underlying tool, with only a version difference (1.0.2 vs 1.0.4).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "The PlantTribes repository includes a GeneFamilyAligner pipeline whose executable is PlantTribes/pipelines/GeneFamilyAligner, matching both records' name and function.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Bioconda recipe plant_tribes_gene_family_aligner v1.0.4 packages the PlantTribes GeneFamilyAligner pipeline from dePamphilis/PlantTribes.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Galaxy Tool Shed wrapper plant_tribes_gene_family_aligner v1.0.2, labeled GeneFamilyAligner, with the aligner description matching the same pipeline.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes (contributors)",
+      "finding": "Contributors include gregvonkuster (Greg Von Kuster), a Galaxy team developer, consistent with the project providing an official Galaxy wrapper distributed via the Tool Shed.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no explicit link to the PlantTribes repository or Galaxy Tool Shed entry, so the identification of the Galaxy wrapper with this exact PlantTribes codebase rests on matching name, label (GeneFamilyAligner) and function."
+  ],
+  "criterion": 2,
+  "seconds": 13.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9521,
+    "output_tokens": 790
+  }
+}

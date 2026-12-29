@@ -1,0 +1,92 @@
+{
+  "pair_id": "phewas/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's project pages (phewascatalog.org and the VUMC blog) explicitly identify the \"PheWAS R package\" at github.com/PheWAS/PheWAS — the exact repository B describes — as the downloadable PheWAS software, and A's description text matches the phewascatalog.org method description. B is the R/bioconda distribution of that same package; the link is directly documented rather than merely inferred.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://phewascatalog.org/",
+      "finding": "The PheWAS home page (record A's Web link) includes a 'Download PheWAS Software' section listing the PheWAS R package as the software containing methods for performing PheWAS, linking to the R package page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.vumc.org/cpm/cpm-blog/phewas-phenome-wide-association-studies",
+      "finding": "Record A's documentation link states 'The R PheWAS Package is the preferred method to run PheWAS' and points to the github repository https://github.com/PheWAS/PheWAS, which is record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "finding": "The repository identified by both A's and B's web links describes the PheWAS R package, confirming B is the R-package distribution of the PheWAS software presented on A's pages.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B labels/author fields",
+      "finding": "Both records carry the 'PheWAS' label; A lists Josh Denny (Vanderbilt), the PheWAS project lead ('PheWAS by Josh Denny' per the VUMC page), while B lists Vanderbilt co-authors (Choi, Carroll, Faucon, Denaxas) of the same package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A names the umbrella PheWAS project/catalog (phewascatalog.org) rather than the R package specifically; the match relies on those project pages explicitly designating the R package as the PheWAS software.",
+    "Record B includes multiple version identifiers from different distribution channels (GitHub releases, bioconda) that could not all be individually verified."
+  ],
+  "seconds": 47.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://phewascatalog.org/",
+      "loaded": true,
+      "final": "https://phewascatalog.org/phewas/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://www.vumc.org/cpm/cpm-blog/phewas-phenome-wide-association-studies",
+      "loaded": true,
+      "final": "https://www.vumc.org/cpm/cpm-blog/phewas-phenome-wide-association-studies",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://phewascatalog.org/",
+      "final": "https://phewascatalog.org/phewas/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "final": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.vumc.org/cpm/cpm-blog/phewas-phenome-wide-association-studies",
+      "final": "https://www.vumc.org/cpm/cpm-blog/phewas-phenome-wide-association-studies",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16188,
+    "output_tokens": 2189
+  }
+}

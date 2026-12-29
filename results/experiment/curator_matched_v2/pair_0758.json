@@ -1,0 +1,75 @@
+{
+  "pair_id": "proteomiqonpeptidespectrummatching/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records share the same normalized package name (proteomiqon-peptidespectrummatching vs proteomiqon_peptidespectrummatching), the identical version 0.0.7, and a matching functional description of MS/MS precursor charge-state determination and peptide-spectrum matching. The ProteomIQon website confirms PeptideSpectrumMatching as a tool in the ProteomIQon toolchain, which both records reference.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and version",
+      "finding": "A identifies 'proteomiqon-peptidespectrummatching' version 0.0.7",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name, version, label",
+      "finding": "B identifies 'proteomiqon_peptidespectrummatching' version 0.0.7, labeled 'ProteomIQon PeptideSpectrumMatching'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "B's description is a condensed version of A's description (iterates MS/MS scans, determines precursor charge states, matches peptides to spectra)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://csbiology.github.io/ProteomIQon/tools/",
+      "finding": "The ProteomIQon toolchain directory lists PeptideSpectrumMatching as one of its 18 tools, confirming the tool both records point to via the ProteomIQon project",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200
+    },
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/tools/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/tools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/",
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/tools/",
+      "final": "https://csbiology.github.io/ProteomIQon/tools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7745,
+    "output_tokens": 743
+  }
+}

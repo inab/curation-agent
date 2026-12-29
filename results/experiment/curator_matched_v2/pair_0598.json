@@ -1,0 +1,83 @@
+{
+  "pair_id": "msigdb/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes GSVA, a gene set enrichment/variation analysis method (labeled \"GSVA\", authors Yuqin Pan and Shukui Wang), whereas record B describes the Bioconductor ExperimentHub data package \"msigdb\" by Bhuva, Smyth and Garnham that repackages the Broad Institute's MSigDB gene set database as R objects. The two records share only the superficial name \"msigdb\"; the software, authors, and functionality are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and label",
+      "finding": "Record A's description and 'GSVA' label identify it as GSVA gene set enrichment analysis software, a method distinct from a gene set database or data package.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors (Yuqin Pan, Shukui Wang)",
+      "finding": "A's authors have no overlap with B's authors (Bhuva, Smyth, Garnham, Pagès, Wokaty) or with the MSigDB/Broad team.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, Bioconductor/GitHub/bioconda sources",
+      "finding": "B is the Bioconductor ExperimentHub package 'msigdb' that redistributes MSigDB data in R GeneSetCollection objects, authored by the Davis Laboratory (WEHI), not GSVA software.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.gsea-msigdb.org/gsea/msigdb",
+      "finding": "A's web link points to the Broad/UCSD MSigDB database resource, which is a data resource, not the Bioconductor package in B; B only sources its data from this database, establishing at most a data-provenance relationship.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/data/experiment/html/msigdb.html",
+      "finding": "The Bioconductor page confirms B is the ExperimentHub package 'msigdb' (v1.14.0) by Bhuva, Smyth, and Garnham, whose stated purpose is providing MSigDB data in R — distinct software from the GSVA analysis method described in A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A is internally inconsistent: its name and web link reference MSigDB while its description, label, and authors identify GSVA analysis software; no biotools page content was directly accessible to resolve which entity A's source record was intended to describe."
+  ],
+  "seconds": 67.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.gsea-msigdb.org/gsea/msigdb",
+      "loaded": true,
+      "final": "https://www.gsea-msigdb.org/gsea/msigdb",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/data/experiment/html/msigdb.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/data/experiment/html/msigdb.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.gsea-msigdb.org/gsea/msigdb",
+      "final": "https://www.gsea-msigdb.org/gsea/msigdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/data/experiment/html/msigdb.html",
+      "final": "https://bioconductor.org/packages/3.20/data/experiment/html/msigdb.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13110,
+    "output_tokens": 3584
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "pair_id": "signal/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub repository (niaid/SIGNAL, formerly niaid/TRIAGE) contains the source code for the SIGNAL web platform hosted at signal.niaid.nih.gov — the exact website listed in Record B — with matching description (\"Selection by Iterative pathway Group and Network Analysis Looping\"), shared authors (Jian Song, Kyle Webb, Iain Fraser), and the same Cell Systems 2021 publication (Katz et al.). The identity is directly documented through these corroborating links.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/niaid/SIGNAL",
+      "finding": "The repository README describes SIGNAL (Selection by Iterative pathway Group and Network Analysis Looping), a web-based platform for robust hit selection from high-throughput studies; the repo 'About' still shows the former name TRIAGE, and commits are titled 'Updates after changing to SIGNAL', showing the repo was renamed from TRIAGE to SIGNAL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/niaid/SIGNAL README",
+      "finding": "The README links the SIGNAL web app to production site https://signal.niaid.nih.gov/, which is exactly the Web URL in Record B, and lists authors Sam Katz, Jian Song, Kyle Webb, Nicolas Lounsbury, Iain Fraser — matching Record A's author list (Jian Song, Kyle Webb) and Record B's author (Iain D.C. Fraser).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://signal.niaid.nih.gov/",
+      "finding": "The production website (Record B's Web field) describes the SIGNAL platform for hit selection from normalized high-throughput datasets and cites Katz, Song, Webb, Lounsbury, Bryant & Fraser (2021), Cell Systems — the SIGNAL manuscript corresponding to the GitHub repository's software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/niaid/SIGNAL file listing",
+      "finding": "Files cited in Record A (json2network.txt, README.md) exist in the niaid/SIGNAL repository, connecting Record A's repository and documentation links to the SIGNAL web platform codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The README link in Record A points to github.com/niaid/TRIAGE, the pre-rename URL; GitHub redirects renamed repos, and the commit history ('Updates after changing to SIGNAL') confirms the rename, so this is a documentation artifact rather than a distinct repository.",
+    "Record A's description text ('TRIAGE (Throughput Ranking by Iterative Analysis of Genomic Enrichment)') reflects the stale repo 'About' blurb, not a separate software package."
+  ],
+  "seconds": 83.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/niaid/SIGNAL",
+      "loaded": true,
+      "final": "https://github.com/niaid/SIGNAL",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/niaid/TRIAGE/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/niaid/SIGNAL/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/niaid/TRIAGE/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://signal.niaid.nih.gov/",
+      "loaded": true,
+      "final": "https://signal.niaid.nih.gov/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/niaid/SIGNAL",
+      "final": "https://github.com/niaid/SIGNAL",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/niaid/TRIAGE/blob/main/README.md",
+      "final": "https://github.com/niaid/SIGNAL/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://signal.niaid.nih.gov/",
+      "final": "https://signal.niaid.nih.gov/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 8079,
+    "output_tokens": 1154
+  }
+}

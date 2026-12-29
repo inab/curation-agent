@@ -1,0 +1,87 @@
+{
+  "pair_id": "doseresponse/lib",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records point to two distinct MATLAB File Exchange submissions (IDs 33604 and 4363) by different authors (Ritchie Smith vs. Carlos Evangelista), describing separately published tools that happen to address similar dose-response curve-fitting functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A field Web",
+      "finding": "A points to File Exchange submission 33604-doseresponse (v1.2.0.0, author Ritchie Smith), which plots dose/response curves and calculates EC50 and Hill Coefficient.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B field Web",
+      "finding": "B points to File Exchange submission 4363-dose_response (v1.0.0.0, author Carlos Evangelista), a function to fit 4-parameter dose-response curves.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Authors fields",
+      "finding": "The authors differ between the records, indicating different developers and separately published software.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both MATLAB File Exchange pages were inaccessible when opened, so the live submission details could not be verified directly; the decision relies on the supplied record metadata."
+  ],
+  "seconds": 8.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/33604-doseresponse",
+      "loaded": true,
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/33604-doseresponse",
+      "status": 403
+    },
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/33604-doseresponse",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/4363-dose_response",
+      "loaded": true,
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/4363-dose_response",
+      "status": 403
+    },
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/4363-dose_response",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.mathworks.com/matlabcentral/fileexchange/33604-doseresponse",
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/33604-doseresponse",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.mathworks.com/matlabcentral/fileexchange/4363-dose_response",
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/4363-dose_response",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 2872,
+    "output_tokens": 454
+  }
+}

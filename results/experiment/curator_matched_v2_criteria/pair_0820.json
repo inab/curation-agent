@@ -1,0 +1,108 @@
+{
+  "pair_id": "rfmix/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for rfmix (built from github.com/slowkoni/rfmix, \"RFMIX version 2\") explicitly links to bio.tools:RFMix and the original RFMix publication (doi:10.1016/j.ajhg.2013.06.020, Maples et al.), showing that the GitHub/Bioconda distribution and the bio.tools record are the same tool — RFMix local ancestry inference from the Stanford group. Both records share the name, purpose (local ancestry inference in admixed populations) and labels, and a version difference alone does not distinguish them.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rfmix/README.html",
+      "finding": "The Bioconda rfmix recipe lists 'biotools: RFMix' and the DOI 10.1016/j.ajhg.2013.06.020 (the original RFMix paper) in its links, cross-referencing the bio.tools RFMix record",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/slowkoni/rfmix",
+      "finding": "The GitHub repository is 'RFMIX version 2', described as 'RFMIX - Local Ancestry and Admixture Inference', the continuation of the RFMix local ancestry tool licensed through the Stanford Office of Technology Licensing",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Both records describe the same discriminative modeling approach for local ancestry inference along admixed chromosomes(s), matching the RFMix concept from the shared publication",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The RFMix project website (Google Sites) referenced in record A requires sign-in and could not be inspected to directly confirm it hosts this same RFMix distribution."
+  ],
+  "criterion": 2,
+  "seconds": 40.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/slowkoni/rfmix/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/slowkoni/rfmix/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/slowkoni/rfmix/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sites.google.com/site/rfmixlocalancestryinference/",
+      "loaded": true,
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/rfmixlocalancestryinference/&followup=https://sites.google.com/site/rfmixlocalancestryinference/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1324374947:1798501282410590",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/slowkoni/rfmix",
+      "loaded": true,
+      "final": "https://github.com/slowkoni/rfmix",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rfmix/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rfmix/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/slowkoni/rfmix/blob/main/README.md",
+      "final": "https://github.com/slowkoni/rfmix/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sites.google.com/site/rfmixlocalancestryinference/",
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/rfmixlocalancestryinference/&followup=https://sites.google.com/site/rfmixlocalancestryinference/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1324374947:1798501282410590",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/slowkoni/rfmix",
+      "final": "https://github.com/slowkoni/rfmix",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rfmix/README.html",
+      "final": "https://bioconda.github.io/recipes/rfmix/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 27494,
+    "output_tokens": 1809
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "mango/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Phanstiel lab's ChIA-PET analysis pipeline (R/C++, dphansti/mango), while record B is the BigDataGenomics \"mango\" scalable genomic visualization tool package with entirely different dependencies and repository. They are unrelated projects that happen to share the name \"mango\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dphansti/mango",
+      "finding": "Record A's repository is a ChIA-PET analysis software in R/C++ by Doug Phanstiel (Phanstiel lab), cited as Phanstiel DH et al., Bioinformatics 2015.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mango/README.html",
+      "finding": "Bioconda 'mango' is a Python visualization tool from BigDataGenomics/bdgenomics, depending on pyspark, matplotlib, ipywidgets — a completely different codebase and purpose from the ChIA-PET pipeline.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 17.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/dphansti/mango",
+      "loaded": true,
+      "final": "https://github.com/dphansti/mango",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bdgenomics/mango",
+      "loaded": true,
+      "final": "https://github.com/bdgenomics/mango",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/bdgenomics/mango",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mango/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mango/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dphansti/mango",
+      "final": "https://github.com/dphansti/mango",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bdgenomics/mango",
+      "final": "https://github.com/bdgenomics/mango",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mango/README.html",
+      "final": "https://bioconda.github.io/recipes/mango/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17092,
+    "output_tokens": 561
+  }
+}

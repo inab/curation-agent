@@ -1,0 +1,86 @@
+{
+  "pair_id": "praline/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record B describes PRALINE 2, which its own documentation explicitly identifies as \"a reimplementation of the PSI-PRALINE multiple sequence alignment program\" and a \"next-generation\" successor, while record A describes the original PRALINE web program at the IBIVU VU website. They are closely related (same lab, same functionality domain) but distinct software entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field: http://ibivu.cs.vu.nl/programs/pralinewww/",
+      "finding": "Record A identifies the original PRALINE web-server/program from IBIVU, with no version, distributed via the IBIVU website.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ibivu/PRALINE (README)",
+      "finding": "The B-linked GitHub README describes PRALINE 2 as 'a reimplementation of the PSI-PRALINE multiple sequence alignment program' and 'Next-generation PRALINE sequence alignment program', i.e., a distinct successor rather than the original tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ibivu/PRALINE (repo metadata)",
+      "finding": "The repository is a Python/C package (installable via pip as praline-aln, versions 1.0.0/1.1.0), a different implementation and distribution channel from A's web server.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels (PRALINE 2, PRALINE-2-A) and versions (1.0.0, 1.1.0)",
+      "finding": "Record B is consistently labeled as PRALINE 2 with its own version, matching B's description 'Tailor-made multiple sequence alignments using the PRALINE 2 alignment toolkit'.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The original PRALINE website (http://ibivu.cs.vu.nl/programs/pralinewww/) was not retrieved, so the exact relationship between the classic PRALINE web tool and PRALINE 2 rests on the GitHub README's framing of PRALINE 2 as a reimplementation.",
+    "Shared institutional origin (IBIVU, Vrije Universiteit) means the two records are related by lineage; the distinction is that B is a reimplementation rather than the same program."
+  ],
+  "seconds": 17.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/ibivu/PRALINE",
+      "loaded": true,
+      "final": "https://github.com/ibivu/PRALINE",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ibivu/PRALINE",
+      "final": "https://github.com/ibivu/PRALINE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "final": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6814,
+    "output_tokens": 910
+  }
+}

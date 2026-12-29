@@ -1,0 +1,36 @@
+{
+  "pair_id": "mgfformatter/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe mgf-formatter version 1.0.0 with the same description (\"convert peak lists into MGF files\"), and record B (Galaxy/Tool Shed metadata) points to the same Bitbucket repository (galaxyp-applications/mgf-formatter) and bioconda recipe links that record A provides. The Galaxy wrapper and Bioconda recipe package the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name, version, description",
+      "finding": "Both records list name mgf-formatter (underscores vs hyphens only), version 1.0.0, and the same description about converting peak lists into MGF files.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B links",
+      "finding": "Record B links to https://bitbucket.org/galaxyp-applications/mgf-formatter and its tarball, the identical repository URL listed in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository is no longer reachable on Bitbucket's current platform, so the repository contents could not be inspected directly."
+  ],
+  "criterion": 2,
+  "seconds": 7.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1934,
+    "output_tokens": 434
+  }
+}

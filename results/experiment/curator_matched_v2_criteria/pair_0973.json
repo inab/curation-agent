@@ -1,0 +1,78 @@
+{
+  "pair_id": "statalign/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same StatAlign software: the SourceForge record and the bio.tools record share nearly identical descriptions of the Bayesian MCMC sequence-alignment package, and the SourceForge project (run by 'novadam' i.e. Adam Novak, a listed author in record B) links to the statalign.github.com homepage, which the bio.tools record also references; the GitHub repository confirms the same tool under GPL-3.0 with Adam Novak among the contributors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/statalign",
+      "finding": "SourceForge project 'StatAlign', an extendable statistical multiple alignment tool, maintained by user 'novadam', with external site http://statalign.github.com/statalign/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/statalign/statalign",
+      "finding": "GitHub repository describes StatAlign with the same Bayesian MCMC alignment purpose, GPL-3.0 license, and lists @novadam and @1j (Joe Herman-related contributors) among contributors; homepage is http://statalign.github.io, matching record B's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records give near-identical descriptions of StatAlign: Bayesian co-estimation of alignments, phylogenetic trees and evolutionary parameters in an MCMC framework using the TKF92 indel model.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge record's project page no Longer contains code downloads (last update 2015), but its description and homepage links align with the GitHub-hosted project."
+  ],
+  "criterion": 2,
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/statalign",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/statalign",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/statalign",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/statalign/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/statalign/statalign",
+      "loaded": true,
+      "final": "https://github.com/statalign/statalign",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/statalign",
+      "final": "https://sourceforge.net/projects/statalign",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/statalign/statalign",
+      "final": "https://github.com/statalign/statalign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9971,
+    "output_tokens": 581
+  }
+}

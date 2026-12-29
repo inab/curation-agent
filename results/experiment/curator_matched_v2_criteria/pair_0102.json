@@ -1,0 +1,58 @@
+{
+  "pair_id": "bmtagger/cmd__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"bmtagger\" (BMTagger, Best Match Tagger, for removing human reads from metagenomics datasets), and record B's version \"3.101+galaxy0\" follows the Galaxy convention of wrapping the underlying tool version 3.101, which matches record A's version. This indicates the Galaxy record is a wrapper of the same Bioconda-distributed tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A/B version fields",
+      "finding": "Record A version is 3.101; record B is 3.101+galaxy0, i.e. Galaxy revision 0 of the same upstream version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record names and labels",
+      "finding": "Both records use the name bmtagger.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "finding": "Bioconda package bmtagger 3.101 is BMTagger (Best Match Tagger) for removing human reads from metagenomics datasets, hosted from NCBI FTP.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (Galaxy metadata) has no description, homepage or repository link to directly tie it to the Bioconda package; the association rests on the shared name and the +galaxy0 version suffix convention."
+  ],
+  "criterion": 2,
+  "seconds": 12.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "final": "https://bioconda.github.io/recipes/bmtagger/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5008,
+    "output_tokens": 577
+  }
+}

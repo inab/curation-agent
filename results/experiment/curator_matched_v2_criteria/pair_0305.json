@@ -1,0 +1,81 @@
+{
+  "pair_id": "fastlmm/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe FaST-LMM, Microsoft Research's tool for GWAS, heritability estimation and prediction on large datasets. The bioconda recipe for \"fastlmm\" points to the same Microsoft Research project page (research.microsoft.com/en-us/um/redmond/projects/mscompbio/fastlmm/) that record B's homepage references, matching record A's description of FaST-LMM (Factored Spectrally Transformed Linear Mixed Models), just distributed via Bioconda/PyPI rather than the project homepage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A describes FaST-LMM, a Microsoft Research project for GWAS, prediction and heritability estimation, with a Microsoft Research project page and GitHub repo MicrosoftGenomics/FaST-LMM.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "finding": "The bioconda fastlmm recipe homepage is the same Microsoft Research FaST-LMM project URL cited in record B (research.microsoft.com/.../fastlmm/), confirming the conda package is the FaST-LMM tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download link",
+      "finding": "Record B's download is a PyPI source tarball of the fastlmm package, the standard Python distribution channel for FaST-LMM.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Microsoft Research project pages and the GitHub repository MicrosoftGenomics/FaST-LMM could not be retrieved to directly confirm overlap.",
+    "Record A lists no version, authors or license, limiting direct field-by-field comparison."
+  ],
+  "criterion": 2,
+  "seconds": 16.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "loaded": true,
+      "final": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "final": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "final": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5953,
+    "output_tokens": 742
+  }
+}

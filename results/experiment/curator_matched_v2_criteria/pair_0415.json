@@ -1,0 +1,73 @@
+{
+  "pair_id": "hmmcopy/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the bioconda package \"hmmcopy\", a set of C++ programs for analyzing BAM files and preparing read counts, whose own description states it is \"used with bioconductor-hmmcopy\" — i.e. a distinct companion utility. Record B is the Bioconductor HMMcopy R package, which performs GC/mappability bias correction and copy number estimation, distributed and developed as a separate R package. They are related companion components from the same group but are distinct software codebases/artifacts.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "finding": "The hmmcopy bioconda recipe describes C++ based programs for analyzing BAM files and preparing read counts, explicitly noting they are 'used with bioconductor-hmmcopy' — a separate package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/HMMcopy.html",
+      "finding": "HMMcopy (B) is an R/Bioconductor package that corrects GC and mappability biases for readcounts; a separate recipe, codebase (git.bioconductor.org/packages/HMMcopy) and distribution channel from the C++ utilities.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Download: http://compbio-bccrc.sites.olt.ubc.ca/files/2013/12/HMMcopy.zip",
+      "finding": "A's software originates from the compbio.bccrc.ca HMMcopy project (C++ utilities), while B is maintained as an R package in Bioconductor — different codebases despite shared provenance and authors.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The original project homepage (compbio.bccrc.ca/software/hmmcopy) could not be checked to see how the project presents the C++ utilities relative to the R package.",
+    "Both records share the same authoring group (Lai, Shah, bccrc.ca), so one could argue they are components of one overall HMMcopy suite; however the C++ utilities and the R package are separately distributed software artifacts."
+  ],
+  "criterion": 1,
+  "seconds": 32.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/HMMcopy.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/HMMcopy.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "final": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/HMMcopy.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/HMMcopy.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10721,
+    "output_tokens": 1591
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "pair_id": "motifscan/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "unclear",
+  "confidence": "low",
+  "why": "Record B is unambiguously the ShaoLab (CAS-MPG PICB, SIBS) MotifScan package, while record A is a minimal biotools record for a \"MotifScan\" that is \"a non-parametric DNA motif scanning algorithm\" whose only URL is a dead Stanford homepage. The names and functions overlap, but no link, author, publication or repository connects the Stanford site to the shao-lab project, and B's documentation never mentions Stanford or \"non-parametric\" methods.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://motifscan.readthedocs.io/en/latest/",
+      "finding": "B's documentation identifies it as the ShaoLab (CAS-MPG Partner Institute, SIBS) MotifScan for scanning genomic regions with known motifs, citing Sun et al. 2018 (Cell Discovery). No mention of Stanford or non-parametric methods.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "finding": "The bioconda recipe lists the tool's homepage as bioinfo.sibs.ac.cn/shaolab/motifscan and its repository as github.com/shao-lab/MotifScan, not a Stanford URL.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's only URL, http://motifscan.stanford.edu/, is dead (page content unavailable), so the identity of the tool it describes cannot be verified.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B description fields",
+      "finding": "Both records describe a tool named 'motifscan' that scans DNA sequences for occurrences of known motifs, so the names and broad functions overlap.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Stanford homepage in record A is dead, so it cannot be checked for content, authors or cross-references to the shao-lab project.",
+    "Record A lists no authors, version or publication that could link it to B's Cell Discovery 2018 citation.",
+    "It could not be determined whether motifscan.stanford.edu was ever an earlier home of the shao-lab MotifScan, or whether a separate Stanford 'MotifScan' tool exists; the descriptions' shared scope is suggestive but not decisive.",
+    "The bio.tools page itself could not be opened (not a displayed link), so its publication and full metadata could not be inspected."
+  ],
+  "criterion": null,
+  "seconds": 265.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/shao-lab/MotifScan",
+      "loaded": true,
+      "final": "https://github.com/shao-lab/MotifScan",
+      "status": 200
+    },
+    {
+      "requested": "http://motifscan.stanford.edu/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://motifscan.stanford.edu/"
+    },
+    {
+      "requested": "http://motifscan.stanford.edu/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://bioinfo.sibs.ac.cn/shaolab/motifscan/index.php",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.sibs.ac.cn/shaolab/motifscan/index.php"
+    },
+    {
+      "requested": "http://bioinfo.sibs.ac.cn/shaolab/motifscan/index.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://motifscan.readthedocs.io/",
+      "loaded": true,
+      "final": "https://motifscan.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shao-lab/MotifScan",
+      "final": "https://github.com/shao-lab/MotifScan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://motifscan.stanford.edu/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://motifscan.stanford.edu/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "final": "https://bioconda.github.io/recipes/motifscan/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioinfo.sibs.ac.cn/shaolab/motifscan/index.php",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.sibs.ac.cn/shaolab/motifscan/index.php",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://motifscan.readthedocs.io/",
+      "final": "https://motifscan.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bio.tools/motifscan",
+      "offset": 0
+    },
+    {
+      "url": "https://motifscan.readthedocs.io",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 7,
+    "tool_calls": 7,
+    "input_tokens": 65712,
+    "output_tokens": 13602
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "ray/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Ray, the parallel de novo genome assembler by Sébastien Boisvert, version 2.3.1, GPL-3, with the shared homepage denovoassembler.sourceforge.net; the bioconda recipe page even cross-links to the same bio.tools entry (\"biotools: ray\"), and the GitHub repository (sebhtml/ray) is the source code for the same project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ray/README.html",
+      "finding": "The bioconda 'ray' recipe page (record A's documentation source) shows the identical description, homepage denovoassembler.sourceforge.net, GPL-3, and cross-links to the bio.tools entry 'ray' and its release repo sebhtml/Ray-Releases, tying A and B together.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sebhtml/ray",
+      "finding": "The GitHub repository linked in record B describes 'Ray -- Parallel genome assemblies for parallel DNA sequencing', GPL-3, hosted at denovoassembler.sf.net — matching both records' name, description, license and website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (Version, License, Web)",
+      "finding": "Record A gives version 2.3.1, GPL3, and web http://denovoassembler.sourceforge.net/index.html; record B gives the same version 2.3.1, GPL-3.0, and the same project website.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sebhtml/ray",
+      "finding": "The repository README lists the SourceForge denovoassembler project (http://sourceforge.net/projects/denovoassembler/) as the distribution site, the same project A's download URL (downloads.sourceforge.net/project/denovoassembler) points to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ray/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ray/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sebhtml/ray",
+      "loaded": true,
+      "final": "https://github.com/sebhtml/ray",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ray/README.html",
+      "final": "https://bioconda.github.io/recipes/ray/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sebhtml/ray",
+      "final": "https://github.com/sebhtml/ray",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11215,
+    "output_tokens": 663
+  }
+}

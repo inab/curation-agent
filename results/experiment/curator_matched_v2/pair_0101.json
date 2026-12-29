@@ -1,0 +1,80 @@
+{
+  "pair_id": "bmge/cmd__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify BMGE (Block Mapping and Gathering with Entropy) version 1.12: A is the Bioconda distribution of BMGE 1.12 (confirmed by the Bioconda recipe page), and B is the Galaxy metadata record for bmge version 1.12+galaxy0, whose version format indicates a Galaxy wrapper around the same upstream BMGE 1.12. The match is inferred from the identical name and upstream version rather than a direct cross-reference.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bmge/README.html",
+      "finding": "Bioconda recipe page confirms the bmge package is BMGE (Block Mapping and Gathering with Entropy), a phylogenetic-alignment-filtering program from Pasteur, with versions 1.12-0 and 1.12-1, license GPL2 — identifying record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version field",
+      "finding": "Record A version is 1.12, matching the upstream version encoded in record B's version 1.12+galaxy0 (Galaxy's upstream+galaxyN versioning convention).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels/name fields",
+      "finding": "Record B carries the same name 'bmge'/'BMGE' and the Galaxy version '1.12+galaxy0', indicating a Galaxy deployment of BMGE 1.12 — the same software A distributes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Pasteur bioweb homepage for record A was inaccessible, so the upstream project page could not be directly inspected.",
+    "Record B has no description, homepage, or explicit link to the Pasteur BMGE project, so the connection rests on matching name and the 1.12 version encoded in the Galaxy version string.",
+    "No Galaxy toolshed entry for record B could be retrieved to confirm the wrapper's upstream dependency explicitly."
+  ],
+  "seconds": 36.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioweb.pasteur.fr/packages/pack@BMGE@1.12",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://bioweb.pasteur.fr/packages/pack@BMGE@1.12"
+    },
+    {
+      "requested": "https://bioweb.pasteur.fr/packages/pack@BMGE@1.12",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/bmge/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bmge/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioweb.pasteur.fr/packages/pack@BMGE@1.12",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://bioweb.pasteur.fr/packages/pack@BMGE@1.12",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bmge/README.html",
+      "final": "https://bioconda.github.io/recipes/bmge/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7190,
+    "output_tokens": 1245
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "pair_id": "bioclipse/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify \"bioclipse\" and point to the same project website domain (bioclipse.net), whose content is confirmed via record A's SourceForge repository page. The descriptions are consistent (open-source chemo-/bioinformatics workbench for the life sciences), so the records describe the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A lists http://www.bioclipse.net/ as its website; the SourceForge project page (record A's repository) itself links 'Bioclipse Web Site' to http://www.bioclipse.net/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "Record B lists http://biocliple.net/ as its website, which is the same domain as record A's website (www is equivalent).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioclipse",
+      "finding": "The SourceForge project 'Bioclipse' is described as 'An open source workbench for chemo- and bioinformatics built on the Eclipse Rich Client Platform (RCP)' and links to http://www.bioclipse.net/, matching record A's description and connecting record B's domain to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description / documentation field",
+      "finding": "Record B describes 'Free and open source workbench for the life sciences' with documentation at bioclipse.net/documentation, consistent with the project's scope and the shared bioclipse.net domain.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bioclipse.net website itself was inaccessible ('Page content unavailable'), so identity was established via the SourceForge project page (the record A repository) linking to that domain, plus matching names and descriptions."
+  ],
+  "seconds": 56.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.bioclipse.net/",
+      "loaded": true,
+      "final": "http://www.bioclipse.net/",
+      "status": 522
+    },
+    {
+      "requested": "http://www.bioclipse.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://bioclipse.net/",
+      "loaded": true,
+      "final": "http://bioclipse.net/",
+      "status": 522
+    },
+    {
+      "requested": "http://bioclipse.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioclipse",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/bioclipse",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioclipse",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioclipse/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioclipse.net/",
+      "final": "http://www.bioclipse.net/",
+      "status": 522,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_522",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://bioclipse.net/",
+      "final": "http://bioclipse.net/",
+      "status": 522,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_522",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/bioclipse",
+      "final": "https://sourceforge.net/projects/bioclipse",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 7893,
+    "output_tokens": 794
+  }
+}

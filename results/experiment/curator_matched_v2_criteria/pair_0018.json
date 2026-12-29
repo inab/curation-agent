@@ -1,0 +1,58 @@
+{
+  "pair_id": "alder/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ALDER, the same linkage disequilibrium–based admixture analysis tool from MIT CSAIL; the Bioconda recipe explicitly links to bio.tools/alder and to the same underlying publication (doi:10.1534/genetics.112.147330), and both records reference the same alder_v1.03.tar.gz download and matching version 1.03.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/alder/README.html",
+      "finding": "Bioconda recipe page lists 'Links: biotools: alder, doi: 10.1534/genetics.112.147330', tying the Bioconda package directly to the bio.tools record and the same publication.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A: Web/Download vs B: Web/Download",
+      "finding": "Both records point to the same project distribution at cb.csail.mit.edu/cb/alder/ (A via groups.csail.mit.edu/cb/alder/) with the same alder_v1.03.tar.gz tarball and version 1.03.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A: Description vs B: Description",
+      "finding": "Both descriptions describe the same tool: detecting/dating population admixture using weighted linkage disequilibrium statistics.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original project websites (cb.csail.mit.edu and groups.csail.mit.edu) could not be opened to further confirm details; this did not affect the verdict."
+  ],
+  "criterion": 2,
+  "seconds": 45.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/alder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/alder/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/alder/README.html",
+      "final": "https://bioconda.github.io/recipes/alder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5593,
+    "output_tokens": 569
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "pair_id": "scmerge/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's link points to the SydneyBioX scMerge documentation site, which is exactly the package documented, hosted and distributed in record B (GitHub SydneyBioX/scMerge, Bioconductor). Both describe the same R package for merging single-cell RNA-seq data using stably expressed genes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "finding": "The link in record A resolves to the scMerge R package documentation (scSEGIndex function) on the SydneyBioX scMerge site, matching record B's homepage https://sydneybiox.github.io/scMerge/",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "finding": "The page documents scSEGIndex, the stably expressed gene index function described verbatim in record A's description, within the scMerge package",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description vs record B description",
+      "finding": "Both records describe the same scMerge method leveraging stably expressed genes (SEGs) to remove unwanted variation and merge single-cell datasets",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists different authors (Yang lab principal investigators) from record B's contributor list, but this reflects differing metadata conventions between sources and the same contact email domain (sydney.edu.au / maths.usyd.edu.au) supports the shared project."
+  ],
+  "criterion": 2,
+  "seconds": 9.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "loaded": true,
+      "final": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "final": "https://sydneybiox.github.io/scMerge/reference/scSEGIndex.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9855,
+    "output_tokens": 473
+  }
+}

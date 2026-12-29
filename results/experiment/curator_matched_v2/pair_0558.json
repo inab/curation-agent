@@ -1,0 +1,64 @@
+{
+  "pair_id": "mgescan/*",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A clearly identifies the MGEScan suite (LTR/non-LTR retrotransposon finders, SourceForge project), but record B supplies only the name \"mgescan\" and a version (3.0.0) with no description, documentation, homepage, or repository, leaving no corroborating link between B and the MGEScan project beyond the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A identifies MGEScan, a suite of MGEScan-LTR and MGEScan-non-LTR retrotransposon, hosted at SourceForge project 'mgescan'.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/mgescan",
+      "finding": "The SourceForge page confirms A's project exists with exactly the described content (suite of MGEScan-LTR and MGEScan-non-LTR), but the page does not mention a Galaxy toolshed distribution or version 3.0.0.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B is a Galaxy toolshed/metadata entry named 'mgescan' v3.0.0 whose only content is the name and the one-word description 'MGEScan.', with no functional, repository, or author detail.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B provides no description, homepage, or repository, so it cannot be tied to the SourceForge MGEScan project or to any other software named 'mgescan'.",
+    "B's Galaxy toolshed entry could not be inspected because no URL was supplied in the record and URL construction is not permitted; a toolshed lookup showing the wrapper targets MGEScan would support a 'same' verdict."
+  ],
+  "seconds": 35.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/mgescan",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/mgescan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mgescan",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mgescan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/mgescan",
+      "final": "https://sourceforge.net/projects/mgescan",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5911,
+    "output_tokens": 1934
+  }
+}

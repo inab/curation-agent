@@ -1,0 +1,76 @@
+{
+  "pair_id": "cryfa/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"cryfa,\" a secure encryption/compaction tool for genomic data (FASTA/FASTQ, VCF/SAM/BAM) under GPL-3.0, by Morteza Hosseini (with Diogo Pratas). The repositories in A (cobilab/cryfa) and B (smortezah/cryfa) are the same project: smortezah/cryfa is explicitly marked as forked from cobilab/cryfa, and it is maintained by the same author (smortezah = Morteza Hosseini), who is the top contributor to the cobilab repo.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/smortezah/cryfa",
+      "finding": "smortezah/cryfa is shown as 'forked from cobilab/cryfa', the repository listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cobilab/cryfa contributors",
+      "finding": "smortezah (Morteza Hosseini) is the lead contributor of cobilab/cryfa, linking the two repositories through the same author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both describe a secure encryption tool for genomic data that compresses FASTA/FASTQ, under GPL-3.0, citing the same Bioinformatics 2018 publication (record A via cobilab README).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download URL",
+      "finding": "Record B's bioconda download link points to github.com/cobilab/cryfa tags (v20.04), the repo listed in record A, showing shared distribution lineage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cobilab/cryfa",
+      "loaded": true,
+      "final": "https://github.com/cobilab/cryfa",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/smortezah/cryfa",
+      "loaded": true,
+      "final": "https://github.com/smortezah/cryfa",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cobilab/cryfa",
+      "final": "https://github.com/cobilab/cryfa",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/smortezah/cryfa",
+      "final": "https://github.com/smortezah/cryfa",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14387,
+    "output_tokens": 655
+  }
+}

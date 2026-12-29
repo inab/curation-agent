@@ -1,0 +1,70 @@
+{
+  "pair_id": "alphafold/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe Google DeepMind's AlphaFold: record A is a bio.tools entry for the DeepMind AlphaFold AI system, and record B is a Galaxy toolshed wrapper (version 2.1.2+galaxy2) around the same underlying AlphaFold 2 codebase, released as a Galaxy-compatible package.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "AlphaFold is an AI system developed by Google DeepMind that predicts protein 3D structures, accessible via EBI and GitHub",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version",
+      "finding": "Version 2.1.2+galaxy2 indicates a Galaxy wrapper around AlphaFold 2.1.2 (DeepMind's codebase), not a separate project",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "AI-guided 3D structural prediction of proteins",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://alphafold.ebi.ac.uk/",
+      "finding": "Confirmed that AlphaFold is Google DeepMind's AI protein structure prediction system, with source code at github.com/google-deepmind/alphafold",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct link was available from the Galaxy toolshed record to confirm which upstream repository the wrapper targets",
+    "The authors listed in record A/B are curators/annotators of the bio.tools entry, not the tool developers"
+  ],
+  "criterion": 2,
+  "seconds": 199.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://alphafold.ebi.ac.uk/",
+      "loaded": true,
+      "final": "https://alphafold.ebi.ac.uk/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://alphafold.ebi.ac.uk/",
+      "final": "https://alphafold.ebi.ac.uk/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://tool4galaxy.org/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 18478,
+    "output_tokens": 2244
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pair_id": "nucleosomeprediction/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"nucleosome_prediction\" v3.0, the same nucleosome position prediction tool from Weizmann Genie, with A pointing to the Galaxy wrapper repository and B to the Bioconda recipe — two distribution channels of the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name and version fields",
+      "finding": "Both records name the software nucleosome_prediction, version 3.0, with descriptions matching ('Prediction of Nucleosome Positions on the Genome' / 'submit a genomic sequence and receive a prediction of the nucleosomes positions on it').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "finding": "The Bioconda recipe homepage is https://genie.weizmann.ac.il/software/nucleo_prediction.html, matching the Weizmann Genie tool referenced in record B and consistent with record A's web link on the same genie.weizmann.ac.il site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "finding": "The Galaxy tool directory exists in bgruening/galaxytools and its commit history mentions 'add bio.tools', linking it to the bio.tools record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Weizmann Genie download/homepage pages could not be directly verified for content equivalence, but both records' URLs are on the same genie.weizmann.ac.il domain."
+  ],
+  "criterion": 2,
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "loaded": true,
+      "final": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "final": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "final": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7101,
+    "output_tokens": 710
+  }
+}

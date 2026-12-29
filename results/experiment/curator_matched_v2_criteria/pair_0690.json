@@ -1,0 +1,84 @@
+{
+  "pair_id": "percolator/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools \"percolator\", semi-supervised learning for peptide identification from MS/MS) points to the percolator/percolator GitHub wiki for documentation, the same repository that record B aggregates across Bioconda, Galaxy, ToolShed and GitHub, and both sources describe the same purpose (the Bioconda recipe for percolator even lists a bio.tools \"Percolator\" link). Version differences are not evidence of distinct software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A documentation field",
+      "finding": "A's documentation link points to https://github.com/percolator/percolator/wiki/example, the same GitHub repository that B aggregates (bioconda_recipes, toolshed, galaxy_metadata, github) under https://github.com/percolator/percolator.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records describe the same purpose: semi-supervised learning for peptide identification from MS/MS / shotgun proteomics data.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/percolator/README.html",
+      "finding": "The Bioconda percolator recipe explicitly links to bio.tools entry 'Percolator' (https://bio.tools/Percolator), confirming the recipe and the bio.tools record refer to the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/percolator/percolator",
+      "finding": "The GitHub repository is the official percolator source code with homepage percolator.ms, matching B's repository URL and the tool's development.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/percolator/README.html",
+      "finding": "The Bioconda description 'Semi-supervised learning for peptide identification from shotgun proteomics datasets' matches A's bio.tools description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's homepage URL (http://noble.gs.washington.edu/proj/percolator/) could not be inspected, but the linked documentation URL in A resolves to the same percolator/percolator repository as B, which is sufficient to establish identity."
+  ],
+  "criterion": 2,
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/percolator/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/percolator/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/percolator/percolator",
+      "loaded": true,
+      "final": "https://github.com/percolator/percolator",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/percolator/README.html",
+      "final": "https://bioconda.github.io/recipes/percolator/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/percolator/percolator",
+      "final": "https://github.com/percolator/percolator",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13083,
+    "output_tokens": 699
+  }
+}

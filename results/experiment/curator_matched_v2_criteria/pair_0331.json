@@ -1,0 +1,78 @@
+{
+  "pair_id": "freebayes/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's repository walaj/freebayes is explicitly marked as \"forked from freebayes/freebayes\", the exact repository Record B points to (both ekg/freebayes and freebayes/freebayes are the same project's repos). Both records describe the same haplotype-based variant detector freebayes, with identical descriptions, the same arXiv citation, the same MIT license and the same purpose.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/walaj/freebayes",
+      "finding": "The repository page states 'forked from freebayes/freebayes', i.e. it is a GitHub fork of the exact repository listed in Record B, containing the same freebayes tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/walaj/freebayes README",
+      "finding": "The README of the walaj fork describes freebayes, a Bayesian haplotype-based variant detector, citing the same arXiv preprint 1207.3907 and MIT license as Record A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions and citations",
+      "finding": "Both records give matching descriptions ('Bayesian haplotype-based polymorphism discovery and genotyping' / 'Bayesian genetic variant detector') and Record A's web link arXiv 1207.3907 matches the citation in Record B's tool documentation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/freebayes/freebayes",
+      "finding": "The main freebayes repository (Record B's repository) is the actively maintained upstream of the tool described identically in both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The walaj fork is 460 commits behind upstream, but this is a difference in repository state, not software identity."
+  ],
+  "criterion": 2,
+  "seconds": 17.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/walaj/freebayes",
+      "loaded": true,
+      "final": "https://github.com/walaj/freebayes",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/freebayes/freebayes",
+      "loaded": true,
+      "final": "https://github.com/freebayes/freebayes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/walaj/freebayes",
+      "final": "https://github.com/walaj/freebayes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/freebayes/freebayes",
+      "final": "https://github.com/freebayes/freebayes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17166,
+    "output_tokens": 851
+  }
+}

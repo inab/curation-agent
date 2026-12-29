@@ -1,0 +1,77 @@
+{
+  "pair_id": "inforna/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository in record B (BackofenLab/INFO-RNA, version 2.1.2) explicitly links its downloads to the Freiburg software pages (bioinf.uni-freiburg.de/Software/INFO-RNA/versions/...) that record A's web link points to, and both describe the same inverse RNA folding tool, with B being the source distribution of the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field / Record B repository",
+      "finding": "A points to the Freiburg INFO-RNA server; B's GitHub README references INFO-RNA version downloads at http://www.bioinf.uni-freiburg.de/Software/INFO-RNA/versions/, tying both to the same Freiburg software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions are identical ('design of RNA sequences that fold into a given pseudo-knot free RNA secondary structure'), the INFO-RNA functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/INFO-RNA",
+      "finding": "The repository hosts INFO-RNA 2.1.2 source ('A Fast Approach to Inverse RNA Folding Satisfying Sequence Constraints') and links to the Freiburg download page, matching both records' software and location.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/inforna/README.html",
+      "finding": "The bioconda recipe page links to biotools: inforna and to the BackofenLab/INFO-RNA repository, connecting record B's packaging directly to the biotools entry in record A's source.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A describes the web server while record B describes the packaged source distribution; this is a distribution/interface difference rather than a distinct entity."
+  ],
+  "seconds": 17.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/BackofenLab/INFO-RNA",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/INFO-RNA",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/inforna/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/inforna/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BackofenLab/INFO-RNA",
+      "final": "https://github.com/BackofenLab/INFO-RNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/inforna/README.html",
+      "final": "https://bioconda.github.io/recipes/inforna/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9661,
+    "output_tokens": 674
+  }
+}

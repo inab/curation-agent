@@ -1,0 +1,89 @@
+{
+  "pair_id": "vtools/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to variant tools's SourceForge project (MD Anderson, bpeng@mdanderson.org), while record B points to the LUMC GitHub repository of a Python/Cython VCF-filtering toolset by LUMC authors — distinct codebases, authors, and websites that share only the name \"vtools\". The GitHub README even notes the PyPI name conflict with a different existing package, confirming the two namesakes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/description fields",
+      "finding": "A's website varianttools.sourceforge.net is a SourceForge project registered 2011, described as annotation/manipulation/analysis of genetic variants from NGS studies, with author email bpeng@mdanderson.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://varianttools.sourceforge.net/",
+      "finding": "SourceForge 'variant tools' project, maintained by bpeng2000 (Bo Peng), last updated 2017-06-28 — an annotation/analysis toolkit distinct from a Python VCF filter set.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LUMC/vtools",
+      "finding": "LUMC/vtools is a Python/Cython VCF-filtering toolset (vtools-filter, vtools-stats, vtools-gcoverage, vtools-evaluate) by rhpvorderman, Redmar-van-den-Berg, marksantcroos, sndrtj.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LUMC/vtools README",
+      "finding": "The LUMC README states: \"Since the 'vtools' name is already taken by another package\", acknowledging a name collision with another project — evidence the project itself recognizes a different vtools exists.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repository",
+      "finding": "B's authors are LUMC staff (Vorderman, van den Berg) and repository is github.com/LUMC/vtools, whereas A's only author clue is a SourceForge/MD Anderson email — no shared authors or websites between A and B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A lacks explicit authors (only an email) and version, but the website link unambiguously identifies the variant tools project."
+  ],
+  "seconds": 45.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/LUMC/vtools",
+      "loaded": true,
+      "final": "https://github.com/LUMC/vtools",
+      "status": 200
+    },
+    {
+      "requested": "http://varianttools.sourceforge.net/",
+      "loaded": true,
+      "final": "http://varianttools.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://varianttools.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/varianttools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LUMC/vtools",
+      "final": "https://github.com/LUMC/vtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://varianttools.sourceforge.net/",
+      "final": "http://varianttools.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9094,
+    "output_tokens": 688
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "faers/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record B is an actively developed Bioconductor R package (WangLabCSU/faers) for pharmacovigilance analysis of FAERS data, authored by Yun Peng et al.; record A is a bio.tools entry describing the FDA's FAERS quarterly data extract files and a hepatitis C drug-safety study by a completely different set of authors (Huang, Tao, Chen), with its only link pointing to the FDA data page rather than any code repository. The two records describe different entities — a data source/study vs. an R software package.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "The only link is https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html, the FDA FAERS data page, not a software repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "Authors are Jing Huang, Cui Tao and Yong Chen (UPenn/UTHealth), none of whom appear in record B's author or contributor lists.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/WangLabCSU/faers",
+      "finding": "Record B's software is a Bioconductor R package for FAERS-based pharmacovigilance, developed by MadDERt/Wang Lab contributors, with no stated link to the hepatitis C drug-safety comparison described in record A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description ('Comparing drug safety of hepatitis C therapies using post-market data... A simple search of FAERS data cannot be performed with these files...') is text about the FDA FAERS quarterly data files and FOIA requests, describing a data source/study rather than the R pharmacovigilance package.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A gives no repository, publication or version details, so its exact identity as a software tool (versus a database/study description) cannot be confirmed; the bio.tools page itself was not opened because the record only supplied the FDA data URL."
+  ],
+  "criterion": 1,
+  "seconds": 31.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Yunuuuu/faers",
+      "loaded": true,
+      "final": "https://github.com/WangLabCSU/faers",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/WangLabCSU/faers",
+      "loaded": true,
+      "final": "https://github.com/WangLabCSU/faers",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Yunuuuu/faers",
+      "final": "https://github.com/WangLabCSU/faers",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/WangLabCSU/faers",
+      "final": "https://github.com/WangLabCSU/faers",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15314,
+    "output_tokens": 1394
+  }
+}

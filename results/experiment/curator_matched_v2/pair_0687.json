@@ -1,0 +1,116 @@
+{
+  "pair_id": "pepr/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PePr, a Python peak-calling pipeline for replicated ChIP-Seq data: A's name \"pepr,\" its description (ChIP-Seq analysis with biological replicates as python scripts), and its Sartor Lab web page match B's GitHub project, whose publication cites Sartor MA (the lab A's author is associated with) and which is distributed via PyPI/bioconda. The connection is inferred from corroborating distinctive details rather than a direct cross-reference, since A's Sartor Lab page is inaccessible.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, description, web)",
+      "finding": "A is 'pepr', described as an analysis pipeline for ChIP-Seq experiments with biological replicates written as python scripts, hosted at sartorlab.ccmb.med.umich.edu/node/6.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shawnzhangyx/PePr/",
+      "finding": "B's GitHub README describes PePr as a ChIP-Seq peak-calling and prioritization pipeline using a negative binomial model across replicates, written in Python, and cites 'Zhang Y, ... Sartor MA. PePr: A peak-calling prioritization pipeline... Bioinformatics. 2014' — matching A's author Maureen A. Sartor and A's replicated ChIP-Seq description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pepr/README.html",
+      "finding": "The bioconda recipe for 'pepr' links to the same GitHub repository shawnzhangyx/PePr, confirming B's distribution channels point to the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Sartor Lab page (Record A's web link) could not be retrieved, so the connection relies on matching name, description, and the Sartor co-authorship of the PePr publication rather than a direct page confirmation.",
+    "No version or release information is given in Record A, so version-to-version matching cannot be verified directly."
+  ],
+  "seconds": 31.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://sartorlab.ccmb.med.umich.edu/node/6",
+      "loaded": true,
+      "final": "https://sartorlab.ccmb.med.umich.edu/node/6",
+      "status": 404
+    },
+    {
+      "requested": "http://sartorlab.ccmb.med.umich.edu/node/6",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/shawnzhangyx/PePr/",
+      "loaded": true,
+      "final": "https://github.com/shawnzhangyx/PePr/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pepr/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pepr/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sartorlab.ccmb.med.umich.edu/node/6",
+      "final": "https://sartorlab.ccmb.med.umich.edu/node/6",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "final": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/shawnzhangyx/PePr/",
+      "final": "https://github.com/shawnzhangyx/PePr/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pepr/README.html",
+      "final": "https://bioconda.github.io/recipes/pepr/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 12263,
+    "output_tokens": 1148
+  }
+}

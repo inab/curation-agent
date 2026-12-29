@@ -1,0 +1,66 @@
+{
+  "pair_id": "admixture/cmd__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the ADMIXTURE ancestry estimation tool from UCLA and record B is a Galaxy toolshed wrapper of the same ADMIXTURE program: identical name, identical purpose (population structure/ancestry from SNP genotype datasets), and Galaxy toolshed hosts a wrapper for the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A describes ADMIXTURE, a tool for estimating individual ancestries (population structure) from multilocus SNP, with a UCLA homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a Galaxy toolshed wrapper named 'admixture' described as computing population structure from large SNP genotype datasets, matching A's purpose and name.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://software.genetics.ucla.edu/admixture/",
+      "finding": "The ADMIXTURE homepage is currently unavailable, so the description match cannot be independently confirmed.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The UCLA ADMIXTURE homepage and manual link could not be retrieved, so the description on record A could not be verified against the live source.",
+    "The Galaxy toolshed record B has no author, repository link or homepage that would directly tie it to the UCLA ADMIXTURE project; the match rests on name, description and shared purpose only."
+  ],
+  "criterion": 2,
+  "seconds": 12.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://software.genetics.ucla.edu/admixture/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://software.genetics.ucla.edu/admixture/"
+    },
+    {
+      "requested": "http://software.genetics.ucla.edu/admixture/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://software.genetics.ucla.edu/admixture/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://software.genetics.ucla.edu/admixture/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3762,
+    "output_tokens": 705
+  }
+}

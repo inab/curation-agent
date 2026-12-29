@@ -1,0 +1,75 @@
+{
+  "pair_id": "cohcap/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (SourceForge COHCAP) and record B (Bioconductor/bioconda COHCAP) describe the same COHCAP pipeline by Charles Warden. A's description explicitly states the GitHub repo was the source for the Bioconductor version, and the Bioconductor page confirms the same name, same author/maintainer (Charles Warden), same 2013 NAR paper (PubMed 23598999), and identical functionality (single-nucleotide resolution methylation analysis of Illumina 450k/EPIC arrays and targeted BS-Seq). The connection is directly documented across both records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A states that the GitHub version (cwarden45/COHCAP) 'was the source repository for the Bioconductor version', directly linking the SourceForge COHCAP project to the Bioconductor COHCAP package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/COHCAP.html",
+      "finding": "Bioconductor COHCAP's citation is the 2013 NAR paper by Warden et al. ('COHCAP: an integrative genomic pipeline for single-nucleotide resolution DNA methylation analysis'), which is the same paper referenced by record A via PubMed 23598999.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/COHCAP.html",
+      "finding": "The Bioconductor package author/maintainer is Charles Warden, matching the COHCAP creator associated with record A (GitHub user cwarden45/COHCAP) and the NAR paper's authorship.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same tool function: COHCAP ('co-cap'), a pipeline for single-nucleotide resolution methylation data from Illumina 450k/EPIC arrays and targeted BS-Seq.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 23.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/COHCAP",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/COHCAP.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/COHCAP.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/COHCAP",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/COHCAP.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/COHCAP.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 26335,
+    "output_tokens": 1113
+  }
+}

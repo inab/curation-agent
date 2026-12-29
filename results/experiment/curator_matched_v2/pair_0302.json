@@ -1,0 +1,98 @@
+{
+  "pair_id": "falcon/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A's description, \"Experimental PacBio diploid assembler,\" is a verbatim match for the About/tagline of PacificBiosciences/FALCON, which is exactly the software record B points to (repo, authors, and bioconda recipe all consistent with PacBio's FALCON long-read assembler). Record A's web/documentation links point to github.com/pratas/falcon, but that repo actually hosts FALCON-meta, an unrelated metagenomic-composition tool, so the link field appears to be a curation error rather than evidence of a different entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/PacificBiosciences/FALCON",
+      "finding": "Repository About text reads 'FALCON: experimental PacBio diploid assembler', matching record A's description word-for-word; README describes 'a set of tools for fast aligning long reads for consensus and assembly', matching record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Description 'Experimental PacBio diploid assembler' identifies the PacBio FALCON assembler, which is the software identified by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B's repository, download (funzip_052016 tarball), authors (Maeder, Dunn, Sovic of Pacific Biosciences), and bioconda documentation all consistently identify PacificBiosciences/FALCON.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pratas/falcon (resolves to cobilab/falcon)",
+      "finding": "Record A's linked web/doc repository actually hosts FALCON/FALCON-meta, an alignment-free metagenomic composition tool by Diogo Pratas et al. (GPL-3.0), unrelated to PacBio's assembler.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pratas/falcon README citation",
+      "finding": "FALCON-meta cites Pratas et al. 2018 (Genes 9:445) and describes metagenomic composition analysis, not diploid assembly.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's web/documentation links point to a different project (pratas/cobilab falcon, a metagenomics tool), contradicting its own description; the bio.tools record itself could not be inspected directly to determine which field is authoritative.",
+    "Record A's listed author (Thomas Sauter) matches neither the PacBio FALCON contributors nor the FALCON-meta authors, leaving the record's provenance unresolved."
+  ],
+  "seconds": 198.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/pratas/falcon",
+      "loaded": true,
+      "final": "https://github.com/cobilab/falcon",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/pratas/falcon/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/cobilab/falcon/blob/master/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/PacificBiosciences/FALCON",
+      "loaded": true,
+      "final": "https://github.com/PacificBiosciences/FALCON",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/pratas/falcon",
+      "final": "https://github.com/cobilab/falcon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/pratas/falcon/blob/master/README.md",
+      "final": "https://github.com/cobilab/falcon/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/PacificBiosciences/FALCON",
+      "final": "https://github.com/PacificBiosciences/FALCON",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 28897,
+    "output_tokens": 10619
+  }
+}

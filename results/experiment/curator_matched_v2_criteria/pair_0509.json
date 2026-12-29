@@ -1,0 +1,88 @@
+{
+  "pair_id": "mageck/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project page for MAGeCK, and record B is the Bioconda recipe for MAGeCK whose homepage (https://mageck.sourceforge.net/) resolves to the same SourceForge project; the wiki even instructs installing MAGeCK through the bioconda channel. Both describe the same tool by the same developers (Wei Li's lab).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://mageck.sourceforge.net/",
+      "finding": "The Bioconda record's homepage resolves to the SourceForge MAGeCK project page, which describes the same tool 'Model-based Analysis of Genome-wide CRISPR-Cas9 Knockout' and lists the same description text as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "finding": "The SourceForge wiki explicitly recommends installing MAGeCK via the bioconda channel ('conda install -c bioconda mageck'), showing that the Bioconda recipe packages the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://mageck.sourceforge.net/",
+      "finding": "The project page (led by davidliwei/Wei Li) mentions the experimental BitBucket source (bitbucket liulab/mageck), matching record B's repository link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B descriptions",
+      "finding": "Both records describe MAGeCK, a model-based analysis tool for genome-wide CRISPR-Cas9 knockout screens, with matching descriptions and BSD license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://mageck.sourceforge.net/",
+      "loaded": true,
+      "final": "https://mageck.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://mageck.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mageck/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "loaded": true,
+      "final": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/mageck/wiki/Home/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://mageck.sourceforge.net/",
+      "final": "https://mageck.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "final": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14119,
+    "output_tokens": 570
+  }
+}

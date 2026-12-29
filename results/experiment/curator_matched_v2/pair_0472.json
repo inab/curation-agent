@@ -1,0 +1,100 @@
+{
+  "pair_id": "kggseq/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the same KGGSeq platform: the bioconda recipe (B) points to the same HKU project homepage (grass.cgs.hku.hk/limx/kggseq/) that A lists as documentation, and both records share a near-identical description of the tool's purpose. The identity is inferred from corroborating details (shared homepage/author 'limx' at HKU and identical description), since the upstream web pages themselves are currently unreachable.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description field vs B description field",
+      "finding": "A and B carry an essentially identical description of KGGSeq's functionality (bioinformatics/statistical genetics functions for sequencing-based genetic mapping of disease variants/genes), and both share the lowercase name kggseq.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "finding": "The bioconda recipe page for kggseq lists http://grass.cgs.hku.hk/limx/kggseq/ as its homepage, which matches the documentation URL in record A and the download host for kggseq.jar in record B, linking both records to the same HKU project site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A documentation field and B web field",
+      "finding": "A's general documentation URL and B's web URL are identical (grass.cgs.hku.hk/limx/kggseq/), and B's download URL is on the same host, indicating the same software distribution and author (limx).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream project pages (http://grass.cgs.hku.hk/limx/kggseq/ and http://statgenpro.psychiatry.hku.hk/limx/kggseq/) were inaccessible, so the link between A's statgenpro URL and the grass.cgs.hku.hk site could not be directly confirmed beyond the shared 'limx' path and matching descriptions.",
+    "Record A lacks version and license information to cross-check against B's version 1.1 / Apache 2.0 details."
+  ],
+  "seconds": 40.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://grass.cgs.hku.hk/limx/kggseq/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://grass.cgs.hku.hk/limx/kggseq/"
+    },
+    {
+      "requested": "http://grass.cgs.hku.hk/limx/kggseq/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://statgenpro.psychiatry.hku.hk/limx/kggseq/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://statgenpro.psychiatry.hku.hk/limx/kggseq/"
+    },
+    {
+      "requested": "http://statgenpro.psychiatry.hku.hk/limx/kggseq/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "final": "https://bioconda.github.io/recipes/kggseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://grass.cgs.hku.hk/limx/kggseq/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://grass.cgs.hku.hk/limx/kggseq/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://statgenpro.psychiatry.hku.hk/limx/kggseq/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://statgenpro.psychiatry.hku.hk/limx/kggseq/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8179,
+    "output_tokens": 834
+  }
+}

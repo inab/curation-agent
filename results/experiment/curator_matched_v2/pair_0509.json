@@ -1,0 +1,81 @@
+{
+  "pair_id": "mageck/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MAGeCK, the same CRISPR-Cas9 knockout screen analysis tool. The SourceForge wiki (record A) explicitly references the Bitbucket liulab/mageck repository and bioconda installation, which are exactly the repository and channel documented in record B, and both share the same name, description, and BSD license. This is a directly documented and corroborated identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/liulab/mageck",
+      "finding": "The Bitbucket repository described in record B is the official source repository of MAGeCK; its README explicitly states 'For a stable version of MAGeCK, please visit: https://sourceforge.net/projects/mageck/' and 'For the latest MAGeCK documentation, please visit: https://sourceforge.net/p/mageck/wiki/Home/', directly linking the Bitbucket repository to record A's SourceForge project and wiki.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/liulab/mageck",
+      "finding": "The Bitbucket repository is maintained by X. Shirley Liu Lab (liulab), matching record A's attribution of MAGeCK development to Wei Li / Xiaole Shirley Liu's lab; its version history includes v0.5.9.5, matching record B's version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "finding": "The SourceForge wiki (record A's web page) documents installation via the bioconda channel ('conda install -c bioconda mageck') and an experimental version on Bitbucket, connecting the SourceForge project to the bioconda distribution channel and Bitbucket repository cited in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the identical name/label 'mageck' and near-identical descriptions ('Model-based Analysis of Genome-wide CRISPR-Cas9 Knockout', computational tool for genome-scale CRISPR-Cas9 knockout screens); record B's web link https://mageck.sourceforge.net/ points back to record A's SourceForge project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 19.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "loaded": true,
+      "final": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/mageck/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/liulab/mageck",
+      "loaded": true,
+      "final": "https://bitbucket.org/liulab/mageck/src/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "final": "http://sourceforge.net/p/mageck/wiki/Home/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/liulab/mageck",
+      "final": "https://bitbucket.org/liulab/mageck/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15502,
+    "output_tokens": 670
+  }
+}

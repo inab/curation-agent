@@ -1,0 +1,72 @@
+{
+  "pair_id": "sparsedossa2/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository for SparseDOSSA2 explicitly states that \"SparseDOSSA2 is a Bioconductor package and can be installed via BiocManager::install(\\\"SparseDOSSA2\\\")\", and both records describe the same R package for simulation of microbial abundances by the same lead author (Siyuan Ma). The biobakery/bioconductor GitHub repo is the source of the Bioconductor package/SparseDOSSA2 code.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/biobakery/SparseDOSSA2",
+      "finding": "The GitHub README states that SparseDOSSA2 is a Bioconductor package installed via BiocManager::install(\"SparseDOSSA2\"), directly linking the GitHub repo to the Bioconductor package in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B descriptions",
+      "finding": "Both records give nearly identical descriptions of SparseDOSSA 2's functionalities (fitting templates, generating synthetic microbial abundances, spiking metadata associations), and share author Siyuan Ma.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/biobakery/SparseDOSSA2",
+      "finding": "Contributors include Siyuan Ma (syma-research), matching the listed author in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package landing page (https://bioconductor.org/packages/SparseDOSSA2) currently redirects to a removed-packages list, so the Bioconductor record could not be verified directly."
+  ],
+  "criterion": 2,
+  "seconds": 15.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/biobakery/SparseDOSSA2",
+      "loaded": true,
+      "final": "https://github.com/biobakery/SparseDOSSA2",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/SparseDOSSA2",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/biobakery/SparseDOSSA2",
+      "final": "https://github.com/biobakery/SparseDOSSA2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/SparseDOSSA2",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17174,
+    "output_tokens": 561
+  }
+}

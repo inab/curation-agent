@@ -1,0 +1,69 @@
+{
+  "pair_id": "gdr/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Genome Database for Rosaceae (GDR), a plant genome database website, while record B is the gDR Bioconductor/R umbrella package for drug response data analysis; they share only the name \"gdr/GDR\" and have entirely different purposes, websites, and authors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.rosaceae.org/userManual",
+      "finding": "A's website is the Genome Database for Rosaceae (GDR), a curated plant genome database developed by Mainlab Bioinformatics at Washington State University for Rosaceae (peach, strawberry, almond) data.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://gdrplatform.github.io/gDR/",
+      "finding": "B's project site describes gDR as an R/Bioconductor umbrella package providing a full-stack solution for processing drug response data, developed by Allison Vuong et al.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field: http://www.rosaceae.org/",
+      "finding": "A links to rosaceae.org (genome database), while B links to bioconductor.org, gdrplatform.github.io, and github.com/gdrplatform/gDR; no overlapping URLs, authors, or functionality between the records.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.rosaceae.org/userManual",
+      "loaded": true,
+      "final": "https://www.rosaceae.org/userManual",
+      "status": 200
+    },
+    {
+      "requested": "https://gdrplatform.github.io/gDR/",
+      "loaded": true,
+      "final": "https://gdrplatform.github.io/gDR/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.rosaceae.org/userManual",
+      "final": "https://www.rosaceae.org/userManual",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gdrplatform.github.io/gDR/",
+      "final": "https://gdrplatform.github.io/gDR/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6667,
+    "output_tokens": 462
+  }
+}

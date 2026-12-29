@@ -1,0 +1,86 @@
+{
+  "pair_id": "apoc/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the protein-pocket comparison tool \"apoc\"/\"APoc\" with essentially identical, highly specific descriptions (\"Large-scale structural comparison/identification of similar proteins pockets\"), and A is confirmed by the Bioconda recipe page as APoc from the Skolnick lab; B is a Galaxy toolshed wrapper of the same upstream tool, inferred from the matching name, description, and niche functionality. Version labels differ (A's 1b16 vs B's 1.0), but B's versioning convention (\"1.0+galaxy1\") indicates a wrapper version, not a distinct software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A, Description/Web fields",
+      "finding": "A identifies 'apoc' as large-scale structural comparison of protein pockets, hosted at cssb.biology.gatech.edu/APoc with tarball apoc_v1b16.tar.gz",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/apoc/README.html",
+      "finding": "The Bioconda recipe page for 'apoc' confirms A's package: 'Large-scale structural comparison of protein pockets', homepage http://cssb.biology.gatech.edu/APoc, versions 1b16-x",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B, Description/Labels fields",
+      "finding": "B identifies 'apoc' (label APoc) for large-scale identification of similar proteins pockets — the same distinctive function and name as A",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B, Version field",
+      "finding": "B's version '1.0+galaxy1' uses the Galaxy wrapper versioning convention, consistent with a Galaxy toolshed wrapper around the upstream APoc tool rather than a separate software project",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The APoc homepage (cssb.biology.gatech.edu/APoc) is inaccessible, so the upstream project could not be directly inspected",
+    "B contains no explicit website, repository, or author link to formally tie it to the APoc upstream; identity is inferred from name, near-identical description, and versioning convention",
+    "Version labels differ between records (1b16 vs 1.0), and without the upstream changelog the correspondence of these version numbers cannot be confirmed"
+  ],
+  "seconds": 30.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/apoc/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/apoc/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://cssb.biology.gatech.edu/APoc",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cssb.biology.gatech.edu/APoc"
+    },
+    {
+      "requested": "http://cssb.biology.gatech.edu/APoc",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/apoc/README.html",
+      "final": "https://bioconda.github.io/recipes/apoc/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://cssb.biology.gatech.edu/APoc",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cssb.biology.gatech.edu/APoc",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8119,
+    "output_tokens": 1574
+  }
+}

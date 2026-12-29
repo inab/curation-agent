@@ -1,0 +1,77 @@
+{
+  "pair_id": "pulchra/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the PULCHRA all-atom protein reconstruction tool: A links to the pirx.com homepage where PULCHRA version 3.06 is documented, and B's Galaxy record carries the matching name, the upstream version 3.06 (as \"3.06+galaxy0\", Galaxy's wrapper versioning), and a label describing the same all-atom reconstruction functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda recipe pulchra)",
+      "finding": "Name pulchra, version 3.06, homepage https://www.pirx.com/pulchra/, description 'all-atom reconstruction and refinement of reduced protein models', MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.pirx.com/pulchra/",
+      "finding": "PULCHRA (PowerfUL CHain Restoration Algorithm) Version 3.06 by Piotr Rotkiewicz, a command-line tool for all-atom reconstruction and refinement of reduced protein models, MIT license — matches record A exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pulchra/README.html",
+      "finding": "Bioconda package pulchra lists versions 3.06-0 through 3.06-4 with homepage pirx.com/pulchra, confirming A is a distribution of upstream PULCHRA 3.06.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata)",
+      "finding": "Name pulchra, version 3.06+galaxy0, label 'PULCHRA recontruction of all atom proteins' — Galaxy's '+galaxyN' convention denotes a wrapper around upstream version 3.06, and the description matches PULCHRA's documented function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no homepage, download, or author link, so the connection to pirx.com rests on the matching name, upstream version 3.06, and functional description rather than an explicit cross-reference."
+  ],
+  "seconds": 19.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/pulchra/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pulchra/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://www.pirx.com/pulchra/",
+      "loaded": true,
+      "final": "https://www.pirx.com/pulchra/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/pulchra/README.html",
+      "final": "https://bioconda.github.io/recipes/pulchra/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.pirx.com/pulchra/",
+      "final": "https://www.pirx.com/pulchra/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5138,
+    "output_tokens": 960
+  }
+}

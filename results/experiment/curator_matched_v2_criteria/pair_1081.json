@@ -1,0 +1,113 @@
+{
+  "pair_id": "variationhunter/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the VariationHunter tool hosted on SourceForge: record A's homepage/repository is http://variationhunter.sourceforge.net/ and the SourceForge project, and record B's web link (http://variationhunter.sourceforge.net/Home) and documentation links are pages on that same site, describing the same structural variation discovery tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Repository / B.Web",
+      "finding": "Both records link to variationhunter.sourceforge.net, the same SourceForge project (https://sourceforge.net/projects/variationhunter).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/variationhunter",
+      "finding": "SourceForge project page confirms VariationHunter-CommonLaw is 'a tool for structural variation discovery on genomes using high throughput sequencing technologies', matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://variationhunter.sourceforge.net/",
+      "finding": "The VariationHunter homepage is a wiki within the same SourceForge-hosted project site that record B's Web and Manual links point to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's web page http://variationhunter.sourceforge.net/Home could not be loaded directly, but the base homepage and SourceForge project page confirm the shared site.",
+    "Record B lists no authors, but this does not affect the identity determination."
+  ],
+  "criterion": 2,
+  "seconds": 22.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://variationhunter.sourceforge.net/",
+      "loaded": true,
+      "final": "http://variationhunter.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://variationhunter.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://variationhunter.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://variationhunter.sourceforge.net/Home",
+      "loaded": true,
+      "final": "https://variationhunter.sourceforge.net/Home",
+      "status": 403
+    },
+    {
+      "requested": "http://variationhunter.sourceforge.net/Home",
+      "method": "plain_http",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "http://variationhunter.sourceforge.net/Home",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/variationhunter",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/variationhunter",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/variationhunter",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/variationhunter/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://variationhunter.sourceforge.net/",
+      "final": "http://variationhunter.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://variationhunter.sourceforge.net/Home",
+      "final": "https://variationhunter.sourceforge.net/Home",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "plain_http_error:HTTPStatusError",
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/variationhunter",
+      "final": "https://sourceforge.net/projects/variationhunter",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8284,
+    "output_tokens": 548
+  }
+}

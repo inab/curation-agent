@@ -1,0 +1,86 @@
+{
+  "pair_id": "atlas/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is ATLAS from the Wegmann lab (Bitbucket) for genotyping and estimating genetic diversity (ancient DNA), while record B is mykatlas by Phelim Bradley et al., a tool assisting antibiotic-resistance discovery with mykrobe. They have different authors, repositories and purposes, and only share the \"atlas\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository/description",
+      "finding": "A is 'atlas' by wegmannlab on Bitbucket, a suite to genotype and estimate genetic diversity.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/description",
+      "finding": "B is 'mykatlas' hosted at github.com/phelimb/atlas with authors Phelim Bradley, Robyn Ffrancon and Torsten Seemann, described as 'Assists in discoveries of antibiotic-resistance with mykrobe'.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "finding": "The mykatlas Bioconda recipe confirms it is the phelimb/atlas project for antibiotic-resistance discovery with mykrobe, unrelated to the Wegmann lab ATLAS.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B licenses fields",
+      "finding": "A is GPLv3 and B is MIT, further indicating distinct codebases.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket wiki page for record A is no longer accessible, but the repositories and authors of the two records are entirely disjoint, so this does not affect the verdict."
+  ],
+  "criterion": 1,
+  "seconds": 15.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/wegmannlab/atlas/wiki/Home",
+      "loaded": true,
+      "final": "https://bitbucket.org/wegmannlab/atlas/wiki/Home",
+      "status": 404
+    },
+    {
+      "requested": "https://bitbucket.org/wegmannlab/atlas/wiki/Home",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/wegmannlab/atlas/wiki/Home",
+      "final": "https://bitbucket.org/wegmannlab/atlas/wiki/Home",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "final": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6708,
+    "output_tokens": 585
+  }
+}

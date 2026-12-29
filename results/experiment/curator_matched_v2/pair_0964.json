@@ -1,0 +1,84 @@
+{
+  "pair_id": "spotlight/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a network community-structure detection tool hosted at Academia Sinica (hub.iis.sinica.edu.tw/spotlight), while record B describes the Bioconductor SPOTlight R package for spatial transcriptomics deconvolution by Marc Elosua-Bayes and colleagues — two functionally and authorially unrelated pieces of software that merely share a name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web URL",
+      "finding": "A is a tool for detecting community structures in networks, hosted at hub.iis.sinica.edu.tw/spotlight.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository, authors",
+      "finding": "B is 'SPOTlight: Spatial Transcriptomics Deconvolution', an R package by Marc Elosua-Bayes et al., hosted on GitHub and Bioconductor.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/SPOTlight.html",
+      "finding": "Bioconductor page confirms B's software is a seeded-NMF spatial transcriptomics deconvolution tool (authors Elosua-Bayas, Crowell; repository github.com/MarcElosua/SPOTlight), with no connection to network community or the Sinica hub.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://hub.iis.sinica.edu.tw/spotlight/",
+      "finding": "A's own website was inaccessible, but its recorded description (network community detection) is unrelated to spatial transcriptomics deconvolution.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's website (hub.iis.sinica.edu.tw/spotlight/) could not be retrieved, but the recorded description and source are sufficient to distinguish it from B."
+  ],
+  "seconds": 25.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://hub.iis.sinica.edu.tw/spotlight/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hub.iis.sinica.edu.tw/spotlight/"
+    },
+    {
+      "requested": "http://hub.iis.sinica.edu.tw/spotlight/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/SPOTlight.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/SPOTlight.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://hub.iis.sinica.edu.tw/spotlight/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hub.iis.sinica.edu.tw/spotlight/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/SPOTlight.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/SPOTlight.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8443,
+    "output_tokens": 684
+  }
+}

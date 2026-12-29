@@ -1,0 +1,70 @@
+{
+  "pair_id": "pyrad/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe pyRAD, a RADseq assembly pipeline by Deren Eaton. The GitHub README of record B's repository links to http://www.dereneaton.com/software/pyrad/ (record A's homepage) for downloads and documentation, confirming both records refer to the same underlying tool distributed via different channels (project homepage, bio.tools and Bioconda/GitHub).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dereneaton/pyrad README",
+      "finding": "README says 'pyrad was written by Deren Eaton' and links to http://www.dereneaton.com/software/pyrad/ (record A's web URL) for downloads/tutorials",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B name/description",
+      "finding": "Both records are named pyrad and describe assembly of RADseq data; A's documentation link is a pyRAD v.3.0 notebook authored by Deren Eaton, matching B's GitHub repo versions",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pyrad/README.html",
+      "finding": "Bioconda recipe pyrad's homepage is dereneaton/pyrad on GitHub, the same repository referenced by record B",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/pyrad/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pyrad/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dereneaton/pyrad",
+      "loaded": true,
+      "final": "https://github.com/dereneaton/pyrad",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/pyrad/README.html",
+      "final": "https://bioconda.github.io/recipes/pyrad/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dereneaton/pyrad",
+      "final": "https://github.com/dereneaton/pyrad",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8422,
+    "output_tokens": 528
+  }
+}

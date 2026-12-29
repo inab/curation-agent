@@ -1,0 +1,58 @@
+{
+  "pair_id": "fpocket/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the fpocket protein pocket detection algorithm (Voronoi tessellation-based) — the Galaxy wrapper in record B packages the fpocket tool from record A, matching purpose, name, and version lineage (fpocket 4.x as seen on GitHub).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "fpocket described as 'very fast open source protein pocket detection algorithm based on voronoi tessellation', with the SourceForge project directing users to https://github.com/Discngine/fpocket.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Discngine/fpocket",
+      "finding": "The fpocket repository at Discngine is the current, actively developed fpocket project — 'fpocket is a very fast open source protein pocket detection algorithm based on Voronoi tessellation' — the same tool as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version/description",
+      "finding": "Record B is a Galaxy wrapper of fpocket ('find potential binding sites in protein structures', version 4.0.0+galaxy0), consistent with wrapping fpocket 4.0.0 from the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks an explicit homepage/repository link tying the Galaxy wrapper to the fpocket sourceforge/github project, but name, purpose and version correspondence make the match unambiguous."
+  ],
+  "criterion": 2,
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Discngine/fpocket",
+      "loaded": true,
+      "final": "https://github.com/Discngine/fpocket",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Discngine/fpocket",
+      "final": "https://github.com/Discngine/fpocket",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9437,
+    "output_tokens": 523
+  }
+}

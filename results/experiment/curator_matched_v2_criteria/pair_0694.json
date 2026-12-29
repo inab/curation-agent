@@ -1,0 +1,56 @@
+{
+  "pair_id": "pgsa/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records reference the same underlying tool: record A's documentation link points to the same GitHub repository (kowallus/PgSA) that record B lists as its repository and download source, and both descriptions match (\"compact index for collections of reads... ask for presence of k-mers\") the PgSA (Pseudogenome Suffix Array) project described in the shared repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A documentation field / B repository field",
+      "finding": "Both records point to the same GitHub repository https://github.com/kowallus/PgSA.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B description fields",
+      "finding": "Descriptions match: 'compact index for collections of reads from sequencing' allowing 'presence of k-mers' queries; the GitHub README confirms PgSA is the Pseudogenome Suffix Array with this purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kowallus/PgSA",
+      "finding": "The repository describes PgSA (Pseudogenome Suffix Array) by kowallus, with release PgSA 1.3 matching B's version range.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/kowallus/PgSA",
+      "loaded": true,
+      "final": "https://github.com/kowallus/PgSA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/kowallus/PgSA",
+      "final": "https://github.com/kowallus/PgSA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6597,
+    "output_tokens": 458
+  }
+}

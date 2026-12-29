@@ -1,0 +1,77 @@
+{
+  "pair_id": "flowcut/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools flowCut, pointing to the GitHub repo jmeskas/flowCut) and record B (Bioconductor package flowCut) describe the same R package: the GitHub repo's About text is identical to the Bioconductor package title (\"Precise and Accurate Automated Removal of Outlier Events and Flagging of Files Based on Time Versus Fluorescence Analysis\"), and both share the same authors/maintainer, Justin Meskas and Sherrie Wang.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/flowCut",
+      "finding": "Bioconductor package flowCut, authors Justin Meskas [cre, aut] and Sherrie Wang [aut], title 'Automated Removal of Outlier Events and Flagging of Files Based on Time Versus Fluorescence Analysis' — matches B's description and authors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jmeskas/flowCut",
+      "finding": "GitHub repo (record A's web link) is an R package with About text 'Precise and Accurate Automated Removal of Outlier Events and Flagging of Files Based on Time Versus Fluorescence Analysis.' — identical to the Bioconductor package title/description in B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jmeskas/flowCut",
+      "finding": "GitHub repo owner jmeskas and contributors include @sherrie9 and @justinmeskas, matching B's authors Justin Meskas and Sherrie Wang.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository field: https://git.bioconductor.org/packages/flowCut",
+      "finding": "B's source repository is the Bioconductor git mirror of the same package that A's GitHub repo (jmeskas/flowCut, also a Bioconductor-style R package with DESCRIPTION, NAMESPACE, vignettes) represents; both are the flowCut package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package's URL field is no direct reference to the GitHub repo, so the link is established via matching title, authors, and package structure rather than an explicit cross-reference."
+  ],
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/flowCut",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/flowCut.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jmeskas/flowCut",
+      "loaded": true,
+      "final": "https://github.com/jmeskas/flowCut",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/flowCut",
+      "final": "https://bioconductor.org/packages/release/bioc/html/flowCut.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jmeskas/flowCut",
+      "final": "https://github.com/jmeskas/flowCut",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8783,
+    "output_tokens": 748
+  }
+}

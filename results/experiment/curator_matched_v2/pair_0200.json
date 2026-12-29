@@ -1,0 +1,85 @@
+{
+  "pair_id": "crosslink/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the University of Tübingen's CrossLink tool (by Tobias Dezulian) for visualizing sequence-similarity networks from BLAST/Vmatch/RNAhybrid, while record B identifies an R package for network visualization of grouped nodes by Zongcheng Li et al. hosted at zzwch.github.io/crosslink. Different toolkits, authors, ecosystems, and functionality; they only share the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is CrossLink, a T uebingen tool visualizing pairwise sequence similarity relationships determined using BLAST, Vmatch, and RNAhybrid, authored by Tobias Dezulian.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and authors",
+      "finding": "B is 'Network Visualization Tailed for Grouped Nodes' by a distinct set of Chinese authors (Zongcheng Li, Bing Liu, zzwch, etc.) with a MIT license and GitHub repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://zzwch.github.io/crosslink/",
+      "finding": "B's project website confirms it is an R package for network visualization of grouped nodes built on ggplot2, developed by Zongcheng Li — unrelated to the T uebingen sequence-similarity tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web links (www-ab.informatik.uni-tuebingen.de)",
+      "finding": "A's documentation and web links point to University of T uebingen infrastructure, with no connection to B's GitHub/pkgdown resources.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's original T uebingen web pages were not retrieved; however, the metadata alone distinguishes the two entities."
+  ],
+  "seconds": 13.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://zzwch.github.io/crosslink/",
+      "loaded": true,
+      "final": "https://zzwch.github.io/crosslink/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/zzwch/crosslink/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/zzwch/crosslink/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/zzwch/crosslink/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://zzwch.github.io/crosslink/",
+      "final": "https://zzwch.github.io/crosslink/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/zzwch/crosslink/blob/main/README.md",
+      "final": "https://github.com/zzwch/crosslink/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10899,
+    "output_tokens": 662
+  }
+}

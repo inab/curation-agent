@@ -1,0 +1,78 @@
+{
+  "pair_id": "oligomap/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe oligomap from the Zavolan lab (University of Basel): record A lists Mihaela Zavolan as author, and record B's GitHub README (zavolanlab/oligomap) carries the identical description text and cites the original oligomap publication. The Bioconda recipe for oligomap is built from this same repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Description: 'Program for fast identification of nearly-perfect matches of small RNAs in sequence databases... Optimal performance is achieved at about 500000 query sequences.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "finding": "The zavolanlab GitHub repository's README contains the same description verbatim ('Oligomap is a program for fast identification of nearly-perfect matches of small RNAs in sequence databases...') and cites Berninger, Zavolan et al., Methods 2008.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A author field",
+      "finding": "Record A's author is Mihaela Zavolan (mihaela.zavolan@unibas.ch), matching the 'zavolanlab' organization hosting the GitHub repository in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "finding": "The Bioconda recipe's homepage is the zavolanlab/oligomap GitHub repository, confirming records A and B point to the same underlying tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original mirz.unibas.ch lab webpage linked in record A could not be opened (dead/moved link), but this does not affect the identity determination."
+  ],
+  "criterion": 2,
+  "seconds": 18.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "final": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "final": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8433,
+    "output_tokens": 814
+  }
+}

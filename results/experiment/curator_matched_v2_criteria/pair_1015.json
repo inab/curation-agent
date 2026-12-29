@@ -1,0 +1,65 @@
+{
+  "pair_id": "tcoffee/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is bio.tools' entry for the EMBL-EBI T-Coffee web service, which hosts the same T-Coffee multiple sequence alignment software by Cédric Notredame (CRG) that Record B documents via the upstream tcoffee.org site, the cbcrg/tcoffee GitHub repository and Bioconda/Galaxy packaging. Same underlying tool delivered through different channels (criterion 2); shared author Cedric Notredame/CRG and identical purpose confirm it.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A: name and description",
+      "finding": "Record A lists 't-coffee', 'Multiple sequence alignment that combines several alignment methods', with authors Cedric Notredame, CRG and EMBL-EBI, and points to the EBI MSA service page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.ebi.ac.uk/jdispatcher/msa",
+      "finding": "The EBI Job Dispatcher MSA section lists T-Coffee among its hosted multiple sequence alignment tools, showing the EBI service runs the T-Coffee software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: web/repository fields",
+      "finding": "Record B is the upstream T-Coffee package distributed via tcoffee.org, github.com/cbcrg/tcoffee, Bioconda and Galaxy, authored by Cedric Notredame.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: name and labels",
+      "finding": "Both records use the name 't-coffee' / 'T-Coffee' with equivalent MSA functionality descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The EBI web interface could be viewed as a service wrapper around the upstream tool rather than the codebase itself; this is resolved by criterion 2 (same software distributed in different places), but the two records cover different distribution channels rather than an identical repository.",
+    "The EBI page URL redirects to the generic Job Dispatcher site, so the specific T-Coffee service page content could not be inspected directly."
+  ],
+  "criterion": 2,
+  "seconds": 21.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.ebi.ac.uk/Tools/msa/tcoffee/",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.ebi.ac.uk/Tools/msa/tcoffee/",
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10140,
+    "output_tokens": 995
+  }
+}

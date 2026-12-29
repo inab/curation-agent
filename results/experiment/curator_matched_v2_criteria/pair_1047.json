@@ -1,0 +1,90 @@
+{
+  "pair_id": "trinity/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Trinity RNA-Seq Assembly project hosted on SourceForge (the original hosting location), while record B points to the GitHub repository trinityrnaseq/trinityrnaseq and its Galaxy/bioconda packagings of the same Trinity RNA-Seq de novo transcriptome assembly tool; this is the same underlying software, merely hosted at different locations as the project moved from SourceForge to GitHub.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes the Trinity RNA-Seq Assembly project for reconstruction of full-length transcripts from RNA-Seq data.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes Trinity RNA-Seq de novo transcriptome assembly and points to github.com/trinityrnaseq/trinityrnaseq, bioconda, and Galaxy wrappers.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/repo vs Record B labels",
+      "finding": "Both records use the identifiers 'trinityrnaseq'/'trinity', matching the single Trinity RNA-Seq project originally distributed via SourceForge and later moved to GitHub.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version list",
+      "finding": "B's long version history (v2.x through 2.15.x) corresponds to the same Trinity codebase that was hosted on SourceForge and then GitHub.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page and the trinityrnaseq.sourceforge.net homepage no longer resolve to project-specific content, so direct confirmation of the hosting move could not be retrieved; the verdict rests on the matching name, purpose and identifier across the two records."
+  ],
+  "criterion": 2,
+  "seconds": 23.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/trinityrnaseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/trinityrnaseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/trinityrnaseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    },
+    {
+      "requested": "http://trinityrnaseq.sourceforge.net/",
+      "loaded": true,
+      "final": "http://trinityrnaseq.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://trinityrnaseq.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/trinityrnaseq",
+      "final": "https://sourceforge.net/projects/trinityrnaseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://trinityrnaseq.sourceforge.net/",
+      "final": "http://trinityrnaseq.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 27136,
+    "output_tokens": 981
+  }
+}

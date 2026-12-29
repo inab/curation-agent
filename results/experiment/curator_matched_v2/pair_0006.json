@@ -1,0 +1,39 @@
+{
+  "pair_id": "acdc/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the EMBOSS \"acdc\" utility for validating EMBOSS ACD application files (GPL-3.0, hosted on emboss.open-bio.org), while Record B is \"Acdc\", a contamination detection tool for single-cell genome data by Markus Lux distributed via Bioconda under MIT. They share only the lowercase name; functionality, authors, licenses, and repositories URLs are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web links (emboss.open-bio.org)",
+      "finding": "A's acdc tests an application ACD file within the EMBOSS suite, version r6, license GPL-3.0",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repositories (github.com/mlux86/acdc)",
+      "finding": "B's acdc is automated contamination detection and confidence estimation for single-cell genome data, version 1.02, MIT license, authored by Markus Lux andot Bill Andreopoulos",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B URLs and authors",
+      "finding": "A's ecosystem is EMBOSS (emboss.open-bio.org, EMBOSS contributors/funders); B's ecosystem is GitHub/Bioconda (github.com/mlux86/acdc, bioconda recipes) — no overlap in developers, hosting, or distribution",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 6.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2220,
+    "output_tokens": 444
+  }
+}

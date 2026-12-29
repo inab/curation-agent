@@ -1,0 +1,81 @@
+{
+  "pair_id": "ctdquerier/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same software: the CTDquerier R package distributed on Bioconductor. Record A's biotools entry and GitHub repo and Record B's bioconda/bioconductor entry share identical author lists (Hernandez-Ferrer, Escribà-Montagut, Gonzalez at isglobal.org), matching descriptions of Comparative Toxicogenomics Database data retrieval/visualization, MIT license, and the Bioconductor package page itself links the same package.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Web field",
+      "finding": "A points to the Bioconductor package documentation for CTDquerier, linking it to the Bioconductor distribution that B records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Authors fields",
+      "finding": "Both records list the same three authors: Carles Hernandez-Ferrer, Xavier Escribà-Montagut, and Juan R. Gonzalez, all with isglobal.org addresses.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Description fields",
+      "finding": "Both describe retrieving and visualizing Comparative Toxicogenomics Database (ctdbase.org) data as DataFrames, and the Bioconductor page's description matches B's verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/isglobal-brge/CTDquerier",
+      "finding": "The GitHub repository is an R package for CTDbase queries with MIT license and contributors including @carleshf (Carles Hernandez-Ferrer) and @ESCRI11 (Escribà-Montagut), confirming A's source hosts the same R package B distributes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/CTDquerier",
+      "finding": "Bioconductor's release page confirms the CTDquerier package with the same authors, MIT license, and git repository at git.bioconductor.org/packages/CTDquerier, matching B's repository field.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/isglobal-brge/CTDquerier",
+      "loaded": true,
+      "final": "https://github.com/isglobal-brge/CTDquerier",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/CTDquerier",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/CTDquerier.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/isglobal-brge/CTDquerier",
+      "final": "https://github.com/isglobal-brge/CTDquerier",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/CTDquerier",
+      "final": "https://bioconductor.org/packages/release/bioc/html/CTDquerier.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9876,
+    "output_tokens": 657
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "pair_id": "angsd/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for angsd lists its homepage as github.com/ANGSD/angsd, the exact repository referenced in record B, and both records describe the same ANGSD NGS analysis tool from popgen.dk/ANGSD.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/angsd/README.html",
+      "finding": "The Bioconda angsd recipe's homepage is https://github.com/ANGSD/angsd, identical to record B's repository, and it cross-references bio.tools:angsd and the ANGSD publication (doi:10.1186/s12859-014-0356-4).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A web field",
+      "finding": "Record A's web link is http://www.popgen.dk/angsd/index.php/ANGSD, the same project website referenced by record B (http://www.popgen.dk/angsd).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A/B versions",
+      "finding": "Version 0.940 appears in both records, and both packages share the anGSD name and the same purpose (analysis of NGS data).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "GitHub README page could not be retrieved, but this does not affect the verdict since the Bioconda recipe already identifies the upstream GitHub repository."
+  ],
+  "criterion": 2,
+  "seconds": 12.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/angsd/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/angsd/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ANGSD/angsd/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ANGSD/angsd/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ANGSD/angsd/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/angsd/README.html",
+      "final": "https://bioconda.github.io/recipes/angsd/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ANGSD/angsd/blob/main/README.md",
+      "final": "https://github.com/ANGSD/angsd/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7264,
+    "output_tokens": 486
+  }
+}

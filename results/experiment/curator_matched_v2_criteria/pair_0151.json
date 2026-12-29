@@ -1,0 +1,76 @@
+{
+  "pair_id": "chips/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the EMBOSS 'chips' tool that calculates the Nc codon usage statistic, authored by the EMBOSS team, while record B is the Gymrek Lab 'ChIPs' tool for simulating ChIP-sequencing experiments. They share only a coincidental name and are completely unrelated software projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://emboss.open-bio.org/rel/rel6/apps/chips.html",
+      "finding": "EMBOSS chips calculates the Nc codon usage statistic, authored by Alan Bleasby (EMBOSS, EBI), cited publication is Wright 1990.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gymreklab/chips",
+      "finding": "Gymrek Lab ChIPs is a ChIP-sequencing simulation toolkit with learn/simreads modules, published as Zheng et al. BMC Bioinformatics 2021.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A authors",
+      "finding": "Record A lists EMBOSS contributors and EMBL-EBI/MRC/Wellcome Trust organizations; Record B lists An Zheng, Ryan Zheng, Michael Lamkin and Gymrek Lab.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A/B descriptions",
+      "finding": "A: 'Calculate Nc codon usage statistic' (codon usage bias from nucleic acid); B: 'ChIPs is a tool for simulating ChIP-sequencing experiments'.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/gymreklab/chips",
+      "loaded": true,
+      "final": "https://github.com/gymreklab/chips",
+      "status": 200
+    },
+    {
+      "requested": "http://emboss.open-bio.org/rel/rel6/apps/chips.html",
+      "loaded": true,
+      "final": "http://emboss.open-bio.org/rel/rel6/apps/chips.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gymreklab/chips",
+      "final": "https://github.com/gymreklab/chips",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://emboss.open-bio.org/rel/rel6/apps/chips.html",
+      "final": "http://emboss.open-bio.org/rel/rel6/apps/chips.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17415,
+    "output_tokens": 562
+  }
+}

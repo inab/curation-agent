@@ -1,0 +1,121 @@
+{
+  "pair_id": "rodeo/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RODEO, the RiPP/BGC analysis software from the Mitchell lab (A names Douglas Mitchell; B's repository is the-mitchell-lab/rodeo2). The bioconda recipe for B lists http://ripp.rodeo/index.html as the package homepage, the same site A gives as its web location, and both descriptions match (ORF evaluation, RiPP precursor discovery).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "finding": "The Bioconda 'rodeo' package (record B) lists http://ripp.rodeo/index.html as its homepage, which is the same website record A identifies as its web location.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and Record B description",
+      "finding": "Both describe the same functionality: evaluating ORFs/gene neighborhoods to aid RiPP (ribosomal natural product) discovery within BGC analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A author field; Record B repository field",
+      "finding": "Record A's author is Prof. Douglas Mitchell (Univ. Illinois), and record B's repository is github.com/the-mitchell-lab/rodeo2, the Mitchell lab's RODEO project, consistent with the same lab maintaining both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub repository (the-mitchell-lab/rodeo2) and the ripp.rodeo index pages could not be opened directly to confirm the rodeo2 standalone distribution is the same project as the RODEO web server; however, the Bioconda recipe's homepage link and matching descriptions provide sufficient connection."
+  ],
+  "seconds": 36.1,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "http://ripp.rodeo/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ripp.rodeo/index.html"
+    },
+    {
+      "requested": "http://ripp.rodeo/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/the-mitchell-lab/rodeo2",
+      "loaded": true,
+      "final": "https://github.com/the-mitchell-lab/rodeo2",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/the-mitchell-lab/rodeo2",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ripprodeo.org/manual.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ripprodeo.org/manual.html"
+    },
+    {
+      "requested": "http://www.ripprodeo.org/manual.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ripp.rodeo/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ripp.rodeo/index.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/the-mitchell-lab/rodeo2",
+      "final": "https://github.com/the-mitchell-lab/rodeo2",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "final": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ripprodeo.org/manual.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ripprodeo.org/manual.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 6987,
+    "output_tokens": 926
+  }
+}

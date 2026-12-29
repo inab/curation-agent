@@ -1,0 +1,75 @@
+{
+  "pair_id": "trace/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the BGU web tool \"TRACE (Tissue Risk Assessment of Causality by Expression)\" from the Yeger-Lotem lab for genetic diagnosis of Mendelian/rare diseases, while record B is Kevin Roy's MIT-licensed Python package trace-crispr for CRISPR editing outcome quantification — different authors, hosts, and functionality. The only connection is the shared \"TRACE\" name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://netbio.bgu.ac.il/trace/",
+      "finding": "Record A's project site confirms TRACE is a tissue-risk-assessment web tool for hereditary-disease diagnosis, citing Simonovsky et al., Mol Syst Biol 2023, associated with the Yeger-Lotem lab at BGU.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/k-roy/TRACE",
+      "finding": "Record B's repository (k-roy/TRACE) is 'TRACE: Triple-aligner Read Analysis for CRISPR Editing', a Python package (pip trace-crispr / bioconda) quantifying CRISPR editing outcomes using BWA-MEM, BBMap, and minimap2.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B author fields",
+      "finding": "Record A's author is Esti Yeger-Lotem (BGU); record B's author is Kevin Roy — no overlap.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A: tissue-aware ML framework for Mendelian/rare disease diagnosis; B: CRISPR editing quantification (HDR/NHEJ/large deletions) — functionally unrelated software sharing only the 'TRACE' name.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 68.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://netbio.bgu.ac.il/trace/",
+      "loaded": true,
+      "final": "https://netbio.bgu.ac.il/trace/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/k-roy/TRACE",
+      "loaded": true,
+      "final": "https://github.com/k-roy/TRACE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://netbio.bgu.ac.il/trace/",
+      "final": "https://netbio.bgu.ac.il/trace/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/k-roy/TRACE",
+      "final": "https://github.com/k-roy/TRACE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 14049,
+    "output_tokens": 739
+  }
+}

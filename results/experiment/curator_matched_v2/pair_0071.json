@@ -1,0 +1,81 @@
+{
+  "pair_id": "bcbionextgen/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe bcbio-nextgen: A (biotools) and B (bioconda/GitHub) share the same name, author (Brad Chapman), MIT license, documentation URL (https://bcbio-nextgen.readthedocs.io), and the GitHub repo in B hosts the automated NGS pipeline described in A. The Bioconda recipe page even links to the biotools record for bcbio-nextgen, explicitly connecting the two.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/bcbio/bcbio-nextgen",
+      "finding": "The GitHub repository bcbio/bcbio-nextgen described by record B is 'Validated, scalable, community developed variant calling, RNA-seq and small RNA analysis' — an automated NGS analysis pipeline matching A's description, with Brad Chapman as lead contributor and bcbio-nextgen.readthedocs.io as documentation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B author fields",
+      "finding": "Both records list Brad Chapman (chapmanb@fastmail.com) as an author/maintainer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "A's documentation URL (https://bcbio-nextgen.readthedocs.io/en/latest/) is identical to the documentation site listed by B's repository and web links.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bcbio-nextgen/README.html",
+      "finding": "The Bioconda recipe page for bcbio-nextgen (source of record B) includes a 'Links: biotools: bcbio-nextgen' entry pointing to https://bio.tools/bcbio-nextgen, the source of record A, explicitly cross-referencing the two registries' entries.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B name/license fields",
+      "finding": "Both records use the name bcbio-nextgen and MIT license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 19.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bcbio/bcbio-nextgen",
+      "loaded": true,
+      "final": "https://github.com/bcbio/bcbio-nextgen",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/bcbio-nextgen/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bcbio-nextgen/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bcbio/bcbio-nextgen",
+      "final": "https://github.com/bcbio/bcbio-nextgen",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bcbio-nextgen/README.html",
+      "final": "https://bioconda.github.io/recipes/bcbio-nextgen/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13705,
+    "output_tokens": 777
+  }
+}

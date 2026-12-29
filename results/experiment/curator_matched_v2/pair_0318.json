@@ -1,0 +1,71 @@
+{
+  "pair_id": "flams/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository listed in B (hannelorelongin/FLAMS) states that FLAMS is also available as a web service at the exact KU Leuven URL that record A points to, and A's KU Leuven page links back to that same GitHub repository, PyPI, and bioconda. Both records describe the same FLAMS tool (A the web-service entry, B the command-line repository/distribution), with matching functionality (CPLM/dbPTM/SCOP3P PTM conservation search), matching license, and shared KU Leuven CSB affiliation.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/hannelorelongin/FLAMS/blob/main/README.md",
+      "finding": "B's repository README says 'FLAMS is also available as a web service at https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/', which is exactly A's Web URL; it also cites the same functionality (position-based PTM conservation search against CPLM, dbPTM, SCOP3P).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "finding": "A's linked web page is the FLAMS web service running FLAMS v1.1.7, and it links to github.com/hannelorelongin/FLAMS, pypi.org/project/flams, and bioconda — the same repository and distribution channels listed in B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web field vs B Repository field",
+      "finding": "A's web URL is the tool page the B repository points to as its web service, and B's repository is the one A's web page points to for the command-line tool; descriptions match (PTM conservation analysis against CPLM/dbPTM), MIT license in both.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's biotools record lists Vera van Noort as contact while B lists Hannelore Longin et al.; both are KU Leuven CSB, so this is a contact-difference, not a distinction."
+  ],
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hannelorelongin/FLAMS/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/hannelorelongin/FLAMS/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "loaded": true,
+      "final": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hannelorelongin/FLAMS/blob/main/README.md",
+      "final": "https://github.com/hannelorelongin/FLAMS/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "final": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14291,
+    "output_tokens": 796
+  }
+}

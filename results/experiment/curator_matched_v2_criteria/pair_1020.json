@@ -1,0 +1,65 @@
+{
+  "pair_id": "tenet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes an SVM-based tool computing topological features to identify predictive features of known targets (hosted on the Cosby lab NTU Google Site), while record B is the Rhie Lab (USC) Bioconductor/GitHub package for DNA methylation and gene-expression analysis. They share the name \"TENET\" but have different authors, purposes, hosts and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's tool computes topological features and uses an SVM-based approach to characterize known targets.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "A's homepage is a Cosby lab NTU Google Sites page (sites.google.com/site/cosbyntu/softwares/tenet), inaccessible only behind a sign-in.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a TF/RE analysis tool using DNA methylation and gene expression correlation, with TCGA download utilities, part of Bioconductor.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/links",
+      "finding": "B is developed by Rhie Lab at USC and hosted at github.com/rhielab/TENET and Bioconductor.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's Google Sites homepage could not be inspected because it requires sign-in.",
+    "A's authors are unknown, so no direct author comparison is possible."
+  ],
+  "criterion": 1,
+  "seconds": 11.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sites.google.com/site/cosbyntu/softwares/tenet",
+      "loaded": true,
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/cosbyntu/softwares/tenet&followup=https://sites.google.com/site/cosbyntu/softwares/tenet&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S439251671:1798504341086866",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sites.google.com/site/cosbyntu/softwares/tenet",
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/cosbyntu/softwares/tenet&followup=https://sites.google.com/site/cosbyntu/softwares/tenet&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S439251671:1798504341086866",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6033,
+    "output_tokens": 592
+  }
+}

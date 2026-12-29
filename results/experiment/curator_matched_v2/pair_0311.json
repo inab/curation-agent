@@ -1,0 +1,84 @@
+{
+  "pair_id": "fastuniq/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify FastUniq, the de novo duplicates-removal tool for paired short reads: A is the Bioconda package pointing to the SourceForge upstream project (version 1.1), and B is Galaxy toolshed metadata for fastUniq version 1.1 labeled \"Remove DNA duplicates, FastUniq\", matching the tool's name, version, and documented function. The match is inferred from corroborating distinctive details (unique name, version, and function) rather than a direct cross-reference, since B lacks documentation links.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda_recipes)",
+      "finding": "A packages 'fastuniq' 1.1, described as 'A Fast De Novo Duplicates Removal Tool for Paired Short Reads', with the SourceForge project as homepage and download FastUniq-1.1.tar.gz",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/fastuniq",
+      "finding": "SourceForge project FastUniq is 'an ultrafast de novo duplicates removal tool for paired short DNA sequences', confirming the upstream tool A points to",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fastuniq/README.html",
+      "finding": "Bioconda fastuniq recipe's homepage is the SourceForge FastUniq project, with version 1.1 available",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolshed)",
+      "finding": "B is a Galaxy record named 'fastuniq' at version 1.1 with labels 'Remove DNA duplicates, FastUniq'",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no documentation URLs or author/repository fields to directly verify it wraps the SourceForge FastUniq rather than another tool with a similar name",
+    "No Galaxy toolshed page was accessible to confirm the wrapper's underlying tool"
+  ],
+  "seconds": 24.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/fastuniq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/fastuniq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/fastuniq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/fastuniq/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/fastuniq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fastuniq/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/fastuniq",
+      "final": "https://sourceforge.net/projects/fastuniq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fastuniq/README.html",
+      "final": "https://bioconda.github.io/recipes/fastuniq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5931,
+    "output_tokens": 1129
+  }
+}

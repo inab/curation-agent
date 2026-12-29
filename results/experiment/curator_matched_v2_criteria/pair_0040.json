@@ -1,0 +1,43 @@
+{
+  "pair_id": "apoc/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records use the tool name \"apoc\" with descriptions referring to large-scale analysis of protein pockets (APoc from the Skolnick lab), consistent with B being a Galaxy wrapper of the same underlying tool distributed via Bioconda. The Galaxy version \"1.0+galaxy1\" indicates the wrapped tool version 1.0, matching APoc's v1.x lineage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/B name",
+      "finding": "Both records use the tool name 'apoc'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description/B description",
+      "finding": "Descriptions are near-identical: 'Large-scale structural comparison of protein pockets' vs 'Large-scale identification of similar protein pockets'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version",
+      "finding": "Galaxy version string '1.0+galaxy1' is the standard format for a Galaxy wrapper around tool version 1.0, matching APoc v1.x.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct repository, homepage or publication link is given in record B to confirm it wraps the same APoc codebase.",
+    "The Galaxy toolshed entry could not be inspected because no URL was displayed for record B."
+  ],
+  "criterion": 2,
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1856,
+    "output_tokens": 671
+  }
+}

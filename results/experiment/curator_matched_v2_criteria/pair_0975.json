@@ -1,0 +1,88 @@
+{
+  "pair_id": "steps/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to STEPS (STochastic Engine for Pathway Simulation): record A's web link resolves to the same STEPS site hosted on steps.sourceforge.net, and record B's SourceForge project and its \"STEPS 4.0\" version history on the shared homepage confirm this is the same codebase (versions 3.0, 4.0, 5.0, etc.), now continued on GitHub.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://steps.sourceforge.net/",
+      "finding": "The shared homepage describes STEPS (STochastic Engine for Pathway Simulation), a reaction-diffusion stochastic simulator, and lists a continuous version history (3.0.0 through 5.1.0) including STEPS 4.0, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/steps",
+      "finding": "The SourceForge project summary states 'Stochastic simulator for signaling pathways occuring in biological cells. Handles reaction-diffusion processes in 3D tetrahedral meshes. Please check our new repository: https://github.com/CNS-OIST/STEPS', matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "Record A's web link http://steps.sourceforge.net/STEPS/default.php is a page on the same steps.sourceforge.net site that record B's SourceForge project points to as its homepage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 3,
+  "seconds": 14.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/steps",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/steps",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/steps",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/steps/",
+      "status": 200
+    },
+    {
+      "requested": "http://steps.sourceforge.net/",
+      "loaded": true,
+      "final": "https://steps.sourceforge.net/STEPS/default.php.html",
+      "status": 200
+    },
+    {
+      "requested": "http://steps.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://steps.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://steps.sourceforge.net/STEPS/default.php.html",
+      "method": "plain_http",
+      "final": "https://steps.sourceforge.net/STEPS/default.php.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/steps",
+      "final": "https://sourceforge.net/projects/steps",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://steps.sourceforge.net/",
+      "final": "https://steps.sourceforge.net/STEPS/default.php.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8244,
+    "output_tokens": 559
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "whatif/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Google PAIR's What-If Tool for probing machine learning models (confirmed by its website), while record B is the WHAT IF molecular modelling/protein analysis environment by Gert Vriend at CMBI Radboud. They share only a similar name (\"what-if\"/\"what_if\"); the descriptions, websites, authors, and domains are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's website is pair-code.github.io/what-if-tool, which describes an interactive visual tool for probing trained machine learning models (fairness, model behavior, TensorBoard/Jupyter integrations).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://pair-code.github.io/what-if-tool/",
+      "finding": "The page confirms the What-If Tool is a Google Research / PAIR project hosted at github.com/pair-code/what-if-tools, about ML model probing.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web and author fields",
+      "finding": "B's website is swift.cmbi.ru.nl (CMBI, Radboud), authored by Gert Vriend, describing PDB-related databases (DSSP, HSSP, PDBREPORT, PDB_REDO, WHAT IF), i.e., the WHAT IF protein structure environment.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes an interactive visual interface for probing ML models, with no relation to protein structures or PDB databases.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The CMBI swift.cmbi.ru.nl site could not be retrieved (page content unavailable), so B's identity as the WHAT IF protein environment rests on its metadata (domain, author, description)."
+  ],
+  "seconds": 55.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pair-code.github.io/what-if-tool/",
+      "loaded": true,
+      "final": "https://pair-code.github.io/what-if-tool/",
+      "status": 200
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/servers/html/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/servers/html/index.html"
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/servers/html/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pair-code.github.io/what-if-tool/",
+      "final": "https://pair-code.github.io/what-if-tool/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://swift.cmbi.ru.nl/servers/html/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/servers/html/index.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4253,
+    "output_tokens": 715
+  }
+}

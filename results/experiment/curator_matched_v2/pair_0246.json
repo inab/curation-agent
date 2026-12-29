@@ -1,0 +1,57 @@
+{
+  "pair_id": "discovar/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe DISCOVAR, the Broad Institute's variant caller / de novo assembly software: A points to the Broad DISCOVAR site and B is a bioconda recipe whose homepage is the same Broad site, and the bioconda recipe page itself links to the bio.tools \"discovar\" entry (A's source registry) and the DISCOVAR publication (doi:10.1038/ng.3121).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web URL / Record B web URL",
+      "finding": "Both records point to the same Broad Institute DISCOVAR project website (www.broadinstitute.org/software/discovar).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/discovar/README.html",
+      "finding": "The bioconda recipe (record B's documentation) explicitly links to biotools:discovar (https://bio.tools/discovar) and doi:10.1038/ng.3121, identifying the packaged software as the same entity cataloged in A's source registry.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both descriptions describe the same DISCOVAR functionality: variant calling (A) and variant calling with reference plus de novo assembly of small genomes (B, matching DISCOVAR's documented capability).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists 'Unknown' as author and no version; the connection rests on the shared Broad Institute project site and the bioconda recipe's explicit biotools/DOI cross-reference."
+  ],
+  "seconds": 12.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/discovar/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/discovar/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/discovar/README.html",
+      "final": "https://bioconda.github.io/recipes/discovar/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4593,
+    "output_tokens": 563
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "pair_id": "cirifull/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A (bio.tools \"ciri-full\") links to the SourceForge CIRI project, which distributes a dedicated \"CIRI-full\" folder with versions v2.1.1/v2.1.2 — exactly the versions of record B's repository (github.com/bioinfo-biols/CIRI-full, whose download link is the repo head commit with those tags) — and both records share author Jinyang Zhang (kevinzjy) of the same group. The identity is inferred from corroborating name, distribution channel and version evidence; A's description is inherited from the parent project summary and refers to CIRI, a conflation rather than a distinct entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and web field",
+      "finding": "Record A is named ciri-full and its web link resolves to the SourceForge CIRI project, whose files page contains a CIRI-full folder distributing CIRI-full (latest CIRI_Full_v2.1.1.jar).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ciri/files/",
+      "finding": "The SourceForge project pointed to by A hosts a 'CIRI-full' folder with files CIRI_Full_v2.1.1.jar and later versions, alongside the other CIRI-family tools.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioinfo-biols/CIRI-full",
+      "finding": "Repository bioinfo-biols/CIRI-full has releases/tags v2.1.1 and v2.1.2, matching the CIRI-full versions distributed via the SourceForge project A points to, and B's download link is that repo's head commit 03a5719.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioinfo-biols/CIRI-full (contributors/authors)",
+      "finding": "The GitHub repo's sole contributor is Kevinzjy (Jinyang Zhang) and authors include Fangqing Zhao (zhfq@biols.ac.cn); record A lists Jinyang Zhang and Fangqing Zhao, and record B lists Jinyang Zhang/Kevinzjy — consistent authorship.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description field",
+      "finding": "A's description ('CircRNA Identifier. A de novo circular RNA identification tool') is the parent SourceForge project's summary describing CIRI, not CIRI-full's own description — a discrepancy inherited from the parent' project.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "A's description and documentation links (SourceForge CIRI project summary, CIRIquant README) refer to other tools in the CIRI suite, so the connection rests on the shared name, matching versions and the shared SourceForge/GitHub distributions rather than on an explicit cross-reference.",
+    "A's MIT license could not be confirmed against B (license Unknown), and no direct statement in the retrieved sources equates the bio.tools ciri-full entry with the GitHub repo."
+  ],
+  "seconds": 117.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/ciri",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ciri",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ciri",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ciri/",
+      "status": 200
+    },
+    {
+      "requested": "https://ciri-cookbook.readthedocs.io/en/latest/CIRI-full.html",
+      "loaded": true,
+      "final": "https://ciri-cookbook.readthedocs.io/en/latest/CIRI-full.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/bioinfo-biols/CIRI-full",
+      "loaded": true,
+      "final": "https://github.com/bioinfo-biols/CIRI-full",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ciri/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ciri/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ciri/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ciri/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/ciri",
+      "final": "https://sourceforge.net/projects/ciri",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://ciri-cookbook.readthedocs.io/en/latest/CIRI-full.html",
+      "final": "https://ciri-cookbook.readthedocs.io/en/latest/CIRI-full.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "final": "https://github.com/bioinfo-biols/CIRI-full/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/bioinfo-biols/CIRI-full",
+      "final": "https://github.com/bioinfo-biols/CIRI-full",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/ciri/files/",
+      "final": "https://sourceforge.net/projects/ciri/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 51771,
+    "output_tokens": 7176
+  }
+}

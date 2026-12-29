@@ -1,0 +1,116 @@
+{
+  "pair_id": "scclassifr/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the scClassifR single-cell RNA-seq cell-type classification package. The Bioconductor landing page for scClassifR (version 1.2.0, Bioconductor 3.14) confirms the details in record A: identical description text, MIT license, authors Vy Nguyen [aut] and Johannes Griss [cre] at MedUniWien, and dependency on Seurat/SingleCellExperiment — matching record B's description of Seurat and SingleCellExperiment support. Record B's author Johannes Griss (grisslab GitHub organization) and identical functionality link B to the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.14/bioc/html/scClassifR.html",
+      "finding": "Archived Bioconductor page for scClassifR confirms record A: description matches verbatim ('The package comprises a set of pretrained machine learning models to predict basic immune cell types... scClassifR also allows users to train their own models'), authors Vy Nguyen [aut] and Johannes Griss [cre], MIT license, version 1.2.0",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.14/bioc/html/scClassifR.html",
+      "finding": "Package Depends on R, Seurat, SingleCellExperiment, SummarizedExperiment, matching record A and B's description of classifying cells in scRNA-seq data supporting Seurat and SingleCellExperiment objects",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Authors field",
+      "finding": "Record A lists Johannes Griss (johannes.griss@meduniwien.ac.at) as author; Record B lists the same person with the same email and links the project to the 'grisslab' GitHub organization, indicating the same developer and project",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Name/Description fields",
+      "finding": "Both records are named scClassifR and describe a framework for classifying cell types in single-cell RNA-seq data using pretrained machine learning models with the ability to train additional models",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/scClassifR (redirected to removed-packages list)",
+      "finding": "scClassifR was removed from Bioconductor (last version 3.14/1.2.0), explaining why record A exists only as a Bioconductor-era record and B has no version; this does not affect identity",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The GitHub repository https://github.com/grisslab/scClassifR listed in record B could not be directly inspected with the permitted tools, so the identity connection rests on the shared author (Johannes Griss), identical name, and matching functionality rather than a direct cross-reference between the GitHub repo and the Bioconductor package."
+  ],
+  "seconds": 49.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/scClassifR",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/scClassifR",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/scClassifR",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/scClassifR",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.14/bioc/html/scClassifR.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.14/bioc/html/scClassifR.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/scClassifR",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/scClassifR",
+      "final": "https://git.bioconductor.org/packages/scClassifR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/scClassifR",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.14/bioc/html/scClassifR.html",
+      "final": "https://bioconductor.org/packages/3.14/bioc/html/scClassifR.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/grisslab/scclassifR",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 5,
+    "input_tokens": 62948,
+    "output_tokens": 2377
+  }
+}

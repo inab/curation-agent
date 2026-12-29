@@ -1,0 +1,116 @@
+{
+  "pair_id": "sqtlseeker/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the sQTLseekeR R package (jmonlong/sQTLseekeR, v2.0/2.1) for detecting splicing QTLs, while record B is sqtlseeker2-nf, a separate Nextflow pipeline by the Guigó lab that runs sQTLseekeR2 as an internal component (\"Run sQTLseekeR2 on a set of data\", \"For details on each step, please read sQTLseekeR2 documentation\"). The two are distinct software projects in different repositories, with different authors, codebases and version histories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jmonlong/sQTLseekeR README and repo description",
+      "finding": "sQTLseekeR is an R package to detect sQTLs; its README explicitly points to guigolab/sQTLseekeR for continued maintenance, and cites the 2014 Monlong et al. publication.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/guigolab/sqtlseeker2-nf README",
+      "finding": "sqtlseeker2-nf is a Nextflow pipeline for sQTL mapping whose README says it runs sQTLseekeR2 on a set of data and links to guigolab/sQTLseekeR2 as the underlying method, with its own repository, releases (v1.1.1) and contributors (dgarrimar).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/repo vs Record B authors/repo",
+      "finding": "Record A points to jmonlong/sQTLseekeR with author Jean Monlong; record B points to guigolab/sqtlseeker2-nf with authors from the Guigó lab — distinct repositories, codebases (R package vs Nextflow pipeline) and version series.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "README files for both records could not be fetched directly via the blob URLs, but the repository landing pages provided the full README text used above."
+  ],
+  "criterion": 1,
+  "seconds": 27.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/guigolab/sqtlseeker2-nf/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/guigolab/sqtlseeker2-nf/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/guigolab/sqtlseeker2-nf/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/jmonlong/sQTLseekeR/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/jmonlong/sQTLseekeR/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/jmonlong/sQTLseekeR/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/guigolab/sqtlseeker2-nf",
+      "loaded": true,
+      "final": "https://github.com/guigolab/sqtlseeker2-nf",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jmonlong/sQTLseekeR",
+      "loaded": true,
+      "final": "https://github.com/jmonlong/sQTLseekeR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/guigolab/sqtlseeker2-nf/blob/main/README.md",
+      "final": "https://github.com/guigolab/sqtlseeker2-nf/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/jmonlong/sQTLseekeR/blob/main/README.md",
+      "final": "https://github.com/jmonlong/sQTLseekeR/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/guigolab/sqtlseeker2-nf",
+      "final": "https://github.com/guigolab/sqtlseeker2-nf",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jmonlong/sQTLseekeR",
+      "final": "https://github.com/jmonlong/sQTLseekeR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 18489,
+    "output_tokens": 1306
+  }
+}

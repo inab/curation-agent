@@ -1,0 +1,100 @@
+{
+  "pair_id": "mango/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the GitHub repository bigdatagenomics/mango (\"A scalable genome browser\"), and record B is the Bioconda recipe for mango whose homepage and repository is bdgenomics/mango, describing the same scalable genomic visualization tool. The bigdatagenomics/mango README points to the bdg-mango.readthedocs.io documentation that the Bioconda recipe also uses, and bdgenomics is the renamed successor organization of bigdatagenomics, so both records point to the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A repository field",
+      "finding": "A's repository is https://github.com/bigdatagenomics/mango, described as a scalable genome browser under Apache 2.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository field",
+      "finding": "B's Bioconda recipe lists https://github.com/bdgenomics/mango as homepage and repository, described as a scalable genomic visualization tool, Apache 2.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bigdatagenomics/mango README",
+      "finding": "The bigdatagenomics/mango README references the bdg-mango.readthedocs.io documentation, the same documentation linked from the Bioconda recipe.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mango/README.html",
+      "finding": "The Bioconda mango recipe's documentation URL https://bdg-mango.readthedocs.io/en/latest/ matches the documentation referenced by the bigdatagenomics/mango README.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bdgenomics/mango GitHub page itself could not be rendered, so direct confirmation that it is identical to the bigdatagenomics/mango codebase relies on the documentation link and matching names/purpose."
+  ],
+  "criterion": 2,
+  "seconds": 19.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/bdgenomics/mango",
+      "loaded": true,
+      "final": "https://github.com/bdgenomics/mango",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/bdgenomics/mango",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mango/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mango/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bigdatagenomics/mango",
+      "loaded": true,
+      "final": "https://github.com/bigdatagenomics/mango",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bdgenomics/mango",
+      "final": "https://github.com/bdgenomics/mango",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mango/README.html",
+      "final": "https://bioconda.github.io/recipes/mango/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bigdatagenomics/mango",
+      "final": "https://github.com/bigdatagenomics/mango",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17832,
+    "output_tokens": 832
+  }
+}

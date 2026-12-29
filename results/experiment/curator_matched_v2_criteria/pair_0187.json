@@ -1,0 +1,62 @@
+{
+  "pair_id": "coprarna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Freiburg CopraRNA web server record and record B is the CopraRNA GitHub repository/bioconda package. The GitHub README explicitly points to the Freiburg RNA tools CopraRNA webserver (http://rna.informatik.uni-freiburg.de/CopraRNA/) as the web interface for the same tool, and both records describe the same sRNA target prediction purpose with overlapping authors (Backofen, Wright, Freiburg group).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B name/description",
+      "finding": "Both records are named coprarna and describe sRNA target prediction boosted by comparative information / target prediction for prokaryotic trans-acting small RNAs.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PatrickRWright/CopraRNA README",
+      "finding": "The README states 'For testing or ad hoc use of CopraRNA, you can use its webinterface at the Freiburg RNA tools CopraRNA webserver', linking to http://rna.informatik.uni-freiburg.de/CopraRNA/, which is record A's web URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PatrickRWright/CopraRNA README",
+      "finding": "The repository cites the same CopraRNA publications (Wright et al., PNAS 2013; NAR 2014) that underlie the Freiburg web server, and contributors include the same Freiburg group authors (Martin Raden, Florian Eggenhofer, Jens Georg).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Shared authors between the two records (Patrick Wright, University Freiburg team).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/PatrickRWright/CopraRNA",
+      "loaded": true,
+      "final": "https://github.com/PatrickRWright/CopraRNA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/PatrickRWright/CopraRNA",
+      "final": "https://github.com/PatrickRWright/CopraRNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 12619,
+    "output_tokens": 592
+  }
+}

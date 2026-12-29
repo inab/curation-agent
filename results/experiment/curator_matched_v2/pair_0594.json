@@ -1,0 +1,55 @@
+{
+  "pair_id": "ms/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify Hudson's \"ms\" coalescent simulation program: record A's web link (home.uchicago.edu/~rhudson1/source/mksamples.html) is the same page referenced as the homepage of the bioconda recipe in record B, and the bioconda README explicitly cross-links to the biotools \"ms\" entry and Hudson's Bioinformatics DOI (10.1093/bioinformatics/18.2.337).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's web page is Hudson's mksamples page, the canonical page for the ms program generating samples under a Wright-Fisher neutral model.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "Record B's web/homepage points to the same rhudson1 mksamples page at uchicago, and both records use the name 'ms' and describe Wright-Fisher neutral model sample generation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ms/README.html",
+      "finding": "The bioconda package README lists http://home.uchicago.edu/rhudson1/source/mksamples.html as homepage and links biotools 'ms' (https://bio.tools/ms) and DOI 10.1093/bioinformatics/18.2.337 (Hudson's ms paper), connecting record A's biotools entry with record B's bioconda recipe.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ms/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ms/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ms/README.html",
+      "final": "https://bioconda.github.io/recipes/ms/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4793,
+    "output_tokens": 536
+  }
+}

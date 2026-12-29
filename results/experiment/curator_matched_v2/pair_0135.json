@@ -1,0 +1,75 @@
+{
+  "pair_id": "cellid/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository listed in record A (RausellLab/CelliD) explicitly states that \"CelliD has recently moved to Bioconductor... The master branch of this repository is the mirror of the bioconductor package,\" directly documenting that A's project and B's Bioconductor package are the same software. Overlapping authors (Cortal, Rausell at institutimagine.org), identical functionality, and the shared Cell-ID publication corroborate this.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/RausellLab/CelliD (README)",
+      "finding": "README states CelliD moved to Bioconductor and the master branch is the mirror of the Bioconductor package, directly connecting A's web resource to B's Bioconductor package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/RausellLab/CelliD (README)",
+      "finding": "GitHub README lists authors Akira Cortal and Antonio Rausell (akira.cortal@institutimagine.org, antonio.rausell@institutimagine.org), matching the authors listed in both records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "finding": "Bioconductor page describes CelliD as a clustering-free multivariate method for per-cell gene signature extraction from scRNA-seq and cites Cortal et al., Cell-ID (bioRxiv/Nature Biotechnology 2021), the same software and publication referenced in the GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B description fields",
+      "finding": "Both records describe the same functionality (gene signature extraction and cell identity recognition from single-cell RNA-seq) and both list GPL-3 licenses.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/RausellLab/CelliD",
+      "loaded": true,
+      "final": "https://github.com/RausellLab/CelliD",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/CelliD.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/RausellLab/CelliD",
+      "final": "https://github.com/RausellLab/CelliD",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10509,
+    "output_tokens": 710
+  }
+}

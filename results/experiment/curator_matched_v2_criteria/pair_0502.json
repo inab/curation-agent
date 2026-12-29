@@ -1,0 +1,86 @@
+{
+  "pair_id": "ltrfinder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's GitHub repository (NBISweden/LTR_Finder) is a fork of xzhub/LTR_Finder, the original author's repository, carrying the same tool LTR_Finder with identical description (\"efficient program for finding full-length LTR retrotransposons in genome sequences\"), the same 2007 NAR publication, and author contact (Zhao/Xu, xuzh.fdu@gmail.com) matching record A's Fudan webmaster. The NBISweden repo is essentially a mirror of the original tool's codebase packaged for Bioconda, so both records describe the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/NBISweden/LTR_Finder",
+      "finding": "The NBISweden repository is forked from xzhub/LTR_Finder (the original author's repository) and is only 2 commits behind xzhub/LTR_Finder:master, i.e. a mirror of the original codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NBISweden/LTR_Finder (README)",
+      "finding": "The README describes LTR_Finder with the identical description as record A and cites the same publication: Xu, Zhao, and Hao Wang, 'LTR_FINDER: an efficient tool for the prediction of full-length LTR retrotransposons', NAR 35 (2007).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A (bio.tools) describes LTR_Finder as 'an efficient program for finding full-length LTR retrotransposons in genome sequences', matching the GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record list authors Jason, Zhao Xu (xuzh.fdu@gmail.com), consistent with the original authors (Xu and Zhao, Fudan University) also indicated in record A by the contact xuzh@fudan.edu.cn.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository link, so the connection rests on the matching name, description, publication and authorship rather than on an explicit cross-reference between bio.tools and the GitHub fork."
+  ],
+  "criterion": 2,
+  "seconds": 16.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/NBISweden/LTR_Finder/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/NBISweden/LTR_Finder/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/NBISweden/LTR_Finder/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/NBISweden/LTR_Finder",
+      "loaded": true,
+      "final": "https://github.com/NBISweden/LTR_Finder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/NBISweden/LTR_Finder/blob/main/README.md",
+      "final": "https://github.com/NBISweden/LTR_Finder/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/NBISweden/LTR_Finder",
+      "final": "https://github.com/NBISweden/LTR_Finder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6784,
+    "output_tokens": 857
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pair_id": "transomics2cytoscape/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the bio.tools entry for the GitHub repository ecell/transomics2cytoscape, whose README links directly to the Bioconductor package page and displays Bioconductor build badges; Record B is the Bioconductor/Bioconda packaging of that same R package. Both describe the same tool by the same authors (Katsuyuki Yugi; Kozo Nishida) for 3D trans-omic network visualization with Cytoscape.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ecell/transomics2cytoscape",
+      "finding": "The GitHub repository README instructs users to install the package from Bioconductor (link to https://www.bioconductor.org/packages/release/bioc/html/transomics2cytoscape.html) and includes Bioconductor release/dev build status badges.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/transomics2cytoscape.html",
+      "finding": "Bioconductor package transomics2cytoscape (version 1.16.0), authors Kozo Nishida and Katsuyuki Yugi, purpose: 3D trans-omic network visualization with Cytoscape.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Web / A.Description",
+      "finding": "Record A describes an R package for automated visualization of 2.5-dimensional trans-omic networks and links to the GitHub repo ecell/transomics2cytoscape, with author Katsuyuki Yugi.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Description / B.Authors",
+      "finding": "Record B (bioconductor/bioconda recipe) describes the same R package generating 3D transomics visualizations with Cytoscape, listing authors Kozo Nishida and Katsuyuki Yugi.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 16.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ecell/transomics2cytoscape",
+      "loaded": true,
+      "final": "https://github.com/ecell/transomics2cytoscape",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/transomics2cytoscape.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/transomics2cytoscape.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ecell/transomics2cytoscape",
+      "final": "https://github.com/ecell/transomics2cytoscape",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/transomics2cytoscape.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/transomics2cytoscape.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12935,
+    "output_tokens": 674
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "pair_id": "scitrack/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same \"scitrack\" library by Gavin Huttley: the bio.tools record points to his Bitbucket repository, while record B is the GitHub repository under HuttleyLab/scitrack where the project now lives. The GitHub repo retains Mercurial artifacts (.hgignore, .hgtags, including a tag for version 2021.5.3) confirming it is the migrated continuation of the Bitbucket project, and its README describes the identical functionality (CachingLogger, checksums of input/output files, logging of the computational environment) with the same primary author.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/HuttleyLab/scitrack",
+      "finding": "Repository README describes the same functionality as record A (logging scientific computation, checksums on input/output files, logging computational environment); author Gavin Huttley; contains .hgtags file tagging 2021.5.3 and .hgignore, indicating migration from a Mercurial/Bitbucket repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name scitrack, the same author (Gavin Huttley, ANU), and equivalent purpose descriptions (a library for tracking/logging scientific computations).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's Bitbucket URL was not opened (Bitbucket Mercurial repos are largely gone), but the GitHub repo's Mercurial history files and shared authorship/purpose provide sufficient evidence."
+  ],
+  "criterion": 2,
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/HuttleyLab/scitrack",
+      "loaded": true,
+      "final": "https://github.com/HuttleyLab/scitrack",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/HuttleyLab/scitrack",
+      "final": "https://github.com/HuttleyLab/scitrack",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9965,
+    "output_tokens": 615
+  }
+}

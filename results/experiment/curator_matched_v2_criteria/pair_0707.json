@@ -1,0 +1,64 @@
+{
+  "pair_id": "pilon/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to Pilon from the Broad Institute: record A's documentation links to the wiki at github.com/broadinstitute/pilon/wiki, which is the same repository B lists as its homepage and repository. Both describe the same genome assembly improvement/variant detection tool, and the GitHub page confirms Pilon v1.24 by Bruce Walker and Brad Langhorst, matching B's authors.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A field 'Documentation'",
+      "finding": "A links to https://github.com/broadinstitute/pilon/wiki, i.e. the same broadinstitute/pilon GitHub repository listed as B's homepage and repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A 'Description' and B 'Description'",
+      "finding": "Both descriptions describe an automated genome assembly improvement and variant detection tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/broadinstitute/pilon",
+      "finding": "The repository README states 'Pilon is an automated genome assembly improvement and variant detection tool'; contributors are w1bw (Bruce Walker) and bwlang (Brad Langhorst), matching B's listed authors.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A 'Version' (v1.16) and B 'Version' list",
+      "finding": "Version differences (v1.16 vs up to v1.24) are only version differences of the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists its author as 'Unknown (Person)' and its web link (broadinstitute.org/software/pilon/) points elsewhere; neither weakens the match since the shared GitHub repository and matching descriptions are decisive."
+  ],
+  "criterion": 2,
+  "seconds": 11.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/broadinstitute/pilon",
+      "loaded": true,
+      "final": "https://github.com/broadinstitute/pilon",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/broadinstitute/pilon",
+      "final": "https://github.com/broadinstitute/pilon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7500,
+    "output_tokens": 585
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "pair_id": "weeder/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for \"weeder\" explicitly cross-links to the bio.tools record (biotools: weeder) and shares the same modtools homepage (159.149.160.x/modtools), matching version 2.0 and near-identical descriptions of the Weeder motif-discovery tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/weeder/README.html",
+      "finding": "The Bioconda weeder recipe's Links section lists 'biotools: weeder' pointing to https://bio.tools/weeder, and a homepage at http://159.149.160.88/modtools, matching the bio.tools record's web/documentation URLs.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B 'Description' fields",
+      "finding": "Both records describe motif (transcription factor binding site) discovery in coregulated genes, a rewritten release optimized for large ChIP-Seq data, version 2.0, GPL-3.0 license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/weeder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/weeder/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/weeder/README.html",
+      "final": "https://bioconda.github.io/recipes/weeder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6468,
+    "output_tokens": 470
+  }
+}

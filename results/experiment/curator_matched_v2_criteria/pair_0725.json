@@ -1,0 +1,80 @@
+{
+  "pair_id": "plasmidfinder/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a Galaxy wrapper of PlasmidFinder: the name and the description (\"plasmid identification in bacteria\") match the CGE/D TU PlasmidFinder tool described in record A and its repository, and the version string 2.1.6+galaxy1 indicates a Galaxy port of the same upstream tool (criterion 2: same software hosted/distributed separately).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record B name and description",
+      "finding": "Record B is named 'plasmidfinder' and described as 'Plasmid identification in bacteria', matching the purpose of PlasmidFinder in record A (identification of plasmid/plasmid replicons in bacteria).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B version '2.1.6+galaxy1'",
+      "finding": "The '+galaxy' version suffix is the standard convention for a Galaxy wrapper around an upstream tool release, indicating the same underlying software distributed through the Galaxy ToolShed.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "finding": "The PlasmidFinder repository confirms it is the CGE tool for identifying plasmids in sequenced bacterial isolates, distributed via pip/Docker and as a web service, i.e. the tool referenced by record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record B provides no homepage or repository links, so the link to the CGE project is inferred from name, description and version-suffix conventions rather than an explicit URL.",
+    "The CGE service page https://cge.cbs.dtu.dk/services/PlasmidFinder/ was unavailable when accessed."
+  ],
+  "criterion": 2,
+  "seconds": 18.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "loaded": true,
+      "final": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://cge.cbs.dtu.dk/services/PlasmidFinder/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://cge.cbs.dtu.dk/services/PlasmidFinder/"
+    },
+    {
+      "requested": "https://cge.cbs.dtu.dk/services/PlasmidFinder/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "final": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cge.cbs.dtu.dk/services/PlasmidFinder/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://cge.cbs.dtu.dk/services/PlasmidFinder/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7112,
+    "output_tokens": 924
+  }
+}

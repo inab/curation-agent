@@ -1,0 +1,85 @@
+{
+  "pair_id": "pybedtools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe pybedtools, the Python wrapper/extension for BEDTools. Record A's PyPI page and B's GitHub repository both resolve to the daler/pybedtools project, whose README confirms it is \"Python wrapper--and more--for BEDTools,\" matching both descriptions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A describes 'python extension to BEDTools' allowing use of all BEDTools programs from Python, with PyPI link https://pypi.python.org/pypi/pybedtools",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and download URLs",
+      "finding": "B identifies the daler/pybedtools GitHub repository and a PyPI sdist for pybedtools, with descriptions matching A's ('Wraps BEDTools for use in Python')",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/daler/pybedtools (README)",
+      "finding": "The repository README describes pybedtools as 'Python wrapper--and more--for BEDTools', consistent with both records' descriptions of wrapping/extending BEDTools from Python",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/daler/pybedtools (LICENSE.txt commit history)",
+      "finding": "The project moved to MIT license at v0.9, explaining the license discrepancy between records (A: GPL-2.0, B: MIT)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The PyPI page linked in record A was inaccessible during this check, but record B includes PyPI distribution URLs and matching project descriptions that corroborate the identity."
+  ],
+  "seconds": 26.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pypi.python.org/pypi/pybedtools",
+      "loaded": true,
+      "final": "https://pypi.org/project/pybedtools/",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.python.org/pypi/pybedtools",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/daler/pybedtools",
+      "loaded": true,
+      "final": "https://github.com/daler/pybedtools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.python.org/pypi/pybedtools",
+      "final": "https://pypi.org/project/pybedtools/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/daler/pybedtools",
+      "final": "https://github.com/daler/pybedtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11677,
+    "output_tokens": 623
+  }
+}

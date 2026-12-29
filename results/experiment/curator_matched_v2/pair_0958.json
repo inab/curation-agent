@@ -1,0 +1,69 @@
+{
+  "pair_id": "spine/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe entirely different software projects that merely share the \"spine\" name: A identifies SPINE (Saturated Programmable INsertion Engineering), a Python tool for protein domain insertion library design at github.com/schmidt-lab/SPINE, while B identifies Spine by Egon Ozer, a Perl tool for identifying conserved bacterial core genomes at github.com/egonozer/Spine.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/schmidt-lab/SPINE",
+      "finding": "SPINE (schmidt-lab) is 'Saturated Programmable INsertion Engineering', a Python script generating oligo libraries and PCR primers for programmed protein domain insertion, MIT licensed, matching record A's description and web link.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/egonozer/Spine",
+      "finding": "Spine (egonozer) is 'a program for identification of the conserved core genome of bacteria and other small genome organisms', written in Perl, GPL-3.0 licensed, matching record B's repository, description, and license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B",
+      "finding": "Records share only the name 'spine'; they differ in repositories (schmidt-lab/SPINE vs egonozer/Spine), licenses (MIT vs GPL-3.0), and functionality (protein domain insertion mutagenesis vs bacterial core genome identification).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/schmidt-lab/SPINE",
+      "loaded": true,
+      "final": "https://github.com/schmidt-lab/SPINE",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/egonozer/Spine",
+      "loaded": true,
+      "final": "https://github.com/egonozer/Spine",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/schmidt-lab/SPINE",
+      "final": "https://github.com/schmidt-lab/SPINE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/egonozer/Spine",
+      "final": "https://github.com/egonozer/Spine",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10813,
+    "output_tokens": 494
+  }
+}

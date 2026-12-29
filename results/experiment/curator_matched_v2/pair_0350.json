@@ -1,0 +1,61 @@
+{
+  "pair_id": "gemi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a PCR primer/probe design tool for PCR and Sanger sequencing (2012 publication, SourceForge), while record B's GitHub repository confirms GeMI is a transformer-based Genomic Metadata Integration web tool for extracting structured tables from GEO metadata, developed by a Politecnico di Milano team. Despite the shared name \"gemi\"/\"GeMI\", the functionality, authors, and hosting differ entirely.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and links",
+      "finding": "A is 'Gemi', a bioinformatics tool to design PCR primers and probes, tied to a 2012 SourceForge project and the publication 'Gemi: PCR primers prediction from multiple alignments'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository https://github.com/armando2603/GeMI",
+      "finding": "B is GeMI, described as an 'Interactive interface for transformer-based Genomic Metadata Integration' with authors from Politecnico di Milano / ELIXIR-ITA, hosted on GitHub.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/armando2603/GeMI README",
+      "finding": "The GitHub README confirms GeMI is the 'Genomic Metadata Integration tool' that extracts structured tables from Gene Expression Omnibus experiment metadata, a completely different purpose from PCR primer design.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A publication (PMID 23316117, 2012) vs Record B authors and repository dates",
+      "finding": "A's tool dates to a 2012 publication with no overlap in authors (e.g., Bernasconi, Carman, Serna Garcia, Leone) associated with B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/armando2603/GeMI",
+      "loaded": true,
+      "final": "https://github.com/armando2603/GeMI",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/armando2603/GeMI",
+      "final": "https://github.com/armando2603/GeMI",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5884,
+    "output_tokens": 608
+  }
+}

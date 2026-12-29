@@ -1,0 +1,87 @@
+{
+  "pair_id": "audocker/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe AUDocker, a GUI for AutoDock Vina for continuous virtual screening with resumption after accidental shutdowns, with identical descriptions. Record B's documentation link (Manual for AU DOCKER.pdf) points directly to the SourceForge project audocker that record A identifies, confirming both records refer to the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records use the name 'AUDocker' and give effectively identical descriptions: a GUI for AutoDock Vina that virtual-screens huge numbers of ligands continuously and resumes work after accidental shutdowns.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B documentation field",
+      "finding": "Record B's documentation URL (https://sourceforge.net/projects/audocker/files/Manual%20for%20AU%20DOCKER.pdf/download) is hosted within the SourceForge project 'audocker', the same project named in record A's web/repository/download fields.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/audocker",
+      "finding": "The SourceForge project page for AUDocker (brought by 'sdisau', registered 2011-05-01) confirms the project exists with the same summary text, and links its 'AUDocker Web Site' to https://audocker.sourceforge.io/, which is record A's web address.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sdisau.blogspot.kr/2011/04/audocker-10-easy-tool-for-virtual.html",
+      "finding": "Record B's web link is a blog by 'sdisau' (the same maintainer account as the SourceForge project) announcing AUDocker 1.0, tying record B to the sdisau-maintained AUDocker project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 19.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://audocker.sourceforge.io/",
+      "loaded": true,
+      "final": "https://audocker.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://audocker.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/audocker/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/audocker",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/audocker",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/audocker",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/audocker/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://audocker.sourceforge.io/",
+      "final": "https://audocker.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/audocker",
+      "final": "https://sourceforge.net/projects/audocker",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7940,
+    "output_tokens": 598
+  }
+}

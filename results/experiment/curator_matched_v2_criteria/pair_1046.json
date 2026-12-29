@@ -1,0 +1,48 @@
+{
+  "pair_id": "trimmomatic/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Trimmomatic with identical name and description, and both point to the same usadellab.org project page; record B is just the Galaxy/bioconda distribution of the same tool with overlapping version lists (A's 0.36 falls within B's 0.32–1.1 range).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Web / B.Web",
+      "finding": "Both records link to the same official Trimmomatic homepage at usadellab.org",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Identical description: 'A flexible read trimming tool for Illumina NGS data.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Version / B.Version",
+      "finding": "A lists version 0.36 while B lists versions 0.32 through 1.1, including 0.36; version differences do not indicate distinct software",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Web (usegalaxy.eu tool_id)",
+      "finding": "B's Galaxy toolshed entries wrap the same Trimmomatic tool from the same upstream project",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "usadellab.org links were not opened; however, the shared homepage, name, description and overlapping versions are sufficient evidence on their own."
+  ],
+  "criterion": 2,
+  "seconds": 6.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 3499,
+    "output_tokens": 422
+  }
+}

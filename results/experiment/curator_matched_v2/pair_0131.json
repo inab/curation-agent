@@ -1,0 +1,79 @@
+{
+  "pair_id": "ccat/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes C-CAT, a web-based clinical mortality-risk prediction tool for gastrointestinal malignancies hosted at Japan's National Cancer Center, while record B's bioconda recipe confirms CCAT (v3.0) is a ChIP-seq peak-analysis package with negative control from A-STAR/NUS (doi:10.1093/bioinformatics/btq128). These are entirely different software with unrelated functionality, authors, and websites.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and Web field",
+      "finding": "A identifies C-CAT as a mortality risk prediction model for gastrointestinal malignancy patients, a web application at ncc.go.jp (National Cancer Center, Japan); author Rei Suzuki.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and links",
+      "finding": "B identifies CCAT v3.0, a ChIP-seq analysis package with negative control, hosted at cmb.gis.a-star.edu.sg and distributed via bioconda/NUS.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ccat/README.html",
+      "finding": "Bioconda recipe confirms CCAT is the ChIP-seq analysis package (bio.tools: CCAT, doi:10.1093/bioinformatics/btq128), with no relation to cancer mortality prediction or NCC Japan.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The C-CAT web page (https://www.ncc.go.jp/en/c_cat/about/index.html) was inaccessible, so A's description could not be confirmed against its source, but the recorded descriptions, authors, and websites are fully disjoint."
+  ],
+  "seconds": 16.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.ncc.go.jp/en/c_cat/about/index.html",
+      "loaded": true,
+      "final": "https://www.ncc.go.jp/en/c_cat/about/index.html",
+      "status": 404
+    },
+    {
+      "requested": "https://www.ncc.go.jp/en/c_cat/about/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/ccat/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ccat/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.ncc.go.jp/en/c_cat/about/index.html",
+      "final": "https://www.ncc.go.jp/en/c_cat/about/index.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ccat/README.html",
+      "final": "https://bioconda.github.io/recipes/ccat/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4940,
+    "output_tokens": 594
+  }
+}

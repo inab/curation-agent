@@ -1,0 +1,100 @@
+{
+  "pair_id": "shapeit/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is SHAPEIT, a haplotype-phasing/genotype-imputation tool from Delaneau, Zagury and Marchini (Oxford/CNAM), while record B is Silicos IT's Shape-it, a cheminformatics tool for aligning molecular shapes against a database of molecules (LGPL, depends on Open Babel). Despite the similar names, they are unrelated projects with entirely different purposes, authors and websites.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / A web",
+      "finding": "SHAPEIT is a fast and accurate method for estimation of haplotypes (phasing) from genotype or sequencing data, developed by Delaneau, Zagury and Marchini and hosted at mathgen.stats.ox.ac.uk.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html",
+      "finding": "The SHAPEIT homepage confirms it infers haplotypes from SNP genotypes, is tied to CNAM/Oxford authors and genetics publications (Nat Methods), with academic-use licensing.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description / B web",
+      "finding": "The bioconda shape_it package is 'Shape alignment against a database of molecules', homepage on silicos-it.be, LGPL license, version 1.0.1.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "finding": "The Bioconda recipe page confirms the Silicos IT origin and shows the package depends on openbabel, consistent with a cheminformatics shape-alignment tool, not a genetics tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Silicos IT homepage and the SHAPEIT publication links were not fully verifiable beyond the retrieved pages, but the descriptions, dependencies and authorship already unambiguously distinguish the two tools."
+  ],
+  "criterion": 1,
+  "seconds": 21.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://silicos-it.be.s3-website-eu-west-1.amazonaws.com/software/shape-it/1.0.1/shape-it.html",
+      "loaded": true,
+      "final": "http://silicos-it.be.s3-website-eu-west-1.amazonaws.com/software/shape-it/1.0.1/shape-it.html",
+      "status": 404
+    },
+    {
+      "requested": "http://silicos-it.be.s3-website-eu-west-1.amazonaws.com/software/shape-it/1.0.1/shape-it.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html",
+      "loaded": true,
+      "final": "https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://silicos-it.be.s3-website-eu-west-1.amazonaws.com/software/shape-it/1.0.1/shape-it.html",
+      "final": "http://silicos-it.be.s3-website-eu-west-1.amazonaws.com/software/shape-it/1.0.1/shape-it.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html",
+      "final": "https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "final": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 22806,
+    "output_tokens": 864
+  }
+}

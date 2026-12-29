@@ -1,0 +1,83 @@
+{
+  "pair_id": "cryfa/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Cryfa, the genomic-data encryption/compaction tool by Morteza Hosseini (with Diogo Pratas): record A points to github.com/cobilab/cryfa, record B to github.com/smortezah/cryfa, which GitHub shows is a fork of cobilab/cryfa by the same author. B's own download URL even points to the cobilab/cryfa tag archive, tying both records to the same project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description/license/author fields",
+      "finding": "A identifies 'cryfa', a GPL-3.0 secure encryption tool for genomic data by Morteza Hosseini, web page github.com/cobilab/cryfa",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description/license/author fields",
+      "finding": "B identifies 'cryfa', a GPL3 secure encryption tool for genomic data, with repository github.com/smortezah/cryfa and authors Morteza Hosseini and Diogo Pratas",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smortezah/cryfa",
+      "finding": "The smortezah/cryfa repository is explicitly marked as 'forked from cobilab/cryfa' and is a fork of it; both are the Cryfa encryption tool with identical README content, citation (Hosseini, Pratas, Pinho, Bioinformatics 2018) and GPL-3.0 license",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cobilab/cryfa",
+      "finding": "The cobilab/cryfa repository (linked by A) contains the same Cryfa software with the same citation and contributors smortezah (Morteza Hosseini) and pratas (Diogo Pratas)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Download field",
+      "finding": "B's download URL is https://github.com/cobilab/cryfa/archive/refs/tags/v20.04.tar.gz, i.e. the same upstream project A references, confirming both records point to the same software lineage",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version while B lists version 20.04, but version mismatch alone does not distinguish the entities"
+  ],
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cobilab/cryfa",
+      "loaded": true,
+      "final": "https://github.com/cobilab/cryfa",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/smortezah/cryfa",
+      "loaded": true,
+      "final": "https://github.com/smortezah/cryfa",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cobilab/cryfa",
+      "final": "https://github.com/cobilab/cryfa",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/smortezah/cryfa",
+      "final": "https://github.com/smortezah/cryfa",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13602,
+    "output_tokens": 845
+  }
+}

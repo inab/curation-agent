@@ -1,0 +1,51 @@
+{
+  "pair_id": "spark/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies SPar-K, a K-means-based clustering tool for signal vectors by Romain Groux (EPFL), while record B identifies SPARK-X, a spatial transcriptomics tool from the xzhoulab (Sun/Zhu/Zhou). They are entirely different software projects despite the superficially similar names.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository field",
+      "finding": "A points to https://github.com/romaingroux/SPar-K, a modified K-means clustering algorithm for signal vectors",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A's authors are Romain Groux and Philipp Bucher (EPFL)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B points to https://github.com/xzhoulab/SPARK, SPARK-X, a plug-in for spatial expression pattern detection in spatial transcriptomics",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B's authors are Shiquan Sun, Jiaqiang Zhu, and Xiang Zhou — none overlap with A's authors",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B descriptions",
+      "finding": "Functionality differs: A is a general K-means signal clustering tool; B is a non-parametric spatial expression pattern detection tool for large spatial transcriptomic studies",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 6.3,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2337,
+    "output_tokens": 450
+  }
+}

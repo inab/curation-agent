@@ -1,0 +1,77 @@
+{
+  "pair_id": "solexatools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the SolexaTools project: record A is the deprecated SourceForge project that redirects to SeqWare, and record B is the bio.tools record for solexatool that points to the SeqWare GitHub organization maintained by Brian O'Connor, the same person named as author in B and copyright holder in SeqWare's README — confirming both describe the same SolexaTools/SeqWare software lineage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A states SolexaTools is deprecated and 'becoming the SeqWare project', redirecting code and documentation to seqware.sourceforge.net",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/labels fields",
+      "finding": "B's web link is the SeqWare GitHub organization and its label is 'SolexaTools', tying the solexatools name to the SeqWare project",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SeqWare/seqware/blob/develop/README.md",
+      "finding": "SeqWare README lists 'Copyright 2008-2015 Brian D O'Connor, OICR, UNC, and Nimbus Informatics', matching record B's author 'SeqWare Support (briandoconnor@gmail.com)'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A and B share the name solexatool/solexatools and both point to SeqWare resources (seqware.sourceforge.net / seqware GitHub)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page (https://sourceforge.net/projects/solexatool) was not directly retrieved; the connection relies on the record's own description text and the SeqWare GitHub presence"
+  ],
+  "seconds": 18.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/SeqWare",
+      "loaded": true,
+      "final": "https://github.com/SeqWare",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/SeqWare/seqware/blob/develop/README.md",
+      "loaded": true,
+      "final": "https://github.com/SeqWare/seqware/blob/develop/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/SeqWare",
+      "final": "https://github.com/SeqWare",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/SeqWare/seqware/blob/develop/README.md",
+      "final": "https://github.com/SeqWare/seqware/blob/develop/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8904,
+    "output_tokens": 821
+  }
+}

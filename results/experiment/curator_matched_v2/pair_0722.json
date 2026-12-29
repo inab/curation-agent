@@ -1,0 +1,64 @@
+{
+  "pair_id": "planttribesgenefamilyphylogenybuilder/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records carry the identical module name plant_tribes_gene_family_phylogeny_builder, and the PlantTribes GitHub repository (which record A points to) documents a GeneFamilyPhylogenyBuilder pipeline distributed as the bioconda module plant_tribes_gene_family_phylogeny_builder (including v1.0.4 via quay.io/biocontainers). Record B, a Galaxy tool metadata entry with the same name and a matching description (\"builds phylogenetic trees of aligned orthologous gene family\"), is a Galaxy wrapper/interface to that same pipeline.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/repository fields",
+      "finding": "Record A is the bioconda recipe for plant_tribes_gene_family_phylogeny_builder v1.0.4, sourced from https://github.com/dePamphilis/PlantTribes.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description fields",
+      "finding": "Record B names the tool plant_tribes_gene_family_phylogeny_builder and describes it as building phylogenetic trees of aligned orthologous gene family clusters.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes (README)",
+      "finding": "The repository documents the GeneFamilyPhylogenyBuilder pipeline, built from aligned orthologous gene families, and explicitly identifies the bioconda/singularity module name plant_tribes_gene_family_phylogeny_builder (e.g., docker://quay.io/biocontainers/plant_tribes_gene_family_phylogeny_builder:1.0.4), matching both records' name and version 1.0.4.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes (contributors)",
+      "finding": "Contributor gregvonkuster (Greg Von Kuster, a Galaxy team member) contributes to PlantTribes, consistent with a Galaxy toolshed wrapper (record B) being part of this project's distribution.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a repository URL or documentation link, so the exact Galaxy toolshed wrapper entry could not be directly inspected to confirm it wraps the PlantTribes pipeline rather than a similarly named tool.",
+    "Version numbers differ (A: 1.0.4; B: 1.0.3.0), which alone neither supports nor contradicts identity."
+  ],
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8759,
+    "output_tokens": 1280
+  }
+}

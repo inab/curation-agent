@@ -1,0 +1,71 @@
+{
+  "pair_id": "snakemake/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify Snakemake, the workflow management system by Johannes Köster and collaborators. A's documentation URL (snakemake.readthedocs.io) is the official Snakemake docs, which explicitly links to the GitHub repository (github.com/snakemake/snakemake), the homepage (snakemake.github.io), and the bioconda recipe referenced in B, tying both records to the same project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "finding": "A's documentation link is the official Snakemake docs, which link to https://github.com/snakemake/snakemake, https://snakemake.github.io, and https://bioconda.github.io/recipes/snakemake/README.html — all URLs given in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://snakemake.github.io/",
+      "finding": "B's homepage confirms Snakemake is the workflow management system, MIT licensed, with repository under github.com/snakemake, matching B's metadata.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records give matching descriptions of Snakemake as a workflow engine/management system with a Python-style DSL; names and label 'snakemake' agree.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists version as None and lacks explicit repository/author links; the connection is made via its readthedocs documentation URL, which resolves to the same project as record B's GitHub repository and homepage."
+  ],
+  "seconds": 69.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "loaded": true,
+      "final": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://snakemake.github.io/",
+      "loaded": true,
+      "final": "https://snakemake.github.io/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "final": "https://snakemake.readthedocs.io/en/stable/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://snakemake.github.io/",
+      "final": "https://snakemake.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 18440,
+    "output_tokens": 603
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "pair_id": "rnaz/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RNAz, the University of Vienna TBI tool for detecting functional RNA secondary structures in multiple sequence alignments; record B's web/homepage points to tbi.univie.ac.at/software/RNAz (the same Vienna group as A's web server) and its GitHub repository describes the exact same purpose.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description and web field",
+      "finding": "A describes detection of functional RNA secondary structures in MSAs based on thermodynamic stability and structural conservation, hosted at rna.tbi.univie.ac.at.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ViennaRNA/RNAz",
+      "finding": "The ViennaRNA/RNAz repository README describes the identical tool: 'RNAz detects stable and conserved RNA secondary structures in multiple sequence alignments', with the same Vienna TBI affiliation and contact (tbi.univie.ac.at).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ViennaRNA/RNAz (homepage field)",
+      "finding": "The repository's homepage is www.tbi.univie.ac.at/software/RNAz/, matching record B's web link and the same TBI group as record A's contact email (rna@tbi.univie.ac.at).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists 'Unlicense' license while record B lists 'MIT-like', and A's exact version is unknown; these are minor metadata differences likely reflecting how sources record the RNAz license."
+  ],
+  "criterion": 2,
+  "seconds": 11.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ViennaRNA/RNAz",
+      "loaded": true,
+      "final": "https://github.com/ViennaRNA/RNAz",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ViennaRNA/RNAz",
+      "final": "https://github.com/ViennaRNA/RNAz",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11141,
+    "output_tokens": 510
+  }
+}

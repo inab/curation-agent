@@ -1,0 +1,83 @@
+{
+  "pair_id": "planttribesgenefamilyclassifier/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the PlantTribes GeneFamilyClassifier pipeline. Record A's bioconda recipe links directly to the dePamphilis/PlantTribes repository, whose README describes the GeneFamilyClassifier pipeline that \"classifies gene sequences into pre-computed orthologous plant gene family clusters\" — verbatim matching record B's description — and B's name/label (plant_tribes_gene_family_classifier / GeneFamilyClassifier) correspond to that same pipeline module, with version (1.0.2, 1.0.4) falling in the PlantTribes release lineage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, version 1.0.4, GPLv3 license, repository)",
+      "finding": "Record A is the Bioconda recipe for plant_tribes_gene_family_classifier, version 1.0.4, GPL v3, pointing to the dePamphilis/PlantTribes repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes (README)",
+      "finding": "The PlantTribes repository README lists 'GeneFamilyClassifier pipeline' as one of its pipelines and states PlantTribes 'classifies gene sequences into pre-computed orthologous plant gene family clusters', matching record B's description word-for-word; it is GPL v3 with releases including v1.0.4.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plant_tribes_gene_family_classifier/README.html",
+      "finding": "The Bioconda recipe page for plant_tribes_gene_family_classifier lists versions including 1.0.2-0/1.0.2-1 and 1.0.4, confirming both record versions belong to the same package's version history.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, label GeneFamilyClassifier, description)",
+      "finding": "Record B's Galaxy toolshed metadata uses the identical module name 'plant_tribes_gene_family_classifier' and the label 'GeneFamilyClassifier', with a description matching the PlantTribes GeneFamilyClassifier pipeline function.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes (contributors: gregvonkuster, Huiting120)",
+      "finding": "The PlantTribes repository's contributors include Greg Von Kuster and Huiting Zhang, who are Galaxy Project-affiliated maintainers, consistent with the Galaxy toolshed wrapper record for the same pipeline.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no direct repository or homepage URL, so the connection rests on the identical module name, matching description, and version lineage rather than an explicit cross-reference."
+  ],
+  "seconds": 20.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/plant_tribes_gene_family_classifier/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/plant_tribes_gene_family_classifier/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/plant_tribes_gene_family_classifier/README.html",
+      "final": "https://bioconda.github.io/recipes/plant_tribes_gene_family_classifier/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10191,
+    "output_tokens": 1086
+  }
+}

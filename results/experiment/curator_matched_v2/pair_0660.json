@@ -1,0 +1,83 @@
+{
+  "pair_id": "panacus/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool: record A's web link is the Bioconda panacus recipe README, which is the same recipe record B documents and distributes, and the underlying GitHub repositories (marschall-lab/panacus and codialab/panacus) host the same Rust-based pangenome counting tool with matching description, MIT license, and bio.tools-style functionality. The codialab README confirms panacus computes statistics for GFA-formatted pangenome graphs and is installed via the bioconda channel, tying both records to the identical software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "A points to https://bioconda.github.io/recipes/panacus/README.html, the Bioconda recipe for panacus.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Documentation field",
+      "finding": "B's documentation URL is the same Bioconda recipe README (https://bioconda.github.io/recipes/panacus/README.html), linking both records to one distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/panacus/README.html",
+      "finding": "The Bioconda recipe page identifies panacus as a tool for computing counting statistics for GFA files, MIT-licensed, with homepage codialab/panacus — matching both records' descriptions and license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marschall-lab/panacus (resolved to codialab/panacus)",
+      "finding": "The panacus GitHub repository implements a counting tool for pangenome graphs in Rust, MIT-licensed, installable from the bioconda channel, with contributors matching B's author list (Doerr, Parmigiani, Heringer, sharkLoc, CharlesCNorton).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B repositories/versions",
+      "finding": "A describes panacus as a Rust open-source tool for pangenome graph counting statistics available via Bioconda; B lists the same software with matching repos, MIT license, and version history.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository, but the shared Bioconda recipe page and matching functionality/license fully connect it to B's repositories."
+  ],
+  "seconds": 18.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/panacus/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/panacus/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/marschall-lab/panacus",
+      "loaded": true,
+      "final": "https://github.com/codialab/panacus",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/panacus/README.html",
+      "final": "https://bioconda.github.io/recipes/panacus/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/marschall-lab/panacus",
+      "final": "https://github.com/codialab/panacus",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10140,
+    "output_tokens": 789
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pair_id": "ucscmaffilter/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the UCSC mafFilter utility from the Kent tools (userApps/kentSrc), distributed via Bioconda (A) and Galaxy (B). The Bioconda recipe page for ucsc-maffilter lists version 377 and 482, matching A's version 377 and B's version 482+galaxy0 (the \"+galaxy0\" suffix is a Galaxy wrapper revision, upstream kent version 377/482 are both kent-utils releases of the same tool). The tool differ only in packaging/distribution channel (Bioconda conda package vs Galaxy toolshed wrapper), but are the same underlying software entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Name ucsc-maffilter, version 377, from bioconda_recipes, homepage http://hgdownload.cse.ucsc.edu/admin/exe/, download userApps.v377.src.tgz, description 'Filter out maf files'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Name ucsc_maffilter with label mafFilter and version 482+galaxy0",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "finding": "Bioconda recipe for ucsc-maffilter show versions 377-0, 377-1, 377-2, 377-3, ..., 482-0, 502-0",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "finding": "Bioconda recipe ucsc-maffilter version 482-0 matches B's upstream version 482; A's version 377 is also present in the recipe list",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ucscGenomeBrowser/kent",
+      "finding": "Bioconda README links mafFilter to the UCSC Kent tools source at github.com/ucscGenomeBrowser/kent (documentation 'ucscGenomeBrowser/kent')",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Galaxy wrapper version 482+galaxy0 could not be independently confirmed since no Galaxy tool metadata URL were accessible; only name/version from the supplied galaxy_metadata record were used"
+  ],
+  "seconds": 257.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4961,
+    "output_tokens": 1020
+  }
+}

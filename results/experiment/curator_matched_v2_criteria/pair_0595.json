@@ -1,0 +1,64 @@
+{
+  "pair_id": "msdb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (msdb) is a bacterial microsatellite/MLVA database associated with minisatellites.u-psud.fr, while record B (msdb_h) is a human musculoskeletal expression atlas (MSdb, msdb.org.cn) from the WanluLiuLab at Zhejiang University — completely different purposes, websites, and research groups that merely share an MSDB acronym.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes microsatellite/MLVA databases and MICAS analysis server for bacterial microsatellites",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and website",
+      "finding": "B describes an integrated expression atlas of the human musculoskeletal system hosted at msdb.org.cn",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wanluliuLab/MSdb",
+      "finding": "The GitHub repository for B is a Python project under WanluLiuLab, unrelated to A's microsatellite database; B's authors (Ouyang, Wanlu Liu, Zhejiang University) share no overlap with A's Paris-Sud microsatellite group",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "A's homepage is minisatellites.u-psud.fr, a different site and domain from B's msdb.org.cn",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's homepage (minisatellites.u-psud.fr) was not opened, but the metadata descriptions are decisive on their own."
+  ],
+  "criterion": 1,
+  "seconds": 11.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/wanluliuLab/MSdb",
+      "loaded": true,
+      "final": "https://github.com/wanluliuLab/MSdb",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/wanluliuLab/MSdb",
+      "final": "https://github.com/wanluliuLab/MSdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5427,
+    "output_tokens": 602
+  }
+}

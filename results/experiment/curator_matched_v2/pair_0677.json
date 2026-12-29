@@ -1,0 +1,63 @@
+{
+  "pair_id": "pbsim/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify pbsim version 1.0.3, a PacBio read simulator, and point to the same upstream Google Code project (A's code.google.com/p/pbsim/ is the pre-archival form of B's code.google.com/archive/p/pbsim homepage); the bioconda recipe page independently confirms the name, version series (1.0.3-x), and that the package simulates PacBio reads.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A and Record B",
+      "finding": "Both records name the software 'pbsim' at version 1.0.3 and describe it as a PacBio read simulator.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Web: https://code.google.com/p/pbsim/' and Record B 'Web: https://code.google.com/archive/p/pbsim'",
+      "finding": "A's project URL is the live form of the same Google Code project that B lists as its homepage in archived form, tying both to the same upstream repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "finding": "The Bioconda recipe page (B's documentation) confirms the package 'pbsim' simulates PacBio reads, lists homepage code.google.com/archive/p/pbsim, and shows version series 1.0.3-x, matching A's version 1.0.3 and description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Documentation: https://academic.oup.com/bioinformatics/article/29/1/119/273243'",
+      "finding": "A links the Bioinformatics 2013 paper for PBSIM, consistent with the tool's documented identity as the PacBio read simulator published with that paper.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists the author as 'Unknown (Person)'; the Google Code project pages are archived/inaccessible in their original live form, so authorship could not be independently verified."
+  ],
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "final": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4811,
+    "output_tokens": 697
+  }
+}

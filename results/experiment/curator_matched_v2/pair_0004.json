@@ -1,0 +1,92 @@
+{
+  "pair_id": "aarnetfilesender/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records carry the distinctive name \"aarnet_filesender\" and label \"AARNet FileSender\"; A describes the AARNet FileSender web application at filesender.aarnet.edu.au (confirmed by the live AARNet pages), and B is the Galaxy packaging of the same software, indicated by version 3.0.0+galaxy3 where \"3.0.0\" matches the FileSender release series and \"+galaxy3\" denotes a Galaxy build. This is an inference from corroborating, distinctive details, as B itself has no description or repository link to verify directly.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A fields: name=aarnet_filesender, label='AARNet FileSender', web=https://filesender.aarnet.edu.au/",
+      "finding": "Record A identifies the AARNet FileSender web application for secure large-file transfer, hosted at filesender.aarnet.edu.au.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B fields: name=aarnet_filesender, label='AARNet FileSender', version=3.0.0+galaxy3",
+      "finding": "Record B uses the same distinctive identifier and label, and its version follow the FileSender release series (3.0.0) with a Galaxy build suffix, indicating a Galaxy distribution of the same AARNet FileSender software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://filesender.aarnet.edu.au/",
+      "finding": "The AARNet FileSender service homepage, confirming the web application identified by record A exists at the given URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.aarnet.edu.au/filesender",
+      "finding": "AARNet product page describing FileSender as a secure large-file transfer web application for research and education, with API support noted.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No repository, documentation, or tool-shed URL for record B was available to confirm the Galaxy package contents; the connection rests on the distinctive shared name/label and version pattern.",
+    "Record A's author field is 'Unknown', and B provides no author or description fields for cross-checking."
+  ],
+  "seconds": 64.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://filesender.aarnet.edu.au/",
+      "loaded": true,
+      "final": "https://filesender.aarnet.edu.au/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.aarnet.edu.au/filesender",
+      "loaded": true,
+      "final": "https://www.aarnet.edu.au/filesender",
+      "status": 200
+    },
+    {
+      "requested": "https://www.aarnet.edu.au/news-events?productService=90863",
+      "loaded": true,
+      "final": "https://www.aarnet.edu.au/news-events?productService=90863",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://filesender.aarnet.edu.au/",
+      "final": "https://filesender.aarnet.edu.au/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.aarnet.edu.au/filesender",
+      "final": "https://www.aarnet.edu.au/filesender",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.aarnet.edu.au/news-events?productService=90863",
+      "final": "https://www.aarnet.edu.au/news-events?productService=90863",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16054,
+    "output_tokens": 2492
+  }
+}

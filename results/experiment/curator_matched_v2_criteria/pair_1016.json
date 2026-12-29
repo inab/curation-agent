@@ -1,0 +1,79 @@
+{
+  "pair_id": "tefinder/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records carry the tool name \"te_finder\"/\"TEfinder\" and describe the same purpose (finding transposable element insertions in genomes). The bioconda record points to the URGI/INRAE TE_finder project, and the Galaxy toolsheed record is a wrapper-style entry (\"+galaxy1\" suffix) with matching name and purpose, so both distribute the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "Bioconda record 'tefinder' version 2.32, 'Programs for transposable element search and annotation in large eukaryotic genome sequence'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name/description/labels",
+      "finding": "Galaxy record 'te_finder' (label TEfinder), 'Transposable element insertions finder', version 1.0.1+galaxy1",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder",
+      "finding": "The TE_finder project at INRAE URGI is 'A suite of C++ programs developed for transposable element search and their annotation in large eukaryotic genome sequence. A part of the REPET package.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "finding": "The bioconda tefinder recipe points to the same forge.inrae TE_finder project, confirming the underlying tool behind record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed entry for record B could not be opened directly, so the wrapped tool's homepage/repository is not confirmed from the B side",
+    "B's version 1.0.1+galaxy1 could not be mapped to a specific TE_finder release, so the exact version lineage is unverified"
+  ],
+  "criterion": 2,
+  "seconds": 37.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://forgemia.inra.fr/urgi-anagen/te_finder",
+      "loaded": true,
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://forgemia.inra.fr/urgi-anagen/te_finder",
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "final": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6479,
+    "output_tokens": 1826
+  }
+}

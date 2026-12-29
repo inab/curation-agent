@@ -1,0 +1,64 @@
+{
+  "pair_id": "helixer/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Helixer, the deep-learning gene annotation tool, and record A's link points to the Helixer repository whose README explicitly notes a Galaxy ToolShed installation of Helixer for inference, matching record B's Galaxy wrapper. The GitHub link also redirected from weberlab-hhu to usadellab, showing the repository was moved/renamed but is the same project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "Record A links to https://github.com/weberlab-hhu/Helixer with description 'Deep Learning to predict gene annotations', GPL-3.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B metadata",
+      "finding": "Record B is a Galaxy ToolShed wrapper 'helixer' for 'Gene calling', versions 0.3.2+galaxy1 and 0.3.6+galaxy0, matching Helixer's 0.3.x releases.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/weberlab-hhu/Helixer (redirects to https://github.com/usadellab/Helixer)",
+      "finding": "The link from record A resolves to the current Helixer repository, confirming the repo moved from weberlab-hhu to usadellab but is the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/usadellab/Helixer README",
+      "finding": "The README states 'There is also a Galaxy installation of Helixer' under Galaxy ToolShed, and describes Helixer as a deep learning tool for structural genome annotation (gene calling).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no direct URL back to the Helixer repository, but the versioning scheme (0.3.x+galaxy) and description match Helixer's releases."
+  ],
+  "criterion": 2,
+  "seconds": 12.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/weberlab-hhu/Helixer",
+      "loaded": true,
+      "final": "https://github.com/usadellab/Helixer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/weberlab-hhu/Helixer",
+      "final": "https://github.com/usadellab/Helixer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10393,
+    "output_tokens": 649
+  }
+}

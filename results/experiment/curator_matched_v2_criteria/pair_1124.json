@@ -1,0 +1,72 @@
+{
+  "pair_id": "yara/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Yara aligner from the SeqAn project with identical descriptions (\"Yara is an exact tool for aligning DNA sequencing reads to reference genomes\"), differing only in version (0.9.6 vs 1.0.x), which is not a reason to consider them different.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's description is 'Yara is an exact tool for aligning DNA sequencing reads to reference genomes'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B's description is identical: 'Yara is an exact tool for aligning DNA sequencing reads to reference genomes'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository/license URLs",
+      "finding": "B's repository and license point to github.com/seqan/seqan, apps/yara, the same SeqAn project that record A's seqan.de/yara homepage belongs to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web/documentation links",
+      "finding": "A's links point to www.seqan.de/yara and www.seqan.de/apps/yara, consistent with the SeqAn-hosted Yara tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The README link https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst could not be opened to directly confirm the tool' documentation."
+  ],
+  "criterion": 3,
+  "seconds": 10.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "loaded": true,
+      "final": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "final": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4443,
+    "output_tokens": 508
+  }
+}

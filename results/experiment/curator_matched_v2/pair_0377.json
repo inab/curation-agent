@@ -1,0 +1,107 @@
+{
+  "pair_id": "gotohscan/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the GotohScan search tool: the names, version 2.0, and near-identical descriptions match, and B's download URLs (GotohScan tarballs under bioinf.uni-leipzig.de/Software/GotohScan/) point to the exact software directory given as A's website. This is a corroborating match inferred from shared distinctive details rather than a directly documented cross-reference.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A 'Name'/'Version' and B 'Name'/'Version'",
+      "finding": "Both records use the name gotohscan and list version 2.0 (B also lists 1.3, an earlier version).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A 'Description' and B 'Description'",
+      "finding": "Descriptions are essentially identical: search tool finding shorter sequences (genes) in large database sequences via semi-global alignments with the Gotoh algorithm.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A 'Web' vs B 'Download'",
+      "finding": "B's tarball download URLs (http://www.bioinf.uni-leipzig.de/Software/GotohScan/GotohScan-1.3.tar.gz and GotohScan_2.0-alpha.tar.gz) reside in the exact directory cited as A's website (http://www.bioinf.uni-leipzig.de/Software/GotohScan/).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gotohscan/README.html",
+      "finding": "The live Bioconda recipe page confirms the same description and lists homepage https://www.bioinf.uni-leipzig.de with GPL-3.0 license and versions 2.0-0 and 1.3-x.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream Leipzig software pages (http://www.bioinf.uni-leipzig.de/Software/GotohScan/ and its README) were inaccessible, so a direct confirmation from the original project site could not be retrieved.",
+    "Neither record lists authors or publications for cross-checking developer identity."
+  ],
+  "seconds": 19.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/GotohScan/"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/gotohscan/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gotohscan/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/README",
+      "loaded": true,
+      "final": "https://www.bioinf.uni-leipzig.de/Software/GotohScan/README",
+      "status": 403
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/README",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/GotohScan/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gotohscan/README.html",
+      "final": "https://bioconda.github.io/recipes/gotohscan/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/GotohScan/README",
+      "final": "https://www.bioinf.uni-leipzig.de/Software/GotohScan/README",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8932,
+    "output_tokens": 918
+  }
+}

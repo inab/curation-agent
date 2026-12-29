@@ -1,0 +1,72 @@
+{
+  "pair_id": "gramm/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconductor package gramm4R and record B's repository field points to the same gramm4R R package code (chentianlu/gramm4R), described as \"an R package for GRaMM\", by the same author Tianlu Chen; these are the same tool distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both describe the gramm4R R package implementing GRaMM (Generalized Correlation Analysis for Metabolome and Microbiome) by author Tianlu Chen.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chentianlu/gramm4R",
+      "finding": "The GitHub repository chentianlu/gramm4R, listed as record B's repository, is a 100% R-language package with vignette 'gramm4R.Rmd', i.e. the same R software as the Bioconductor package gramm4R.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chentianlu/GRaMM",
+      "finding": "The GRaMM repo (B's web link) contains the original MATLAB implementation of the same method by the same author, but B's description explicitly says 'An R package for GRaMM', tying record B to the R package gramm4R.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's web link points to the MATLAB GRaMM repository rather than the R package, a minor metadata inconsistency; the R language content of the chentianlu/gramm4R repository and the matching Bioconductor package name resolve this."
+  ],
+  "criterion": 2,
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/chentianlu/gramm4R",
+      "loaded": true,
+      "final": "https://github.com/chentianlu/gramm4R",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/chentianlu/GRaMM",
+      "loaded": true,
+      "final": "https://github.com/chentianlu/GRaMM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/chentianlu/gramm4R",
+      "final": "https://github.com/chentianlu/gramm4R",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/chentianlu/GRaMM",
+      "final": "https://github.com/chentianlu/GRaMM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7820,
+    "output_tokens": 892
+  }
+}

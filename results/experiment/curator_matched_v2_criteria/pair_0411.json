@@ -1,0 +1,76 @@
+{
+  "pair_id": "hichipper/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation (hichipper.readthedocs.io) describes the same Aryee Lab tool by Caleb Lareau as the GitHub/Bioconda record B, and the PyPI-packaged hichipper distributed there is the same underlying software. Both records describe a HiChIP data processing and QC pipeline with a .yaml manifest input, maintained by Caleb Lareau in the Aryee Lab.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "Record A's documentation link is hichipper.readthedocs.io, which describes hichipper, a HiChIP preprocessing/QC pipeline developed by Caleb Lareau in the Aryee Lab.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hichipper.readthedocs.io/en/latest/",
+      "finding": "The readthedocs documentation says the primary developer is Caleb Lareau in the Aryee Lab and links to the GitHub repository aryeelab/hichipper for issue filing, matching Record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aryeelab/hichipper",
+      "finding": "The GitHub README describes 'a data processing and quality control pipeline for HiChIP data' maintained by Caleb Lareau in the Aryee Lab, packaged on PyPI — matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Record A lists Caleb Lareau, while Record B's authors include Caleb Lareau (caleblareau) along with Martin Aryee and other Aryee Lab contributors; the same name and purpose indicate the same software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 17.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aryeelab/hichipper",
+      "loaded": true,
+      "final": "https://github.com/aryeelab/hichipper",
+      "status": 200
+    },
+    {
+      "requested": "http://hichipper.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://hichipper.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aryeelab/hichipper",
+      "final": "https://github.com/aryeelab/hichipper",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://hichipper.readthedocs.io/en/latest/",
+      "final": "https://hichipper.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11568,
+    "output_tokens": 664
+  }
+}

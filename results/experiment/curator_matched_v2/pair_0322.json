@@ -1,0 +1,79 @@
+{
+  "pair_id": "foldcomp/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's description (\"A library and format for compressing and indexing large protein structure sets\") is the title of the Foldcomp publication by Kim, Mirdita & Steinegger, and A's author Martin Steinegger is the lab head behind the GitHub repository listed in B (steineggerlab/foldcomp), whose README describes the same tool (compressing protein structures with torsion angles). The records describe the same software, connected by matching name, description/publication, and authorship; the connection is corroborated directly by the GitHub repository retrieved from B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/steineggerlab/foldcomp (README)",
+      "finding": "The repository's publication is 'Foldcomp: a library and format for compressing and indexing large protein structure sets' by Hyunbin Kim, Milot Mirdita, Martin Steinegger — matching record A's description and author Martin Steinegger, and the project's functionality (compression of protein structures with torsion angles) matching record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B's repository https://github.com/steineggerlab/foldcomp was retrieved and confirms it is the Foldcomp project with MIT license, matching A's MIT license; both records share the name 'foldcomp' and the same general functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools) web field",
+      "finding": "A's web link https://foldcomp.foldseek.com/ could not be retrieved; the page content was unavailable, so this link alone provides no evidence either way.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The website listed in record A (https://foldcomp.foldseek.com/) was inaccessible and could not be used to directly confirm the link between the records.",
+    "Record B lists multiple licenses (GPL-3.0-or-later and MIT), reflecting version-level license differences (older releases GPL-3.0, current MIT), which is not an identity conflict but was noted."
+  ],
+  "seconds": 15.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://foldcomp.foldseek.com/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://foldcomp.foldseek.com/"
+    },
+    {
+      "requested": "https://foldcomp.foldseek.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/steineggerlab/foldcomp",
+      "loaded": true,
+      "final": "https://github.com/steineggerlab/foldcomp",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://foldcomp.foldseek.com/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at https://foldcomp.foldseek.com/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/steineggerlab/foldcomp",
+      "final": "https://github.com/steineggerlab/foldcomp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9884,
+    "output_tokens": 770
+  }
+}

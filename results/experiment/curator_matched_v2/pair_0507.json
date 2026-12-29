@@ -1,0 +1,81 @@
+{
+  "pair_id": "mafft/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MAFFT and link to the same canonical project domain (mafft.cbrc.jp): record A points to the official server and tips documentation, while record B points to the official software download page of the same site. Retrieving the B web page confirms it is the official MAFFT homepage (\"MAFFT version 7, Multiple alignment program for amino acid or nucleotide sequences\", BSD-licensed, with the tips0.html documentation page listed exactly as in record A). The descriptions, functionality (multiple sequence alignment), BSD licenses, and matching names corroborate that both records describe the same software, with the link being directly documented via the shared official website.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A field 'Web' (http://mafft.cbrc.jp/alignment/server/index.html) and 'Documentation' (tips0.html)",
+      "finding": "Record A points to the official MAFFT server and official MAFFT tips documentation on the mafft.cbrc.jp domain.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B field 'Web' (http://mafft.cbrc.jp/alignment/software/)",
+      "finding": "Record B points to the official MAFFT software download page on the same mafft.cbrc.jp domain.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://mafft.cbrc.jp/alignment/software/",
+      "finding": "The page is the official MAFFT homepage: 'MAFFT version 7 – Multiple alignment program for amino acid or nucleotide sequences', BSD license, and links to tips0.html, confirming both records' URLs belong to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://mafft.cbrc.jp/alignment/software/tips0.html",
+      "finding": "The official MAFFT tips page, matching record A's documentation link, part of the same official site as record B's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Description' and Record B 'Description'; labels 'MAFFT'",
+      "finding": "Both records describe MAFFT as a multiple sequence alignment program, matching the official site's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://mafft.cbrc.jp/alignment/software/",
+      "loaded": true,
+      "final": "https://mafft.cbrc.jp/alignment/software/",
+      "status": 200
+    },
+    {
+      "requested": "https://mafft.cbrc.jp/alignment/software/tips0.html",
+      "loaded": true,
+      "final": "https://mafft.cbrc.jp/alignment/software/tips0.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://mafft.cbrc.jp/alignment/software/",
+      "final": "https://mafft.cbrc.jp/alignment/software/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://mafft.cbrc.jp/alignment/software/tips0.html",
+      "final": "https://mafft.cbrc.jp/alignment/software/tips0.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8608,
+    "output_tokens": 736
+  }
+}

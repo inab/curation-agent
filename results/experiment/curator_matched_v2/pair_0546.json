@@ -1,0 +1,77 @@
+{
+  "pair_id": "metageneannotator/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify distributions of the same upstream tool, MetaGeneAnnotator (Noguchi et al.): record A is the Bioconda package (homepage http://metagene.nig.ac.jp/, version 1.0), and record B is the Galaxy Tool Shed wrapper of the same tool (name metagene_annotator, label MetaGeneAnnotator, version 1.0+galaxy1), with identical descriptions (\"gene-finding program for prokaryote and phage\") and matching upstream version 1.0.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://metagene.nig.ac.jp/",
+      "finding": "The upstream MetaGeneAnnotator homepage confirms it is a gene-finding program for prokaryote and phage, freely available for academic use, matching both records' descriptions and license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "finding": "The Bioconda package metagene_annotator (versions 1.0-0 through 1.0-3) packages the upstream MetaGeneAnnotator with homepage http://metagene.nig.ac.jp/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B fields",
+      "finding": "Both records use the name metagene_annotator, cite version 1.0 (B's 1.0+galaxy1 is a Galaxy wrapper revision of 1.0, and 1.0.0 also matches), and share the verbatim description 'gene-finding program for prokaryote and phage'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels",
+      "finding": "Record B's label 'MetaGeneAnnotator' matches the upstream tool name confirmed by A's homepage and Bioconda documentation.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's Galaxy Tool Shed metadata was not directly inspected; the connection rests on the shared name, description, version, and label matching the upstream MetaGeneAnnotator confirmed by A's sources."
+  ],
+  "seconds": 22.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://metagene.nig.ac.jp/",
+      "loaded": true,
+      "final": "https://metagene.nig.ac.jp/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "final": "https://bioconda.github.io/recipes/metagene_annotator/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://metagene.nig.ac.jp/",
+      "final": "https://metagene.nig.ac.jp/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5001,
+    "output_tokens": 954
+  }
+}

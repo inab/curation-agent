@@ -1,0 +1,64 @@
+{
+  "pair_id": "dasty/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge Dasty project's external \"Dasty Web Site\" points to http://www.ebi.ac.uk/dasty, the exact same URL listed as the web page in both records, and both records describe the same DAS protein-sequence feature visualization web client. This is the same software distributed/hosted in different places (Criterion 2).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/dasty",
+      "finding": "The SourceForge project's external 'Dasty Web Site' link is http://www.ebi.ac.uk/dasty, matching the web URLs in both records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/dasty",
+      "finding": "SourceForge project summary: 'Dasty is a web client for visualizing protein sequence feature information using DAS, the Distributed Annotation System' — identical description to record A and consistent with record B's purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Web fields",
+      "finding": "Both records give the same project homepage at EBI (http://www.ebi.ac.uk/dasty vs http://www.ebi.ac.uk/dasty/index.html).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The EBI Dasty website (www.ebi.ac.uk/dasty) was not opened directly to confirm it is the same deployed tool; however, the SourceForge project explicitly lists it as the Dasty Web Site, which is sufficient."
+  ],
+  "criterion": 2,
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/dasty",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/dasty",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/dasty",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/dasty/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/dasty",
+      "final": "https://sourceforge.net/projects/dasty",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6758,
+    "output_tokens": 518
+  }
+}

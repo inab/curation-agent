@@ -1,0 +1,84 @@
+{
+  "pair_id": "bioc/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge BioC project, the home of the BioC format specification, DTD and reference implementations (Java, C++, Ruby) maintained by the NCBI BioC group. Record B is a separate Python package (github.com/bionlplab/bioc) implementing BioC XML/JSON, Brat and PubTator readers/writers in an independent codebase; it is an independent implementation of the format, not the SourceForge project's code.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioc (via http://bioc.sourceforge.net/)",
+      "finding": "The SourceForge BioC project hosts the format DTD, corpora, and reference implementations in C++, Java, Ruby and Go — the hub of the BioC format, not a Python package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bionlplab/bioc",
+      "finding": "The bionlplab/bioc repository is a 100% Python package ('bioc - Processing BioC, Brat, and PubTator with Python') by the BioNLP Lab at Weill Cornell, and its README links to bioc.sourceforge.net only as the definition of the BioC XML/JSON format.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioc.sourceforge.net/",
+      "finding": "The SourceForge page itself lists the Python implementation as a separate third-party entry ('BioC Python' -> pypi bioc) alongside other language implementations, confirming it is one of many independent implementations of the format rather than the project itself.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B's authors (Yifan Peng, Jake Lever, BioNLP Lab) differ from the SourceForge project's maintainers (Comeau, Islamaj Dogan, Wilbur, NCBI).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The two projects are closely related (shared format, shared publication) and the Python package cites the BioC paper, so a strict reading could see them as part of the same ecosystem; however no evidence links the Python package to the SourceForge codebase."
+  ],
+  "criterion": 6,
+  "seconds": 25.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bionlplab/bioc",
+      "loaded": true,
+      "final": "https://github.com/bionlplab/bioc",
+      "status": 200
+    },
+    {
+      "requested": "http://bioc.sourceforge.net/",
+      "loaded": true,
+      "final": "http://bioc.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://bioc.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://bioc.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bionlplab/bioc",
+      "final": "https://github.com/bionlplab/bioc",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioc.sourceforge.net/",
+      "final": "http://bioc.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11236,
+    "output_tokens": 1255
+  }
+}

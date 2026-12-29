@@ -1,0 +1,87 @@
+{
+  "pair_id": "svdetect/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"SVDetect\" and record B's bio.tools entry links directly to that project's website (svdetect.sourceforge.net/Site/Home.html), whose content describes the same paired-end/mate-pair structural variation tool hosted at sourceforge.net/projects/svdetect. Descriptions, platform compatibility (Illumina/SOLiD), and links are consistent.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository fields; Record B web field",
+      "finding": "Both records point to the SVDetect SourceForge project (sourceforge.net/projects/svdetect and svdetect.sourceforge.net).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://svdetect.sourceforge.net/Site/Home.html",
+      "finding": "The SVDetect home page (linked from record B) explicitly states the project is hosted on SourceForge at sourceforge.net/projects/svdetect, matching record A's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/svdetect",
+      "finding": "SourceForge summary: 'A tool to identify genomic structural variations from paired-end and mate-pair sequencing data' — identical wording to both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B's detailed description (sliding-window/clustering strategies, Illumina GA and SOLiD compatibility) matches the SVDetect home page content, which confirms the bio.tools entry refers to this tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/svdetect",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/svdetect",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/svdetect",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/svdetect/",
+      "status": 200
+    },
+    {
+      "requested": "http://svdetect.sourceforge.net/Site/Home.html",
+      "loaded": true,
+      "final": "http://svdetect.sourceforge.net/Site/Home.html",
+      "status": 200
+    },
+    {
+      "requested": "http://svdetect.sourceforge.net/Site/Home.html",
+      "method": "plain_http",
+      "final": "https://svdetect.sourceforge.net/Site/Home.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/svdetect",
+      "final": "https://sourceforge.net/projects/svdetect",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://svdetect.sourceforge.net/Site/Home.html",
+      "final": "http://svdetect.sourceforge.net/Site/Home.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5947,
+    "output_tokens": 516
+  }
+}

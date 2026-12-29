@@ -1,0 +1,75 @@
+{
+  "pair_id": "winnow/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is \"Winnow PubMed Client\", a Java graphical application for importing/organising PubMed articles (SourceForge, maintained by davidcsterratt/gchambers, last updated 2013), while B is InstaDeep's \"winnow\", a Python tool for confidence calibration and FDR estimation in de novo peptide sequencing. The two are entirely different software sharing only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/winnow",
+      "finding": "Record A's project is the 'Winnow PubMed Client', a Java application for importing/organising PubMed articles with adaptive filtering, registered 2004, last updated 2013, maintained by davidcsterratt and gchambers.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/instadeepai/winnow",
+      "finding": "Record B's project is InstaDeep's 'winnow', a Python CLI/package for confidence calibration and FDR estimation for de novo peptide sequencing, distributed on PyPI (winnow-fdr), Bioconda and Biocontainers, authored by Amandla Mabona et al.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A describes a PubMed article-management GUI; B describes a proteomics FDR/confidence tool. No overlap in functionality, authors, language, or distribution.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 26.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/winnow",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/winnow",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/winnow",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/winnow/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/instadeepai/winnow",
+      "loaded": true,
+      "final": "https://github.com/instadeepai/winnow",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/winnow",
+      "final": "https://sourceforge.net/projects/winnow",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/instadeepai/winnow",
+      "final": "https://github.com/instadeepai/winnow",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14670,
+    "output_tokens": 560
+  }
+}

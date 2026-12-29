@@ -1,0 +1,64 @@
+{
+  "pair_id": "plantseg/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools PlantSeg) and record B (Galaxy wrapper \"plantseg\" v1.8.1+galaxy0) both identify the PlantSeg cell-instance-aware 3D segmentation tool: B's label (\"Perform segmentation in densely packed 3-D volumetric images\") matches A's description, and the upstream GitHub repo confirms this exact project (started as PlantSeg, later renamed PanSeg), with README text matching A's description verbatim. B is a Galaxy distribution/wrapper of the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. GitHub README",
+      "finding": "A's description ('cell instance aware segmentation in densely packed 3D volumetric images... two stages segmentation strategy... tuned for plant cell tissues acquired with confocal and light sheet microscopy') matches the GitHub README of the linked repo verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B label vs. Record A description",
+      "finding": "B's label 'Perform segmentation in densely packed 3-D volumetric images' matches A's 'cell instance aware segmentation in densely packed 3D volumetric images'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hci-unihd/plant-seg (redirects to https://github.com/kreshuklab/panseg)",
+      "finding": "The repo linked from A states 'This project started 2020 as PlantSeg' and cites the PlantSeg 1.0 paper (Wolny et al., 'Accurate and versatile 3D segmentation of plant tissues at cellular resolution'), matching A's name and description; the project is MIT-licensed as A states.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version 1.8.1+galaxy0",
+      "finding": "B's version 1.8.1 is a PlantSeg 1.x release (pre-2.0 rename), i.e., a Galaxy distribution version of the same software, which is consistent with a wrapper distribution of the same entity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream project has since been renamed to PanSeg (v2.0+), but both A and B reference the same software under the PlantSeg name.",
+    "Record B contains no explicit homepage or author field, so the link to the upstream project is inferred from name and description text rather than a direct URL in B."
+  ],
+  "seconds": 19.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hci-unihd/plant-seg",
+      "loaded": true,
+      "final": "https://github.com/kreshuklab/panseg",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hci-unihd/plant-seg",
+      "final": "https://github.com/kreshuklab/panseg",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8998,
+    "output_tokens": 1034
+  }
+}

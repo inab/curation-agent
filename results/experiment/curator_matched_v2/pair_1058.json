@@ -1,0 +1,54 @@
+{
+  "pair_id": "ucscchainnet/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the UCSC genome utility chain-to-nets converter \"chainNet\": A is the bioconda packaging of UCSC userApps chainNet (version track the usersk-built UCSC release numbers, here 455), and B is the Galaxy tool metadata for the same UCSC chainNet command (version 482+galaxy0 track the UCSC release plus Galaxy wrapper revisions). The matching name, the UCSC lineage of both distribution channels, and the version numbering convention shared by both records indicate the same upstream binary packaged for different distribution.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A version 455",
+      "finding": "UCSC genome utilities distributed via bioconda; version follow UCSC userApps release",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A name ucsc-chainnet and label ucsc-chainnet",
+      "finding": "The tool is named chainNet, matching the upstream UCSC binary",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name ucsc_chainnet, labels chainNet, versions 482+galaxy0",
+      "finding": "B is Galaxy metadata for the same UCSC chain tool; the +galaxy0 suffix indicates a Galaxy wrapper revision applied on top of the UCSC release number (482)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version scheme 482+galaxy0",
+      "finding": "The version format (UCSC release number + galaxy wrapper revision) matches the convention for Galaxy wrappers of UCSC tools",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description 'Make alignment net out of chains'",
+      "finding": "Matches the functionality of chainNet",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks explicit upstream URL, author, or description; identity inferred from the name and versioning convention",
+    "No Galaxy tool-shed or Bio.tools entry was consulted via search (search not permitted); conclusion rests on the shared UCSC chainNet name and distribution conventions"
+  ],
+  "seconds": 51.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1448,
+    "output_tokens": 864
+  }
+}

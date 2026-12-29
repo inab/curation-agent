@@ -1,0 +1,75 @@
+{
+  "pair_id": "imap/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's iMAP is an R package for pleiotropic association mapping in GWAS (biostatpzeng/iMAP), while record B's imap_perl is a Perl-based chromosome-level genome assembly pipeline (jkimlab/IMAP). They share only the \"iMAP\" name; their functionality, authors, languages, and repositories URLs are entirely distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/biostatpzeng/iMAP",
+      "finding": "Repository README describes iMAP as an R method for integrative mapping of pleiotropic association using penalized Gaussian mixture models; authored by Ping Zeng (Xiang Zhou lab). Confirms record A's identity.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ibclab-hub/IMAP (redirect of https://github.com/jkimlab/IMAP)",
+      "finding": "Repository README describes IMAP as a Perl-based chromosome-level genome assembler combining multiple de novo assemblies, cited in Song et al. PLoS One 2019, maintained by jkimlab. Confirms record B's identity.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A describes GWAS pleiotropic mapping and points to biostatpzeng/iMAP, a different repository with different authors than B's jkimlab/IMAP.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B's authors (Jaebum Kim, jkimlab) and repository (jkimlab/IMAP) are entirely different from A's Xiang Zhou and biostatpzeng/iMAP.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/biostatpzeng/iMAP",
+      "loaded": true,
+      "final": "https://github.com/biostatpzeng/iMAP",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jkimlab/IMAP",
+      "loaded": true,
+      "final": "https://github.com/ibclab-hub/IMAP",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/biostatpzeng/iMAP",
+      "final": "https://github.com/biostatpzeng/iMAP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jkimlab/IMAP",
+      "final": "https://github.com/ibclab-hub/IMAP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9486,
+    "output_tokens": 570
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "tagdust/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The aradar46/tagdust README (record B) explicitly describes itself as a maintained continuation/fork of the original TagDust2 software created by Timo Lassmann, whose original is no longer actively maintained, and it cites the same Lassmann 2015 BMC Bioinformatics paper that underlies record A's biotools entry. Both records share the same purpose (extracting/labeling mappable reads from NGS data), GPL-3.0 license, and Timo Lassmann as author, so the fork continues the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "finding": "README states 'This repository is a maintained continuation of the original TagDust2 software created by Timo Lassmann, which appears to no longer be actively maintained' — fork continuing the original tool' purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "finding": "Fork README cites the same publication as the original: Lassmann, Timo. 'TagDust2: a generic method to extract reads from sequencing data.' BMC Bioinformatics 2015.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records describe the same purpose: extracting/labeling mappable reads from sequencing data using a hidden Markov model of read architecture.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://tagdust.sourceforge.net/",
+      "finding": "The original TagDust homepage (record A) confirms the tool was developed by Timo Lassmann and uses the HMM read-architecture approach, matching the fork's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's listed homepage (SourceForge) reflects the original project location; the original repository URL is not directly linked in either record, so the exact upstream repo of the fork was not independently verified."
+  ],
+  "criterion": 4,
+  "seconds": 14.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "http://tagdust.sourceforge.net/",
+      "loaded": true,
+      "final": "http://tagdust.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://tagdust.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://tagdust.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "final": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://tagdust.sourceforge.net/",
+      "final": "http://tagdust.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7030,
+    "output_tokens": 771
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "pair_id": "proteomiqonjoinquantpepionswithproteins/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records are distributions of the same ProteomIQon tool JoinQuantPepIonsWithProteins (A a Bioconda package, B a Galaxy toolshed wrapper): the bioconda documentation retrieved for A confirms the tool name and project (CSBiology/ProteomIQon), and B's name, label (\"Proteomiqon JoinQuantPepIonsWithProteins\") and description exactly match that tool's documented function.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/proteomiqon-joinquantpepionswithproteins/README.html",
+      "finding": "The bioconda package for record A is described as the tool JoinQuantPepsIonsWithProteins of the ProteomIQon suite (CSBiology/ProteomIQon), combining results from ProteinInference and PSMBasedQuantification; the bioconda versions include both 0.0.1 and 0.0.2.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/labels",
+      "finding": "B's name proteomiqon_joinquantpepionswithproteins and label 'Proteomiqon JoinQuantPepIonsWithProteins' identify the same ProteomIQon tool as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description 'Combines the results from ProteinInference and PSMBasedQuantification' matches the documented function of the tool in A's bioconda README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version 0.0.2 vs B version 0.0.1",
+      "finding": "The differing versions (0.0.2 vs 0.0.1) reflect different releases of the same tool in different distribution channels, not distinct software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B record has no homepage, repository or documentation URL recorded, so the connection rests on the matching name, tool label and description rather than a direct cross-reference in the Galaxy toolshed record itself."
+  ],
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/proteomiqon-joinquantpepionswithproteins/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/proteomiqon-joinquantpepionswithproteins/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/proteomiqon-joinquantpepionswithproteins/README.html",
+      "final": "https://bioconda.github.io/recipes/proteomiqon-joinquantpepionswithproteins/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5853,
+    "output_tokens": 1178
+  }
+}

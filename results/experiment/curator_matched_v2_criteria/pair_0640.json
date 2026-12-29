@@ -1,0 +1,85 @@
+{
+  "pair_id": "olivar/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's biotools entry and Record B's GitHub/Bioconda records describe the same tool: Olivar, a variant-aware multiplex tiled amplicon primer design tool from the Treangen lab at Rice University. Record A lists Treangen and Stadler (Rice faculty) as authors, and its description mentions Bioconda availability and a web app, matching Record B's repository treangenlab/Olivar whose tool is distributed via Bioconda. The descriptions match (\"automated variant aware primer design for multiplex tiled amplicon sequencing of pathogens\").",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Olivar is a tool for automated variant-aware primer design for multiplex tiled amplicon sequencing of pathogens, available as a web app and via Bioconda.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "Todd J. Treangen (Rice University) is listed as author; treangenlab is his lab.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Olivar: towards automated variant aware primer design for multiplex tiled amplicon sequencing of pathogens.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/treangenlab/Olivar",
+      "finding": "GitHub repo is an Olivar repository under treangenlab (Todd Treangen's lab at Rice), installable via Bioconda, matching Record A's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "https://olivar.rice.edu/ (Record A's homepage link) could not be retrieved, so the connection between the web app and the GitHub repository was not directly verified."
+  ],
+  "criterion": 2,
+  "seconds": 28.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/treangenlab/Olivar",
+      "loaded": true,
+      "final": "https://github.com/treangenlab/Olivar",
+      "status": 200
+    },
+    {
+      "requested": "https://olivar.rice.edu/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://olivar.rice.edu/"
+    },
+    {
+      "requested": "https://olivar.rice.edu/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/treangenlab/Olivar",
+      "final": "https://github.com/treangenlab/Olivar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://olivar.rice.edu/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://olivar.rice.edu/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12463,
+    "output_tokens": 805
+  }
+}

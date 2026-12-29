@@ -1,0 +1,67 @@
+{
+  "pair_id": "qseq2fastq/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "unclear",
+  "confidence": "low",
+  "why": "Both records share the name and purpose (converting Illumina QSEQ output to FASTQ), but there is no evidence linking the Galaxy wrapper (version 0.2) to Andy's qseq2fastq program (version 3.0), and A's documentation link is dead, so the relationship cannot be established.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "qseq2fastq converts Illumina QSEQ files to FASTQ, version 3.0, author 'andy', documented at splashground.de",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "Galaxy toolshed wrapper 'qseq_to_fastq', version 0.2, converts Illumina HiSeq QSEQ output to FASTQ, no author or repository links",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+      "finding": "The documentation page for record A is unavailable, so its content could not be checked",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "A's documentation link (splashground.de) is dead",
+    "Record B provides no homepage, repository, or author information that could be cross-checked with A",
+    "It cannot be determined whether the Galaxy wrapper wraps the same tool or an independent implementation"
+  ],
+  "criterion": null,
+  "seconds": 16.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html"
+    },
+    {
+      "requested": "http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3803,
+    "output_tokens": 1002
+  }
+}

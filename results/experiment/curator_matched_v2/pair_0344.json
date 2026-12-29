@@ -1,0 +1,157 @@
+{
+  "pair_id": "gcmodeller/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the GCModeller genomics CAD Modeller System: the SourceForge project (A) and the GitHub repository (B) share the same distinctive name, the same author/maintainer identity (xieguigang / xie guigang), the same domain (bioinformatics/genomics CAD modelling), the same GPL-3.0 license, and the same .NET/VB.NET technology stack — the inference is that the project moved its hosting from SourceForge to GitHub/gcmodeller.org.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and sources; SourceForge project page https://sourceforge.net/projects/gcmodeller",
+      "finding": "SourceForge project 'GCModeller' is a bio-informatics/.NET project by maintainer 'xieguigang', registered 2015, licensed GPLv3/LGPLv3, with UI in .NET/Mono and VB.NET among its programming languages.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors and repository fields",
+      "finding": "Record B's author is 'guigang xie', the same person as the SourceForge maintainer 'xieguigang' (name order differs).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SMRUCC/GCModeller",
+      "finding": "GitHub repo SMRUCC/GCModeller is 'Genomics CAD (Computer Assistant Design) Modeller System', written primarily in VB.NET, GPL-3.0 licensed, top contributor xieguigang, project home http://gcmodeller.org, and links to a bio.tools entry 'gcmodeller'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gcmodeller.org/",
+      "finding": "The gcmodeller.org site (B's web) is the GCModeller 'Genomics CAD (Computer Assistant Design) Modeller System' homepage and links directly to the GitHub repository https://github.com/SMRUCC/GCModeller, tying B's website to B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B license fields",
+      "finding": "A's SourceForge license is GPLv3; B's GitHub license is GPL-3.0 — consistent licensing.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SMRUCC/GCModeller About section",
+      "finding": "GitHub 'About' description reads 'GCModeller: genomics CAD(Computer Assistant Design) Modeller system in .NET language', matching B's description and demonstrating continuity of the project name/description across channels.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit cross-reference found linking the SourceForge project to the GitHub repository (e.g., a migration notice); the match rests on the distinctive name, shared author (xieguigang), same domain, and same license.",
+    "The SourceForge project has been dormant since 2015, so no version numbers are available to compare directly with B's alpha-versioned releases."
+  ],
+  "seconds": 37.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gcmodeller",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gcmodeller",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gcmodeller",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gcmodeller/",
+      "status": 200
+    },
+    {
+      "requested": "https://gcmodeller.sourceforge.io/",
+      "loaded": true,
+      "final": "https://gcmodeller.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://gcmodeller.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gcmodeller/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/SMRUCC/GCModeller",
+      "loaded": true,
+      "final": "https://github.com/SMRUCC/GCModeller",
+      "status": 200
+    },
+    {
+      "requested": "https://gcmodeller.org/",
+      "loaded": true,
+      "final": "https://gcmodeller.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gcmodeller",
+      "final": "https://sourceforge.net/projects/gcmodeller",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://gcmodeller.sourceforge.io/",
+      "final": "https://gcmodeller.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "final": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/SMRUCC/GCModeller",
+      "final": "https://github.com/SMRUCC/GCModeller",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gcmodeller.org/",
+      "final": "https://gcmodeller.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/SMRUCC/GCModeller/main/README.md",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 61387,
+    "output_tokens": 1577
+  }
+}

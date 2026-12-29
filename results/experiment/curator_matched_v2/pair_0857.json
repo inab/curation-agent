@@ -1,0 +1,75 @@
+{
+  "pair_id": "sambamba/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub link (github.com/lomereiter/sambamba) redirects to github.com/biod/sambamba, which is record B's repository — the project was simply moved to the biod organization. A's manual URL (lomereiter.github.io/sambamba/docs/sambamba-view.html) is referenced as documentation in the biod/sambamba repo, and both describe the same D-language tool for SAM/BAM files.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/lomereiter/sambamba",
+      "finding": "Opening record A's GitHub link (github.com/lomereiter/sambamba) resolves to the biod/sambamba repository content, confirming the old lomereiter repo redirects to biod/sambamba.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/biod/sambamba README",
+      "finding": "The biod/sambamba README (record B's repo) links to 'online' manual pages at lomereiter.github.io/sambamba/docs/sambamba-view.html, which is record A's documentation URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/biod/sambamba README",
+      "finding": "The biod/sambamba README describes Sambamba as a high performance tool written in the D programming language for working with SAM and BAM files, matching record A's description verbatim in intent.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe sambamba as a fast D-language tool for SAM/BAM processing, with record B adding version history (v0.2.8 through 1.0.1) and bioconda/github sources.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/lomereiter/sambamba",
+      "loaded": true,
+      "final": "https://github.com/biod/sambamba",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/biod/sambamba",
+      "loaded": true,
+      "final": "https://github.com/biod/sambamba",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/lomereiter/sambamba",
+      "final": "https://github.com/biod/sambamba",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/biod/sambamba",
+      "final": "https://github.com/biod/sambamba",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 20716,
+    "output_tokens": 716
+  }
+}

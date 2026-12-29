@@ -1,0 +1,115 @@
+{
+  "pair_id": "biolib/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": " Record A identifies BioLib (biolib.com), a hosted platform for building and deploying scientific web applications, while record B identifies a GPL3-licensed Python/bioconda package \"biolib\" (v0.1.x) for common bioinformatics tasks distributed via PyPI and Bioconda. The two have different functionality (web deployment platform vs. Python utility package), different distribution channels, and no overlapping authors, repositories, or links.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://biolib.com/",
+      "finding": "biolib.com describes a cloud platform for turning Python scripts, notebooks, and Docker-based tools into production web applications with enterprise deployment features — a webservice platform, not a Python package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/biolib/README.html",
+      "finding": "The Bioconda 'biolib' recipe is a GPL3 Python package (versions 0.1.0–0.1.9) depending on matplotlib-base, numpy, python >=3.6, and scipy, with homepage on PyPI — a utility library distinct from the hosted BioLib platform.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://pypi.python.org/pypi/biolib/",
+      "finding": "The PyPI page referenced as B's homepage is unavailable, and B's GitHub/homepage links show no connection to biolib.com or the BioLib organization (github.com/biolib).",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The PyPI page http://pypi.python.org/pypi/biolib/ was inaccessible, so the Python package's author and detailed description could not be confirmed directly.",
+    "The BioLib website (A) does not mention any Python package named 'biolib' on PyPI/Bioconda, but absence on the site is only weak corroboration."
+  ],
+  "seconds": 19.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://biolib.com/",
+      "loaded": true,
+      "final": "https://biolib.com/",
+      "status": 200
+    },
+    {
+      "requested": "http://pypi.python.org/pypi/biolib/",
+      "loaded": true,
+      "final": "https://pypi.org/project/biolib/",
+      "status": 200
+    },
+    {
+      "requested": "http://pypi.python.org/pypi/biolib/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/biolib/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/biolib/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.io/packages/source/b/biolib/biolib-0.1.9.tar.gz",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "https://pypi.io/packages/source/b/biolib/biolib-0.1.9.tar.gz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://biolib.com/",
+      "final": "https://biolib.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://pypi.python.org/pypi/biolib/",
+      "final": "https://pypi.org/project/biolib/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/biolib/README.html",
+      "final": "https://bioconda.github.io/recipes/biolib/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pypi.io/packages/source/b/biolib/biolib-0.1.9.tar.gz",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 7861,
+    "output_tokens": 808
+  }
+}

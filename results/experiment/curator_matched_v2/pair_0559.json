@@ -1,0 +1,86 @@
+{
+  "pair_id": "mgfformatter/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify software named mgf-formatter with the same version (1.0.0) and the same verbatim description (\"Convert peak lists into MGF files formatted for particular downstream applications(s)\"); record B's Galaxy toolshed provenance matches the upstream repo's \"galaxyp-applications\" organization, which hosts Galaxy tool wrappers such as this one. The shared identity is inferred from these corroborating, distinctive details rather than a direct cross-link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description/version and Record B name/description/version",
+      "finding": "Both records use the name mgf-formatter (hyphen/underscore variants), version 1.0.0, and the identical description 'Convert peak lists into MGF files formatted for particular downstream applications'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B sources (galaxy_metadata, toolsshed) and Record A repository (https://bitbucket.org/galaxyp-applications/mgf-formatter)",
+      "finding": "Record A's upstream repository lives in the 'galaxyp-applications' Bitbucket organization, which hosts Galaxy tool wrappers, matching B's Galaxy toolshed/Galaxy metadata provenance.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mgf-formatter/README.html",
+      "finding": "The Bioconda README page for mgf-formatter confirms the package name, description, homepage (bitbucket.org/galaxyp-applications/mgf-formatter) and license (Eclipse Public License) matching Record A, corroborating that the bioconda recipe and the upstream Galaxy tool are the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/galaxyp-applications/mgf-formatter",
+      "finding": "The Bitbucket repository page is no longer accessible, so no direct confirmation of the repository contents was possible.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository URL from record A is dead/unavailable, so the upstream source could not be inspected directly.",
+    "Record B provides no URLs, documentation links, or maintainer details, so there is no direct cross-reference tying the toolshed record to the bioconda recipe beyond name, version, and description."
+  ],
+  "seconds": 24.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/galaxyp-applications/mgf-formatter",
+      "loaded": true,
+      "final": "https://bitbucket.org/galaxyp-applications/mgf-formatter",
+      "status": 410
+    },
+    {
+      "requested": "https://bitbucket.org/galaxyp-applications/mgf-formatter",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mgf-formatter/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mgf-formatter/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/galaxyp-applications/mgf-formatter",
+      "final": "https://bitbucket.org/galaxyp-applications/mgf-formatter",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mgf-formatter/README.html",
+      "final": "https://bioconda.github.io/recipes/mgf-formatter/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4683,
+    "output_tokens": 1045
+  }
+}

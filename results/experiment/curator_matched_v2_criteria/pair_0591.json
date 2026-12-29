@@ -1,0 +1,64 @@
+{
+  "pair_id": "mpaserver/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation link and label (\"MetaProteomeAnalyzer\") point to the same GitHub repository (compomics/meta-proteome-analyzer) that hosts the MPA Portable/MPA Server software described in record B, and both records describe a metaproteomics analysis pipeline. The old code.google.com homepage in A is simply the legacy hosting of the same project, now on GitHub.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Documentation / General",
+      "finding": "A's documentation link is https://github.com/compomics/meta-proteome-analyzer, the same repo listed in B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Labels / B Labels",
+      "finding": "Both records carry the label 'MetaProteomeAnalyzer'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/compomics/meta-proteome-analyzer",
+      "finding": "The GitHub README describes MetaProteomeAnalyzer (MPA), a metaproteomics data analysis tool published by Muth et al., with releases matching B's versions (portable v2.0.0, server v3.4)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description",
+      "finding": "A describes a metaproteomics analysis pipeline supporting MGF input and search engines, matching the tool's purpose in B",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A has no author or version information, and its code.google.com homepage is dead/legacy; the link is via the GitHub repository."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/compomics/meta-proteome-analyzer",
+      "loaded": true,
+      "final": "https://github.com/compomics/meta-proteome-analyzer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/compomics/meta-proteome-analyzer",
+      "final": "https://github.com/compomics/meta-proteome-analyzer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11423,
+    "output_tokens": 666
+  }
+}

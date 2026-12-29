@@ -1,0 +1,63 @@
+{
+  "pair_id": "ale/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes wrenlab's ALE (Automated Label Extraction CLI, a Python tool for extracting labels from GEO metadata), while record B describes sc932's ALE (Assembly Likelihood Estimator, a C-based genome assembly assessment tool). Both records point to entirely different repositories, codebases, authors, and functionality despite sharing the \"ale\" name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/wrenlab/label-extraction",
+      "finding": "wrenlab/label-extraction is 'ALE CLI - Automated Label Extraction Command Line Interface', Python tools to extract labels from GEO data",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sc932/ALE",
+      "finding": "sc932/ALE is the 'Assembly Likelihood Estimator', written primarily in C (70.3%), assessing genome assembly likelihoods",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 10.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/wrenlab/label-extraction",
+      "loaded": true,
+      "final": "https://github.com/wrenlab/label-extraction",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sc932/ALE",
+      "loaded": true,
+      "final": "https://github.com/sc932/ALE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/wrenlab/label-extraction",
+      "final": "https://github.com/wrenlab/label-extraction",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sc932/ALE",
+      "final": "https://github.com/sc932/ALE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8973,
+    "output_tokens": 380
+  }
+}

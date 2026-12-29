@@ -1,0 +1,75 @@
+{
+  "pair_id": "ivar/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to CGR-UNIMORE/iVar, a Python/web2py web application for managing genomic variant annotation (\"DataBase of Genomics Variants\", AGPL-3.0), while Record B is the Andersen-lab ivar, a C++ command-line package for viral amplicon-based sequencing (GPL-3.0). Distinct repositories, languages, licenses, functionality, and authors confirm the two records describe different software despite the shared name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/CGR-UNIMORE/iVar",
+      "finding": "CGR-UNIMORE/iVar is 'iVar - DataBase of Genomics Variants', a web2py-based Python web application for managing variant annotation/classification, AGPL-3.0 licensed, with no releases/tags",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/andersen-lab/ivar",
+      "finding": "andersen-lab/ivar is a C/C++ computational package for viral amplicon-based sequencing (trimming, consensus calling, variant calling), GPL-3.0, with releases v1.0 through v1.4.4 matching Record B's version list",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (Web, License, Description)",
+      "finding": "Record A's web link, AGPL-3.0 license, and 'DataBase of Genomics Variants' description all correspond to the CGR-UNIMORE project, not the Andersen-lab tool",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (Repository, Versions, Authors)",
+      "finding": "Record B's repository is andersen-lab/ivar with authors like gkarthik/cmaceves and versions v1.0–v1.4.4, matching the Andersen-lab viral sequencing package",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/CGR-UNIMORE/iVar",
+      "loaded": true,
+      "final": "https://github.com/CGR-UNIMORE/iVar",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/andersen-lab/ivar",
+      "loaded": true,
+      "final": "https://github.com/andersen-lab/ivar",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/CGR-UNIMORE/iVar",
+      "final": "https://github.com/CGR-UNIMORE/iVar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/andersen-lab/ivar",
+      "final": "https://github.com/andersen-lab/ivar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14668,
+    "output_tokens": 691
+  }
+}

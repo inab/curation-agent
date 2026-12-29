@@ -1,0 +1,56 @@
+{
+  "pair_id": "prooverlap/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's PyPI page (the web link in record A) lists its homepage and source as https://github.com/ngualand/ProOvErlap, which is exactly the repository in record B; the descriptions match and both involve the same authors (Nicolò Gualandi / ngualand).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/prooverlap/",
+      "finding": "The PyPI project 'prooverlap' lists its Homepage, Bug Tracker and Source as https://github.com/ngualand/ProOvErlap, identical to record B's repository, confirming the two records describe the same package distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/prooverlap/ (description/development section)",
+      "finding": "The PyPI page credits Nicolò Gualandi (former post-doc with Prof. Claudio Brancolini at UniUd) as developer, matching record A's authors (Nicolò Gualandi, Claudio Brancolini) and record B's author 'ngualand'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records give the same description: assessing feature proximity/overlap and statistical significance from genomic intervals (BED format), and the same name ProOvErlap.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/prooverlap/",
+      "loaded": true,
+      "final": "https://pypi.org/project/prooverlap/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/prooverlap/",
+      "final": "https://pypi.org/project/prooverlap/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8100,
+    "output_tokens": 521
+  }
+}

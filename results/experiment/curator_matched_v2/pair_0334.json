@@ -1,0 +1,92 @@
+{
+  "pair_id": "fseq/cmd__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the same upstream F-Seq software (Alan Boyle / Furey lab, UNC): record A is the Bioconda package for fseq 1.84, and record B are Galaxy toolshed/metadata entries wrapping F-Seq 1.85. The version difference is a different release of the same project, and B's title matches the upstream project' exact description.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://fureylab.web.unc.edu/software/fseq/",
+      "finding": "The Furey lab page (linked from record A) is titled 'F-Seq: A Feature Density Estimator for High-Throughput Sequence Tags' and lists version 1.84 downloads and the GitHub source, confirming record A's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aboyle/F-seq",
+      "finding": "The upstream GitHub repo 'About' is 'A Feature Density Estimator for High-Throughput Sequence Tags' — matching record B's description exactly — and reports 'F-Seq Version 1.85', matching record B's version 'F-Seq: 1.85'. This connects B to the same project as A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fseq/README.html",
+      "finding": "The Bioconda recipe page for fseq confirms it packages F-Seq version 1.84-0 with homepage fureylab.web.unc.edu/software/fseq/, identifying record A as the Bioconda distribution of F-Seq.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B name and description fields",
+      "finding": "Both records use the name 'fseq' and descriptions 'A Feature Density Estimator for High-Throughput Sequence Tags', matching the upstream project title; only the versioned releases differ (1.84 vs 1.85), which does not distinguish entities.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's Galaxy toolshed entry is a wrapper around the F-Seq software rather than the software itself, but both records still identify the same underlying F-Seq project lineage.",
+    "The original Galaxy toolshed page for record B was not directly accessible, so the connection relies on B's metadata fields matching the upstream F-Seq project."
+  ],
+  "seconds": 27.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://fureylab.web.unc.edu/software/fseq/",
+      "loaded": true,
+      "final": "https://fureylab.web.unc.edu/software/fseq/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/fseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fseq/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/aboyle/F-seq",
+      "loaded": true,
+      "final": "https://github.com/aboyle/F-seq",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://fureylab.web.unc.edu/software/fseq/",
+      "final": "https://fureylab.web.unc.edu/software/fseq/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fseq/README.html",
+      "final": "https://bioconda.github.io/recipes/fseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/aboyle/F-seq",
+      "final": "https://github.com/aboyle/F-seq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 19579,
+    "output_tokens": 1095
+  }
+}

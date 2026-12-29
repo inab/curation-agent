@@ -1,0 +1,98 @@
+{
+  "pair_id": "cyrface/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Cytoscape-to-R plug-in \"Cyrface\": the SourceForge project (created 2012 by \"e-goncalves\", i.e. Emanuel Gonçalves) and the biotools record whose EBI link redirects to the current saezlab-hosted project citing the same Cyrface paper (Gonçalves, Mirlach & Saez-Rodriguez, 2013). Same purpose (Cytoscape–R interface via Rserve/RCaller), same development lineage, now hosted at saezlab.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.ebi.ac.uk/saezrodriguez/cyrface/",
+      "finding": "The B record's EBI web link redirects to the saezlab Cyrface project page, whose description matches B's description (interface between R and Cytoscape using Rserve, RCaller).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://saezlab.github.io/cyrface/",
+      "finding": "The saezlab page cites Gonçalves, Mirlach & Saez-Rodriguez (2013) 'Cyrface: An interface from Cytoscape to R' (F1000Research), the same tool's publication.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cyrface",
+      "finding": "The SourceForge project Cyrface was created 2012 by e-goncalves (Emanuel Gonçalves) and santa-bob, described as a Cytoscape plug-in to interface with R via Rserve — the original hosting of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://saezlab.github.io/cyrface/2_usage/",
+      "finding": "Current project (v2.0.0) supports both Rserve and RCaller handlers, consistent with B's description being the later version of the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page does not explicitly state a link to the saezlab/GitHub repository; the connection is inferred from shared name, description, authors and publication rather than an explicit 'moved to' statement."
+  ],
+  "criterion": 2,
+  "seconds": 28.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cyrface.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cyrface.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cyrface.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cyrface/",
+      "status": 200
+    },
+    {
+      "requested": "https://saezlab.github.io/cyrface/2_usage/",
+      "loaded": true,
+      "final": "https://saezlab.github.io/cyrface/2_usage/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/saezrodriguez/cyrface/",
+      "loaded": true,
+      "final": "https://saezlab.github.io/cyrface/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cyrface.sourceforge.io/",
+      "final": "https://cyrface.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://saezlab.github.io/cyrface/2_usage/",
+      "final": "https://saezlab.github.io/cyrface/2_usage/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/saezrodriguez/cyrface/",
+      "final": "https://saezlab.github.io/cyrface/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13660,
+    "output_tokens": 1492
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "pair_id": "proteomiqonlabelfreeproteinquantification/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same underlying tool, ProteomIQon.LabelFreeProteinQuantification: the Galaxy record links to the identical ProteomIQon homepage, GitHub repository and NuGet package as the Bioconda record, and its description matches the peptide-to-protein aggregation purpose. The version difference (0.0.1 vs 0.0.3) alone does not distinguish them.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B links",
+      "finding": "Galaxy record links to https://csbiology.github.io/ProteomIQon/, https://github.com/CSBiology/ProteomIQon and the same NuGet package URL as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B descriptions",
+      "finding": "Both describe peptide-based estimation/aggregation of protein, consistent with the same LabelFreeProteinQuantification tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Version fields",
+      "finding": "Versions 0.0.1 and 0.0.3 are different releases of the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record's own repository/author details are not shown, but its explicit links to the ProteomIQon project remove most doubt."
+  ],
+  "criterion": 3,
+  "seconds": 7.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2290,
+    "output_tokens": 451
+  }
+}

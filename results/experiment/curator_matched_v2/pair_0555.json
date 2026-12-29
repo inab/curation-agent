@@ -1,0 +1,193 @@
+{
+  "pair_id": "methylscaper/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A (biotools) and record B describe the same methylscaper project by Rhonda Bacher: both use the name \"methylscaper\", list Rhonda Bacher with the identical email (rbacher@ufl.edu), and A's description matches the methylscaper paper/packaging language (\"R/Shiny app for joint visualization of DNA methylation and nucleosome occupancy in single-molecule and single-cell data\") that the Bioconductor/Bioconda package in B cite verbatim. The connection is corroborating metadata (author, name, description) rather than a directly documented link between the two repository URLs, and the acmethylscaper GitHub page could not be inspected to confirm it is the same/renamed repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors field; Record B authors field",
+      "finding": "Both records list Rhonda Bacher as author with the identical email rbacher@ufl.edu",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description; Record B description",
+      "finding": "A's description ('An R/Shiny app for joint visualization of DNA methylation and nucleosome occupancy in single-molecule and single-cell data') matches B's packaging and publication description of methylscaper",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "finding": "Bioconductor page for methylscaper cites the Knight et al. 2021 Bioinformatics paper 'Methylscaper: an R/Shiny app for joint visualization of DNA methylation and nucleosome occupancy in single-molecule and single-cell data', matching record A's description, with maintainer Rhonda Bacher (rbacher at ufl.edu)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bioconductor-methylscaper/README.html",
+      "finding": "Bioconda recipe bioconductor-methylscaper describes the same R/Shiny package for jointly profiling methylation and chromatin accessibility, consistent with both records",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field (acmethylscaper) vs Record B repository (methylscaper)",
+      "finding": "The records list different GitHub repository URLs (rhondabacher/acmethylscaper vs rhondabacher/methylscaper); the relationship between the two repositories could not be verified",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The GitHub page https://github.com/rhondabacher/acmethylscaper (record A's link) and the methylscaper GitHub README/NEWS pages could not be retrieved, so the repo identity/renaming could not be confirmed directly",
+    "Record A's version is None and record A contains no explicit link to Bioconductor/Bioconda, so the distribution relationship is inferred from shared author, name, and description rather than a documented cross-reference"
+  ],
+  "seconds": 67.6,
+  "page_failures": 5,
+  "visits": [
+    {
+      "requested": "https://github.com/rhondabacher/acmethylscaper",
+      "loaded": true,
+      "final": "https://github.com/rhondabacher/acmethylscaper",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/rhondabacher/acmethylscaper",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rhondabacher/acmethylscaper",
+      "loaded": true,
+      "final": "https://github.com/rhondabacher/acmethylscaper",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/bioconductor-methylscaper/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bioconductor-methylscaper/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rhondabacher/methylscaper/blob/main/NEWS.md",
+      "loaded": true,
+      "final": "https://github.com/rhondabacher/methylscaper/blob/main/NEWS.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/rhondabacher/methylscaper/blob/main/NEWS.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/rhondabacher/acmethylscaper",
+      "loaded": true,
+      "final": "https://github.com/rhondabacher/acmethylscaper",
+      "status": 404
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rhondabacher/acmethylscaper",
+      "final": "https://github.com/rhondabacher/acmethylscaper",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rhondabacher/acmethylscaper",
+      "final": "https://github.com/rhondabacher/acmethylscaper",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "final": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-methylscaper/README.html",
+      "final": "https://bioconda.github.io/recipes/bioconductor-methylscaper/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rhondabacher/methylscaper/blob/main/NEWS.md",
+      "final": "https://github.com/rhondabacher/methylscaper/blob/main/NEWS.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/rhondabacher/acmethylscaper",
+      "final": "https://github.com/rhondabacher/acmethylscaper",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/rhondabacher/acmethylscaper/main/README.md",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rhondabacher/methylscaper/main/README.md",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 7,
+    "tool_calls": 9,
+    "input_tokens": 43826,
+    "output_tokens": 3051
+  }
+}

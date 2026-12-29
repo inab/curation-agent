@@ -1,0 +1,110 @@
+{
+  "pair_id": "rnacofold/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies the Ziv-Ukelson \"RnaCoFold\" standalone C++ program on SourceForge, whose only release is v1.0. Record B is a Galaxy tool metadata entry for an \"rnacofold/RNAcofold\" tool at version 2.1.6.0 that \"calculates secondary structures of two RNAs with dimerization\" — a description and version consistent with the ViennaRNA package's RNAcofold utility, not with A's project, which never had a 2.1.6 release. The two records share a name and broad function but denote different codebases.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnacofold/files/",
+      "finding": "A's SourceForge project has exactly one release, v1.0 (RnaCoFold_code.zip under /rnacofold/v1.0/), posted 2008; no 2.x versions exist. B's version 2.1.6.0 therefore cannot come from this project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnacofold",
+      "finding": "A's software is the Ziv-Ukelson et al. 'faster algorithm for RNA co-folding' implementation (C++, GPL v2, maintained by 'troyandodo'), last updated 2013-04-03.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields: Name, Version, Description, Labels",
+      "finding": "B is a Galaxy tool wrapper metadata entry: 'rnacofold' version 2.1.6.0 labeled 'RNAcofold', described as 'Calculate secondary structures of two RNAs with dimerization', matching the ViennaRNA distribution's RNAcofold tool and its 2.1.x version line rather than the SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields vs Record A fields",
+      "finding": "Neither record links the other: B contains no repository, web, or publication reference connecting it to A's SourceForge project or the Ziv-Ukelson paper.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B provides no documentation or repository URL, so its upstream software could not be inspected directly; the ViennaRNA attribution is inferred from the version number and tool description rather than a retrieved source.",
+    "No ViennaRNA or Galaxy toolshed page was accessible to definitively confirm that B wraps ViennaRNA's RNAcofold."
+  ],
+  "seconds": 60.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://rnacofold.sourceforge.io/",
+      "loaded": true,
+      "final": "https://rnacofold.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://rnacofold.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnacofold/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnacofold",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnacofold",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnacofold",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnacofold/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnacofold/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnacofold/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnacofold/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnacofold/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://rnacofold.sourceforge.io/",
+      "final": "https://rnacofold.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/rnacofold",
+      "final": "https://sourceforge.net/projects/rnacofold",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/rnacofold/files/",
+      "final": "https://sourceforge.net/projects/rnacofold/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17946,
+    "output_tokens": 3387
+  }
+}

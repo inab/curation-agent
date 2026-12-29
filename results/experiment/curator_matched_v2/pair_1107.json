@@ -1,0 +1,79 @@
+{
+  "pair_id": "wasp/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes an allele-specific primer design tool for SNPs/mutations (WASP, BIOTEC Thailand), while record B describes the Web-Accessible Single Cell RNA-Seq Processing Platform (wasp-rna) by Andreas Hoek — completely different software with different functionality, authors, and websites. The only commonality is the similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web",
+      "finding": "A is 'wasp', an application designing allele-specific primers for SNPs/mutations, hosted at biotec.or.th (BIOTEC Thailand), with author Sissades Tongsima.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/andreashoek/wasp",
+      "finding": "B's repository is the Web-Accessible Single Cell RNA-Seq Processing Platform (WASP v1.0), an R/Python pipeline for single-cell RNA-Seq pre/post-processing, hosted at wasp.computational.bio, by andreashoek — unrelated to primer design or BIOTEC Thailand.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors and repository",
+      "finding": "B's authors (Andreas Hoek / andreashoek, University of Giessen) and repository github.com/andreashoek/wasp share no personnel or infrastructure with A's BIOTEC Thailand record.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The WASP web page at http://www4a.biotec.or.th/GI/tools/wasp is currently unavailable, but record A's own description already clearly distinguishes it from B."
+  ],
+  "seconds": 20.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www4a.biotec.or.th/GI/tools/wasp",
+      "loaded": true,
+      "final": "http://www4a.biotec.or.th/GI/tools/wasp",
+      "status": 404
+    },
+    {
+      "requested": "http://www4a.biotec.or.th/GI/tools/wasp",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/andreashoek/wasp",
+      "loaded": true,
+      "final": "https://github.com/andreashoek/wasp",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www4a.biotec.or.th/GI/tools/wasp",
+      "final": "http://www4a.biotec.or.th/GI/tools/wasp",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/andreashoek/wasp",
+      "final": "https://github.com/andreashoek/wasp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9618,
+    "output_tokens": 562
+  }
+}

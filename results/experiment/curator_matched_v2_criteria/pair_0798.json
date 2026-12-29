@@ -1,0 +1,102 @@
+{
+  "pair_id": "raresim/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools, RAREsim) and Record B (Bioconductor/Bioconda RAREsim) refer to the same tool: both describe a rare-variant genetic data simulation method, share author Megan Null, and record B's GitHub/Bioconductor links point to the same RAREsim package (github.com/meganmichelle/RAREsim) whose description matches A's purpose.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A label/description",
+      "finding": "A is labeled RAREsim, a simulation method for very rare genetic variants.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "finding": "Bioconductor RAREsim page describes simulation of rare variant genetic data; authors Megan Null [aut], Ryan Barnard [cre]; URL https://github.com/meganmichelle/RAREsim; package included in Bioconductor 3.15+.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Both records list Megan Null as an author, and both share the RAREsim name and rare-variant simulation purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "PubMed link for record A (term=35298919) and the GitHub README could not be retrieved to directly confirm the publication shared by both records."
+  ],
+  "criterion": 2,
+  "seconds": 17.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/meganmichelle/RAREsim/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/meganmichelle/RAREsim/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/meganmichelle/RAREsim/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "loaded": true,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/35298919/",
+      "status": 403
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/meganmichelle/RAREsim/blob/main/README.md",
+      "final": "https://github.com/meganmichelle/RAREsim/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "final": "https://pubmed.ncbi.nlm.nih.gov/35298919/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12200,
+    "output_tokens": 644
+  }
+}

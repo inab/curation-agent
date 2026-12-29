@@ -1,0 +1,47 @@
+{
+  "pair_id": "totem/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is a variant calling pipeline optimization tool at totem.software, while B (totem_package) is a Bioconductor/GitHub trajectory-inference package for single-cell data; B's own curation note flags bio.tools/totem as a name-similar but different entity. The two records describe distinct software despite sharing the \"Totem\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a variant calling pipeline optimization tool with website totem.software",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is cell-connectivity-guided trajectory inference from single-cell data, uses Slingshot, hosted at github.com/elolab/Totem and Bioconductor",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description curation note",
+      "finding": "B's record explicitly notes: 'NAME (Totem) SIMILAR TO (PUB. DIFFERENT) bio.tools/totem (ToTem)' — marking bio.tools/totem as a different entity from the Totem package",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "A's author is Nikola Tom; B's authors are Laura L. Elo, Johannes Smolander, Sini Junttila, Antonio GGS Sousa — disjoint author sets",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The totem.software login page (A's website) was not accessible without credentials, but this does not affect the verdict since the descriptions and B's explicit curation note already distinguish the entities."
+  ],
+  "seconds": 42.6,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1708,
+    "output_tokens": 756
+  }
+}

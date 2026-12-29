@@ -1,0 +1,78 @@
+{
+  "pair_id": "remurna/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool, remuRNA (Measurement of SNP-induced Changes of RNA Conformation), version 1.0/1.0.0. The Bioconda recipe packages the NCBI-distributed tool from the Przytycka lab, and the Galaxy ToolShed entry is a wrapper exposing the same command-line tool under the same name and version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "Record A describes 'Measurement of Single-Nucleotide Polymorphism-induced Changes of RNA Conformation' with a link to the NCBI Przytycka lab page, which describes the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/remurna/README.html",
+      "finding": "Bioconda recipe 'remurna' has its homepage at the same NCBI URL and licenses it as HHS public domain, matching record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description/name",
+      "finding": "Record B is a Galaxy wrapper for 'remurna' version 1.0.0 with the identical description wording, from toolsshed repos rnateam/remurna.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html",
+      "finding": "The NCBI page confirms remuRNA is the tool by Salari et al. (NAR/RECOMB 2012, PMID 23125360) measuring SNP-induced RNA conformation changes, and provides the downloaded zip referenced in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy ToolShed wrapper page itself could not be inspected for its underlying dependency; however, name, version and description match the packaged tool."
+  ],
+  "criterion": 2,
+  "seconds": 19.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html",
+      "loaded": true,
+      "final": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/index.cgi#remurna",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/remurna/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/remurna/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html",
+      "final": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/index.cgi#remurna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/remurna/README.html",
+      "final": "https://bioconda.github.io/recipes/remurna/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8424,
+    "output_tokens": 669
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "pair_id": "ppi/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is PPI, a Perl module for parsing and analyzing Perl source code maintained by the Perl-Critic organization, while record B is HyPPI, a bioinformatics web tool from the University of Hamburg that classifies protein-protein complex interactions. They share only the name abbreviation \"ppi\" but have entirely unrelated purposes, authors and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository",
+      "finding": "A points to https://github.com/Perl-Critic/PPI, the Perl parsing module used by Perl::Critic",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description describes HyPPI, a tool classifying protein-protein complexes as permanent, transient or crystal artifact, hosted at proteins.plus (University of Hamburg)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web links",
+      "finding": "B's web/documentation links all point to proteinsplus.zbh.uni-hamburg.de / proteins.plus, with labels HyPPI",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A's authors are CPAN/GitHub Perl developers (e.g., Olaf Alders, Andy Lester), entirely disjoint from B's Hamburg University authors",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 5.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2485,
+    "output_tokens": 363
+  }
+}

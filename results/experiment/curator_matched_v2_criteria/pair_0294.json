@@ -1,0 +1,80 @@
+{
+  "pair_id": "exparna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool ExpaRNA: record A's Freiburg bioinformatics page and authors (Backofen, Heyne) match record B's GitHub repository, whose README describes exactly the same method (pairwise RNA comparison based on exact sequence-structure motifs) and which is maintained under the BackofenLab organization — the lab of the same authors. Criterion 2 applies: the same software hosted/distributed in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/ExpaRNA",
+      "finding": "Repository is ExpaRNA by BackofenLab, describing pairwise comparison of RNAs based on exact sequence-structure matches, migrated from a tarball download of the same Freiburg group software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and authors",
+      "finding": "ExpaRNA described as structure-motif-based alignment, authored by Backofen and Heyne (University Freiburg), the same group as the BackofenLab GitHub repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/ExpaRNA (README, article link)",
+      "finding": "README links the original ExpaRNA publication (Bioinformatics 2009, Heyne/Backofen) and describes the same LCS-EPM algorithm as the original tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The University of Freiburg software page (http://www.bioinf.uni-freiburg.de/Software/#ExpaRNA-download) could not be retrieved, so the link between the two records rests on matching name, description, authors and lab affiliation."
+  ],
+  "criterion": 2,
+  "seconds": 16.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/BackofenLab/ExpaRNA",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/ExpaRNA",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bioinf.uni-freiburg.de/Software/#ExpaRNA-download",
+      "loaded": true,
+      "final": "http://www.bioinf.uni-freiburg.de/Software/#ExpaRNA-download",
+      "status": 403
+    },
+    {
+      "requested": "http://www.bioinf.uni-freiburg.de/Software/#ExpaRNA-download",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BackofenLab/ExpaRNA",
+      "final": "https://github.com/BackofenLab/ExpaRNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.bioinf.uni-freiburg.de/Software/#ExpaRNA-download",
+      "final": "http://www.bioinf.uni-freiburg.de/Software/#ExpaRNA-download",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9049,
+    "output_tokens": 794
+  }
+}

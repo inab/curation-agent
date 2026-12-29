@@ -1,0 +1,64 @@
+{
+  "pair_id": "rubioseq/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"RUbioSeq\" (RUbioSeq+), and record B is the bio.tools entry for the same tool: both point to the same SourceForge project (rubioseq.sourceforge.net resolves to the project), share the NGS pipeline purpose (SNVs/CNVs, bisulfite-seq, parallelized analysis), and the bio.tools description and documentation match the RUbioSeq project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "bio.tools homepage http://rubioseq.sourceforge.net/ points to the same SourceForge project as record A's repository link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B documentation PMC3694642",
+      "finding": "bio.tools cites the RUbioSeq publication, matching the same software suite described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rubioseq",
+      "finding": "SourceForge project RUbioSeq describes parallelized integrated NGS pipelines analysis, consistent with bio.tools description; site web link points to rubioseq.bioinfo.cnio.es, matching record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's homepage field differs (rubioseq.sourceforge.net vs rubioseq.bioinfo.cnio.es), but both resolve to the same SourceForge project and tool."
+  ],
+  "criterion": 2,
+  "seconds": 11.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/rubioseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rubioseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rubioseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rubioseq/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/rubioseq",
+      "final": "https://sourceforge.net/projects/rubioseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6850,
+    "output_tokens": 622
+  }
+}

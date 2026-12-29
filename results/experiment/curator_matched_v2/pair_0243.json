@@ -1,0 +1,80 @@
+{
+  "pair_id": "dimont/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Dimont, the de-novo motif discovery tool by Grau et al. The official Dimont page (linked from record A) explicitly documents that the same tool is distributed via the Galaxy tool shed (repository dimont_motif_discovery), which is the distribution channel that record B (galaxy_metadata, toolshed) describes. The identical name and matching description (\"universal tool for de-novo motif discovery\") corroborate shared identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.jstacs.de/index.php/Dimont",
+      "finding": "The official Dimont page describes it as 'a universal tool for de-novo motif discovery' applied to ChIP-seq, ChIP-exo and PBM data, and states Dimont is available as a public web-server, a Galaxy-installable web-application, a command line program, and from the Galaxy tool shed (repository dimont_motif_discovery).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "Record A's description text is verbatim the first two sentences from the official page, and it links to that page as the project website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B source and description",
+      "finding": "Record B is sourced from galaxy_metadata and toolshed and uses the same description phrase 'a universal tool for de-novo motif discovery', consistent with the Galaxy toolshed distribution of Dimont documented on the official page.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Javadoc API page (http://www.jstacs.de/api/index.html) was not accessible, but it was not needed for the verdict.",
+    "Record B lacks version-independent corroborating fields such as authors or web links; the connection rests on the name, description text, and the toolshed channel documented by the official page."
+  ],
+  "seconds": 14.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.jstacs.de/index.php/Dimont",
+      "loaded": true,
+      "final": "http://www.jstacs.de/index.php/Dimont",
+      "status": 200
+    },
+    {
+      "requested": "http://www.jstacs.de/api/index.html",
+      "loaded": true,
+      "final": "http://www.jstacs.de/api/index.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.jstacs.de/api/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.jstacs.de/index.php/Dimont",
+      "final": "http://www.jstacs.de/index.php/Dimont",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.jstacs.de/api/index.html",
+      "final": "http://www.jstacs.de/api/index.html",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7152,
+    "output_tokens": 630
+  }
+}

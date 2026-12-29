@@ -1,0 +1,78 @@
+{
+  "pair_id": "virulencefinder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The bioconda recipe points to the Genomic Epidemiology/CGE VirulenceFinder repository, whose README explicitly identifies the CGE webserver (https://cge.food.dtu.dk/services/VirulenceFinder/) that record A's homepage (http://cge.cbs.dtu.dk/services/VirulenceFinder/) reflects — the same underlying tool distributed as both a web service and a pip/conda package.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/genomicepidemiology/virulencefinder",
+      "finding": "The repository README states: 'A webserver implementing the methods is available at the CGE website... https://cge.food.dtu.dk/services/VirulenceFinder/', directly linking the CLI package to the CGE VirulenceFinder web service described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A web field",
+      "finding": "Record A homepage is the CGE VirulenceFinder service at DTU (http://cge.cbs.dtu.dk/services/VirulenceFinder/).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description / record B description",
+      "finding": "Both describe identifying virulence genes in sequenced bacterial isolates, with overlapping features such as KMA-based mapping of raw reads.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "finding": "The bioconda recipe page lists the bitbucket repository as homepage, confirming the package comes from the CGE Genomic Epidemiology project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's CGE URL (cge.cbs.dtu.dk) is an older form of the service address; the current service is hosted at cge.food.dtu.dk, but both resolve to the same CGE VirulenceFinder service."
+  ],
+  "criterion": 2,
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/genomicepidemiology/virulencefinder",
+      "loaded": true,
+      "final": "https://bitbucket.org/genomicepidemiology/virulencefinder/src/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "final": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/genomicepidemiology/virulencefinder",
+      "final": "https://bitbucket.org/genomicepidemiology/virulencefinder/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10607,
+    "output_tokens": 690
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "affy/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Python DCOM wrapper for scripting the Affymetrix GeneChip Operating Software (GCOS) scanner control system, while record B is the Bioconductor \"affy\" R package for exploratory oligonucleotide microarray analysis — unrelated codebases, purposes, authors and repositories that merely share the name \"affy\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://affy.sourceforge.io/",
+      "finding": "Project 'Affymetrix/GCOS Python Integration' is a Windows-only Python library for scripting Affymetrix GCOS scanner software via the DCOM API, maintained by 'gilesh', last updated 2016.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioconductor.org/packages/release/bioc/html/affy.html",
+      "finding": "The Bioconductor affy package is an R package for exploratory oligonucleotide array analysis, hosted in Bioconductor/git.bioconductor.org and github.com/rafalab/affy.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository/download links (SourceForge) vs Record B web/repository links (Bioconductor, GitHub)",
+      "finding": "The two records point to entirely disjoint hosting (SourceForge vs Bioconductor/GitHub) with no cross-references between them.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor affy page was not directly opened, but its purpose as an R microarray analysis package is well established from the record metadata itself (Bioconductor repository, R package, authors like Irizarry, Bolstad)."
+  ],
+  "criterion": 1,
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://affy.sourceforge.io/",
+      "loaded": true,
+      "final": "https://affy.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://affy.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/affy/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://affy.sourceforge.io/",
+      "final": "https://affy.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8829,
+    "output_tokens": 525
+  }
+}

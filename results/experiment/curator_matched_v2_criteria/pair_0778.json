@@ -1,0 +1,64 @@
+{
+  "pair_id": "pyloh/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records reference the same GitHub repository (uci-cbcl/PyLOH) as documentation/source: record A's documentation link and record B's repository both point there. The repo README describes PyLOH as a tool for deconvolving tumor purity and ploidy by integrating copy number alterations and LOH, authored by Yi Li (yil8@uci.edu), matching both records' descriptions and authors.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation / Record B repository",
+      "finding": "Both records link to https://github.com/uci-cbcl/PyLOH as the project's documentation/repository",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/uci-cbcl/PyLOH",
+      "finding": "GitHub repo README describes PyLOH: 'Deconvolving tumor purity and ploidy by integrating copy number alterations and loss of heterozygosity', matching record B's description verbatim and record A's description of CNV discovery in cancer genomes",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/uci-cbcl/PyLOH README",
+      "finding": "Contact email yil8@uci.edu (Yi Li), matching both records' author field (yil8@uci.edu / Yi Li)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download link",
+      "finding": "Download link https://github.com/uci-cbcl/PyLOH/archive/1.4.3.tar.gz points to the same repository, with tags 1.0–1.4.3 matching record B's listed versions",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage link (cbcl.ics.uci.edu) was not opened, but it is unnecessary given the shared repository link and matching descriptions"
+  ],
+  "criterion": 2,
+  "seconds": 11.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/uci-cbcl/PyLOH",
+      "loaded": true,
+      "final": "https://github.com/uci-cbcl/PyLOH",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/uci-cbcl/PyLOH",
+      "final": "https://github.com/uci-cbcl/PyLOH",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9836,
+    "output_tokens": 612
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "pair_id": "velvetoptimiser/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify VelvetOptimiser, a GPL-2.0 Perl wrapper script for the Velvet assembler by Simon Gladman and Torsten Seemann. Record A links to the Slugger70/VelvetOptimiser repository, which GitHub explicitly identifies as a fork of tseemann/VelvetOptimiser — the repository referenced in Record B — confirming both records point to the same software project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Slugger70/VelvetOptimiser",
+      "finding": "The repository linked in Record A is labeled 'forked from tseemann/VelvetOptimiser', directly connecting A's repository to B's repository as the upstream of the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Slugger70/VelvetOptimiser README",
+      "finding": "A's repository README describes VelvetOptimiser as 'designed to run as a wrapper script for the Velvet assembler' with GPL-2.0 license, copyright '2008- Simon Gladman & Torsten Seemann', matching Record A's description and Record B's repository content.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tseemann/VelvetOptimiser",
+      "finding": "B's repository is the upstream project (version 2.2.6, Perl) with description 'Automatically optimise three of Velvet's assembly parameters' and GPL-2.0 license, by the same authors (tseemann = Torsten Seemann; Slugger70 = Simon Gladman, both contributors).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tseemann/VelvetOptimiser contributors",
+      "finding": "The contributors list of B's repository includes @Slugger70, @tseemann, @simongladman, @robsyme, @abretaud, @andersgs, @gedankenstuecke — matching B's author list and linking the fork owner (Slugger70/Simon Gladman) to the upstream project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version field vs Record B version",
+      "finding": "A lists version 2.2.5 (matching the fork's README 'Version 2.2.5'); B lists 2.2.6 (matching the upstream release). Version difference alone does not distinguish software identity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A points to the Slugger70 fork, which lags the tseemann upstream; the two records reference different GitHub repositories that host the same software at different versions, but this is a fork relationship, not a distinct software entity."
+  ],
+  "seconds": 160.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Slugger70/VelvetOptimiser",
+      "loaded": true,
+      "final": "https://github.com/Slugger70/VelvetOptimiser",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/tseemann/VelvetOptimiser",
+      "loaded": true,
+      "final": "https://github.com/tseemann/VelvetOptimiser",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Slugger70/VelvetOptimiser",
+      "final": "https://github.com/Slugger70/VelvetOptimiser",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/tseemann/VelvetOptimiser",
+      "final": "https://github.com/tseemann/VelvetOptimiser",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17027,
+    "output_tokens": 977
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "pair_id": "cellml/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies a SourceForge repository of Andre's (David Nickerson's) CellML-related tools (CellMLSimulator, CellML2Dot, decompose), while record B identifies the CellML 2.0 language specification itself — the XML modeling language for physiological systems. The tools in A are built around the CellML language that B defines, but the two records identify different entities (a tools repository vs. a language specification).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://cellml.sourceforge.net/",
+      "finding": "Record A's site hosts three concrete software tools (CellMLSimulator, CellML2Dot, decompose) distributed via a SourceForge SVN repository; copyright attributed to David Nickerson.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://cellml.org/specifications/cellml_2.0/",
+      "finding": "Record B's page is the CellML 2.0 specification document set (normative and informative specifications defining the CellML language), not the tools hosted on the SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A is described as 'a project for Andre to share CellML related tools he works on', i.e., a collection of tools rather than the language specification.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and version field",
+      "finding": "Record B describes CellML 2.0 as an XML-based language specification with a version (2.0), i.e., the language standard rather than any of the tools in record A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://cellml.sourceforge.net/",
+      "finding": "A's site explicitly links to 'CellML' at http://www.cellml.org/ as the language project it relates to, showing a relationship but distinct identity between the tools repository and the CellML language.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records share the name 'cellml' and an author connection (the A site's copyright is David Nickerson, matching B's listed author), which creates naming overlap, but the underlying identified entities (tools repository vs. language specification) are distinct.",
+    "The BioTools record B could alternatively be read as cataloguing the CellML language as a 'tool'; even under that reading it does not describe the tools in record A."
+  ],
+  "seconds": 39.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://cellml.sourceforge.net/",
+      "loaded": true,
+      "final": "http://cellml.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://cellml.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://cellml.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://cellml.org/specifications/cellml_2.0/",
+      "loaded": true,
+      "final": "https://www.cellml.org/specifications/cellml_2.0/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cellml.sourceforge.net/",
+      "final": "http://cellml.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://cellml.org/specifications/cellml_2.0/",
+      "final": "https://www.cellml.org/specifications/cellml_2.0/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5605,
+    "output_tokens": 1554
+  }
+}

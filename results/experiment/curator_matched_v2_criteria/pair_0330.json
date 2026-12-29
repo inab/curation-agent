@@ -1,0 +1,72 @@
+{
+  "pair_id": "freebayes/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy tool is a wrapper for FreeBayes: its help text references https://github.com/ekg/freebayes and lists freebayes as its underlying requirement, matching the same tool described in record B (bio.tools/Bioconda) with the ekg/freebayes and freebayes/freebayes repositories. Version 1.1.0.46 in the Galaxy wrapper is just an older release of the same codebase.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "finding": "Galaxy tool help states 'See https://github.com/ekg/freebayes for details on FreeBayes' and lists freebayes (Version 1.1.0.46) as a requirement, confirming the wrapper runs the underlying freebayes tool from the ekg/freebayes repository cited in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "finding": "Galaxy tool description match record B's description ('Bayesian genetic variant detector... SNPs, indels, MNPs, and complex events') and cite Garrison's freebayes preprint (arXiv 1207.3907).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/freebayes/freebayes",
+      "finding": "The freebayes/freebayes repository (referenced by record B) is the maintained FreeBayes project by Erik Garrison and Pjotr Prins, the same tool the Galaxy wrapper exposes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no version field filled; version comparison between records relies on the Galaxy wrapper's .46 suffix being a wrapper revision of freebayes 1.1.0.46, which is a minor point given the direct repository link."
+  ],
+  "criterion": 2,
+  "seconds": 18.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/freebayes/freebayes",
+      "loaded": true,
+      "final": "https://github.com/freebayes/freebayes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/freebayes/freebayes",
+      "final": "https://github.com/freebayes/freebayes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14461,
+    "output_tokens": 744
+  }
+}

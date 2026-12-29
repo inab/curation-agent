@@ -1,0 +1,110 @@
+{
+  "pair_id": "deconseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's project website (deconseq.sourceforge.net) explicitly links \"Use DeconSeq\" to http://edwards.sdsu.edu/deconseq, the exact URL in record B's Web field, and both records describe the same tool (contamination detection/removal in genomic/metagenomic datasets, modified BWA-SW aligner, GPL-3.0). The connection is directly documented via the cross-linked websites.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://deconseq.sourceforge.net/",
+      "finding": "The SourceForge/DeconSeq project website links 'Use DeconSeq' to http://edwards.sdsu.edu/deconseq, the same URL listed as record B's website, directly connecting A's project to B's record.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://deconseq.sourceforge.net/",
+      "finding": "The project site's release notes mention the 'modified version of BWA-SW' (release 0.2, 09/2010) and updates to BWA-SW, matching record B's description that the tool uses a modified BWA-SW aligner.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/deconseq",
+      "finding": "The SourceForge project (record A's repository) is titled DeconSeq, is licensed GPLv3 matching record B's GPL-3.0 license, and its summary matches the description in both records: automatically detect and efficiently remove sequence contamination from genomic and metagenomic datasets.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/deconseq",
+      "finding": "The project lists C and Perl as programming languages and web-based/command-line interfaces, consistent with record B's note that DeconSeq is available as both standalone and web-based versions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The http://edwards.sdsu.edu/deconseq page itself could not be retrieved (page content unavailable), so direct confirmation from that specific URL was not possible; identity was instead established via the cross-link on deconseq.sourceforge.net."
+  ],
+  "seconds": 28.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/deconseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/deconseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/deconseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/deconseq/",
+      "status": 200
+    },
+    {
+      "requested": "http://edwards.sdsu.edu/deconseq",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://edwards.sdsu.edu/deconseq"
+    },
+    {
+      "requested": "http://edwards.sdsu.edu/deconseq",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://deconseq.sourceforge.net/",
+      "loaded": true,
+      "final": "http://deconseq.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://deconseq.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://deconseq.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/deconseq",
+      "final": "https://sourceforge.net/projects/deconseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://edwards.sdsu.edu/deconseq",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://edwards.sdsu.edu/deconseq",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://deconseq.sourceforge.net/",
+      "final": "http://deconseq.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10971,
+    "output_tokens": 772
+  }
+}

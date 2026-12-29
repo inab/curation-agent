@@ -1,0 +1,100 @@
+{
+  "pair_id": "ctdpathsim/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Records A and B identify the same software: identical names (case-insensitive), word-for-word identical descriptions, and the same authors (Banabithi Bose and Serdar Bozdag; Matthew Moravec appears in A and as GitHub contributor mmor0728/boseb in B's repo). The GitHub repository referenced by B (bozdaglab/CTDPathSim) is the source project of the same CTDPathSim R package distributed via Bioconductor in A. This is a corroborated match inferred from distinctive shared details.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name and description",
+      "finding": "Both records are named 'CTDPathSim' and carry identical descriptions of the pathway activity-based similarity pipeline with the same four computational steps.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, authors",
+      "finding": "Both records list Banabithi Bose and Serdar Bozdag as authors (email domain marquette.edu vs mu.edu reflects the same institution's renamed domain).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bozdaglab/CTDPathSim",
+      "finding": "The GitHub repository (B's web link) contains the same CTDPathSim description and is authored by the same team (contributors boseb/Banabithi Bose and mmor0728/Matthew Moravec), citing the ACM BCB 2020 CTDPathSim paper.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/CTDPathSim",
+      "finding": "The Bioconductor landing URL for A redirects to the removed-packages listing, indicating the Bioconductor package page is no longer live; no contradictory evidence about identity was found.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B license",
+      "finding": "B lists CC-BY-NC-4.0, consistent with the GitHub repo's LICENSE file; a distribution-channel and version difference (B has no version) does not affect identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [],
+  "seconds": 34.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bozdaglab/CTDPathSim",
+      "loaded": true,
+      "final": "https://github.com/bozdaglab/CTDPathSim",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/CTDPathSim",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/CTDPathSim",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/CTDPathSim",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bozdaglab/CTDPathSim",
+      "final": "https://github.com/bozdaglab/CTDPathSim",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/CTDPathSim",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/CTDPathSim",
+      "final": "https://git.bioconductor.org/packages/CTDPathSim",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bioconductor.org/about/removed-packages/",
+      "offset": 5000
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 37330,
+    "output_tokens": 1628
+  }
+}

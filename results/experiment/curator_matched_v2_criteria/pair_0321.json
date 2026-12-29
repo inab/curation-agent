@@ -1,0 +1,76 @@
+{
+  "pair_id": "flowcut/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the flowCut R package for automated removal of outlier events in flow: record A's GitHub URL (jmeskas/flowCut) is the development repository for the same tool, with matching description and contributors (jmeskas, sherrie9) matching the Bioconductor authors (Justin Meskas, Sherrie Wang). Version differences (1.5.2 on GitHub vs 1.24.0 on Bioconductor) reflect the same evolving codebase distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes flowCut as 'precise and accurate automated removal of outlier events and flagging of files based on time versus fluorescence analysis' and links to https://github.com/jmeskas/flowCut",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B lists authors Justin Meskas (justinmeskas@gmail.com) and Sherrie Wang for the Bioconductor package flowCut",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/flowCut",
+      "finding": "Bioconductor page shows flowCut with authors Justin Meskas [cre, aut] and Sherrie Wang [aut], title 'Automated Removal of Outlier Events and Flagging of Files Based on Time Versus Fluorescence Analysis'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jmeskas/flowCut",
+      "finding": "GitHub repo flowCut by jmeskas has the same description ('Precise and Accurate Automated Removal of Outlier Events...') and contributors include sherrie9 and jmeskas, matching the Bioconductor authors; the R package sources (R/, man/, DESCRIPTION) mirror the Bioconductor package structure",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 16.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jmeskas/flowCut",
+      "loaded": true,
+      "final": "https://github.com/jmeskas/flowCut",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/flowCut",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/flowCut.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jmeskas/flowCut",
+      "final": "https://github.com/jmeskas/flowCut",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/flowCut",
+      "final": "https://bioconductor.org/packages/release/bioc/html/flowCut.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9592,
+    "output_tokens": 666
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "pair_id": "mapper/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Python topological-data-analysis pipeline (Mapper algorithm applied to Allen Human Brain Atlas gene-expression data) hosted at github.com/alpatania/AHBA_microarray_Mapper, while record B is a Galaxy/toolshed \"mapper\" tool for genomic read mapping with a Bowtie index — entirely different software, distribution channels, and functionality sharing only the generic name \"mapper\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A 'Web' field and description",
+      "finding": "Record A points to the AHBA_microarray_Mapper repository, a Mapper-algorithm pipeline for gene co-expression analysis of Allen Human Brain Atlas data.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "finding": "The repository README describes a topological simplification (Mapper) pipeline reproducing results from the paper 'Topological gene-expression networks recapitulate brain anatomy and function', with authors Patania et al.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, labels, and sources (galaxy_metadata, toolhe)",
+      "finding": "Record B is a Galaxy toolshed 'mapper' whose function is 'Mapping using a bowtie index' — genomic sequence mapping, unrelated to topological gene-expression analysis.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "loaded": true,
+      "final": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "final": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5364,
+    "output_tokens": 538
+  }
+}

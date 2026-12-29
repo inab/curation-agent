@@ -1,0 +1,77 @@
+{
+  "pair_id": "conet/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify CoNet, Karoline Faust's co-occurrence network inference software: record A's web link (raeslab.org/software/conet.html) resolves directly to the Cytoscape app page listed in record B, and both records share the same author (Karoline Faust), near-identical descriptions, and the same psbweb05.psb.ugent.be documentation URLs.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.raeslab.org/software/conet.html",
+      "finding": "Record A's listed web URL resolves to the identical Cytoscape 'CoNet' app page listed in record B (apps.cytoscape.org/apps/conet), connecting the two records to the same software",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Authors field; B Authors field",
+      "finding": "Both records list Karoline Faust as author, with the same email contact in A matching B's entry",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://apps.cytoscape.org/apps/conet",
+      "finding": "The Cytoscape app page confirms CoNet is by Karoline Faust (KU Leuven), GPL-2.0, with tutorial at psbweb05.psb.ugent.be/conet/documentation.php — the same documentation URL given in record A",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description; B Description",
+      "finding": "Both records describe the same functionality: detection of significant non-random patterns of co-occurrence (copresence and mutual exclusion) in incidence and abundance data",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B additionally references an R implementation of CoNet, which is a related but separate interface; this does not change the identity of the core CoNet software shared by both records."
+  ],
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://apps.cytoscape.org/apps/conet",
+      "loaded": true,
+      "final": "https://apps.cytoscape.org/apps/conet",
+      "status": 200
+    },
+    {
+      "requested": "http://www.raeslab.org/software/conet.html",
+      "loaded": true,
+      "final": "https://apps.cytoscape.org/apps/conet",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://apps.cytoscape.org/apps/conet",
+      "final": "https://apps.cytoscape.org/apps/conet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.raeslab.org/software/conet.html",
+      "final": "https://apps.cytoscape.org/apps/conet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6120,
+    "output_tokens": 795
+  }
+}

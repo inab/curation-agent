@@ -1,0 +1,58 @@
+{
+  "pair_id": "obisindicators/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records share the exact name \"obisindicators\" and version 0.0.2, and the functional descriptions align (generating ocean biodiversity indicators from OBIS data), which the GitHub repo marinebon/obisindicators confirms is an R package \"for generating indicators from OBIS\" with a history including 0.0.2 fixes. Different distribution channels (bio.tools vs. Galaxy toolshed) alone do not distinguish the entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/version fields",
+      "finding": "Record A identifies obisindicators v0.0.2, an R package generating biodiversity indicators from OBIS data.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/version fields",
+      "finding": "Record B identifies obisindicators v0.0.2, described as 'From OBIS' with label 'Ocean biodiversity indicators'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marinebon/obisindicators",
+      "finding": "The repo is the R package 'obisindicators' for generating indicators from OBIS, with commit history including 'fixes for 0.0.2 version', matching both records' name, version, and function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B is a Galaxy toolshed/galaxy_metadata record with minimal metadata and no explicit link to the marinebon GitHub repository or the R package; the connection rests on matching name, version, and function.",
+    "Could not verify whether the Galaxy toolshed entry is a direct registration of this R package or an independently wrapped tool, but no contradicting evidence was found."
+  ],
+  "seconds": 17.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marinebon/obisindicators",
+      "loaded": true,
+      "final": "https://github.com/marinebon/obisindicators",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marinebon/obisindicators",
+      "final": "https://github.com/marinebon/obisindicators",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8692,
+    "output_tokens": 715
+  }
+}

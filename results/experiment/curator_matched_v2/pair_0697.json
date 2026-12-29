@@ -1,0 +1,84 @@
+{
+  "pair_id": "phantompeakqualtools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify phantompeakqualtools by Anshul Kundaje: record A's Google Code archive and record B's kundajelab GitHub repository present the identical tool with the same name, near-identical description, the same run_spp.R script and SPP package, the same contributor (Anshul Kundaje), and overlapping version numbers (A's 1.2 among B's 1.2/1.2.1.1/1.2.2), with the GitHub repo being the continuation of the archived Google Code project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "finding": "The Google Code archive (record A's web link) describes phantompeakqualtools by Anshul Kundaje (anshul@kundaje.net) computing ChIP-seq/DNase-seq/FAIRE-seq/MNase-seq quality measures via run_spp.R and the SPP package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kundajelab/phantompeakqualtools",
+      "finding": "The kundajelab GitHub repository (record B's web/repository link) hosts the same tool: identical description, run_spp.R script, SPP peak-caller package, and Anshul Kundaje as contributor.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B description fields",
+      "finding": "Both records carry essentially the same description text: enrichment/quality measures for ChIP-seq/DNase-seq/FAIRE-seq/MNase-seq and robust fragment length/tag shift estimates.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B authors; GitHub contributors",
+      "finding": "Anshul Kundaje is listed as author in both records; the GitHub contributors list also includes Anshul Kundaje (akundaje), matching the Google Code project author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version 1.2; B versions 1.2, 1.2.1.1, 1.2.2; GitHub releases",
+      "finding": "Version 1.2 in record A is included among record B's versions, and the GitHub repo has releases up to 1.2.2, showing a shared version lineage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists an MIT license while record B lists BSD-3-Clause; the license appears to have changed when the project moved from Google Code to GitHub, which does not affect identity of the software.",
+    "No single document explicitly states that the GitHub repo is a migration of the Google Code project; the connection is inferred from identical name, description, scripts, author, and overlapping versions."
+  ],
+  "seconds": 19.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/kundajelab/phantompeakqualtools",
+      "loaded": true,
+      "final": "https://github.com/kundajelab/phantompeakqualtools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "final": "https://code.google.com/archive/p/phantompeakqualtools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/kundajelab/phantompeakqualtools",
+      "final": "https://github.com/kundajelab/phantompeakqualtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14666,
+    "output_tokens": 944
+  }
+}

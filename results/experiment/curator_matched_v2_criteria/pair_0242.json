@@ -1,0 +1,132 @@
+{
+  "pair_id": "dictybase/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"dictyBase\", the Dictyostelium genomics database project: the SourceForge record (A) is the project hosting the dictyBase database application code for Dictyostelium genomics, while record B is the same dictyBase database resource at dictybase.org (Northwestern). They share name, subject domain and purpose, and are the same project distributed/hosted in different places.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "dictyBase is described as a database application for Dictyostelium genomics",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Database for the biology and genomics of the social amoeba Dictyostelium discoideum, hosted at dictybase.org by Northwestern University",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/dictybase",
+      "finding": "The SourceForge project 'dictyBase' is a Bio-Informatics Perl project for the Dictyostelium genomics database, matching the subject and purpose of the bio.tools dictyBase record",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://dictybase.org/",
+      "finding": "The dictybase.org site now redirects to the Duke dicty Labs server, so no direct cross-reference between the two records could be retrieved",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The live dictybase.org content could not be fully retrieved (redirects to a Duke server with minimal content), so an explicit statement linking the SourceForge code project to the live dictyBase database could not be verified",
+    "No author overlap is directly observable between the two records (SourceForge maintainer 'e-just' vs Northwestern/DRCAT)"
+  ],
+  "criterion": 2,
+  "seconds": 38.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://dictybase.sourceforge.io/",
+      "loaded": true,
+      "final": "https://dictybase.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://dictybase.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/dictybase/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/dictybase",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/dictybase",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/dictybase",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/dictybase/",
+      "status": 200
+    },
+    {
+      "requested": "http://dictybase.org/",
+      "loaded": true,
+      "final": "http://dictybase.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://dictybase.org/tutorial/",
+      "loaded": true,
+      "final": "http://dictybase.org/tutorial/",
+      "status": 404
+    },
+    {
+      "requested": "http://dictybase.org/tutorial/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://dictybase.sourceforge.io/",
+      "final": "https://dictybase.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/dictybase",
+      "final": "https://sourceforge.net/projects/dictybase",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://dictybase.org/",
+      "final": "http://dictybase.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://dictybase.org/tutorial/",
+      "final": "http://dictybase.org/tutorial/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://dictybase.org/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 31084,
+    "output_tokens": 1763
+  }
+}

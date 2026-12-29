@@ -1,0 +1,161 @@
+{
+  "pair_id": "rodeo/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe RODEO, a RiPP/BGC analysis tool from the Mitchell lab, and both point to the same homepage (ripp.rodeo); record B is the Bioconda packaging of the rodeo2 repository (v2.3.3), the same underlying tool distributed via a package recipe.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "biotools record A",
+      "finding": "Tool 'rodeo' for RiPP/BGC analysis with web link http://www.ripp.rodeo/ and author Douglas Mitchell",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "bioconda record B",
+      "finding": "Package 'rodeo' with homepage http://ripp.rodeo/index.html, repository the-mitchell-lab/rodeo2, version 2.3.3, describing the same RiPP/ORF/SVM functionality",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "finding": "Bioconda recipe 'rodeo' confirms homepage ripp.rodeo and matching description; the package is built from the rodeo2 repository",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "External pages (ripp.rodeo, ripprodeo.org, github.com/the-mitchell-lab/rodeo2) were unavailable, so the relationship between the original RODEO and rodeo2 codebase (continuation vs. separate rewrite) could not be verified directly",
+    "The biotools record does not specify a version, so which rodeo codebase it corresponds to is inferred only from its web/documentation links"
+  ],
+  "criterion": 2,
+  "seconds": 60.5,
+  "page_failures": 5,
+  "visits": [
+    {
+      "requested": "https://github.com/the-mitchell-lab/rodeo2",
+      "loaded": true,
+      "final": "https://github.com/the-mitchell-lab/rodeo2",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/the-mitchell-lab/rodeo2",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://ripp.rodeo/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ripp.rodeo/index.html"
+    },
+    {
+      "requested": "http://ripp.rodeo/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/the-mitchell-lab/rodeo2",
+      "loaded": true,
+      "final": "https://github.com/the-mitchell-lab/rodeo2",
+      "status": 404
+    },
+    {
+      "requested": "http://www.ripprodeo.org/manual.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ripprodeo.org/manual.html"
+    },
+    {
+      "requested": "http://www.ripprodeo.org/manual.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.ripp.rodeo/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ripp.rodeo/"
+    },
+    {
+      "requested": "http://www.ripp.rodeo/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/the-mitchell-lab/rodeo2",
+      "final": "https://github.com/the-mitchell-lab/rodeo2",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "final": "https://bioconda.github.io/recipes/rodeo/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://ripp.rodeo/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://ripp.rodeo/index.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/the-mitchell-lab/rodeo2",
+      "final": "https://github.com/the-mitchell-lab/rodeo2",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "http://www.ripprodeo.org/manual.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ripprodeo.org/manual.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.ripp.rodeo/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ripp.rodeo/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 6,
+    "input_tokens": 15048,
+    "output_tokens": 2529
+  }
+}

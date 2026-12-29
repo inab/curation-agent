@@ -1,0 +1,64 @@
+{
+  "pair_id": "seer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a clinical survival analysis tool for retinoblastoma using SEER cancer registry data (homepage https://seer.cancer.gov/), while record B is John Lees' bacterial k-mer/sequence element enrichment analysis tool hosted at github.com/johnlees/seer. They are unrelated tools that happen to share the name \"seer\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description field",
+      "finding": "A is a prognostic tool predicting mortality in retinoblastoma patients using SEER cancer registry data with a random survival forest model",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "A's homepage is https://seer.cancer.gov/, the NCI Surveillance, Epidemiology, and End Results program site, with no repository link to johnlees/seer",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/johnlees/seer",
+      "finding": "B is 'sequence element enrichment analysis', a C++ tool for kmer enrichment in bacterial GWAS by John Lees, superseded by pyseer",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B authors",
+      "finding": "A lists Xinmei Wang; B lists John Lees, Étienne Mollier and Nilesh Patra — completely different author sets",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools metadata may be minimally curated, but the divergent purposes, authors and homepages are decisive"
+  ],
+  "criterion": 1,
+  "seconds": 10.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/johnlees/seer",
+      "loaded": true,
+      "final": "https://github.com/johnlees/seer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/johnlees/seer",
+      "final": "https://github.com/johnlees/seer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9025,
+    "output_tokens": 529
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "pair_id": "assemblystats/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (biotools) points to the phac-nml Galaxy wrapper \"assemblystats\", a self-contained Galaxy tool built around a Perl script (fasta_summary.pl by Konrad Paszkiewicz, University of Exeter) and a Python script. Record B points to sanger-pathogens/assembly-stats, a standalone C++ program with CMake build by Sanger authors. They are separate codebases by different authors with no cross-reference — independent tools sharing a similar purpose.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "finding": "Record A's tool are a Galaxy wrapper containing assembly_stats_txt.py, assembly_stats_txt.xml and fasta_summary.pl credited to Konrad Paszkiewicz (University of Exeter); no mention of sanger-pathogens or the C++ assembly-stats tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sanger-pathogens/assembly-stats",
+      "finding": "Record B's tool is a C++ command-line program (fasta.cpp, fastq.cpp, assembly-stats.cpp, CMakeLists.txt) by Sanger Pathogens authors, installable via bioconda, with no link to the phac-nml wrapper.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B repositories",
+      "finding": "A points to phac-nml/galaxy_tools while B points to sanger-pathogens/assembly-stats — different repositories and different author groups (Exeter/phac-nml vs Sanger), with no stated relationship between the two projects.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct statement from either project about the other; the relationship is inferred from repositories, languages (Perl/Python vs C++) and authors."
+  ],
+  "criterion": 1,
+  "seconds": 30.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/assembly-stats",
+      "loaded": true,
+      "final": "https://github.com/sanger-pathogens/assembly-stats",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "final": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/assemblystats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "final": "https://github.com/sanger-pathogens/assembly-stats/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/sanger-pathogens/assembly-stats",
+      "final": "https://github.com/sanger-pathogens/assembly-stats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16994,
+    "output_tokens": 1399
+  }
+}

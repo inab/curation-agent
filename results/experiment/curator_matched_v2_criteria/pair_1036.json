@@ -1,0 +1,58 @@
+{
+  "pair_id": "transabyss/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Trans-ABySS, the de novo RNA-seq/transcriptome assembly pipeline from Canada's Michael Smith Genome Sciences Centre (bcgsc/BirolLab). Record A's author (Readman Chiu, bcgsc.ca) and description match the GitHub repository in record B, which is the same underlying tool distributed through Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "Record A describes 'a pipeline for de novo short-read transcriptome assembly and analyses' authored by Readman Chiu at bcgsc.ca.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository/description",
+      "finding": "Record B points to github.com/bcgsc/transabyss (redirects to BirolLab/transabyss) with description 'De novo assembly of RNA-seq data using ABySS'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BirolLab/transabyss",
+      "finding": "The GitHub repository README confirms 'Trans-ABySS: De novo assembly of RNAseq data using ABySS', copyright Canada's Michael Smith Genome Sciences Centre, BC Cancer, with the same authors' group; the bcgsc.ca URL redirects here, and A's author Readman Chiu is the tool's co-author.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original bcgsc.ca page in record A is a redirect, so version-to-version correspondence was not directly verified, but the underlying project is unambiguous."
+  ],
+  "criterion": 2,
+  "seconds": 12.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bcgsc/transabyss",
+      "loaded": true,
+      "final": "https://github.com/BirolLab/transabyss",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bcgsc/transabyss",
+      "final": "https://github.com/BirolLab/transabyss",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8424,
+    "output_tokens": 620
+  }
+}

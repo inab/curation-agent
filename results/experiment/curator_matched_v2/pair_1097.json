@@ -1,0 +1,92 @@
+{
+  "pair_id": "virulencefinder/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A describes the VirulenceFinder web service at DTU's CGE (citing Joensen et al. 2014, \"In Silico Genotyping of Escherichia coli Isolates...\"), and record B describes the VirulenceFinder bioconda package built from the bitbucket.org/genomicepidemiology/virulencefinder repo. That repository's README cites the same paper (Joensen/Scheutz, J. Clin. Microbiol. 2014) and links the CGE webserver at cge.food.dtu.dk/services/VirulenceFinder/ — the same tool and service A points to (A's cge.cbs.dtu.dk URL is the older CGE domain), so both records identify the same VirulenceFinder software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/genomicepidemiology/virulencefinder",
+      "finding": "The repository README describes VirulenceFinder, cites Joensen et al. 2014 (J. Clin. Microbiol.) — matching A's description/paper — and links the CGE webserver https://cge.food.dtu.dk/services/VirulenceFinder/, the same service A identifies (old domain cge.cbs.dtu.dk).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "finding": "The bioconda recipe for virulencefinder (record B) points to the same bitbucket repo and the DOI 10.1128/JCM.03617-13, the Joensen et al. 2014 VirulenceFinder paper.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://cge.cbs.dtu.dk/services/VirulenceFinder/",
+      "finding": "A's service page was inaccessible (old CGE domain), so this could not be directly inspected.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "A's web URL (cge.cbs.dtu.dk) could not be retrieved directly; the connection was made via the bitbucket repository README and bioconda documentation."
+  ],
+  "seconds": 67.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/genomicepidemiology/virulencefinder",
+      "loaded": true,
+      "final": "https://bitbucket.org/genomicepidemiology/virulencefinder/src/master/",
+      "status": 200
+    },
+    {
+      "requested": "http://cge.cbs.dtu.dk/services/VirulenceFinder/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cge.cbs.dtu.dk/services/VirulenceFinder/"
+    },
+    {
+      "requested": "http://cge.cbs.dtu.dk/services/VirulenceFinder/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "final": "https://bioconda.github.io/recipes/virulencefinder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/genomicepidemiology/virulencefinder",
+      "final": "https://bitbucket.org/genomicepidemiology/virulencefinder/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://cge.cbs.dtu.dk/services/VirulenceFinder/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cge.cbs.dtu.dk/services/VirulenceFinder/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18169,
+    "output_tokens": 1055
+  }
+}

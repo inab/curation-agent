@@ -1,0 +1,126 @@
+{
+  "pair_id": "psortb/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy wrapper for PSORTb: its tool id (peterjc/tmhmm_and_signalp/Psortb) and description (\"Determines sub-cellular localisation of bacterial/archaeal proteins sequences\") match record A's PSORTb, the bacterial/archaeal subcellular localization predictor, and its listed version 3.0.6 follows PSORTb's own version numbering (A is 3.0.3).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and name",
+      "finding": "PSORTb is a bacterial/archaeal protein subcellular localization predictor, version 3.0.3, homepage www.psort.org/psortb/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, name and version",
+      "finding": "Galaxy tool named Psortb/PSORTb described as determining sub-cellular localisation of bacterial/archaeal protein sequences, with versions 0.0.9 and 3.0.6 (wrapper version and wrapped PSORTb version).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web link",
+      "finding": "The Galaxy tool id references repos/peterjc/tmhmm_and_signalp/Psortb, i.e. a Galaxy wrapper around PSORTb.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The psort.org homepage and documentation pages could not be opened (page content unavailable).",
+    "The usegalaxy.eu link could not be opened via the link-reading tool, so the wrapper's underlying tool could not be directly confirmed from the Galaxy page."
+  ],
+  "criterion": 2,
+  "seconds": 50.3,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.psort.org/psortb/",
+      "loaded": true,
+      "final": "http://www.psort.org/psortb/",
+      "status": 403
+    },
+    {
+      "requested": "http://www.psort.org/psortb/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.psort.org/documentation/index.html",
+      "loaded": true,
+      "final": "http://www.psort.org/documentation/index.html",
+      "status": 403
+    },
+    {
+      "requested": "http://www.psort.org/documentation/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.psort.org/psortb/",
+      "final": "http://www.psort.org/psortb/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.psort.org/documentation/index.html",
+      "final": "http://www.psort.org/documentation/index.html",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolhed.g2.x.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=tooled.g2.x.psu.edu/repos/peterjc/tmhmm_and_signalp/Psortb/0.0.9",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tooled.g2.x.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tooled.g2.x.psu.edu/repos/peterjc/tmhmm_and_signalp/Psortb/0.0.9",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=tooled.g2.x.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu/repos/peterjc/tmhmm_and_signalp/Psortb/0.0.9",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fpeterjc%2Ftmhmm_and_signalp%2FPsortb%2F0.0.9",
+      "offset": 0
+    },
+    {
+      "url": "http://www.psort.org",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 12,
+    "tool_calls": 11,
+    "input_tokens": 35145,
+    "output_tokens": 3079
+  }
+}

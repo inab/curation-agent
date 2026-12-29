@@ -1,0 +1,92 @@
+{
+  "pair_id": "mindthegap/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (biotools) describes MindTheGap, an insertion-variant detection/assembly tool from Claire Lemaitre's GATB/Inria team, with its web page at gatb.inria.fr/software/mind-the-gap/. The GitHub README of record B's repository explicitly points to that same GATB web page and lists the same purpose (detection and assembly of DNA insertion variants) and contact author Claire Lemaitre, so record B is the same underlying tool distributed via GitHub and Bioconda.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/GATB/mindthegap (README.md)",
+      "finding": "README states MindTheGap performs detection and assembly of DNA insertion variants in NGS read datasets, is a GATB/Genscale tool developed by Claire Lemaitre et al., and links its 'web page' as http://gatb.inria.fr/software/mind-the-gap/ — the same URL given in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A field: Web / Documentation",
+      "finding": "Record A's web/documentation link https://gatb.inria.fr/software/mind-the-gap/ matches the web page cited in the MindTheGap GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B author fields",
+      "finding": "Both records list Claire Lemaitre (Inria) as an author/developer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs GitHub 'About'",
+      "finding": "Record A's description ('detection and assembly of DNA insertion variants in NGS read datasets') and record B's ('SV caller for short read sequencing data dedicated to insertion variants') describe the same tool functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "GitHub README installation section",
+      "finding": "The GitHub README notes 'MindTheGap is also distributed as a Bioconda package: conda install -c bioconda mindthegap', confirming the bioconda recipe in record B packages this tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Version differences (A lists 1.0, B lists v2.x) are irrelevant under criterion 3 and do not affect the verdict."
+  ],
+  "criterion": 2,
+  "seconds": 18.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/GATB/mindthegap/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/GATB/mindthegap/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/GATB/mindthegap/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/GATB/mindthegap",
+      "loaded": true,
+      "final": "https://github.com/GATB/mindthegap",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GATB/mindthegap/blob/main/README.md",
+      "final": "https://github.com/GATB/mindthegap/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/GATB/mindthegap",
+      "final": "https://github.com/GATB/mindthegap",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 15681,
+    "output_tokens": 847
+  }
+}

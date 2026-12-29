@@ -1,0 +1,83 @@
+{
+  "pair_id": "irfinder/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to the original williamritchie/IRFinder repository, whose README states that IRFinder moved to a new repository maintained by Dadi Gao; the new dgaolab/IRFinder repo (referenced by record B) has identical contributors (dg520/Dadi, williamritchie, rhagenson), the same description, and the v1.3.1 release matching B. The two records are the same software, just before and after the repository move (with B distributed via bioconda).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/williamritchie/IRFinder (README)",
+      "finding": "README states 'We have moved IRFinder to a new repository' and future maintenance happens on the new site, signed by Dadi Gao (2024-07-16), linking to dgao-lab/IRFinder as the new repository",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dgaolab/IRFinder",
+      "finding": "Same contributors as the old repo (dg520/Dadi, williamritchie, rhagenson), same description 'Detecting intron retention from RNA-Seq experiments', MIT license, and tags/releases including v1.3.1",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dgaolab/IRFinder",
+      "finding": "Contains tag v1.3.1 and release IRFinder-1.3.1, matching record B's version 1.3.1 and download link",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dgaolab/IRFinder README",
+      "finding": "dgaolab/IRFinder's User Manual links to the williamritchie/IRFinder wiki, tying the two repos together",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A's author list (Dadi/dg520, Ryan A. Hagenson) matches contributors on both repositories",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The old repo's README lists the new repository as dgao-lab/IRFinder while record B's repository is dgaolab/IRFinder; this is a minor naming discrepancy but the contributor overlap, version tags, and description strongly corroborate the identity"
+  ],
+  "seconds": 18.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/williamritchie/IRFinder",
+      "loaded": true,
+      "final": "https://github.com/williamritchie/IRFinder",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dgaolab/IRFinder",
+      "loaded": true,
+      "final": "https://github.com/dgaolab/IRFinder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/williamritchie/IRFinder",
+      "final": "https://github.com/williamritchie/IRFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dgaolab/IRFinder",
+      "final": "https://github.com/dgaolab/IRFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7958,
+    "output_tokens": 976
+  }
+}

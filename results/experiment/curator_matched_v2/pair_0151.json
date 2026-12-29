@@ -1,0 +1,45 @@
+{
+  "pair_id": "chips/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the EMBOSS \"chips\" program that calculates the Nc codon usage statistic, while record B is the Gymrek Lab \"ChIPS\" tool for simulating ChIP-sequencing experiments — entirely different software despite the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (emboss.open-bio.org/rel/rel6/apps/chips.html)",
+      "finding": "A is the EMBOSS chips program, which calculates the Nc codon usage statistic from nucleic acid.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository (github.com/gymreklab/chips)",
+      "finding": "B is a ChIP-sequencing experiment simulation tool from the Gymrek Lab, a completely different functionality.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors (EMBOSS, EMBL-EBI, MRC, Wellcome Trust, BBSRC) vs Record B authors (An Zheng, Ryan Zheng, Gymrek Lab, Michael Lamkin)",
+      "finding": "The two records list entirely disjoint author/maintainer sets.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version r6 vs Record B versions 2.4/2.3/2.2/2.1",
+      "finding": "Version histories and distribution channels (EMBOSS release vs Bioconda/GitHub) also differ.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 5.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2426,
+    "output_tokens": 399
+  }
+}

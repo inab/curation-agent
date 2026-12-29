@@ -1,0 +1,104 @@
+{
+  "pair_id": "cogtriangles/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is COGsoft/COGtriangles (Kristensen et al., 2010) on SourceForge, while record B is dominated by GET_HOMOLOGUES (Contreras-Moreira & Vinuesa), a separate pan-genome package that merely bundles COGtriangles v2.1 as an included third-party component (per its own Credits section). The two records thus describe different software entities with a documented dependency/bundling relationship.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cogtriangles.sourceforge.io/",
+      "finding": "A's SourceForge project page shows 'COGsoft' by davidkristensen: software for making Clusters of Orthologous Groups featuring EdgeSearch, citing Kristensen et al. Bioinformatics 2010; official FTP at ftp.ncbi.nih.gov/pub/wolf/COGs/COGsoft. This identifies A as Kristensen's COGsoft/COGtriangles.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "finding": "The bioconda 'cogtriangles' package is the low-polynomial COG algorithm (doi:10.1093/bioinformatics/btq229) with homepage ftp.ncbi.nih.gov/pub/wolf/COGs/COGsoft — the same software as record A; this explains the shared 'cogtriangles' name in B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/eead-csic-compbio/get_homologues",
+      "finding": "B's repository, description ('GET_HOMOLOGUES: a versatile software package for pan-genome analysis'), authors (Contreras-Moreira, Vinuesa) and versions all identify B as the GET_HOMOLOGUES package, not COGsoft/COGtriangles.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/eead-csic-compbio/get_homologues (Credits section)",
+      "finding": "GET_HOMOLOGUES lists 'COGtriangles v2.1, PubMed=20439257' among included third-party code (alongside OrthoMCL, BLAST, HMMER, etc.). This documents that COGtriangles is a bundled component of GET_HOMOLOGUES, not the same software as GET_HOMOLOGUES itself.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description/authors",
+      "finding": "A's identity is anchored to Kristensen et al. 2010 (EdgeSearch/COG algorithm), while B's description and authors are anchored to GET_HOMOLOGUES (Contreras-Moreira & Vinuesa, pan-genome analysis) — distinct publications, authors and functions.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B conflates the 'cogtriangles' bioconda recipe (which is the same software as A) with GET_HOMOLOGUES metadata; the record's dominant identity (repository, description, versions) is GET_HOMOLOGUES, so the pairing is resolved as distinct entities with a bundling relationship.",
+    "The NCBI FTP directory (ftp.ncbi.nih.gov/pub/wolf/COGs/COGsoft) was not directly inspected; its identity as A's distribution channel is confirmed by the SourceForge page and bioconda recipe."
+  ],
+  "seconds": 37.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cogtriangles.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cogtriangles.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cogtriangles.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cogtriangles/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/eead-csic-compbio/get_homologues",
+      "loaded": true,
+      "final": "https://github.com/eead-csic-compbio/get_homologues",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cogtriangles.sourceforge.io/",
+      "final": "https://cogtriangles.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "final": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/eead-csic-compbio/get_homologues",
+      "final": "https://github.com/eead-csic-compbio/get_homologues",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 21040,
+    "output_tokens": 1931
+  }
+}

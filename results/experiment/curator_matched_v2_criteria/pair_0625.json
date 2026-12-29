@@ -1,0 +1,84 @@
+{
+  "pair_id": "newickutils/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"newickutils\" (Newick Utils, maintained by user tjunier, describing shell tools for Newick-formatted phylogenetic trees processing), and record B is the GitHub repository tjunier/newick_utils by the same author, Thomas Junier, which describes the identical software (\"The Newick Utilities are a suite of programs for working with Newick-formatted phylogenetic trees\"). Both records describe the same underlying tool, hosted on SourceForge and GitHub respectively.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/newickutils",
+      "finding": "The SourceForge project Newick Utils is 'Brought to you by: tjunier', with summary 'Shell tools for Newick-formatted trees', written in C, registered 2008.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tjunier/newick_utils",
+      "finding": "The GitHub repository newick_utils is owned by tjunier (Thomas Junier), is written mostly in C, and its README states 'The Newick Utilities are a suite of programs for working with Newick-formatted phylogenetic trees'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "Record B lists Thomas Junier as author, matching the SourceForge maintainer 'tjunier' of record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions match: shell tools for processing Newick-formatted phylogenetic trees, distributed under a BSD-style license (GitHub shows BSD-3-Clause; Bioconda lists BSD License).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original SourceForge project's webpage (newickutils.sourceforge.net) and the cegg.unige.ch homepage were not checked directly; however, the overlapping author, name, description and implementation language provide sufficient evidence."
+  ],
+  "criterion": 2,
+  "seconds": 14.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/tjunier/newick_utils",
+      "loaded": true,
+      "final": "https://github.com/tjunier/newick_utils",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/newickutils",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/newickutils",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/newickutils",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/newickutils/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tjunier/newick_utils",
+      "final": "https://github.com/tjunier/newick_utils",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/newickutils",
+      "final": "https://sourceforge.net/projects/newickutils",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10320,
+    "output_tokens": 695
+  }
+}

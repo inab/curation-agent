@@ -1,0 +1,80 @@
+{
+  "pair_id": "wham/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is WHAM, a whole-genome sequence alignment tool by Yinan Li at UW-Madison (cs.wisc.edu, GPL-3.0), while record B (github.com/zeeev/wham) is a structural variant caller/association-testing tool by Zev Kronenberg et al. The two records share only the name \"wham\" but have different authors, purposes and licenses.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A (biotools)",
+      "finding": "WHAM described as a Wisconsin whole-genome alignment tool with manual/tutorial hosted under cs.wisc.edu; author Yinan Li; GPL-3.0 license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B (bioconda/github)",
+      "finding": "wham (github.com/zeeev/wham) is a structural variant detection and association testing suite by Zev Kronenberg and colleagues, MIT license.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zeeev/wham",
+      "finding": "README describes wham/whamg as an SV caller from BWA-MEM alignments; the WHole-genome Alignment Metrics (wham) codebase published in a PLoS Computational Biology paper (journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004572); no mention of Yinan Li, cs.wisc.edu, or a sequence alignment tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The record A homepage (http://www.cs.wisc.edu/wham/) and its tutorial/manual pages are dead/unavailable, so record A's tool could only be assessed from its metadata description, author, and license."
+  ],
+  "criterion": 1,
+  "seconds": 21.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.cs.wisc.edu/wham/",
+      "loaded": true,
+      "final": "https://research.cs.wisc.edu/wham/",
+      "status": 500
+    },
+    {
+      "requested": "http://www.cs.wisc.edu/wham/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/zeeev/wham",
+      "loaded": true,
+      "final": "https://github.com/zeeev/wham",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.cs.wisc.edu/wham/",
+      "final": "https://research.cs.wisc.edu/wham/",
+      "status": 500,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_500",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/zeeev/wham",
+      "final": "https://github.com/zeeev/wham",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11158,
+    "output_tokens": 867
+  }
+}

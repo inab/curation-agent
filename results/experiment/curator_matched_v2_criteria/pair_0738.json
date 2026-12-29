@@ -1,0 +1,65 @@
+{
+  "pair_id": "predictor/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "unclear",
+  "confidence": "low",
+  "why": "Record A is clearly the NCATS Predictor QSAR web service (https://predictor.ncats.io/), but record B gives only a Galaxy Tool Shed name and a one-line description (\"Predict activities with QSAR model\") with no link back to NCATS or its publication, so it cannot be determined whether B wraps this same tool or an unrelated QSAR predictor.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools)",
+      "finding": "Record A is named 'predictor', describes a deep-learning multitask QSAR consensus model (DLCA) and links to https://predictor.ncats.io/.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://predictor.ncats.io/",
+      "finding": "The NCATS Predictor website describes a QSAR prediction web service for biological activities/physico-chemical properties; it does not mention a Galaxy wrapper or the Tool Shed.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolshed)",
+      "finding": "Record B is a Galaxy Tool Shed tool named 'predictor' described only as 'Predict activities with QSAR model' (versions 1.1.0, 1.6, 0.9.6), with no homepage, repository link, authors or publication tying it to NCATS.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "No Galaxy Tool Shed URL, repository owner, documentation or publication is provided for record B, and no link could be opened to inspect its wrapper source.",
+    "The NCATS Predictor page does not reference a Galaxy wrapper, so the relationship between B and the NCATS service is unverified.",
+    "The shared name 'predictor' and the generic QSAR description could plausibly match other QSAR tools, so neither 'same' nor 'different' can be established."
+  ],
+  "criterion": null,
+  "seconds": 43.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://predictor.ncats.io/",
+      "loaded": true,
+      "final": "https://predictor.ncats.io/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://predictor.ncats.io/",
+      "final": "https://predictor.ncats.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://hub.docker.com/r/ncats/predx/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8632,
+    "output_tokens": 2269
+  }
+}

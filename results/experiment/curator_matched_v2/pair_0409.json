@@ -1,0 +1,84 @@
+{
+  "pair_id": "hicexplorer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify HiCExplorer: record B points to the GitHub/Bioconda project deeptools/HiCExplorer, and the README of that repository explicitly presents hicexplorer.usegalaxy.eu — the web link given in record A — as the Galaxy deployment of the same software. The records share the name, the HiCExplorer label, author Joachim Wolff, and Hi-C analysis functionality, differing only in distribution (Galaxy web server vs. GitHub/Bioconda packages).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's web link is https://hicexplorer.usegalaxy.eu/, the Galaxy web server for HiCExplorer.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/deeptools/HiCExplorer README (Availability section)",
+      "finding": "The README of deeptools/HiCExplorer (record B's repository) states 'A Galaxy HiCExplorer version is directly available to users at http://hicexplorer.usegalaxy.eu', directly connecting B's GitHub project to A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, authors field",
+      "finding": "Both records list Joachim Wolff as an author of HiCExplorer; the GitHub repository's citation also lists Joachim Wolff and Björn Grüning (an author in B).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hicexplorer.usegalaxy.eu/ (tool panel)",
+      "finding": "The Galaxy site at hicexplorer.usegalaxy.eu offers HiCExplorer tools (hicBuildMatrix, hicCorrectMatrix, hicCorrelate, etc.) matching the toolset described in B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name and labels",
+      "finding": "Both records use the name 'hicexplorer' and label 'HiCExplorer', describing the same Hi-C processing/analysis/visualization functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's documentation field points to scHiCExplorer (a related but distinct sibling tool for single-cell Hi-C), and A's description mixes content from the Galaxy web server and scHiCExplorer documentation; however, the core identity of both records remains HiCExplorer.",
+    "No explicit version-to-Galaxy-deployment mapping is available in the records, but this does not affect identity."
+  ],
+  "seconds": 23.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/deeptools/HiCExplorer",
+      "loaded": true,
+      "final": "https://github.com/deeptools/HiCExplorer",
+      "status": 200
+    },
+    {
+      "requested": "https://hicexplorer.usegalaxy.eu/",
+      "loaded": true,
+      "final": "https://hicexplorer.usegalaxy.eu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/deeptools/HiCExplorer",
+      "final": "https://github.com/deeptools/HiCExplorer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://hicexplorer.usegalaxy.eu/",
+      "final": "https://hicexplorer.usegalaxy.eu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12626,
+    "output_tokens": 944
+  }
+}

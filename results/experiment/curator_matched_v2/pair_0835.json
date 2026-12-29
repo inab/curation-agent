@@ -1,0 +1,108 @@
+{
+  "pair_id": "rnaseqr/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge project \"RNAseqR\", a C++ Linux GUI/CLI program (GPLv3, maintainer \"tomwalk\", last updated 2016) for expression analysis of unreplicated RNA-seq libraries, while Record B identifies the Bioconductor R package RNASeqR (Artistic-2.0, v1.17.0, by Kuan-Hao Chao et al.), a six-step R workflow for two-group case-control analysis. Despite the similar names, they differ in implementation, license, authors, and functionality, with no shared repositories or maintainers.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://rnaseqr.sourceforge.io/",
+      "finding": "Record A's project is confirmed as a SourceForge C++ Linux program with GUI and command line interfaces, GPLv3 license, maintainer 'tomwalk', registered 2011, last updated 2016-03-28, for expression analysis of multiple unreplicated RNA-seq libraries.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B fields (repository, license, version, description)",
+      "finding": "Record B identifies the Bioconductor R package RNASeqR (Artistic-2.0, version 1.17.0, repositories at git.bioconductor.org and github.com/HowardChao/RNASeqR), an R package implementing a six-step two-group RNA-seq analysis workflow, by authors including Kuan-Hao Chao and Leroy E. Hood.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A fields (Web/Repository)",
+      "finding": "Record A's only distribution channels are the SourceForge project and its SourceForge-hosted website; no Bioconductor, GitHub, or other channels are shared with Record B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package page (https://bioconductor.org/packages/release/bioc/html/RNASeqR.html) and the GitHub README could not be retrieved to directly confirm B's implementation details; the distinction rests on B's own supplied metadata.",
+    "B's documentation link to http://hood.systemsbiology.net/RNASEQR/RNASEQR_manual.html suggests possible metadata conflation in B with an older 'RNASEQR' tool from the Hood lab, but this does not connect B to A's SourceForge C++ program either way."
+  ],
+  "seconds": 33.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://rnaseqr.sourceforge.io/",
+      "loaded": true,
+      "final": "https://rnaseqr.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://rnaseqr.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnaseqr/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/HowardChao/RNASeqR/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Kuanhao-Chao/RNASeqR/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/HowardChao/RNASeqR/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/release/bioc/html/RNASeqR.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/RNASeqR.html",
+      "status": 404
+    },
+    {
+      "requested": "https://bioconductor.org/packages/release/bioc/html/RNASeqR.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://rnaseqr.sourceforge.io/",
+      "final": "https://rnaseqr.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/HowardChao/RNASeqR/blob/main/README.md",
+      "final": "https://github.com/Kuanhao-Chao/RNASeqR/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/RNASeqR.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/RNASeqR.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13120,
+    "output_tokens": 1662
+  }
+}

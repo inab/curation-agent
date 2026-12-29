@@ -1,0 +1,73 @@
+{
+  "pair_id": "recount/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is Edward Wijaya's RECOUNT, a C++/Python tool for probabilistic error correction of Illumina read counts (Genome Informatics 2009, PMID:20180274), while record B is a Galaxy wrapper that \"Get[s] rna-seq count data with R recount Package\" — i.e., it wraps the R/Bioconductor recount package for obtaining RNA-seq count data, a distinct software project that only shares the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / GitHub README",
+      "finding": "A is an EM-based error correction tool for Illumina/Solexa tag counts, developed in C++ by Edward Wijaya (PMID:20180274); its purpose is correcting read counts, not retrieving RNA-seq count.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B's description states it gets RNA-seq count using the 'R recount Package', pointing to the Bioconductor recount R package (countData from SRA), not to Wijaya's error-correction tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ewijaya/recount",
+      "finding": "The GitHub repository for A confirms it is a C++ expectation-maximization error-correction program by Edward Wijaya, with no R package for count retrieval.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No URL or additional metadata was provided for record B, so the underlying Galaxy toolshed repository could not be inspected directly.",
+    "The link between record B's description and the Bioconductor recount R package is inferred from the description wording, not verified against the Galaxy wrapper's code."
+  ],
+  "criterion": 1,
+  "seconds": 29.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ewijaya/recount",
+      "loaded": true,
+      "final": "https://github.com/ewijaya/recount",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ewijaya/recount/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/ewijaya/recount/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ewijaya/recount",
+      "final": "https://github.com/ewijaya/recount",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ewijaya/recount/blob/master/README.md",
+      "final": "https://github.com/ewijaya/recount/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11000,
+    "output_tokens": 1484
+  }
+}

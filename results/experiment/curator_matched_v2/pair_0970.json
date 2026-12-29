@@ -1,0 +1,66 @@
+{
+  "pair_id": "sspace/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify \"sspace\"/SSPACE, a scaffolder for pre-assembled contigs; B appears to be a Galaxy ToolShed wrapper/distribution of the BaseClear SSPACE scaffolder described in A. The match is inferred from the distinctive shared name and exact functional agreement rather than an explicit documented link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "A identifies SSPACE, a stand-alone scaffolder of pre-assembled contigs using paired-read data, from BaseClear.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description/labels",
+      "finding": "B identifies a Galaxy ToolShed tool named 'sspace' labeled 'SSPACE' with the description 'Scaffolder', matching A's function and distinctive tool name.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "finding": "The BaseClear SSPACE page could not be retrieved, so no upstream confirmation of the Galaxy wrapper's provenance was possible.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The BaseClear SSPACE website was inaccessible, so no upstream documentation confirming the Galaxy ToolShed wrapper relationship was retrieved.",
+    "Record B lacks author, repository, or documentation links that would explicitly tie it to BaseClear's SSPACE; the identity is inferred from name and function only."
+  ],
+  "seconds": 20.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "loaded": true,
+      "final": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "status": 404
+    },
+    {
+      "requested": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "final": "https://www.baseclear.com/genomics/bioinformatics/basetools/SSPACE",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 2728,
+    "output_tokens": 1063
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "pair_id": "degannotate/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same Galaxy tool \"deg_annotate\": record A's web link and record B's documentation link point to the identical repository path (https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate), and their descriptions match (appending DESeq2/DEXSeq output tables with annotations from a GTF/GFF). The connection is directly documented by the shared repository URL.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A field 'Web'",
+      "finding": "Record A points to https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B field 'documentation'",
+      "finding": "Record B links the same repository URL https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "finding": "The repository exists and contains the deg_annotate tool files (deg_annotate.py, deg_annotate.xml, .shed.yml) in the tools-iuc repository, matching both records",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both describe appending DESeq2/DEXSeq differential expression output tables with gene annotations from a GTF/GFF (B's label: 'Annotate DESeq2/DEXSeq output tables')",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "final": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4462,
+    "output_tokens": 554
+  }
+}

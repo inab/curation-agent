@@ -1,0 +1,76 @@
+{
+  "pair_id": "atac/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bioconda) and record B (biotools) both describe ATAC, a tool for comparative mapping between two genome assemblies/genomes, and both link to the same k-mer SourceForge project (kmer.sourceforge.net), where ATAC is distributed as a tarball from that project. A is a package recipe and B a registry record for the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Web field",
+      "finding": "Record A's homepage URL is https://sourceforge.net/projects/kmer, the k-mer tools project hosting ATAC.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Web field",
+      "finding": "Record B's homepage is http://kmer.sourceforge.net/wiki/index.php/Main_Page and its documentation concerns ATAC within the same kmer SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B Description fields",
+      "finding": "Both descriptions are essentially identical: computational process for comparative mapping between two genome assemblies or two different genomes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/projects/kmer/files/ATAC-r2008.tar.bz2",
+      "finding": "ATAC-r2008.tar.bz2 is a file of the kmer SourceForge project, confirming the ATAC tool is distributed from that project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/kmer",
+      "finding": "The SourceForge project 'k-mer Tools' is maintained by brianwalenz and florea, matching the authors listed in record B (Brian Walenz and Liliana Florea).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists no version; the sourceforge page reports GPL v2 while record A lists GPL-3.0-or-later, a minor discrepancy that does not affect identity."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/kmer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/kmer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/kmer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/kmer/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/kmer",
+      "final": "https://sourceforge.net/projects/kmer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6742,
+    "output_tokens": 597
+  }
+}

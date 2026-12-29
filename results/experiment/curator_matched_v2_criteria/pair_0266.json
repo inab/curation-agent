@@ -1,0 +1,70 @@
+{
+  "pair_id": "echidna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to github.com/alexyermanos/Echidna, an R toolkit for simulating single-cell immune receptor repertoire sequencing data, while record B points to github.com/azizilab/echidna, a Python Bayesian framework for joint modeling of single-cell gene expression and copy-number variation. They share only the name \"echidna\"; authors, languages (R vs Python), and purposes are entirely distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/alexyermanos/Echidna",
+      "finding": "Echidna is an R toolkit designed to simulate single-cell immune repertoire sequencing data; contributors Alex Yermanos and Jiami Han; written in R.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/azizilab/echidna",
+      "finding": "echidna is a Python/Pyro Bayesian framework mapping genotype to phenotype via joint modeling of single-cell expression and chromosomal copy number; authors Will O'Brien, Mingxuan Zhang, Elham Azizi; distributed as sc-echidna on PyPI and bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes simulation of BCR/TCR immune repertoires and transcriptomes, matching the alexyermanos R repository, not the azizilab Python project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/alexyermanos/Echidna",
+      "loaded": true,
+      "final": "https://github.com/alexyermanos/Echidna",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/azizilab/echidna",
+      "loaded": true,
+      "final": "https://github.com/azizilab/echidna",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/alexyermanos/Echidna",
+      "final": "https://github.com/alexyermanos/Echidna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/azizilab/echidna",
+      "final": "https://github.com/azizilab/echidna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11203,
+    "output_tokens": 512
+  }
+}

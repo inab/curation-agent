@@ -1,0 +1,106 @@
+{
+  "pair_id": "mulea/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (biotools/CRAN entry for mulea) and record B (Bioconductor/GitHub entry) describe the same R package: the CRAN page for mulea lists its URL as https://github.com/ELTEbioinformatics/mulea, exactly the repository in record B, with matching version (1.1.1), overlapping author lists (Eszter Ari, Cezary Turek, Tamás Stirling, etc.), and identical functionality described in both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/mulea/",
+      "finding": "CRAN page for mulea lists URL https://github.com/ELTEbioinformatics/mulea and BugReports to the same GitHub repo, which is the repository in record B; version 1.1.1 matches B's version v1.1.1.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/mulea/",
+      "finding": "CRAN author list (Cezary Turek, Marton Olbei, Tamas Stirling, Gergely Fekete, Ervin Tasnadi, Leila Gul, Balazs Bohar, Balazs Papp, Wiktor Jurkowski, Eszter Ari) substantially overlaps record B's author list, including A's sole listed author Eszter Ari.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ELTEbioinformatics/mulea",
+      "finding": "GitHub README describes the mulea R package for enrichment analysis using multiple ontologies and empirical FDR, matching the functionality described in both records; installation instructions cover CRAN, Bioconductor dependencies (fgsea, muleaData), and the GitHub repo itself.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repositories",
+      "finding": "Record B lists both the Bioconductor repository (git.bioconductor.org/packages/mulea) and the GitHub repository (github.com/ELTEbioinformatics/mulea), the same GitHub repo that the CRAN record points to, tying B's distribution channels to A's CRAN package.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license vs. CRAN",
+      "finding": "License discrepancy: record A says GPL-2.0 (consistent with CRAN's GPL-2) while record B says MIT; this is a metadata inconsistency but does not distinguish the software entities given the direct repository/version/author overlap.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "License metadata differs between records (GPL-2.0 in A, MIT in B), though both records demonstrably point to the same package.",
+    "The GitHub README.md blob URL returned 'Page content unavailable'; the repository root page was used instead."
+  ],
+  "seconds": 24.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://cran.r-project.org/web/packages/mulea/",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/mulea/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ELTEbioinformatics/mulea",
+      "loaded": true,
+      "final": "https://github.com/ELTEbioinformatics/mulea",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cran.r-project.org/web/packages/mulea/",
+      "final": "https://cran.r-project.org/web/packages/mulea/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "final": "https://github.com/ELTEbioinformatics/mulea/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ELTEbioinformatics/mulea",
+      "final": "https://github.com/ELTEbioinformatics/mulea",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17259,
+    "output_tokens": 1217
+  }
+}

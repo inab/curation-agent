@@ -1,0 +1,92 @@
+{
+  "pair_id": "express/cmd__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the eXpress streaming sequence quantification software: the Bioconda package (A) is a distribution of eXpress 1.5.1, while the Galaxy Toolshed wrapper (B) wraps eXpress 1.1.1 of the same tool. Identical name/alias (\"eXpress\"), matching functionality (\"streaming tool for quantifying the abundances of a set of target sequences from sampled subsequences\"), and the Galaxy wrapper's cross-reference to bio.tools/express tie both records to the same underlying software. The connection is inferred from corroborating, distinctive details rather than a single direct link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A's bioconda package 'express' is described as 'EXpress is a streaming DNA/RNA sequence quantification tool' with homepage http://bio.math.berkeley.edu/eXpress/",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/express/README.html",
+      "finding": "Bioconda README confirms eXpress is a streaming DNA/RNA sequence quantification tool, matching the upstream software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/devteam/express/express/1.1.1",
+      "finding": "The Galaxy Toolshed tool named 'eXpress' (repo devteam/express, version 1.1.1) has help text stating 'eXpress is a streaming tool for quantifying the abundances of a set of target sequences from sampled subsequences' with RNA-Seq/metagenomic applications, matching A's description of eXpress.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "Galaxy tool page external links",
+      "finding": "The Galaxy wrapper cross-references bio.tools/express and OpenEBench for the tool eXpress, linking it to the same registered software entity distributed by bioconda.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version (1.5.1) vs Record B version (1.1.1)",
+      "finding": "The version numbers differ, but both are versions of the same eXpress software; version differences alone do not distinguish identity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream homepage http://bio.math.berkeley.edu/eXpress/ was not directly verified (not opened), but both records' shared name, description, and cross-references to bio.tools make the match unambiguous."
+  ],
+  "seconds": 24.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/express/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/express/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/express/README.html",
+      "final": "https://bioconda.github.io/recipes/express/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 13754,
+    "output_tokens": 1084
+  }
+}

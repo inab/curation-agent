@@ -1,0 +1,45 @@
+{
+  "pair_id": "octopus/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies OCTOPUS, a membrane protein topology and signal peptide prediction tool hosted at octopus.cbr.su.se, while record B identifies the luntergroup/octopus GitHub project for Bayesian haplotype-based mutation calling. These are entirely different software tools that merely share the name \"octopus\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web links (http://octopus.cbr.su.se/)",
+      "finding": "A describes prediction of membrane protein topology and signal peptides, hosted at octopus.cbr.su.se",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository and web links (https://github.com/luntergroup/octopus)",
+      "finding": "B describes Bayesian haplotype-based mutation calling software at github.com/luntergroup/octopus with MIT license and bioconda packaging",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors (arne@bioinfo.se, bils.se) vs Record B authors (Daniel Cooke, Justin Bedo)",
+      "finding": "The two records list entirely different authors and maintainers",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A input/output (protein sequence, protein features) vs Record B versions (v0.7.4 etc.)",
+      "finding": "A's biology-oriented input/output types and B's version, repository, and license fields share no overlapping details beyond the name",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 7.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2303,
+    "output_tokens": 474
+  }
+}

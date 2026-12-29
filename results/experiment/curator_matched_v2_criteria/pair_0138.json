@@ -1,0 +1,78 @@
+{
+  "pair_id": "cellml/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a collection of Andre's (David Nickerson's) CellML-related utility software (CellMLSimulator, CellML2Dot, decompose) hosted on SourceForge, while record B is the CellML 2.0 specification itself — an XML-based language standard at cellml.org, not a software project. They share a topic and name but are distinct entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://cellml.sourceforge.net/",
+      "finding": "A's website describes a personal collection of CellML software tools (CellMLSimulator, CellML2Dot, decompose) maintained by Andre/David Nickerson on SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://cellml.org/specifications/cellml_2.0/",
+      "finding": "B's web page presents the CellML 2.0 Specification, the normative language standard for describing mathematical models, managed by the CellML Specification Custodian Board — not a software tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description vs B description",
+      "finding": "A describes sharing of CellML-related tools; B describes the CellML 2.0 modeling language specification.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The bio.tools record B may be a borderline software entry (a specification rather than a tool), but in any case it does not describe the SourceForge tool collection of record A."
+  ],
+  "criterion": 1,
+  "seconds": 20.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://cellml.sourceforge.net/",
+      "loaded": true,
+      "final": "http://cellml.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://cellml.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://cellml.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://cellml.org/specifications/cellml_2.0/",
+      "loaded": true,
+      "final": "https://www.cellml.org/specifications/cellml_2.0/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cellml.sourceforge.net/",
+      "final": "http://cellml.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://cellml.org/specifications/cellml_2.0/",
+      "final": "https://www.cellml.org/specifications/cellml_2.0/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6100,
+    "output_tokens": 553
+  }
+}

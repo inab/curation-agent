@@ -1,0 +1,78 @@
+{
+  "pair_id": "mofa/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's repository (github.com/bioFAM/MOFA) is the upstream for both distributions: it contains the R package that Bioconductor distributes as MOFA (record A) as well as the mofapy Python package (record B), and its README explicitly links to the Bioconductor MOFA package. Both records are distributions of the same MOFA v1 software project, sharing the same description, LGPL-3 license, and maintainer (Britta Velten / Ricard Argelaguet).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/bioFAM/MOFA",
+      "finding": "The bioFAM/MOFA repository (B's repository) contains both the R package directories (R/, vignettes/, DESCRIPTION) and the mofapy Python package directory, showing both records derive from the same upstream codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioFAM/MOFA (README)",
+      "finding": "README states '03/05/2019 MOFA is available in Bioconductor (only for R>=3.6)' and links to the Bioconductor MOFA package page, directly documenting that record A's Bioconductor package is part of the same project as B's repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioFAM/MOFA (README)",
+      "finding": "Python package mofapy was uploaded to PyPI (https://pypi.org/project/mofapy/), matching record B's download source and confirming mofapy as the Python component of this same MOFA repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share identical description (Multi-Omics Factor Analysis framework for integration of multi-omics data), LGPL-3 license, and Britta Velten among authors/maintainers, with MOFA version 1.x in both (A: 1.7.0; B: mofapy 1.2 from the v1 repo).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A is the R/Bioconductor distribution and record B is the mofapy Python distribution; they are closely related components of the same upstream MOFA v1 project rather than byte-identical distributions, but both resolve to the bioFAM/MOFA software entity.",
+    "The Bioconductor MOFA landing page now redirects to the removed-packages list ('MOFA (see replacement MOFA2)'), confirming MOFA v1's deprecation status; this does not affect the identity match."
+  ],
+  "seconds": 31.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/MOFA",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioFAM/MOFA",
+      "loaded": true,
+      "final": "https://github.com/bioFAM/MOFA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/MOFA",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioFAM/MOFA",
+      "final": "https://github.com/bioFAM/MOFA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 18710,
+    "output_tokens": 1652
+  }
+}

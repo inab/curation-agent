@@ -1,0 +1,83 @@
+{
+  "pair_id": "iseeu/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies ISeeU, a Python deep-learning tool for ICU mortality prediction (github.com/williamcaicedo/ISeeU), while record B identifies iSEEu, the Bioconductor R package \"iSEE Universe\" extending the iSEE interactive visualization package (github.com/iSEE/iSEEu) — entirely different codebases, authors, languages, and purposes that only coincidentally share a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and Web field",
+      "finding": "A describes deep learning for ICU mortality prediction with repository github.com/williamcaicedo/ISeeU",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/williamcaicedo/ISeeU",
+      "finding": "ISeeU is a ConvNet for mortality prediction in the ICU trained on MIMIC-III, published in Journal of Biomedical Informatics, by William Caicedo (Python/Jupyter)",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/iSEE/iSEEu",
+      "finding": "iSEEu is the iSEE Universe R package extending the iSEE Bioconductor package with preconfigured visualization panels, maintained by the iSEE organization",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Repository and Authors fields",
+      "finding": "B points to git.bioconductor.org/packages/iSEEu and github.com/iSEE/iSEEu with authors Rue-Albrecht, Soneson, Marini, Lun, Stadler",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Description field",
+      "finding": "B's description 'The iSEE Universe' with Bioconductor/Bioconda distribution matches iSEEu, not the ICU mortality tool",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Only a shared similar name ('iseeu' vs 'ISeeU'/'iSEEu') links the records; both are MIT licensed, which could superficially suggest relatedness, but all distinctive evidence separates them"
+  ],
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/williamcaicedo/ISeeU",
+      "loaded": true,
+      "final": "https://github.com/williamcaicedo/ISeeU",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/iSEE/iSEEu",
+      "loaded": true,
+      "final": "https://github.com/iSEE/iSEEu",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/williamcaicedo/ISeeU",
+      "final": "https://github.com/williamcaicedo/ISeeU",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/iSEE/iSEEu",
+      "final": "https://github.com/iSEE/iSEEu",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13739,
+    "output_tokens": 696
+  }
+}

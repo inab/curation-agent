@@ -1,0 +1,75 @@
+{
+  "pair_id": "gtdb/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is the SourceForge \"GTdb - Genotype Database\", a Java/Perl/PL/SQL genotype database for variation markers maintained by jmuilu since ~2003, while B is the GTDB Species Clusters Toolkit, a Python toolkit by Donovan Parks for genome-based taxonomy at gtdb.ecogenomic.org. Different maintainers, eras, platforms, and functionality; the shared name \"gtdb\" is coincidental.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gtdb",
+      "finding": "A's SourceForge project is 'GTdb - Genotype Database', a modular genotype database for markers, written in Java, Perl, PL/SQL, registered 2003, last updated 2013, brought by jmuilu.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Ecogenomics/gtdb-species-clusters",
+      "finding": "B's repository is the 'GTDB Species Clusters Toolkit', Python 100%, by Donovan Parks, for establishing/updating/validating species clusters in the Genome Taxonomy Database.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/repo fields",
+      "finding": "A points only to sourceforge.net/projects/gtdb and gtdb.sourceforge.net, with no overlap with B's gtdb.ecogenomic.org or GitHub.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gtdb",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gtdb",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gtdb",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gtdb/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Ecogenomics/gtdb-species-clusters",
+      "loaded": true,
+      "final": "https://github.com/Ecogenomics/gtdb-species-clusters",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gtdb",
+      "final": "https://sourceforge.net/projects/gtdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Ecogenomics/gtdb-species-clusters",
+      "final": "https://github.com/Ecogenomics/gtdb-species-clusters",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8717,
+    "output_tokens": 520
+  }
+}

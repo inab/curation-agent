@@ -1,0 +1,145 @@
+{
+  "pair_id": "raresim/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RAREsim, a tool for simulating rare variant genetic data. They share the distinctive lead author Megan Null (same email in both records, and confirmed as \"meganmichelle/Megan Null\" on the GitHub repository listed in B), and record A's PubMed link corresponds to the RAREsim AJHG publication (PMID 35298919) which record B's repository README directly cites (doi 10.1016/j.ajhg.2022.02.009). This is an inferred match from corroborating details rather than a directly documented link, since A itself only carries the name, description, authors, and the PubMed reference.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Megan Null (mnull@collegeofidaho.edu) appears as an author in both records, and she is a contributor to B's GitHub repository (meganmichelle/Megan Null).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/meganmichelle/RAREsim",
+      "finding": "B's GitHub README describes RAREsim as a rare-variant simulation package and cites the AJHG article https://doi.org/10.1016/j.ajhg.2022.02.009, which is the publication A's PubMed link (term 35298919) points to for the RAREsim method.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "finding": "The Bioconductor RAREsim package's stated function (haplotype simulations of rare variant genetic data) matches A's description of a simulation method for very rare genetic variants, under the same RAREsim name.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/description vs. Record B name/description",
+      "finding": "Both records use the RAREsim name (A's label 'RAREsim', B's 'bioconductor-raresim'/'RAREsim') and describe simulation of rare variant, including HAPGEN2-based pruning workflow context in B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "PubMed page for A's link (https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919) could not be retrieved, so the PMID-to-AJHG-paper correspondence was corroborated indirectly via B's repository README citation rather than verified directly.",
+    "A's author list (including Dupuis, Sheinidashtegol, Hendricks) does not match B's package authors (Null, Barnard); this appears to reflect publication authors versus package maintainers, and was not resolved conclusively."
+  ],
+  "seconds": 119.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "loaded": true,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/35298919/",
+      "status": 403
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/meganmichelle/RAREsim",
+      "loaded": true,
+      "final": "https://github.com/meganmichelle/RAREsim",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "status": 200
+    },
+    {
+      "requested": "https://doi.org/10.1016/j.ajhg.2022.02.009",
+      "loaded": true,
+      "final": "https://cell.com/ajhg/retrieve/pii/S000292972200060X?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS000292972200060X%3Fshowall%3Dtrue",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/bioconductor-raresim/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bioconductor-raresim/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "loaded": true,
+      "final": "https://pubmed.ncbi.nlm.nih.gov/35298919/",
+      "status": 403
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "final": "https://pubmed.ncbi.nlm.nih.gov/35298919/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/meganmichelle/RAREsim",
+      "final": "https://github.com/meganmichelle/RAREsim",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/RAREsim.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://doi.org/10.1016/j.ajhg.2022.02.009",
+      "final": "https://cell.com/ajhg/retrieve/pii/S000292972200060X?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS000292972200060X%3Fshowall%3Dtrue",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bioconductor-raresim/README.html",
+      "final": "https://bioconda.github.io/recipes/bioconductor-raresim/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/?term=35298919",
+      "final": "https://pubmed.ncbi.nlm.nih.gov/35298919/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 50753,
+    "output_tokens": 6502
+  }
+}

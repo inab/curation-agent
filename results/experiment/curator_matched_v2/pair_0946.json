@@ -1,0 +1,57 @@
+{
+  "pair_id": "sparql/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies the OrthoDB public SPARQL endpoint, a Virtuoso-hosted web service for querying evolutionary-relationship data, while record B is a Galaxy tool wrapper (version 0.1) around the Jena ARQ SPARQL query engine. They share only the generic name \"sparql\" and are distinct software entities with different implementations and purposes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sparql.orthodb.org/sparql",
+      "finding": "Record A's link resolves to a SPARQL Query Editor running OpenLink Virtuoso 07.20.3243 on sparql.orthodb.org, a hosted SPARQL endpoint for the OrthoDB database (identifies A as a Virtuoso-based OrthoDB endpoint).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description: 'runner (Jena ARQ)'; version 0.1; sources galaxy_metadata, toolshed",
+      "finding": "Record B is a Galaxy tool/toolshed wrapper that executes SPARQL queries via Jena ARQ, a different implementation entirely from the Virtuoso endpoint in record A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name 'sparql', web link to orthodb.org)",
+      "finding": "Record A's name 'sparql' with an orthodb.org web URL ties it to a specific hosted data-querying service, not a query-engine wrapper, and no documented relationship between the two records exists.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct documentation of either record's relationship to the other was available; the distinction rests on the differing implementations (Virtuoso endpoint vs Jena ARQ runner) and distribution contexts (biotools vs Galaxy toolshed)."
+  ],
+  "seconds": 13.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sparql.orthodb.org/sparql",
+      "loaded": true,
+      "final": "https://sparql.orthodb.org/sparql",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sparql.orthodb.org/sparql",
+      "final": "https://sparql.orthodb.org/sparql",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3063,
+    "output_tokens": 764
+  }
+}

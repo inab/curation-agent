@@ -1,0 +1,84 @@
+{
+  "pair_id": "bowtie/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the Bowtie short-read aligner itself (biotools \"bowtie\", bowtie-bio.sourceforge.net), while record B is a Galaxy wrapper tool (\"bowtie_remove_rrna_wrapper\", sourced from galaxy_metadata/toolshed) that invokes Bowtie to align against a transcriptome and remove rRNA. B's links to the Bowtie repository and bioconda recipe identify the wrapped dependency (upstream tool), not the wrapper's own software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, name/description/web",
+      "finding": "A identifies the Bowtie ultrafast short read aligner by Ben Langmead, with its SourceForge website bowtie-bio.sourceforge.net.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, name and labels",
+      "finding": "B's name is 'bowtie_remove_rrna_wrapper' with labels 'Remove rRNA using Bowtie' and 'map reads on transcriptome using bowtie', identifying a Galaxy wrapper around Bowtie rather than Bowtie itself.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BenLangmead/bowtie",
+      "finding": "The linked repository is the Bowtie aligner source code (README: 'Bowtie: An ultrafast memory-efficient short read aligner'), i.e., the upstream tool that the wrapper in B depends on; its presence in B describes the dependency, not the wrapper's own code.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bowtie/README.html",
+      "finding": "The bioconda recipe linked in B is for the Bowtie aligner itself, linking to biotools:bowtie and the 2009 Genome Biology paper; again this is the wrapped dependency referenced in B, not the wrapper.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, authors",
+      "finding": "B lists wrapper authors Rone Charles and Rone alongside Ben Langmead, consistent with a wrapper built on the upstream tool rather than the aligner's own development team.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "B's web/repository/download/documentation links point to the upstream Bowtie project (github.com/BenLangmead/bowtie and its bioconda recipe), not to the wrapper's own repository, so the wrapper's own code location is unknown.",
+    "No direct link from A to the wrapper could be established, and the shared name 'bowtie' refers to the wrapped tool."
+  ],
+  "seconds": 40.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/BenLangmead/bowtie",
+      "loaded": true,
+      "final": "https://github.com/BenLangmead/bowtie",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/bowtie/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bowtie/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BenLangmead/bowtie",
+      "final": "https://github.com/BenLangmead/bowtie",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/bowtie/README.html",
+      "final": "https://bioconda.github.io/recipes/bowtie/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16775,
+    "output_tokens": 2043
+  }
+}

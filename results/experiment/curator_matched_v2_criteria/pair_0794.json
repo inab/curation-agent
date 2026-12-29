@@ -1,0 +1,59 @@
+{
+  "pair_id": "ragoo/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy toolshed wrapper whose metadata links to https://github.com/malonge/RaGOO, exactly the repository cited in record A's bio.tools entry, and both records describe the same reference-guided scaffolding tool (ordering and orienting assembly contigs/scaffolds).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B links field",
+      "finding": "The Galaxy toolshed record for 'ragoo' links directly to https://github.com/malonge/RaGOO, the same repository cited in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes RaGOO as reference-guided scaffolding that orders and orients genome assembly contigs; B's description 'order and assign scaffolds' matches this purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/malonge/RaGOO",
+      "finding": "The linked repository confirms RaGOO is a genome-scaffolding tool (topics: bioinformatics, genome-assembly, genome-scaffolding), MIT licensed, matching record A's fields.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B's version 1.0 differs from A's unspecified version, but per criterion 3 version differences alone do not distinguish software.",
+    "No direct page in the Galaxy toolshed was opened to view the wrapper's source, but the shared repository link is decisive."
+  ],
+  "criterion": 2,
+  "seconds": 13.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/malonge/RaGOO",
+      "loaded": true,
+      "final": "https://github.com/malonge/RaGOO",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/malonge/RaGOO",
+      "final": "https://github.com/malonge/RaGOO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6529,
+    "output_tokens": 647
+  }
+}

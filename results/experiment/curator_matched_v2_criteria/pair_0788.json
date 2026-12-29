@@ -1,0 +1,72 @@
+{
+  "pair_id": "qualityfilter/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub URL points to the Galaxy devteam tool \"quality_filter\" in the tools-devteam repository, and that tool's .shed.yml confirms it is the devteam Tool Shed repository named \"quality_filter\" with description matching both records (filtering nucleotides based on quality scores). Record B (galaxy_metadata/toolshed) is the Tool Shed distribution of this same underlying Galaxy tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/.shed.yml",
+      "finding": "The .shed.yml declares name: quality_filter, owner: devteam, and description 'Filter nucleotides based on quality scores', matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "finding": "Record A's Web link resolves to the quality_filter tool directory in galaxyproject/tools-devteam containing quality_filter.py, quality_filter.xml and .shed.yml.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A labels / Record B labels and descriptions",
+      "finding": "Both records use the name 'qualityfilter', descriptions refer to quality score based filtering of nucleotides, and B's label 'Filter nucleotides' matches the tool's function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's toolshed metadata is not directly accessible from the record; the match relies on the GitHub repository's .shed.yml and the matching descriptions."
+  ],
+  "criterion": 2,
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/.shed.yml",
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10601,
+    "output_tokens": 857
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "primalscheme/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository in record B (aresti/primalscheme) explicitly states in its README that \"a web interface is available at primalscheme.com\", the exact website listed in record A, and both records share the same core functionality, author (Josh Quick), and citation of the same Nature Protocols paper. This directly connects A and B to the same PrimalScheme project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aresti/primalscheme README",
+      "finding": "The aresti/primalscheme README states 'a web interface is available at primalscheme.com', tying record B's repository to record A's website primalscheme.com.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aresti/primalscheme contributors",
+      "finding": "Contributors include aresti (Andy Smith) and joshquick (Josh Quick); record A lists Joshua Quick as author and record B lists both Andy Smith and Josh Quick.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aresti/primalscheme README 'about' and algorithm description",
+      "finding": "Both records describe 'a tool for designing primer panels for multiplex PCR' using 'a greedy algorithm to find primers for tiling amplicon generation for multiple reference genomes'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aresti/primalscheme README citation",
+      "finding": "The README cites 'Quick J et al. Multiplex PCR method for MinION and Illumina sequencing... Nat Protoc. 2017', consistent with the Joshua Quick authorship in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "primalscheme.com could not be loaded directly to confirm its contents, but the repository's explicit reference to it as the web interface for the same tool is sufficient."
+  ],
+  "seconds": 24.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/aresti/primalscheme",
+      "loaded": true,
+      "final": "https://github.com/aresti/primalscheme",
+      "status": 200
+    },
+    {
+      "requested": "http://primalscheme.com/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://primalscheme.com/"
+    },
+    {
+      "requested": "http://primalscheme.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aresti/primalscheme",
+      "final": "https://github.com/aresti/primalscheme",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://primalscheme.com/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://primalscheme.com/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7657,
+    "output_tokens": 643
+  }
+}

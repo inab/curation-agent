@@ -1,0 +1,64 @@
+{
+  "pair_id": "ghmm/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's download URL is a tarball hosted on the same SourceForge \"ghmm\" project that record A describes (https://downloads.sourceforge.net/project/ghmm/...), and both descriptions match GHMM, a C library with Python bindings for hidden Markov models.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "B Download field",
+      "finding": "Bioconda recipe downloads ghmm-0.9-rc3.tar.gz directly from the SourceForge project 'ghmm', the same project referenced in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B descriptions",
+      "finding": "Both describe GHMM, a C library with Python bindings for HMMs with discrete and continuous emissions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ghmm",
+      "finding": "The SourceForge project 'General Hidden Markov Model Library' hosts GHMM and links to http://ghmm.sourceforge.net/ and the same description; its files include the ghmm distribution.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "http://ghmm.org/ (record B's web link) was not opened; not needed since the shared SourceForge distribution URL is decisive."
+  ],
+  "criterion": 2,
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/ghmm",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ghmm",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ghmm",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ghmm/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/ghmm",
+      "final": "https://sourceforge.net/projects/ghmm",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7014,
+    "output_tokens": 477
+  }
+}

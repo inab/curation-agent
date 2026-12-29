@@ -1,0 +1,71 @@
+{
+  "pair_id": "scds/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (biotools: scds, web = kostkalab/scds_manuscript) and Record B (Bioconductor scds package) both describe the scds doublet-annotation software for scRNA-seq from the Kostka lab: the manuscript repo and the Bioconductor package are companion artifacts of the same software project. The matching title \"Computational Annotation of Doublets in Single Cell RNA Sequencing Data,\" the Kostka lab authorship, and the manuscript repo's use of the scds methods (bcds, cxds, hybrid) tie the two records together.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/kostkalab/scds_manuscript (README)",
+      "finding": "Record A's description is taken verbatim from the scds_manuscript README, a kostkalab repository providing instructions to reproduce the scds manuscript; the README runs doublet-annotation methods bcds, cxds and hybrid, which are the scds package's methods.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/release/bioc/html/scds.html",
+      "finding": "The Bioconductor scds page (Record B) describes 'In-Silico Annotation of Doublets for Single Cell RNA Sequencing Data' by Dennis Kostka and Bais Abha, citing Bais & Kostka (2019) bioRxiv 'scds: Computational Annotation of Doublets in Single Cell RNA Sequencing Data' — the same title/function as Record A, and the same kostkalab lab.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B author field",
+      "finding": "Record B lists Dennis Kostka (kostka@pitt.edu) and Bais Abha as authors; the scds_manuscript repository is hosted under the kostkalab GitHub organization, linking the manuscript repo in Record A to the same team as the Bioconductor package in Record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's only web link is the manuscript companion repository rather than the package source, but its content is explicitly about reproducing the scds manuscript and applying the scds methods, connecting it to the same software entity."
+  ],
+  "seconds": 24.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/kostkalab/scds_manuscript",
+      "loaded": true,
+      "final": "https://github.com/kostkalab/scds_manuscript",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/scds",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/scds.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/kostkalab/scds_manuscript",
+      "final": "https://github.com/kostkalab/scds_manuscript",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/scds",
+      "final": "https://bioconductor.org/packages/release/bioc/html/scds.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11606,
+    "output_tokens": 1198
+  }
+}

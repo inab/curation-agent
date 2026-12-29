@@ -1,0 +1,40 @@
+{
+  "pair_id": "ucscmaffetch/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the UCSC mafFetch utility (bioconda's ucsc-maffetch is built from the UCSC userApps source, and the Galaxy record's tool name and \"mafFetch\" label match the same UCSC command, with version 482+galaxy0 indicating a Galaxy-repackaged UCSC version). Version differences alone do not distinguish the software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name fields",
+      "finding": "Record A is 'ucsc-maffetch' and record B is 'ucsc_maf_fetch' with label 'mafFetch', naming the same UCSC command-line tool mafFetch.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web/Download fields",
+      "finding": "Record A points to UCSC genome.ucsc.edu utilities (hgdownload.cse.ucsc.edu admin/exe userApps), establishing both records as the UCSC tool distributed via different channels (bioconda package vs Galaxy wrapper).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version field",
+      "finding": "Version 482+galaxy0 follows the UCSC source version numbering convention (matching UCSC userApps release numbers), consistent with a Galaxy repackaging of the same UCSC tool suite.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1871,
+    "output_tokens": 555
+  }
+}

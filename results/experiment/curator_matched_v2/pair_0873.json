@@ -1,0 +1,83 @@
+{
+  "pair_id": "scitrack/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same scitrack library by Gavin Huttley: the GitHub repo (B) carries Mercurial artifacts (.hgignore, .hgtags with \"Added tag 2021.5.3 for changeset def51b1fa1ac\") showing it is the migrated continuation of the original Bitbucket/Mercurial repository cited in A, and the descriptions, name, and author match.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Library for tracking scientific computation via logging, checksums on input/output files, and logging of computational environment.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HuttleyLab/scitrack README",
+      "finding": "The GitHub README describes the same functionality: checksums of input/output files, logging computational environment; description reads 'library aimed at scientists who want a simple tool to help log research computations'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HuttleyLab/scitrack files .hgignore, .hgtags",
+      "finding": "Repo retains Mercurial metadata including .hgtags with 'Added tag 2021.5.3 for changeset def51b1fa1ac', consistent with a migration from the original Bitbucket (Mercurial) repository gavin.huttley/scitrack cited in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records credit Gavin Huttley (gavin.huttley@anu.edu.au / Gavin.Huttley@anu.edu.au) as author, and both names/labels are 'scitrack'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/scitrack/README.html",
+      "finding": "Bioconda recipe homepage points to HuttleyLab/scitrack and lists versions including 2021.5.3 and 2024.10.8, confirming B's repository is the same scitrack package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket URL in record A could not be opened to directly confirm the migration link, but the Mercurial artifacts and matching author/description in the GitHub repo provide decisive corroboration."
+  ],
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/HuttleyLab/scitrack",
+      "loaded": true,
+      "final": "https://github.com/HuttleyLab/scitrack",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/scitrack/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/scitrack/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/HuttleyLab/scitrack",
+      "final": "https://github.com/HuttleyLab/scitrack",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/scitrack/README.html",
+      "final": "https://bioconda.github.io/recipes/scitrack/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10575,
+    "output_tokens": 805
+  }
+}

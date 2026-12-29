@@ -1,0 +1,87 @@
+{
+  "pair_id": "pathoscope/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge project in record A states it has moved to GitHub and redirects to https://github.com/pathoscope, whose repository is the exact GitHub repo in record B. Descriptions, functionality (Bayesian reassignment of mixed-sample NGS reads alignments), shared personnel (mani2012/Solaiappan Manimaran, Changjin Hong, W. Evan Johnson, Johnson Lab at BU), and the identical PathoScope 2.0 tutorial reference all corroborate that both records identify the same software, with A describing the archived SourceForge distribution and B the current GitHub/bioconda distribution of it.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/projects/pathoscope/",
+      "finding": "The SourceForge page (record A's web link) says 'As of 2019-07-04, this project can be found here' linking to https://github.com/pathoscope, the GitHub organization hosting the PathoScope repository used in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/projects/pathoscope/",
+      "finding": "SourceForge project maintained by 'mani2012' (Solaiappan Manimaran), who also appears in record B's author list and in the GitHub repo's developers/contributors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PathoScope/PathoScope",
+      "finding": "GitHub README lists PathoScope 2.0 with modules including PathoQC, developed at the Johnson Lab (BU) and Crandall Lab (GWU); developers include Solaiappan Manimaran (Johnson), Changjin Hong (Johnson), Matthew Bendall (Crandall) — matching A's authors (Hong, Johnson) and B's author list (W. Evan Johnson, Matthew Bendall, Manimaran, etc.).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/projects/pathoscope/",
+      "finding": "Both pages cite the same tutorials and publications (pathoscope2.0 tutorial PDF, Hong et al. Microbiome 2014 PathoScope 2.0 paper) and the same functionality of Bayesian reassignment of reads in mixed samples.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both descriptions describe the same algorithm: predicting which genomes are present in mixed NGS samples using a Bayesian framework/EM over initial alignments.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sourceforge.net/projects/pathoscope/",
+      "loaded": true,
+      "final": "http://sourceforge.net/projects/pathoscope/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/projects/pathoscope/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pathoscope/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/PathoScope/PathoScope",
+      "loaded": true,
+      "final": "https://github.com/PathoScope/PathoScope",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sourceforge.net/projects/pathoscope/",
+      "final": "http://sourceforge.net/projects/pathoscope/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/PathoScope/PathoScope",
+      "final": "https://github.com/PathoScope/PathoScope",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10400,
+    "output_tokens": 842
+  }
+}

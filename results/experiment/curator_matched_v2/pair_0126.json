@@ -1,0 +1,75 @@
+{
+  "pair_id": "cat/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Cosolvent Analysis Toolkit (CAT), a C++ molecular dynamics cosolvent simulation analysis platform from Newcastle University, while record B identifies the CAT/BAT taxonomic classification tool for contigs and MAGs from the dutilh/MGXlab group. The two records point to different repositories URLs, authors, functionality, and licenses (LGPL-3.0 vs MIT), confirming distinct software entities that share only the \"CAT\" acronym.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ammvitor/CAT",
+      "finding": "Repository README describes 'Cosolvent Analysis Toolkit (CAT)' for analysis of cosolvent molecular dynamics simulations, written in C++ (96.5%), LGPL-3.0 license, by Frances Sabanes Zariquiey, Joao V. de Souza, Agnieszka K. Bronowska at Newcastle University.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dutilh/CAT (redirects to https://github.com/MGXlab/CAT_pack)",
+      "finding": "Repository describes 'CAT, BAT, and RAT' as pipelines for taxonomic classification of long DNA sequences and MAGs, Python (100%), MIT license, associated paper von Meijenfeldt et al. 2019 Genome Biology (doi:10.1186/s13059-019-1817-x), installed via bioconda as cat_pack.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B",
+      "finding": "Record A: Cosolvent Analysis Toolkit (CAT), hotspot identification for cosolvent protein simulations, github.com/ammvitor/CAT, LGPL-3.0, Bronowska et al. Record B: CAT/BAT taxonomic classification of contigs/MAGs, github.com/dutilh/CAT, MIT, Dutilh. Different functionality, authors, licenses, and repositories.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/MGXlab/CAT_pack",
+      "finding": "The CAT_pack repo (B's entity, confirmed by matching description, author Dutilh, MIT license, and bioconda installation instructions) explicitly documents taxonomic classification of microbial sequences, entirely unrelated to cosolvent MD simulation analysis.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ammvitor/CAT",
+      "loaded": true,
+      "final": "https://github.com/ammvitor/CAT",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dutilh/CAT",
+      "loaded": true,
+      "final": "https://github.com/MGXlab/CAT_pack",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ammvitor/CAT",
+      "final": "https://github.com/ammvitor/CAT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dutilh/CAT",
+      "final": "https://github.com/MGXlab/CAT_pack",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9988,
+    "output_tokens": 771
+  }
+}

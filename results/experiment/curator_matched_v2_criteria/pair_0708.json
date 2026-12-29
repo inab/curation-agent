@@ -1,0 +1,58 @@
+{
+  "pair_id": "pinet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (PiNET) is a web platform for analysis and visualization of proteomics data, while record B (PI-Net) is a deep learning approach for extracting topological persistence images from image and time-series data. They are entirely unrelated tools despite the similar names.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "PiNET is described as a web platform for downstream analysis and visualization of proteomics data, mapping and annotating protein peptides.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web link",
+      "finding": "PI-Net is described as a deep learning approach to extract topological persistence images, with a GitHub repository at github.com/anirudhsom/PI-Net.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/anirudhsom/PI-Net",
+      "finding": "The GitHub repository confirms PI-Net is code for computing persistence images (PIs) from images (CIFAR10) and time-series (USC-HAD) data using deep learning, with topics computational-topology, deep-learning, and topological-data-analysis — no relation to proteomics.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The PiNET homepage (http://www.pinet-server.org/pinet/peptideToProtein) was not opened, but the metadata description alone is decisive."
+  ],
+  "criterion": 1,
+  "seconds": 8.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/anirudhsom/PI-Net",
+      "loaded": true,
+      "final": "https://github.com/anirudhsom/PI-Net",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/anirudhsom/PI-Net",
+      "final": "https://github.com/anirudhsom/PI-Net",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6409,
+    "output_tokens": 446
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "methpipe/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools MethPipe) links to the Smith Lab page at smithlabresearch.org, which itself points to the GitHub repository smithlabcode/methpipe — the same repo and project given in record B (Bioconda/GitHub). Both describe the same bisulfite sequencing methylation pipeline with identical purpose, description details (HMR, PMD, HyperMR, AMR), license, and mailing list.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A web field",
+      "finding": "A links to http://smithlabresearch.org/software/methpipe/ and the methpipe-manual.pdf, describing the bisulfite sequencing analysis pipeline.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://smithlabresearch.org/software/methpipe/",
+      "finding": "The Smith Lab MethPipe page links directly to the GitHub repository https://github.com/smithlabcode/methpipe/ and lists the same tools (hmr, pmd, hypermr, amrfinder) and methpipe@googlegroups.com contact as in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smithlabcode/methpipe",
+      "finding": "The GitHub repository describes 'A pipeline for analyzing DNA methylation data from bisulfite sequencing' — matching both records' descriptions — and lists the Smith Lab manual and GPL license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository field",
+      "finding": "B's repository is https://github.com/smithlabcode/methpipe, the same repo the Smith Lab page points to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub repository was archived in 2022 and is no longer maintained; the project continues as DNMTools, but that does not affect the identity relation between records A and B, both of which refer to methpipe itself."
+  ],
+  "criterion": 2,
+  "seconds": 15.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://smithlabresearch.org/software/methpipe/",
+      "loaded": true,
+      "final": "http://smithlabresearch.org/software/methpipe/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/smithlabcode/methpipe",
+      "loaded": true,
+      "final": "https://github.com/smithlabcode/methpipe",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://smithlabresearch.org/software/methpipe/",
+      "final": "http://smithlabresearch.org/software/methpipe/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/smithlabcode/methpipe",
+      "final": "https://github.com/smithlabcode/methpipe",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9473,
+    "output_tokens": 639
+  }
+}

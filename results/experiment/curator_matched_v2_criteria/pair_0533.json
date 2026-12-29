@@ -1,0 +1,58 @@
+{
+  "pair_id": "meat/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is mEAT, a Linux executable from the Ohler lab for motif/enrichment analysis of PAR-CLIP deep sequencing data (microRNA enrichment), while record B is MEAT, a Bioconductor/R package by Sarah Voisin estimating epigenetic age in skeletal muscle. They are entirely different tools that happen to share a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is 'meat', described as a MicroRNA Enrichment Analysis Tool hosted at the Ohler lab (PAR-CLIP motif analysis site).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "finding": "The Ohler lab page confirms mEAT is a (Linux) executable for Argonne PAR-CLIP microRNA enrichment analysis, unrelated to epigenetic age.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B is the Bioconductor MEAT package by Sarah Voisin, estimating epigenetic age in skeletal muscle from Illumina methylation data.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No shared authors, repositories, publications or links between the two records; none needed further verification."
+  ],
+  "criterion": 1,
+  "seconds": 9.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "loaded": true,
+      "final": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "final": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8203,
+    "output_tokens": 499
+  }
+}

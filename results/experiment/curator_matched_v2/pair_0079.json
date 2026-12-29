@@ -1,0 +1,107 @@
+{
+  "pair_id": "bibliospec/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify \"bibliospec\" and link to the Skyline project's BiblioSpec pages; the bioconda recipe (record B) explicitly names its homepage as the same skyline.ms BiblioSpec URL that record A lists as documentation, and record A's skyline.gs.washington.edu URL is the older LabKey home of the same Skyline/MacCoss Lab resource. This is an inferred match based on corroborating, distinctive details (same project website and tool name), directly documented by the bioconda recipe's homepage link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "Record A points to https://skyline.gs.washington.edu/labkey/project/home/software/BiblioSpec/begin.view, the Skyline/LabKey page for BiblioSpec.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field",
+      "finding": "Record A's documentation URL is https://skyline.ms/project/home/software/BiblioSpec/begin.view, the current Skyline BiblioSpec page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "finding": "The Bioconda recipe 'bibliospec' (record B's documentation source) lists its homepage as https://skyline.ms/project/home/software/BiblioSpec/begin.view?, the same Skyline BiblioSpec page referenced by record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B name/description fields",
+      "finding": "Both records use the name 'bibliospec' and describe the BiblioSpec spectral library tool suite for peptide identification from tandem mass spectra.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Skyline BiblioSpec pages (skyline.ms and skyline.gs.washington.edu) were inaccessible, so the project website could not be inspected directly to confirm details such as authors or versioning."
+  ],
+  "seconds": 17.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "loaded": true,
+      "final": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "status": 403
+    },
+    {
+      "requested": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://skyline.gs.washington.edu/labkey/project/home/software/BiblioSpec/begin.view",
+      "loaded": true,
+      "final": "https://skyline.gs.washington.edu/labkey/project/home/software/BiblioSpec/begin.view",
+      "status": 403
+    },
+    {
+      "requested": "https://skyline.gs.washington.edu/labkey/project/home/software/BiblioSpec/begin.view",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "final": "https://bioconda.github.io/recipes/bibliospec/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "final": "https://skyline.ms/project/home/software/BiblioSpec/begin.view",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://skyline.gs.washington.edu/labkey/project/home/software/BiblioSpec/begin.view",
+      "final": "https://skyline.gs.washington.edu/labkey/project/home/software/BiblioSpec/begin.view",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 7799,
+    "output_tokens": 722
+  }
+}

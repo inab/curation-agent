@@ -1,0 +1,84 @@
+{
+  "pair_id": "cancervaccine/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a 2012–2015 SourceForge Python simulation project by \"meetelbeet\" that models immune cell interactions to optimize vaccination scheduling, while Record B is a peptide-based cancer vaccine data library published by Jiang and Chao in 2022. Despite sharing the name \"CancerVaccine,\" they are distinct software entities with different functionality, authors, platforms, and timeframes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cancervaccine.sourceforge.io/",
+      "finding": "Record A's SourceForge project is a Python bioinformatics simulation of immune cell interactions for determining optimal cancer vaccination schedules, maintained by user 'meetelbeet', last updated 2015-08-21.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://peptidecancervaccine.weebly.com/",
+      "finding": "Record B's website describes 'CancerVaccine, peptide-based cancer vaccines library' from the Jiang & Chao group, associated with a 2022 Front. Immunol. publication (doi: 10.3389/fimmu.2022.931612), hosted on a Weebly site with no code repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A is explicitly a simulation of in vivo vaccination experiments, not a library of peptide vaccines and clinical attributes.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B lists Chongming Jiang and Cheng-Chi Chao as authors; Record A's SourceForge project is administered by 'meetelbeet', with no overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No documented relationship between the two projects was found; the only connection is the shared name 'CancerVaccine', which both use in the same broad biomedical domain.",
+    "Record B lists 'Version: None' and 'License: Not licensed', so no version or release information could be used to further distinguish the records."
+  ],
+  "seconds": 18.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://peptidecancervaccine.weebly.com/",
+      "loaded": true,
+      "final": "https://peptidecancervaccine.weebly.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://cancervaccine.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cancervaccine.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cancervaccine.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cancervaccine/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://peptidecancervaccine.weebly.com/",
+      "final": "https://peptidecancervaccine.weebly.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cancervaccine.sourceforge.io/",
+      "final": "https://cancervaccine.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7724,
+    "output_tokens": 749
+  }
+}

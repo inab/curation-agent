@@ -1,0 +1,57 @@
+{
+  "pair_id": "proteomiqonmzmltomzlite/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the ProteomIQon.MzMLToMzLite tool (mzML-to-mzLite converter) at version 0.0.8: record A is the Bioconda distribution of the tool, while record B is the Galaxy toolshed wrapper of the same tool, with identical name, version, and matching functionality descriptions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/version vs. B name/version",
+      "finding": "Both records use the same package/tool name (proteomiqon_mzmltomzlite, only differing in separator) and identical version 0.0.8.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description and label",
+      "finding": "B's description 'Converts mzML files to mzLite files' and label 'ProteomIQon MzMLToMzLite' match the tool MzMLToMzLite documented on the project website referenced by A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/proteomiqon-mzmltomzlite/README.html",
+      "finding": "The Bioconda recipe page for proteomiqon-mzmltomzlite states the tool MzMLToMzLite converts mzML to mzLite files, is part of CSBiology/ProteomIQon, and lists version 0.0.8 among published versions, tying both records to the same upstream tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed metadata in record B does not include an explicit repository or homepage URL, so the link between B and the upstream tool is inferred from name, version, and matching description rather than a direct cross-reference."
+  ],
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/proteomiqon-mzmltomzlite/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/proteomiqon-mzmltomzlite/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/proteomiqon-mzmltomzlite/README.html",
+      "final": "https://bioconda.github.io/recipes/proteomiqon-mzmltomzlite/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5553,
+    "output_tokens": 735
+  }
+}

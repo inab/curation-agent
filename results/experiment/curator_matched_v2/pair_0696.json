@@ -1,0 +1,105 @@
+{
+  "pair_id": "phaistos/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe a project named \"phaistos\" with a verbatim-identical description (\"framework for all-atom Monte Carlo simulations of proteins... OPLS and PROFASI forcefields\"), and the SourceForge page (record A's repository) confirms this exact project summary, so the two records describe the same software with different hosting/distribution channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description fields",
+      "finding": "Both records use the verbatim-identical description of Phaistos as a framework for all-atom Monte Carlo protein simulations with probabilistic models, move algorithms, and OPLS/PROFASI forcefields.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/phaistos",
+      "finding": "The live SourceForge page for Phaistos carries the same summary and lists maintainers including frellsen and janvalentin, consistent with the Phaistos project from the University of Copenhagen (record B's author Wouter Boomsma / binf.ku.dk); the SourceForge project's web site link is phaistos.sourceforge.net.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://phaistos.sourceforge.net/",
+      "finding": "The SourceForge-hosted Phaistos page (record A's web link) confirms the project exists with the identical description, establishing that record A's project is the Phaistos Monte Carlo protein simulation framework.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "http://www.phaistos.org/ and its documentation page (record B's web links) were inaccessible, so no direct cross-reference between the phaistos.org site and the SourceForge project could be retrieved; the match rests on identical descriptions, name, and consistent authorship context."
+  ],
+  "seconds": 17.3,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://phaistos.sourceforge.net/",
+      "loaded": true,
+      "final": "http://phaistos.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://phaistos.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/phaistos/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.phaistos.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.phaistos.org/"
+    },
+    {
+      "requested": "http://www.phaistos.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.phaistos.org/home/Documentation",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.phaistos.org/home/Documentation"
+    },
+    {
+      "requested": "http://www.phaistos.org/home/Documentation",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://phaistos.sourceforge.net/",
+      "final": "http://phaistos.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.phaistos.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.phaistos.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.phaistos.org/home/Documentation",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.phaistos.org/home/Documentation",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10093,
+    "output_tokens": 791
+  }
+}

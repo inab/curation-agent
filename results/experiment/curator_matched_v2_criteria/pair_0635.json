@@ -1,0 +1,99 @@
+{
+  "pair_id": "obitools/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe OBITools, the same set of Python programs for analysing NGS data in a DNA metabarcoding context, and both link to the metabarcoding.org/obitools project. The bioconda recipe packages the very tool documented by record A (versions 1.2.x on PyPI, matching the same name and purpose).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description and record B description",
+      "finding": "Both describe the OBITools package for NGS/DNA metabarcoding sequence analysis",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A Web and record B Web",
+      "finding": "Both records reference metabarcoding.org/obitools project pages",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pythonhosted.org/OBITools/",
+      "finding": "OBITools documentation hosted on pythonhosted.org (OBITools 1.01) confirms the same project name and purpose",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/obitools/README.html",
+      "finding": "Bioconda recipe for obitools packages the OBITools package distributed via PyPI (1.2.13), same description",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original git.metabarcoding.org wiki page from record A is unavailable, so the direct link between the A repository and the packaged tool is inferred from matching name, description, homepage and documentation rather than verified."
+  ],
+  "criterion": 2,
+  "seconds": 28.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/obitools/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/obitools/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://git.metabarcoding.org/obitools/obitools/wikis/home",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://git.metabarcoding.org/obitools/obitools/wikis/home"
+    },
+    {
+      "requested": "https://git.metabarcoding.org/obitools/obitools/wikis/home",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://pythonhosted.org/OBITools/",
+      "loaded": true,
+      "final": "https://pythonhosted.org/OBITools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/obitools/README.html",
+      "final": "https://bioconda.github.io/recipes/obitools/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.metabarcoding.org/obitools/obitools/wikis/home",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://git.metabarcoding.org/obitools/obitools/wikis/home",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://pythonhosted.org/OBITools/",
+      "final": "https://pythonhosted.org/OBITools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10648,
+    "output_tokens": 694
+  }
+}

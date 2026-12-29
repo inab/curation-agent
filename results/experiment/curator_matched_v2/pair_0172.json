@@ -1,0 +1,71 @@
+{
+  "pair_id": "cogent/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies an R package (github.com/lbozhilova/COGENT) for evaluating consistency of gene co-expression networks, while record B identifies a Python tool (github.com/Magdoll/Cogent) for coding genome reconstruction from Iso-Seq data — they share only the similar name \"COGENT\" and are otherwise unrelated in function, authors, language, and license.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/lbozhilova/COGENT",
+      "finding": "Record A's repository is an R package 'COGENT: COnsistency of Gene Expression NeTworks' by lbozhilova (Lyuba Bozhilova, with Charlotte Deane), GPL-3.0 license, citing Bozhilova et al. 2020 bioRxiv; matches record A exactly.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Magdoll/Cogent",
+      "finding": "Record B's repository is 'Cogent: COding GENome reconstruction Tool', a Python tool for reconstructing the coding genome from Iso-Seq data, BSD-3-Clause-Clear license, version 8.0.0, with contributors including Elizabeth Tseng (Magdoll), matching record B exactly.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Authors' and 'Web' fields",
+      "finding": "Record A lists Charlotte M. Deane as author and points to lbozhilova/COGENT; record B lists different authors (Tseng, Zuhayr-PacBio, Bertozzi, etc.) and Magdoll/Cogent — no overlap in developers, repositories, or functionality.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The bioconda recipe page (https://bioconda.github.io/recipes/md-cogent/README.html) was not opened, but the GitHub repositories already fully distinguish the two records."
+  ],
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/lbozhilova/COGENT",
+      "loaded": true,
+      "final": "https://github.com/lbozhilova/COGENT",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Magdoll/Cogent",
+      "loaded": true,
+      "final": "https://github.com/Magdoll/Cogent",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/lbozhilova/COGENT",
+      "final": "https://github.com/lbozhilova/COGENT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Magdoll/Cogent",
+      "final": "https://github.com/Magdoll/Cogent",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9404,
+    "output_tokens": 713
+  }
+}

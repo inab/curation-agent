@@ -1,0 +1,72 @@
+{
+  "pair_id": "spatialcpie/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools SpatialCPie, pointing to jbergenstrahle/SpatialCPie on GitHub) and record B (Bioconductor/Bioconda SpatialCPie) describe the same R package: near-identical descriptions, same author (Joseph Bergenstråhle), same MIT license, and the GitHub README explicitly links to the Bioconductor SpatialCPie package.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jbergenstrahle/SpatialCPie",
+      "finding": "The GitHub repo named SpatialCPie by jbergenstrahle is an R package with the same description as the Bioconductor package, and its README links to the Bioconductor SpatialCPie page as the 'Bioconductor version' of the same package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/SpatialCPie",
+      "finding": "Bioconductor package SpatialCPie, author Joseph Bergenstraahle, MIT license, description matching the bio.tools record.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B metadata",
+      "finding": "Both records share the name SpatialCPie, identical package purpose (cluster evaluation for spatial transcriptomics data), same author (Joseph Bergenstråhle/Bergenstraahle) and MIT license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A has no version listed, so only the codebase relationship (not version correspondence) can be assessed."
+  ],
+  "criterion": 2,
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/SpatialCPie",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/SpatialCPie.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jbergenstrahle/SpatialCPie",
+      "loaded": true,
+      "final": "https://github.com/jbergenstrahle/SpatialCPie",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/SpatialCPie",
+      "final": "https://bioconductor.org/packages/release/bioc/html/SpatialCPie.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jbergenstrahle/SpatialCPie",
+      "final": "https://github.com/jbergenstrahle/SpatialCPie",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 17438,
+    "output_tokens": 643
+  }
+}

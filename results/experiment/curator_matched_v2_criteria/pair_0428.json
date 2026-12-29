@@ -1,0 +1,72 @@
+{
+  "pair_id": "hymet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The ieeta-pt/HYMET repository referenced by record B is explicitly a GitHub fork of inesbmartins02/HYMET (referenced by record A), carrying the same name, purpose (hybrid metagenomic taxonomic classification), MIT license, shared core files (config.pl, main.pl, environment.yml) and shared contributor (Jorge Miguel Silva / jorgeMFS), and it is the maintained continuation with Bioconda releases (v1.2–v1.3) — i.e. the same underlying tool, just hosted under an organisational fork with later versions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ieeta-pt/HYMET",
+      "finding": "The page header states 'forked from inesbmartins02/HYMET', 129 commits ahead and 1 commit behind the original; it retains the same HYMET name and purpose (Mash + minimap2 metagenomic classification), MIT license, and the same core files config.pl, main.pl, environment.yml, LICENSE.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/inesbmartins02/HYMET",
+      "finding": "Original repository for HYMET v1.0.0 with contributors inesbmartins02 and jorgeMFS (Jorge Miguel Silva); its README recommends the Bioconda 'hymet' package, which is built from the ieeta-pt fork, showing the two distributions are connected.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records name the tool HYMET, describe a hybrid metagenomic tool/pipeline for taxonomic classification, and list the MIT license; B adds later versions (up to v1.3.0), consistent with version progression rather than a separate project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web link points to the older personal-account repository (v1.0.0), which has not announced a move; the connection is established only through GitHub's fork metadata and the shared Bioconda package rather than an explicit 'moved to' notice."
+  ],
+  "criterion": 4,
+  "seconds": 19.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/inesbmartins02/HYMET",
+      "loaded": true,
+      "final": "https://github.com/inesbmartins02/HYMET",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ieeta-pt/HYMET",
+      "loaded": true,
+      "final": "https://github.com/ieeta-pt/HYMET",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/inesbmartins02/HYMET",
+      "final": "https://github.com/inesbmartins02/HYMET",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ieeta-pt/HYMET",
+      "final": "https://github.com/ieeta-pt/HYMET",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14481,
+    "output_tokens": 878
+  }
+}

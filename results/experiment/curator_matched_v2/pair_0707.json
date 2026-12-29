@@ -1,0 +1,85 @@
+{
+  "pair_id": "pilon/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Pilon, the Broad Institute genome assembly improvement and variant detection tool. Record A's documentation link (github.com/broadinstitute/pilon/wiki) and record B's repository (github.com/broadinstitute/pilon) point to the same GitHub project, verified as \"an automated genome assembly improvement and variant detection tool\" with matching descriptions and license (GPLv2); version differences (A's v1.16 vs B's many versions including v1.16) are just different releases of the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and Record B description",
+      "finding": "Both describe Pilon as a tool for automated genome assembly improvement (A: 'diagnose, report, and automatically improve de novo genome assemblies'; B: 'automated genome assembly improvement and variant detection tool'), matching the GitHub repo's stated purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field",
+      "finding": "A's documentation link points to https://github.com/broadinstitute/pilon/wiki, the wiki of the same GitHub repository listed as B's repository and web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/broadinstitute/pilon",
+      "finding": "The GitHub repo broadinstitute/pilon is described as 'Pilon is an automated genome assembly improvement and variant detection tool', GPL-2.0 licensed, with releases up to v1.24, connecting both records to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version v1.16 and Record B version list",
+      "finding": "v1.16 appears in B's version list, showing overlapping release numbering consistent with the same release series.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web page http://www.broadinstitute.org/software/pilon/ was not retrievable, but its documentation link resolves to the same GitHub project as B's repository."
+  ],
+  "seconds": 13.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/broadinstitute/pilon",
+      "loaded": true,
+      "final": "https://github.com/broadinstitute/pilon",
+      "status": 200
+    },
+    {
+      "requested": "http://www.broadinstitute.org/software/pilon/",
+      "loaded": true,
+      "final": "http://www.broadinstitute.org/software/pilon/",
+      "status": 403
+    },
+    {
+      "requested": "http://www.broadinstitute.org/software/pilon/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/broadinstitute/pilon",
+      "final": "https://github.com/broadinstitute/pilon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.broadinstitute.org/software/pilon/",
+      "final": "http://www.broadinstitute.org/software/pilon/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6750,
+    "output_tokens": 680
+  }
+}

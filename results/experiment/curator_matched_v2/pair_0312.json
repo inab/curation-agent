@@ -1,0 +1,58 @@
+{
+  "pair_id": "fatotwobit/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "A's linked UCSC page documents the faToTwoBit command-line utility that converts FASTA sequence to 2bit format, and B's label \"faToTwoBit\" and description (FASTA to twoBit conversion) match that same UCSC utility, so the records identify the same underlying software (B being a Galaxy ToolShed wrapper/interface to it). The connection is inferred from corroborating, distinctive details (program name, function) rather than a direct cross-reference.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://genome.ucsc.edu/goldenPath/help/twoBit.html",
+      "finding": "The UCSC page linked by record A documents the faToTwoBit program (\"faToTwoBit genome.fa genome.2bit\") for creating twoBit files from FASTA, confirming record A identifies the UCSC faToTwoBit utility.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels/name",
+      "finding": "Record B's name fa_to_twobit and label \"faToTwoBit\" match the UCSC program name documented on A's linked page, and B's description (\"Converts a FASTA sequence file into a twoBit file\") matches the documented function.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the identical function: converting FASTA-formatted DNA sequence to 2bit/twoBit format.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no repository or website URL, so the Galaxy ToolShed wrapper's underlying executable could not be directly verified; the match rests on name, label, and function.",
+    "Record A has no version or author information to cross-check against B's version 1.0."
+  ],
+  "seconds": 45.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://genome.ucsc.edu/goldenPath/help/twoBit.html",
+      "loaded": true,
+      "final": "https://genome.ucsc.edu/goldenPath/help/twoBit.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://genome.ucsc.edu/goldenPath/help/twoBit.html",
+      "final": "https://genome.ucsc.edu/goldenPath/help/twoBit.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4014,
+    "output_tokens": 2597
+  }
+}

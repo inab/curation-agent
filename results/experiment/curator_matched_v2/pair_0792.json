@@ -1,0 +1,71 @@
+{
+  "pair_id": "quicksnp/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe functionally unrelated tools that merely share the QuickSNP name: A is a gene-centric tagSNP selection resource for the human genome hosted at JHMI, while B (confirmed by its GitHub repo and Bioconda recipe) is Kelsey Florek's Python script for building Neighbor Joining phylogenetic trees from SNP distance matrices.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes a resource for selecting tagSNPs in the human genome with a gene-centric selection module, hosted at bioinformoodics.jhmi.edu.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/k-florek/QuickSNP",
+      "finding": "B's repository README describes 'A python script to quickly build a Neighbor Joining tree using only a SNP distance matrix', authored by Kelsey Florek — a different tool and author with no connection to tagSNP selection or the JHMI resource.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/quicksnp/README.html",
+      "finding": "Bioconda recipe quicksnp 1.0.1 links to k-florek/QuickSNP and describes the same NJ-tree-from-SNP-distance-matrix functionality as record B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's JHMI website (bioinformoodics.jhmi.edu/quickSNP.pl) was not directly inspected, but the record's own description sufficiently distinguishes it from B's functionality."
+  ],
+  "seconds": 17.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/k-florek/QuickSNP",
+      "loaded": true,
+      "final": "https://github.com/k-florek/QuickSNP",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/quicksnp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/quicksnp/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/k-florek/QuickSNP",
+      "final": "https://github.com/k-florek/QuickSNP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/quicksnp/README.html",
+      "final": "https://bioconda.github.io/recipes/quicksnp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7063,
+    "output_tokens": 601
+  }
+}

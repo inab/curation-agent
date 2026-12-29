@@ -1,0 +1,58 @@
+{
+  "pair_id": "smina/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy toolshed wrapper named \"smina\" whose description (\"Scoring and Minimization with AutoDock Vina\") is exactly the smina project's own tagline and purpose, matching the SourceForge project in record A. This is the same underlying tool distributed as a Galaxy wrapper.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Galaxy wrapper 'smina' v1.0 described as 'Scoring and Minimization with AutoDock Vina', which is smina's self-description (the name smina comes from that phrase).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/smina/",
+      "finding": "The SourceForge project is titled 'smina' with the same description and tagline 'Scoring and Minimization with AutoDock Vina', confirming that record A's tool is the command-line program the Galaxy wrapper invokes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no repository or documentation URL, so the Galaxy wrapper's provenance was inferred from the matching name and exact description rather than a direct link."
+  ],
+  "criterion": 2,
+  "seconds": 12.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/smina/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/smina/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/smina/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/smina/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/smina/",
+      "final": "https://sourceforge.net/projects/smina/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6453,
+    "output_tokens": 615
+  }
+}

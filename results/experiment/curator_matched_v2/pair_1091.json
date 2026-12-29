@@ -1,0 +1,81 @@
+{
+  "pair_id": "viga/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is identified with certainty as the viralInformatics VIGA pipeline on GitHub (virus identification and genome assembly from NGS data, by Yousong Peng). Record B is a Galaxy Tool Shed distribution of a different software tool called \"viga\" that is a \"De novo VIral Genome Annotator\" — a fundamentally different function (annotation vs. identification/assembly). The only connection between A and B is the shared name \"viga\", which is coincidental in this case.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A - biotools description",
+      "finding": "A describes 'a one-stop tool for eukaryotic virus identification and genome assembly from next-generation-sequencing data', linked to GitHub repo viralInformatics/VIGA by author Yousong Peng.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/viralInformatics/VIGA (README)",
+      "finding": "The GitHub repo README confirms: 'VIGA is an effective workflow for Virus Identification and Genome Assembly from NGS data' — a metagenomic analysis pipeline, not a genome annotator.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B - galaxy_metadata/toolshed description",
+      "finding": "B is described as 'De novo VIral Genome Annotator' — a viral genome annotation tool with version (0.10.3), functionally distinct from A's virus identification/assembly pipeline.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A - GitHub repo statistics",
+      "finding": "A's GitHub repo has no tags/releases (0 Tags), incompatible with B's versioned release 0.10.3.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "B's exact GitHub/repository URL and author information were not accessible via permitted tools, so B's identity could not be independently verified beyond its Galaxy description.",
+    "No web search was available to directly confirm the existence of the separate VIGA viral genome annotator tool that B appears to represent."
+  ],
+  "seconds": 765.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/viralInformatics/VIGA",
+      "loaded": true,
+      "final": "https://github.com/viralInformatics/VIGA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/viralInformatics/VIGA",
+      "final": "https://github.com/viralInformatics/VIGA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/repos",
+      "offset": 0
+    },
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/repos/view/all?q=viga",
+      "offset": 0
+    },
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/repos/view/viga",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.org",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 7,
+    "tool_calls": 6,
+    "input_tokens": 47129,
+    "output_tokens": 12685
+  }
+}

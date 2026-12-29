@@ -1,0 +1,70 @@
+{
+  "pair_id": "ms/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Hudson's \"ms\" Wright-Fisher neutral model simulator, and the Bioconda recipe page for ms explicitly links to the bio.tools record (bio.tools/ms) and to the same mksamples homepage on rhudson1's uchicago site, confirming they are the same software distributed through different channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ms/README.html",
+      "finding": "The Bioconda ms recipe lists 'biotools: ms' and DOI 10.1093/bioinformatics/18.2.337, and its homepage is http://home.uchicago.edu/rhudson1/source/mksamples.html, the same tool page cited by record A (rr-hudson at uchicago).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://home.uchicago.edu/~rhudson1/source/mksamples.html",
+      "finding": "The mksamples page is Hudson's 'ms' program for generating samples under neutral Wright-Fisher models, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A web field and record B web field",
+      "finding": "Both records point to the same author's (rhudson1) mksamples page at home.uchicago.edu, differing only in URL formatting (~rhudson1 vs rhudson1).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ms/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ms/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://home.uchicago.edu/~rhudson1/source/mksamples.html",
+      "loaded": true,
+      "final": "http://home.uchicago.edu/~rhudson1/source/mksamples.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ms/README.html",
+      "final": "https://bioconda.github.io/recipes/ms/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://home.uchicago.edu/~rhudson1/source/mksamples.html",
+      "final": "http://home.uchicago.edu/~rhudson1/source/mksamples.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6039,
+    "output_tokens": 522
+  }
+}

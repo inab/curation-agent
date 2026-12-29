@@ -1,0 +1,98 @@
+{
+  "pair_id": "slimscape/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Cytoscape plugin for short linear motif (SLiM) analysis named SLiMScape. The Cytoscape App Store listing for SLiMScape bridges both records: it names Kevin O'Brien (UCD, the SourceForge maintainer) alongside the UNSW authors (Olorin, Edwards) and points to the GitHub repository that record B mirrors (slimsuite/SLiMScape merged RayneCatseye/SLiMscape), showing one tool jointly hosted across SourceForge and GitHub.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://apps.cytoscape.org/apps/slimscape",
+      "finding": "The Cytoscape App Store page for SLiMScape lists authors Kevin O'Brien (University College Dublin), Emily Olorin (UNSW), Richard Edwards and Denis Shields (UCD), and links to the GitHub repo as the code repository for the same app.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/slimsuite/SLiMScape",
+      "finding": "The GitHub README describes SLiMScape as 'a Cytoscape plugin... for performing short linear motif analyses of protein interaction networks', matching both records' descriptions, and the repo history includes a merge from RayneCatseye/SLiMscape (the repo linked from the App Store).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/slimscape",
+      "finding": "The SourceForge project SLiMScape, maintained by kobrien29 (Kevin O'Brien), is described as adding short linear motif discovery tools to Cytoscape, matching the app-store authorship of the same UCD-based developer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B descriptions",
+      "finding": "Both records describe a Cytoscape plugin/platform for SLiM discovery and analysis of protein interaction networks with the same name, SLiMScape.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project's own tutorial page (http://bioware.ucd.ie/slimscape/) was not accessible, so the exact lineage between the 2013 SourceForge codebase and the GitHub v3.0.1 codebase could not be directly confirmed."
+  ],
+  "criterion": 2,
+  "seconds": 36.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/slimsuite/SLiMScape",
+      "loaded": true,
+      "final": "https://github.com/slimsuite/SLiMScape",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/slimscape",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/slimscape",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/slimscape",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/slimscape/",
+      "status": 200
+    },
+    {
+      "requested": "http://apps.cytoscape.org/apps/slimscape",
+      "loaded": true,
+      "final": "https://apps.cytoscape.org/apps/slimscape",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/slimsuite/SLiMScape",
+      "final": "https://github.com/slimsuite/SLiMScape",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/slimscape",
+      "final": "https://sourceforge.net/projects/slimscape",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://apps.cytoscape.org/apps/slimscape",
+      "final": "https://apps.cytoscape.org/apps/slimscape",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 21126,
+    "output_tokens": 1705
+  }
+}

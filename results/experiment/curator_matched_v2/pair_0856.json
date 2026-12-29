@@ -1,0 +1,98 @@
+{
+  "pair_id": "samba/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the MaSuRCA genome assembler: record A (bio.tools) and record B share the name, and B's GitHub repository README describes the identical software (\"Maryland Super Read Cabog Assembler\" combining de Bruijn graph and Overlap-Layout-Consensus approaches) by the same authors Aleksey Zimin (with co-authors Marçais and Salzberg matching A's author list). This is a corroborated match rather than a directly documented link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "A describes 'masurca', whole genome assembly combining de Bruijn graph and OLC approaches, by Aleksey Zimin and Guillaume Marçais.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/description/authors",
+      "finding": "B's GitHub repo alekseyzimin/masurca is the MaSuRCA (Maryland Super Read Cabog Assembler) toolkit; author list includes Aleksey Zimin, Guillaume Marçais (gmarcais), Steven Salzberg.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/alekseyzimin/masurca (README)",
+      "finding": "GitHub README confirms MaSuRCA genome assembly toolkit that 'combines the benefits of deBruijn graph and Overlap-Layout-Consensus assembly approaches', matching A's description; versions 3.x–4.x tarballs present, matching B's version list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://masurca.blogspot.co.uk/",
+      "finding": "Official MaSuRCA blog maintained by Aleksey Zimin points to the GitHub repo as the primary download/quick-start location, confirming the blog and repo in B belong to the same project A describes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's UMD website (http://www.genome.umd.edu/masurca.html) could not be retrieved, so the direct link between A's legacy website and B's GitHub repository is corroborated by name, description, and authors rather than by that page."
+  ],
+  "seconds": 35.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/alekseyzimin/masurca",
+      "loaded": true,
+      "final": "https://github.com/alekseyzimin/masurca",
+      "status": 200
+    },
+    {
+      "requested": "https://masurca.blogspot.co.uk/",
+      "loaded": true,
+      "final": "https://masurca.blogspot.com/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genome.umd.edu/masurca.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genome.umd.edu/masurca.html"
+    },
+    {
+      "requested": "http://www.genome.umd.edu/masurca.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/alekseyzimin/masurca",
+      "final": "https://github.com/alekseyzimin/masurca",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://masurca.blogspot.co.uk/",
+      "final": "https://masurca.blogspot.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.genome.umd.edu/masurca.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genome.umd.edu/masurca.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 36703,
+    "output_tokens": 967
+  }
+}

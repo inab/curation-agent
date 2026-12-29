@@ -1,0 +1,77 @@
+{
+  "pair_id": "magpie/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies MAGPIE, a Ruby-on-Rails web server from TU Dresden (Christoph Baldow) for publishing and exchanging scientific models and data, while record B identifies magpie, a Bioconductor R package (Daoyu Duan et al.) for MeRIP-Seq power analysis. They share only the name; the two software have entirely different authors, functionality, code bases, and licenses.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/christbald/magpie (redirects to github.com/styx0r/magpie)",
+      "finding": "README describes MAGPIE as a Rails-based web server for interdisciplinary scientific collaboration and modelling, hosted at magpie.imb.medizin.tu-dresden.de — matches record A's description and website.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/magpie.html",
+      "finding": "Bioconductor magpie is an R package by Daoyu Duan and Zhenxing Guo performing power analysis for MeRIP-seq studies, license MIT, repository dxd429/magpie — matches record B but has no connection to the TU Dresden web server.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Record A author is Christoph Baldow (TU Dresden), while record B authors are Daoyu Duan and Zhenxing Guo — completely disjoint developer teams.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A is a web server application for online publication and execution of mathematical models; B is a statistical R package for MeRIP-Seq study design and power analysis — unrelated functionality.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The TU Dresden MAGPIE demo server and Bioconductor package pages were confirmed via GitHub and Bioconductor links; no deeper relationship between the two projects exists, only the shared 'magpie' name."
+  ],
+  "seconds": 17.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/magpie.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/magpie.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/christbald/magpie",
+      "loaded": true,
+      "final": "https://github.com/styx0r/magpie",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/magpie.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/magpie.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/christbald/magpie",
+      "final": "https://github.com/styx0r/magpie",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12353,
+    "output_tokens": 671
+  }
+}

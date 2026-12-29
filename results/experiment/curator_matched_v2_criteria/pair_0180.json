@@ -1,0 +1,94 @@
+{
+  "pair_id": "conifer/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's repository (LeilaBagha/Conifer) is a Python tool for clonal tree inference in tumor heterogeneity using ddCRP, while record B (Ivarz/Conifer) is a C tool that calculates confidence scores from Kraken2 metagenomic output. They share only the name 'Conifer' but have different authors, purposes, codebases and repositories, so they are unrelated projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/LeilaBagha/Conifer",
+      "finding": "Python repository implementing 'Conifer: Clonal Tree Inference for Tumor Heterogeneity with Single-Cell and Bulk Sequencing Data' using the distance-dependent Chinese Restaurant Process.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Ivarz/Conifer",
+      "finding": "C repository 'Calculate confidence scores from Kraken2 output' by Ivars Silamiķelis, BSD-2-Clause licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A authors vs record B authors",
+      "finding": "Record A lists Bahram Goliaei (bio.tools) tied to LeilaBagha/Conifer; record B lists Ivars Silamiķelis and Michael Hall tied to the Kraken2 confidence tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both projects share the name 'Conifer', which is the sole commonality; no shared authors, links or publications connect them."
+  ],
+  "criterion": 1,
+  "seconds": 15.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/LeilaBagha/Conifer",
+      "loaded": true,
+      "final": "https://github.com/LeilaBagha/Conifer",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/Ivarz/Conifer",
+      "loaded": true,
+      "final": "https://github.com/Ivarz/Conifer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LeilaBagha/Conifer",
+      "final": "https://github.com/LeilaBagha/Conifer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "final": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/Ivarz/Conifer",
+      "final": "https://github.com/Ivarz/Conifer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 20843,
+    "output_tokens": 537
+  }
+}

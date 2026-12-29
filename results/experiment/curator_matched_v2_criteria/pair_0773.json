@@ -1,0 +1,48 @@
+{
+  "pair_id": "pybedtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe pybedtools, a Python wrapper/API for BEDTools",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes pybedtools as a Python extension to BEDTools usable directly from Python; its web link to PyPI points to the pybedtools package.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download field",
+      "finding": "B's download link includes a PyPI file (pybedtools-0.9.1.tar.gz) plus GitHub releases (daler/pybedtools), connecting B's repo distribution to the same PyPI package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/daler/pybedtools",
+      "finding": "The canonical GitHub repository daler/pybedtools is the source for the PyPI package and the Bioconda recipe; B's repository and documentation all point there.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description ('Wraps BEDTools for use in Python and adds many additional features') matches A's description (Python extension to BEDTools with additional features).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub repository page was not directly opened, but the overlapping PyPI package artifact and matching descriptions are decisive."
+  ],
+  "criterion": 2,
+  "seconds": 7.8,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2766,
+    "output_tokens": 483
+  }
+}

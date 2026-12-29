@@ -1,0 +1,79 @@
+{
+  "pair_id": "corex/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the CorExplorer web portal for tumor gene-expression analysis using the CorEx machine-learning algorithm (hosted at ISI, corex.isi.edu), whereas record B is CoREx, the COVID-19 Repositioning Explorer for drug repositioning built by the Paccanaro lab. They address unrelated scientific problems and have different authors and homepages despite the shared \"corex\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is 'CorExplorer Web Portal' for analyzing tumor gene expression (ovarian cancer) using CorEx machine learning algorithms; hosted at corex.isi.edu (ISI).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://paccanarolab.org/corex/",
+      "finding": "B's live page describes CoREx as a web resource for visualising FDA approved drugs, their protein targets and interactomes for COVID-19 drug repositioning, authored by Suzana Santos, Mateo Torres, Diego Galeano, María del Mar Sánchez, Luca Cernuzzi and Alberto Paccanaro.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors/repository",
+      "finding": "B's authors (Paccanaro lab) and repositories (github.com/paccanarolab/corex, /CoREx) are unconnected to A's ISI-based CorExplorer.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's homepage corex.isi.edu is unavailable, so its content could only be assessed from the record's description."
+  ],
+  "criterion": 1,
+  "seconds": 12.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://corex.isi.edu/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://corex.isi.edu/"
+    },
+    {
+      "requested": "http://corex.isi.edu/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://paccanarolab.org/corex/",
+      "loaded": true,
+      "final": "https://paccanarolab.org/corex/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://corex.isi.edu/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://corex.isi.edu/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://paccanarolab.org/corex/",
+      "final": "https://paccanarolab.org/corex/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4523,
+    "output_tokens": 627
+  }
+}

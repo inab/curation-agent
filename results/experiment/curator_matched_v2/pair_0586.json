@@ -1,0 +1,77 @@
+{
+  "pair_id": "most/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a statistical genetics framework by Danyu Lin (UNC) for joint analysis of traits, while record B (verified via its website and GitHub) is the Metabolic Optimization and Simulation Tool by Desmond Lun (Rutgers) for metabolic modeling and MLST determination — different software sharing only the acronym MOST.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field: http://dlin.web.unc.edu/software/MOST/",
+      "finding": "Record A identifies Danyu Lin's MOST, a flexible framework for joint analysis of continuous and binary genetic traits with family data and covariates.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://most.ccib.rutgers.edu/",
+      "finding": "Record B's website presents MOST as 'Metabolic Optimization and Simulation Tool,' a constraint-based metabolic modeling and strain design package by Desmond Lun's group at Rutgers.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/desmondlun/MOST",
+      "finding": "The GitHub repository for record B is desmondlun/MOST, README titled 'MOST - Metabolic Optimization and Simulation Tool', GPL-licensed, with no connection to Danyu Lin or the trait-analysis framework.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B author fields",
+      "finding": "A's sole author is Danyu Lin (UNC); B's authors are Desmond S. Lun and colleagues (Rutgers) — entirely disjoint author sets.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (dlin.web.unc.edu) could not be opened to directly confirm its content, but its description and author clearly differ from record B's verified Metabolic Optimization and Simulation Tool."
+  ],
+  "seconds": 16.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/desmondlun/MOST",
+      "loaded": true,
+      "final": "https://github.com/desmondlun/MOST",
+      "status": 200
+    },
+    {
+      "requested": "http://most.ccib.rutgers.edu/",
+      "loaded": true,
+      "final": "http://most.ccib.rutgers.edu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/desmondlun/MOST",
+      "final": "https://github.com/desmondlun/MOST",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://most.ccib.rutgers.edu/",
+      "final": "http://most.ccib.rutgers.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9329,
+    "output_tokens": 590
+  }
+}

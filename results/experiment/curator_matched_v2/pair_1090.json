@@ -1,0 +1,75 @@
+{
+  "pair_id": "veta/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Greenhouse lab's Matlab EMG/TMS toolbox (greenhouselab/Veta) while record B identifies Pedro Barbosa's variant prediction benchmarking tool (PedroBarbosa/VETA). Despite the shared name \"VETA\", the underlying GitHub repositories, authors, and functionality are entirely different.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/greenhouselab/Veta/tree/master/data",
+      "finding": "Repository contains Matlab EMG/TMS data analysis files (EMGfigure.m, visualizeEMG.m, recordEMG.m, example EMG/TMS datasets like SICI, CSP, Stop_Task)",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PedroBarbosa/VETA",
+      "finding": "README describes VETA as 'Variant prEdiction Tools evAluation' — a tool for benchmarking genetic variant prediction methods (CADD, SIFT, PolyPhen-2, etc.), authored by PedroBarbosa",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes an Open-Source Matlab-Based Toolbox for EMG combined with transcranial magnetic stimulation, authored by Ian Greenhouse",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (Repository, Authors)",
+      "finding": "B's repository is https://github.com/PedroBarbosa/VETA with author Pedro Barbosa, describing benchmarking of genetic variant prediction tools — a different repository, author, and domain from A's greenhouselab/Veta EMG/TMS toolbox",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 27.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/greenhouselab/Veta/tree/master/data",
+      "loaded": true,
+      "final": "https://github.com/greenhouselab/Veta/tree/master/data",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/PedroBarbosa/VETA",
+      "loaded": true,
+      "final": "https://github.com/PedroBarbosa/VETA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/greenhouselab/Veta/tree/master/data",
+      "final": "https://github.com/greenhouselab/Veta/tree/master/data",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/PedroBarbosa/VETA",
+      "final": "https://github.com/PedroBarbosa/VETA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12921,
+    "output_tokens": 576
+  }
+}

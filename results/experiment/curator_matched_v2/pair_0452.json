@@ -1,0 +1,77 @@
+{
+  "pair_id": "ipath/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies EMBL's iPath, a web-based pathway visualization tool (pathways.embl.de) by Georg Zeller, while record B identifies the Bioconductor R package iPath (suke18/iPath) by Kenong Su and Zhaohui Qin for personalized pathway perturbation/survival analysis — distinct software with different authors, distribution channels, and functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A is 'ipath' v3.0, a web-based pathway visualization tool for KEGG-based metabolic maps, attributed to EMBL, HD-HuB, and Georg Zeller, at https://pathways.embl.de/.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/iPath.html",
+      "finding": "The Bioconductor package iPath is 'iPath pipeline for detecting perturbed pathways at individual level' by Kenong Su and Zhaohui Qin (Emory), a survival/gene-expression analysis package with no relation to EMBL's pathway visualization tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/suke18/iPath",
+      "finding": "The GitHub repo suke18/iPath is an R/C++ package for 'iPath pipeline analysis', confirming B identifies the Bioconductor R package rather than the EMBL web tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/iPath.html",
+      "finding": "B's citation is Su K & Qin S (2021) Cell Reports Methods on pan-cancer pathway biomarkers — unrelated to A's pathway-map visualization functionality.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The only overlap is the lowercase name 'ipath'; no shared authors, publication, repository, or URL links exist between the two records."
+  ],
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/iPath.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/iPath.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/suke18/iPath",
+      "loaded": true,
+      "final": "https://github.com/suke18/iPath",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/iPath.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/iPath.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/suke18/iPath",
+      "final": "https://github.com/suke18/iPath",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10192,
+    "output_tokens": 631
+  }
+}

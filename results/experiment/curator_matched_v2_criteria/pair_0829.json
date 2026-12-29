@@ -1,0 +1,86 @@
+{
+  "pair_id": "rnaagecalc/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's bio.tools entry for \"RNAAgeCalc\" — \"A multi-tissue transcriptional age calculator\" — matches the Bioconductor/Bioconda RNAAgeCalc package exactly in name, title and purpose, and both records list Pei Fen Kuan as an author (with the GitHub repository reese3928/RNAAgeCalc pointing to the same codebase). Record A's homepage is Pei Fen Kuan's software page listing RNAAgeCalc, the same tool she co-authors in Bioconductor.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/title",
+      "finding": "A's tool is named RNAAgeCalc, 'A multi-tissue transcriptional age calculator'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+      "finding": "Bioconductor RNAAgeCalc has title 'A multi-tissue transcriptional age calculator', authors Xu Ren [cre] and Pei Fen Kuan [aut], repository github.com/reese3928/RNAAgeCalc",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A lists Pei Fen Kuan as author; B also lists Pei Fen Kuan",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "A's web link points to Kuan's software page with an RNAAgeCalc anchor, consistent with the same package",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's description ('tiling array data', 'correlation structures among probe measurements') does not match B's GTEx RNASeq-based description, possibly a metadata error; Kuan's personal software page is inaccessible"
+  ],
+  "criterion": 2,
+  "seconds": 31.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.ams.sunysb.edu/~pfkuan/softwares.html#RNAAgeCalc",
+      "loaded": true,
+      "final": "https://www.stonybrook.edu/ams/~pfkuan/softwares.html#RNAAgeCalc",
+      "status": 404
+    },
+    {
+      "requested": "http://www.ams.sunysb.edu/~pfkuan/softwares.html#RNAAgeCalc",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.ams.sunysb.edu/~pfkuan/softwares.html#RNAAgeCalc",
+      "final": "https://www.stonybrook.edu/ams/~pfkuan/softwares.html#RNAAgeCalc",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/RNAAgeCalc.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9732,
+    "output_tokens": 1304
+  }
+}

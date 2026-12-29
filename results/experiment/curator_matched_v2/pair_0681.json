@@ -1,0 +1,106 @@
+{
+  "pair_id": "pecora/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same PeCorA R package: record A points to the original jessegmeyerlab/PeCorA repository, while record B is Maria Dermit's demar01/PeCorA repository (the Bioconductor adaptation) of the same software. The repos share the package name, functionality, identical contact personnel (Maria Dermit and Jesse Meyer), and overlapping content, with demar01/PeCorA explicitly directing readers to \"the original paper\" (the PeCorA publication by Meyer et al.).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jessegmeyerlab/PeCorA",
+      "finding": "The jessegmeyerlab/PeCorA repository README lists both Maria Dermit and Jesse Meyer as contacts, and demar01 (Maria Dermit) is a contributor, showing the same team works across both repositories identified in records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/demar01/PeCorA",
+      "finding": "The demar01/PeCorA repository (record B's repo) carries the same package name 'PeCorA', the same main function (linear model fitting for discordant peptide detection), the same Covid_peptides dataset, and links to 'the original paper' (Meyer et al., the PeCorA publication cited in record A's description).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B lists Jesse Meyer (jesmeyer@mcw.edu) alongside Maria Dermit as an author, directly tying the Bioconductor/demar01 package to the original PeCorA author identified in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same functionality: detecting discordant peptide quantities in shotgun proteomics data by peptide correlation analysis, including MaxQuant input handling.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B license fields",
+      "finding": "Licenses differ (Apache-2.0 in A, GPL-2 in B), but this is consistent with a Bioconductor re-release of the same code rather than a distinct project, and license/distribution channel alone does not distinguish software identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The demar01/PeCorA README could not be opened directly, but its content was visible via the repository page.",
+    "The exact relationship between the GitHub repository and the Bioconductor package (e.g., version numbering 0.99.9) was not independently verified against the Bioconductor site, though the shared authors, name, and functionality establish identity."
+  ],
+  "seconds": 28.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/demar01/PeCorA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/demar01/PeCorA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/demar01/PeCorA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/jessegmeyerlab/PeCorA",
+      "loaded": true,
+      "final": "https://github.com/jessegmeyerlab/PeCorA",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/demar01/PeCorA",
+      "loaded": true,
+      "final": "https://github.com/demar01/PeCorA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/demar01/PeCorA/blob/main/README.md",
+      "final": "https://github.com/demar01/PeCorA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/jessegmeyerlab/PeCorA",
+      "final": "https://github.com/jessegmeyerlab/PeCorA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/demar01/PeCorA",
+      "final": "https://github.com/demar01/PeCorA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16687,
+    "output_tokens": 1432
+  }
+}

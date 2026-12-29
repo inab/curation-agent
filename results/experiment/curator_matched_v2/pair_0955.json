@@ -1,0 +1,103 @@
+{
+  "pair_id": "spectralhk/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records carry the distinctive name spectral_hk, essentially equivalent versions (0.1 vs 0.1.0), and matching specific functionality — converting InChIs to NCGC spectral hashkeys — so the Galaxy/toolsed record B plausibly describes the same underlying tool packaged by the Bioconda recipe A. This is an inference from corroborating, distinctive details rather than a directly documented link, since B supplies no repository URL and the Bitbucket repo is inaccessible.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/version/description",
+      "finding": "A describes 'spectral_hk' v0.1, 'NCGC Spectral HashKey', with repository https://bitbucket.org/ncgc/spectral_hk.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/version/description/labels",
+      "finding": "B describes 'spectral_hk' v0.1.0 with description 'convert InChIs to spectral hashkeys' and label 'Spectral hashkey', matching A's name, version, and purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "finding": "Bioconda recipe page confirms A's package spectral_hk (v0.1 series) with homepage https://bitbucket.org/ncgc/spectral_hk; the page contains no further functional details to confirm the InChI conversion behavior.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository https://bitbucket.org/ncgc/spectral_hk and the download tarball are inaccessible, so the tool's actual functionality and authorship could not be verified from the primary source.",
+    "Record B provides no URLs or links to its Galaxy toolsed contents, so no direct documented connection between B and the Bioconda package could be established.",
+    "Version strings differ slightly (0.1 vs 0.1.0), which are equivalent in normalized form but not literally identical."
+  ],
+  "seconds": 28.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/ncgc/spectral_hk",
+      "loaded": true,
+      "final": "https://bitbucket.org/ncgc/spectral_hk",
+      "status": 410
+    },
+    {
+      "requested": "https://bitbucket.org/ncgc/spectral_hk",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bitbucket.org/ncgc/spectral_hk/get/cb39dca4c40d.tar.bz2",
+      "loaded": true,
+      "final": "https://bitbucket.org/ncgc/spectral_hk/get/cb39dca4c40d.tar.bz2",
+      "status": 410
+    },
+    {
+      "requested": "https://bitbucket.org/ncgc/spectral_hk/get/cb39dca4c40d.tar.bz2",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "final": "https://bioconda.github.io/recipes/spectral_hk/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/ncgc/spectral_hk",
+      "final": "https://bitbucket.org/ncgc/spectral_hk",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bitbucket.org/ncgc/spectral_hk/get/cb39dca4c40d.tar.bz2",
+      "final": "https://bitbucket.org/ncgc/spectral_hk/get/cb39dca4c40d.tar.bz2",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8320,
+    "output_tokens": 1318
+  }
+}

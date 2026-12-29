@@ -1,0 +1,77 @@
+{
+  "pair_id": "autophylo/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies auto-phylo v2, a Docker/bash-based pipeline maker hosted at i3s.up.pt by Jorge Vieira's group (Phenotypic Evolution Group / SING Research Group), while record B identifies a distinct Python/biopython tool \"autophylo\" hosted on Google Code by a different author (eriklund@gmail.com / bils.se). The names and broad function overlap, but the authors, hosting, implementation and toolchains are all different, with no cross-reference between the two projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "finding": "A's linked page documents auto-phylo v2, a bash-script pipeline maker using Docker images, published by López-Fernández, Pinto, Vieira et al. (PACBB 2023 and JIB 2024), copyright Phenotypic Evolution Group and SING Research Group; v1 is hosted on the same i3s.up.pt domain.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/autophylo/",
+      "finding": "B's linked page is an archived Google Code project 'autophylo' labeled python/biophython, with a single SVN repository and no stated affiliation with i3s, Vieira, or the auto-phylo documentation line.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B author fields",
+      "finding": "B lists authors bils.se and eriklund@gmail.com, neither matching A's author Jorge Vieira (jbvieira@i3s.up.pt) or A's documented project groups.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field vs Record B web field",
+      "finding": "A points to evolution6.i3s.up.pt (auto-phylo v2 docs) and B points to code.google.com/p/autophylo; neither record's site references the other, and the implementations differ (bash/Docker vs Python/biopython).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Google Code archive page for autophylo provides minimal detail (no README, author list, or version history beyond 'Version 1' in record B), so it cannot be entirely excluded that the two projects share an undocumented common origin; however, the differing authors, technologies, and hosting argue against it."
+  ],
+  "seconds": 21.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "loaded": true,
+      "final": "https://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/archive/p/autophylo/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/autophylo/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "final": "https://evolution6.i3s.up.pt/static/auto-phylo/v2/docs/overview.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/archive/p/autophylo/",
+      "final": "https://code.google.com/archive/p/autophylo/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5254,
+    "output_tokens": 1063
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "pair_id": "dictybase/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe dictyBase, the Dictyostelium genomics database: record A is the project team's own SourceForge code distribution (\"usage of our software... is encouraged\", Perl codebase derived from SGD) and record B is the live database resource at dictybase.org; the distinctive name, exact matching domain, and self-referential team description corroborate shared identity, though no page explicitly cross-links the SourceForge project to dictybase.org.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and name; Record B name and label",
+      "finding": "Both records use the highly distinctive name/label 'dictyBase' and describe a database for Dictyostelium genomics (A: 'database application for Dictyostelium genomics'; B: 'Database for the biology and genomics of the social amoeba Dictyostelium discoideum').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/dictybase",
+      "finding": "The SourceForge project description is written from the project team's perspective ('usage of our software by other similar projects is encouraged. Thanks to the Saccharomyces Genome Database (SGD) for lots of code'), indicating it is the official code release of the dictyBase database application rather than an unrelated project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors (Center for Genetic Medicine, Northwestern University) and website http://dictybase.org/",
+      "finding": "Record B identifies the production dictyBase resource operated at Northwestern; record A identifies the same project's released software (BSD-licensed Perl database application, registered on SourceForge 2006, inactive since 2013).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://dictybase.org/ and https://sourceforge.net/p/dictybase/code/",
+      "finding": "No page inspected explicitly links the SourceForge project to dictybase.org; the live dictybase.org homepage currently resolves to an empty Duke server page and the tutorial page is unavailable, so the direct tie is inferred rather than documented.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "No explicit cross-reference (URL or statement) between the SourceForge project and dictybase.org was found in the available sources",
+    "The live dictybase.org site is currently unreachable (empty page on a Duke server), so its content could not be inspected to confirm the connection",
+    "The SourceForge project homepage (dictybase.sourceforge.io) only mirrors the SourceForge project page and contains no additional identifying details"
+  ],
+  "seconds": 73.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://dictybase.sourceforge.io/",
+      "loaded": true,
+      "final": "https://dictybase.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://dictybase.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/dictybase/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/dictybase",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/dictybase",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/dictybase",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/dictybase/",
+      "status": 200
+    },
+    {
+      "requested": "http://dictybase.org/",
+      "loaded": true,
+      "final": "http://dictybase.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://dictybase.org/tutorial/",
+      "loaded": true,
+      "final": "http://dictybase.org/tutorial/",
+      "status": 404
+    },
+    {
+      "requested": "http://dictybase.org/tutorial/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/p/dictybase/code/",
+      "loaded": true,
+      "final": "https://sourceforge.net/p/dictybase/code/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/dictybase/code/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/dictybase/code/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://dictybase.sourceforge.io/",
+      "final": "https://dictybase.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/dictybase",
+      "final": "https://sourceforge.net/projects/dictybase",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://dictybase.org/",
+      "final": "http://dictybase.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://dictybase.org/tutorial/",
+      "final": "http://dictybase.org/tutorial/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/p/dictybase/code/",
+      "final": "https://sourceforge.net/p/dictybase/code/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://dictybase.org/",
+      "offset": 0
+    },
+    {
+      "url": "https://dictybase.org/tutorial/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 7,
+    "input_tokens": 37589,
+    "output_tokens": 3907
+  }
+}

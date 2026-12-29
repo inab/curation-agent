@@ -1,0 +1,57 @@
+{
+  "pair_id": "pints/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes PINTS, a Russell-lab tool for finding recurring 3D amino-acid patterns in protein structures, while record B describes PINTS/pyPINTS, an RNA nascent-transcript peak caller (Peak Identifier for Nascent Transcript Starts) from hyulab/Li Yao — the same acronym but entirely different software, authors, functionality, and ecosystems.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and authors",
+      "finding": "A is a Russell-lab web tool for finding reoccurring 3D patterns of amino acids (e.g., catalytic triads) in proteins; authors Rob Russell and Yvonne Lara.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, authors, and repository",
+      "finding": "B is pyPINTS, an RNA-seq peak caller 'Peak Identifier for Nascent Transcript Starts' by Li Yao/hyulab, distributed on PyPI and bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hyulab/PINTS/blob/main/README.md",
+      "finding": "B's GitHub README confirms PINTS calls transcriptional regulatory element peaks from bigWig/BAM PRO-seq data and links to pints.yulab.org and a Nature Biotechnology citation, with no relation to protein structure pattern matching or the Russell lab.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's russelllab.org URLs were not verified live; the distinction rests on the records' documented functionality, authors, and publication, which are already decisive."
+  ],
+  "seconds": 11.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hyulab/PINTS/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/hyulab/PINTS/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hyulab/PINTS/blob/main/README.md",
+      "final": "https://github.com/hyulab/PINTS/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8780,
+    "output_tokens": 513
+  }
+}

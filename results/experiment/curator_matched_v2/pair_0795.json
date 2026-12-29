@@ -1,0 +1,66 @@
+{
+  "pair_id": "ragout/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Ragout, the reference-assisted genome scaffolding tool by Mikhail Kolmogorov (fenderglass). A's website fenderglass.github.io/Ragout and author email fenderglass@gmail.com match B's repositories fenderglass/Ragout and mikolmogorov/Ragout, whose README confirms the identical functionality and author.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/fenderglass/Ragout (redirected to https://github.com/mikolmogorov/Ragout)",
+      "finding": "The repository describes Ragout as a tool for chromosome-level scaffolding using multiple references, with description matching both records, released under GPL, contact mikolmogorov@gmail.com; fenderglass/Ragout redirects to mikolmogorov/Ragout, confirming both URLs in B are the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A lists author 'Unknown (fenderglass@gmail.com)' — fenderglass is Mikhail Kolmogorov's GitHub handle, matching B's author (Mikhail Kolmogorov) and repositories.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field vs Record B repository field",
+      "finding": "A's website fenderglass.github.io/Ragout is the project homepage of the same GitHub project listed in B (fenderglass/Ragout), and both records' descriptions (assembly of contigs into scaffolds using multiple references / chromosome-level scaffolding using multiple references) describe the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mikolmogorov/Ragout README",
+      "finding": "README states 'Ragout (Reference-Assisted Genome Ordering UTility) is a tool for chromosome-level scaffolding using multiple references', matching both records' descriptions, and lists contributor mikolmogorov with releases up to 2.3, matching B's versions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/fenderglass/Ragout",
+      "loaded": true,
+      "final": "https://github.com/mikolmogorov/Ragout",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fenderglass/Ragout",
+      "final": "https://github.com/mikolmogorov/Ragout",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://fenderglass.github.io/Ragout/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8328,
+    "output_tokens": 687
+  }
+}

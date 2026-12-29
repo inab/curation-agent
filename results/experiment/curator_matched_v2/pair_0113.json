@@ -1,0 +1,77 @@
+{
+  "pair_id": "btrim/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Yong Kong's Btrim, a FASTQ adapter/quality read-trimming program hosted at Yale, while record B is Antoine Limasset's BTRIM, a C++ de Bruijn graph trimming tool (removing tips dead-ends from compacted graphs). Different authors, functionality, and codebases despite the shared lowercase name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://graphics.med.yale.edu/trim/readme",
+      "finding": "Record A's readme describes Btrim as a fast, lightweight adapter and quality trimming program for FASTQ sequencing reads, authored by Yong Kong at Yale, citing Kong (2011) Genomics 98:152-153.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Malfoy/BTRIM",
+      "finding": "Record A's web/readme confirms it identifies Yong Kong's read trimming tool, distinct from record B's repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Malfoy/BTRIM",
+      "finding": "Record B's GitHub repository README states BTRIM is a 'de Bruijn graph TRIMming tool' that removes tips (short dead ends) from a compacted de Bruijn graph, used with BCALM2, authored by Malfoy (Antoine Limasset), in C++.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B points to github.com/Malfoy/BTRIM with AGPL license and versions 1.0.0/1.0.1, with no link to Yale or Yong Kong's tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Yale site (record A) is accessible and confirms the tool's identity; the two records share only the lowercase name 'btrim'."
+  ],
+  "seconds": 13.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Malfoy/BTRIM",
+      "loaded": true,
+      "final": "https://github.com/Malfoy/BTRIM",
+      "status": 200
+    },
+    {
+      "requested": "http://graphics.med.yale.edu/trim/readme",
+      "loaded": true,
+      "final": "http://graphics.med.yale.edu/trim/readme",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Malfoy/BTRIM",
+      "final": "https://github.com/Malfoy/BTRIM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://graphics.med.yale.edu/trim/readme",
+      "final": "http://graphics.med.yale.edu/trim/readme",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6900,
+    "output_tokens": 662
+  }
+}

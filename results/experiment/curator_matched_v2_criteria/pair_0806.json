@@ -1,0 +1,104 @@
+{
+  "pair_id": "readseq/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is Don Gilbert's original Java Readseq (v2.1.30, public domain, hosted at iubio.bio.indiana.edu), while record B is the Ribosomal Database Project's own ReadSeq (rdp-readseq, GPL-3.0, separate GitHub repo and maintainers, versions 1.0.1–2.0.2) — a distinct codebase and distribution with its own independent development and RDP-specific features, not just the same tool hosted elsewhere.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/readseq/README.html",
+      "finding": "Package 'readseq' (v2.1.30) has homepage http://iubio.bio.indiana.edu/soft/molbio/readseq/java/ and LicenseRef-Public-Domain — the original Don Gilbert Readseq distribution.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rdpstaff/ReadSeq",
+      "finding": "The rdp-readseq GitHub repository describes 'Sequence reading library developed by the Ribosomal Database Project', GPL-3.0, with its own version tags and maintainers (Qiong Wang, Santosh Kumar G), including RDP-specific functionality (random sampling, duplicate removal, fastq/sff support) not in the original readseq.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "finding": "rdp-readseq is a separate Bioconda package (versions 2.0.2-1, 2.0.2-0) pointing to the rdpstaff/ReadSeq repo, distinct from the 'readseq' package in record A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/download fields",
+      "finding": "Record A points to iubio.bio.indiana.edu (Don Gilbert's site) while record B points to github.com/rdpstaff/ReadSeq; there is no cross-link between the two projects.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 5,
+  "seconds": 71.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/rdpstaff/ReadSeq",
+      "loaded": true,
+      "final": "https://github.com/rdpstaff/ReadSeq",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/readseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/readseq/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rdpstaff/ReadSeq",
+      "final": "https://github.com/rdpstaff/ReadSeq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "final": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/readseq/README.html",
+      "final": "https://bioconda.github.io/recipes/readseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 29155,
+    "output_tokens": 2323
+  }
+}

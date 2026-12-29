@@ -1,0 +1,78 @@
+{
+  "pair_id": "taxondna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's repository (github.com/gaurav/taxondna) is the TaxonDNA project itself, of which SequenceMatrix is one component tool; the same authors (Gaurav Vaidya, Rudolf Meier) and the SourceForge/GitHub relationship are described in the README (\"get someone to send the latest JAR files to Sourceforge\"). Record A (SourceForge TaxonDNA, by the same author Gaurav Vaidya, same description of an extensible Java DNA sequence manipulation system) is the same underlying software, hosted in a different place.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/gaurav/taxondna/blob/main/README.md",
+      "finding": "The README describes TaxonDNA as consisting of three tools — Species Identifier, SequenceMatrix and GenBank Explorer — confirming SequenceMatrix is part of the TaxonDNA codebase hosted in this repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gaurav/taxondna/blob/main/README.md",
+      "finding": "The README states JNLP/JAR files are distributed via SourceForge, linking the GitHub repository to the SourceForge TaxonDNA project (record A's host).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version list",
+      "finding": "Record B lists versions including 'taxondna-1.7.9', showing the bio.tools 'sequencematrix' record is tied to the TaxonDNA releases of the same repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A and B share the same author (Gaurav Vaidya), homepage (ggvaidya.com/taxondna), and describe the same Java-based DNA sequence processing toolkit.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's bio.tools name 'sequencematrix' refers to a component tool within the TaxonDNA suite rather than the whole suite, but the linked repository and homepage are those of TaxonDNA overall."
+  ],
+  "criterion": 2,
+  "seconds": 19.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/gaurav/taxondna/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/gaurav/taxondna/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/gaurav/taxondna",
+      "loaded": true,
+      "final": "https://github.com/gaurav/taxondna",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gaurav/taxondna/blob/main/README.md",
+      "final": "https://github.com/gaurav/taxondna/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/gaurav/taxondna",
+      "final": "https://github.com/gaurav/taxondna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10901,
+    "output_tokens": 807
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "pair_id": "hymet/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The ieeta-pt/HYMET repository (record B's source) is explicitly documented as a fork of inesbmartins02/HYMET (record A's source), and both describe the same tool HYMET (Hybrid Metagenomic Tool) for metagenomic taxonomic classification, distributed via the same bioconda package \"hymet\", MIT license, and shared authors (Inês Martins and Jorge Miguel Silva appear as contributors on both repos).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ieeta-pt/HYMET",
+      "finding": "The ieeta-pt/HYMET repository page states it is 'forked from inesbmartins02/HYMET', directly connecting record B's repository to record A's web URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/inesbmartins02/HYMET",
+      "finding": "The inesbmartins02/HYMET README describes HYMET (Hybrid Metagenomic Tool) for metagenomic taxonomic classification, MIT license, with release HYMET v1.0.0 matching record A's version 1.0.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/inesbmartins02/HYMET (contributors)",
+      "finding": "Contributors on both repositories include inesbmartins02 (Inês Martins) and jorgeMFS (Jorge Miguel Silva), matching record B's author list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/inesbmartins02/HYMET README",
+      "finding": "The README instructs 'conda install -c bioconda hymet', and the ieeta-pt/HYMET README likewise offers 'mamba install -c bioconda hymet', showing both records point to the same bioconda-distributed tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A (biotools) provides only a name, version, license, and repository URL, with no explicit cross-reference to the ieeta-pt fork or to the 'Hybrid Metagenomic Pipeline' title used in record B."
+  ],
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/inesbmartins02/HYMET",
+      "loaded": true,
+      "final": "https://github.com/inesbmartins02/HYMET",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ieeta-pt/HYMET",
+      "loaded": true,
+      "final": "https://github.com/ieeta-pt/HYMET",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/inesbmartins02/HYMET",
+      "final": "https://github.com/inesbmartins02/HYMET",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ieeta-pt/HYMET",
+      "final": "https://github.com/ieeta-pt/HYMET",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13675,
+    "output_tokens": 754
+  }
+}

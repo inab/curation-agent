@@ -1,0 +1,72 @@
+{
+  "pair_id": "commet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same underlying tool: record A (bio.tools) documents the tool at https://colibread.inria.fr/software/commet with documentation hosted in the GitHub repository pierrepeterlongo/commet, which is exactly the repository and homepage listed in record B. The Bioconda recipe explicitly links to both the bio.tools record (biotools: commet) and the colibread.inria.fr documentation for the same tool, and both records share author Pierre Peterlongo.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A documentation field",
+      "finding": "Record A's user guide URL points into the GitHub repo pierrepeterlongo/commet, the same repo that record B lists as homepage and repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/commet/README.html",
+      "finding": "The Bioconda commet recipe links to biotools: commet (https://bio.tools/commet), homepage pierrepeterlongo/commet, and documentation at colibread.inria.fr/software/commet — tying all sources in both records to one tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pierrepeterlongo/commet (README)",
+      "finding": "The repo README lists contributors Pierre Peterlongo, Nicolas Maillet and Guillaume Collet, matching record B's authors and record A's lead author; it describes Commet as a tool for comparing and combining metagenomic datasets, matching record A's description of a global similarity overview between datasets.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's description ('Detection of differentially methylated regions from bisulfite-seq mapping data') appears to be erroneous metadata that does not match the tool's actual purpose; it was not corroborated by the repo or the Bioconda recipe and was not treated as evidence of a distinct project."
+  ],
+  "criterion": 2,
+  "seconds": 18.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/pierrepeterlongo/commet",
+      "loaded": true,
+      "final": "https://github.com/pierrepeterlongo/commet",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/commet/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/commet/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/pierrepeterlongo/commet",
+      "final": "https://github.com/pierrepeterlongo/commet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/commet/README.html",
+      "final": "https://bioconda.github.io/recipes/commet/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11247,
+    "output_tokens": 757
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "pair_id": "vanted/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe VANTED, the Java tool for Visualization and Analysis of Networks containing Experimental Data. Record A (SourceForge) explicitly states the project's development continues at www.vanted.org, while record B's website (the University of Konstanz Life Science Informatics / Falk Schreiber page) presents the same software under the identical name and expansion, and its Monash-hosted documentation mirror and version 2.x are consistent with the SourceForge VANTED history. The SourceForge project, bio.tools entry, and Konstanz page are all facets of the same VANTED project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Description",
+      "finding": "Describes VANTED - Visualization and Analysis of NeTworks containing Experimental Data at SourceForge, with note that the development history is preserved there and recent developments are at www.vanted.org.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.cls.uni-konstanz.de/software/vanted/",
+      "finding": "University of Konstanz Life Science Informatics (Prof. Dr. Falk Schreiber) page for VANTED, 'Visualisation and Analysis of Networks conTaining Experimental Data', with Overview, Download, History, Add-ons sections — the current VANTED site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/vanted",
+      "finding": "SourceForge VANTED project: Java Swing bioinformatics/data visualization tool; summary states 'Please head on to ... www.vanted.org' for recent developments, confirming SourceForge and vanted.org are the same project's distribution channels.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/vanted",
+      "finding": "SourceForge VANTED features (graph loading GML/SBML, omics mapping, statistics, visualization, SBGN, add-ons) match Record B's description (graph loading/editing, omics integration, data mapping, statistical analysis, visualization).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Version 2.5.3 (bio.tools) is consistent with VANTED 2.x, the same major line as the vanted.org/SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Documentation field",
+      "finding": "Documentation is hosted at immersive-analytics.infotech.monash.edu/vanted/ — a Monash-hosted mirror of vanted.org documentation, linking Record B to the same VANTED project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "www.vanted.org and the Monash documentation mirror could not be retrieved (pages unavailable), so the upstream link between the SourceForge project and the current site was verified only indirectly via the Konstanz page and matching descriptions.",
+    "Record B does not explicitly cite the SourceForge repository, so the connection relies on shared name, expansion, functionality, and current institutional hosting.",
+    "The bio.tools record does not list authors or a direct link to the SourceForge project, so the connection relies on matching names, descriptions, and institutional hosting rather than an explicit cross-reference."
+  ],
+  "seconds": 224.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://www.cls.uni-konstanz.de/software/vanted/",
+      "loaded": true,
+      "final": "https://cls.uni-konstanz.de/software/vanted/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vanted",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/vanted",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vanted",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/vanted/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.vanted.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.vanted.org/"
+    },
+    {
+      "requested": "https://www.vanted.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://immersive-analytics.infotech.monash.edu/vanted/index.php?file=doc102.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://immersive-analytics.infotech.monash.edu/vanted/index.php?file=doc102.html"
+    },
+    {
+      "requested": "https://immersive-analytics.infotech.monash.edu/vanted/index.php?file=doc102.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://vanted.sourceforge.net/",
+      "loaded": true,
+      "final": "http://vanted.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://vanted.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/vanted/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.cls.uni-konstanz.de/software/vanted/",
+      "final": "https://cls.uni-konstanz.de/software/vanted/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/vanted",
+      "final": "https://sourceforge.net/projects/vanted",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://www.vanted.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.vanted.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://immersive-analytics.infotech.monash.edu/vanted/index.php?file=doc102.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://immersive-analytics.infotech.monash.edu/vanted/index.php?file=doc102.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://vanted.sourceforge.net/",
+      "final": "http://vanted.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 28459,
+    "output_tokens": 1771
+  }
+}

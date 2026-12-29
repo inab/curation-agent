@@ -1,0 +1,91 @@
+{
+  "pair_id": "citeviz/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository's DESCRIPTION file lists the same author roster (Kong, Nguyen, Rosales, Panikar, Cheney, Carratt, Curtiss, Braun, Maxson), MIT license, and essentially verbatim the same description as the Bioconductor record A, confirming the Bioconductor package/CITEViz and the maxsonBraunLab/CITEViz GitHub repository describe the same software. The identity is corroborated by direct metadata correspondence rather than an explicit cross-link.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/maxsonBraunLab/CITEViz/blob/main/DESCRIPTION",
+      "finding": "The DESCRIPTION in the GitHub repository (record B's repository) contains the same author list with identical emails (kongga2017@gmail.com, tnguye14@uoregon.edu, wesleykrosales@gmail.com, anjali.panikar@gmail.com, braunt@ohsu.edu, maxsonj@ohsu.edu, etc.), MIT license, and description text nearly verbatim identical to record A's Bioconductor package metadata.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/maxsonBraunLab/CITEViz/",
+      "finding": "Repository contributors (@gartician/Garth Kong, @bioThai/Thai Nguyen, @WesleyRosales, @johncheney, @anjalipanikar, @kevinrue) match authors listed in both records, including B's authors list.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and Record B description",
+      "finding": "Both records describe the same RShiny app for flow-cytometry-like gating in CITE-Seq data; A's description match the GitHub DESCRIPTION's Description field and the Bioconductor package title.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/maxsonBraunLab/CITEViz/blob/main/DESCRIPTION",
+      "finding": "The DESCRIPTION previously carried a biocViews field (removed by commit d7fddf7 'rm biocViews field'), indicating the same codebase was prepared for Bioconductor submission, connecting the GitHub repo to the Bioconductor package in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package landing page (https://bioconductor.org/packages/CITEViz) redirected to the removed-packages list, so the live Bioconductor page itself could not confirm the link; the connection rests on matching metadata in the GitHub repository."
+  ],
+  "seconds": 26.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/CITEViz",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/maxsonBraunLab/CITEViz/",
+      "loaded": true,
+      "final": "https://github.com/maxsonBraunLab/CITEViz/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/maxsonBraunLab/CITEViz/blob/main/DESCRIPTION",
+      "loaded": true,
+      "final": "https://github.com/maxsonBraunLab/CITEViz/blob/main/DESCRIPTION",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/CITEViz",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/maxsonBraunLab/CITEViz/",
+      "final": "https://github.com/maxsonBraunLab/CITEViz/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/maxsonBraunLab/CITEViz/blob/main/DESCRIPTION",
+      "final": "https://github.com/maxsonBraunLab/CITEViz/blob/main/DESCRIPTION",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 31330,
+    "output_tokens": 924
+  }
+}

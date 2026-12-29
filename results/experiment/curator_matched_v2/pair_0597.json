@@ -1,0 +1,84 @@
+{
+  "pair_id": "msi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a Duke-hosted project for computational simulation of spatial processes in immunity by Faheem Mitha, while record B identifies Nuno Fonseca's \"MSI\" metabarcoding sequence classification pipeline on GitHub/Bioconda — completely different functionality, authors, and hosting despite the shared short name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "A describes open-source software for simulating spatial processes in immunity, hosted at Duke (cs.duke.edu/~emonson/MSI_Site), authored by Faheem Mitha.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository fields",
+      "finding": "B is a metabarcoding sequence identification pipeline for nanopore reads by Nuno Fonseca, distributed via Bioconda and github.com/nunofonseca/msi.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nunofonseca/msi",
+      "finding": "The GitHub repository confirms B's software is a pipeline for taxonomic classification of high-error long-read (Oxford Nanopore) sequencing reads, entirely unrelated to immune-system spatial simulation.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Authors differ entirely: Faheem Mitha (UNC email) vs Nuno Fonseca; no overlap in authors, websites, or repositories.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's Duke website (cs.duke.edu/~emonson/MSI_Site) was inaccessible, but its metadata description alone establishes a distinct scientific purpose and provenance."
+  ],
+  "seconds": 26.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.cs.duke.edu/~emonson/MSI_Site/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.cs.duke.edu/~emonson/MSI_Site/index.html"
+    },
+    {
+      "requested": "http://www.cs.duke.edu/~emonson/MSI_Site/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/nunofonseca/msi",
+      "loaded": true,
+      "final": "https://github.com/nunofonseca/msi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.cs.duke.edu/~emonson/MSI_Site/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.cs.duke.edu/~emonson/MSI_Site/index.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/nunofonseca/msi",
+      "final": "https://github.com/nunofonseca/msi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11064,
+    "output_tokens": 556
+  }
+}

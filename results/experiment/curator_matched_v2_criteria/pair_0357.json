@@ -1,0 +1,72 @@
+{
+  "pair_id": "genie3/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the GENIE3 gene regulatory network inference tool by Van Anh Huynh-Thu (with Pierre Geurts et al.). The GitHub README (record A's linked repository) explicitly notes that \"The R/C implementation can also be installed from Bioconductor\" and links to the Bioconductor GENIE3 package page (record B), showing they are the same underlying software distributed in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/vahuynh/GENIE3",
+      "finding": "README states: 'Four implementations of GENIE3 are available: Python, MATLAB, R/randomForest, and R/C' and 'Note 1: The R/C implementation can also be installed from Bioconductor', linking to https://bioconductor.org/packages/release/bioc/html/GENIE3.html",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "finding": "Bioconductor GENIE3 package: 'GEne Network Inference with Ensemble of trees'; author Van Anh Huynh-Thu, Pierre Geurts et al., citing Huynh-Thu et al. PLoS ONE 2010 — same authors and method as the GitHub project",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/Documentation fields",
+      "finding": "Record A points to https://github.com/vahuynh/GENIE3, the official GENIE3 repository maintained by vahuynh (Van Anh Huynh-Thu)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no author information, so the author match was established via the linked GitHub repository and Bioconductor page rather than the record itself."
+  ],
+  "criterion": 2,
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/vahuynh/GENIE3",
+      "loaded": true,
+      "final": "https://github.com/vahuynh/GENIE3",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/vahuynh/GENIE3",
+      "final": "https://github.com/vahuynh/GENIE3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 15449,
+    "output_tokens": 879
+  }
+}

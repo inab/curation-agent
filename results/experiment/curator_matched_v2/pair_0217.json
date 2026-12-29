@@ -1,0 +1,78 @@
+{
+  "pair_id": "cytopipeline/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A (bio.tools \"cytopipeline\") describes the CytoPipeline R package: its name matches B's package, its description (\"an R package suite for building and visualizing automated pre-processing pipelines for flow cytometry data\") mirrors the CytoPipeline paper/package description verbatim, and its authors (Gatto, Hauchamps) overlap with B's maintainers. A's web link points to the companion repo \"2023-CytoPipeline-code\", which is a related-but-distinct repository containing code to reproduce the CytoPipeline article, but the record itself clearly describes the package, not the companion repo.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description and authors vs B description and authors",
+      "finding": "A's description matches B's package functionality (automated preprocessing/QC pipelines for flow cytometry), and both records list Laurent Gatto and Philippe Hauchamps.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UCLouvain-CBIO/CytoPipeline",
+      "finding": "The CytoPipeline package repository's README describes 'support for automation and visualization of flow cytometry data analysis pipelines' with S4 classes CytoPipeline and CytoProcessingStep, matching B's description and A's name.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "finding": "The A-linked companion repo's README describes 'Code and raw data to reproduce the results in the CytoPipeline and CytoPipelineGUI article' and instructs installing the CytoPipeline package — it is a related repo, not the package itself, explaining the license/name discrepancies in A's metadata.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UCLouvain-CBIO/CytoPipeline (citation)",
+      "finding": "The BMC Bioinformatics citation titles the work 'CytoPipeline and CytoPipelineGUI: a Bioconductor R package suite for building and visualizing automated pre-processing pipelines for flow cytometry data', matching A's description wording.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's only web link point to the companion repository 2023-CytoPipeline-code rather than the package's own repository or Bioconductor page; the underlying bio.tools record could not be directly inspected to confirm whether it registers the package or the companion code.",
+    "A lists 'Proprietary' license and no version, while the companion repo is GPL-3.0 and B is GPL-3 — a metadata discrepancy that could not be fully resolved."
+  ],
+  "seconds": 43.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "loaded": true,
+      "final": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/UCLouvain-CBIO/CytoPipeline",
+      "loaded": true,
+      "final": "https://github.com/UCLouvain-CBIO/CytoPipeline",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "final": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/UCLouvain-CBIO/CytoPipeline",
+      "final": "https://github.com/UCLouvain-CBIO/CytoPipeline",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12129,
+    "output_tokens": 2367
+  }
+}

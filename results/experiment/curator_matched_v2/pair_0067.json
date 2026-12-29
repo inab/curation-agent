@@ -1,0 +1,79 @@
+{
+  "pair_id": "bart/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes BART, a transcription factor prediction tool for gene sets/epigenomic profiles by Chongzhi Zang (UVA Zang lab), while record B describes bart, a bacterial MLST/read-typing tool by Tom Stanton and Andrea Telatin (GitHub/bioconda) — different software sharing only the lowercase name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A: description, authors, web",
+      "finding": "A is a transcription factor prediction tool with query gene sets or epigenomic profiles, authored by Chongzhi Zang and hosted at faculty.virginia.edu/zanglab/bart/",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tomdstanton/bart",
+      "finding": "Record B's repository confirms bart is a 'bacterial read typer' — an MLST tool for NGS reads with AMR screening, written in Python, MIT licensed, contributors Tom Stanton and Andrea Telatin, installed via BioConda",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bart/README.html (linked in record B)",
+      "finding": "B's distribution channel (Bioconda/GitHub) point to the Stanton bacterial typer, with no connection to the Zang lab transcription factor tool",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Zang lab BART website (faculty.virginia.edu/zanglab/bart/) was not accessible in this environment; A's identity rests on its own metadata (description, author, web), which is already distinct from B's."
+  ],
+  "seconds": 14.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/tomdstanton/bart",
+      "loaded": true,
+      "final": "https://github.com/tomdstanton/bart",
+      "status": 200
+    },
+    {
+      "requested": "http://faculty.virginia.edu/zanglab/bart/",
+      "loaded": true,
+      "final": "https://faculty.virginia.edu/zanglab/bart/",
+      "status": 403
+    },
+    {
+      "requested": "http://faculty.virginia.edu/zanglab/bart/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tomdstanton/bart",
+      "final": "https://github.com/tomdstanton/bart",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://faculty.virginia.edu/zanglab/bart/",
+      "final": "https://faculty.virginia.edu/zanglab/bart/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8420,
+    "output_tokens": 590
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pair_id": "aster/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a Python package (BioX-NKU/ASTER, MIT-licensed, distributed as \"epiaster\" on PyPI) for estimating the number of cell types in single-cell chromatin accessibility data, while record B identifies a C++ family of species-tree inference algorithms (chaoszhang/ASTER, AGPL-3.0, including ASTRAL-Pro and Weighted ASTRAL). The two repositories, authors, languages, licenses, and functionalities are entirely distinct;",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/biox-nku/aster",
+      "finding": "Record A's linked repository is a Python, MIT-licensed tool for estimating the number of cell types in single-cell chromatin accessibility data, installable as 'epiaster' from PyPI.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chaoszhang/ASTER",
+      "finding": "Record B's repository is 'Accurate Species Tree EstimatoR (ASTER)', a C++ AGPL-3.0 project for species tree and phylogenomic reconstruction, with contributors Chao Zhang and Siavash Mirarab.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B fields",
+      "finding": "Records share only the name/label 'ASTER'; the descriptions, authors (Chen/Jiang vs Zhang/Mirarab), licenses (MIT vs AGPL-3.0), languages (Python vs C++), and application domains (single-cell epigenomics vs phylogenetics) all differ.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/biox-nku/aster",
+      "loaded": true,
+      "final": "https://github.com/biox-nku/aster",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/chaoszhang/ASTER",
+      "loaded": true,
+      "final": "https://github.com/chaoszhang/ASTER",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/biox-nku/aster",
+      "final": "https://github.com/biox-nku/aster",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/chaoszhang/ASTER",
+      "final": "https://github.com/chaoszhang/ASTER",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11077,
+    "output_tokens": 638
+  }
+}

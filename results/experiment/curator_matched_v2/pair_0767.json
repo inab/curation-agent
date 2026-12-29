@@ -1,0 +1,45 @@
+{
+  "pair_id": "pscan/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the EMBOSS pscan tool for scanning protein sequences against PRINTS database fingerprints, while record B is PSCAN2020, an R package for protein-structure-guided gene-level association tests — entirely different software, functions, authors, and licenses despite the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A scans protein sequences with fingerprints from the PRINTS database (EMBOSS suite, version r6, GPL-3.0).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is PSCAN2020, code for protein-structure-guided spatial scan statistical methods for gene-level association and signal variant detection (Tang et al., Genome Biology 2020), MIT licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B web and repository fields",
+      "finding": "A links to emboss.open-bio.org pages; B links to github.com/tangzheng1/PSCAN repositories — no shared infrastructure.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B author fields",
+      "finding": "A's authors are EMBOSS contributors/EMBL-EBI funders; B's authors are Zheng-Zheng Tang, John Capra, and GitHub contributors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 4.7,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2186,
+    "output_tokens": 360
+  }
+}

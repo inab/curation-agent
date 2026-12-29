@@ -1,0 +1,69 @@
+{
+  "pair_id": "bellerophon/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the JesseKerkvliet/Bellerophon transcriptome chimera-removal pipeline (run via Snakemake/Vagrant, integrating TransRate), while record B identifies davebx/bellerophon, a small MIT-licensed read-filtering utility distributed on bioconda/Galaxy. Different authors, repositories, and functionality — they only share the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/JesseKerkvliet/Bellerophon",
+      "finding": "Confirms record A's software: 'Chimera removal pipeline' for de novo transcriptome, distributed via Vagrant VM and Snakemake, with TransRate integration; authored by JesseKerkvliet.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bellerophon/README.html",
+      "finding": "Confirms record B's software: bioconda package 'bellerophon' (davebx/bellerophon) that filters reads spanning a mapping junction retaining the 5'-side, depending on pysam/python — a distinct function and codebase from A's transcriptome chimera pipeline.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field vs Record B repository field",
+      "finding": "A points to https://github.com/JesseKerkvliet/Bellerophon while B points to https://github.com/davebx/bellerophon — different repositories and different authors (Arthur de Fouchier/Jesse Kerkvliet vs Dave Bouvier).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/bellerophon/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bellerophon/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/JesseKerkvliet/Bellerophon",
+      "loaded": true,
+      "final": "https://github.com/JesseKerkvliet/Bellerophon",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/bellerophon/README.html",
+      "final": "https://bioconda.github.io/recipes/bellerophon/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/JesseKerkvliet/Bellerophon",
+      "final": "https://github.com/JesseKerkvliet/Bellerophon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8021,
+    "output_tokens": 613
+  }
+}

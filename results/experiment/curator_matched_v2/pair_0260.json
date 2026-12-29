@@ -1,0 +1,77 @@
+{
+  "pair_id": "dsk/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe DSK, the same k-mer counting software: record A's description matches the description on gatb.inria.fr/software/dsk/ (B's referenced homepage) nearly verbatim, both stem from the same authors (Rizk, Chikhi, Lavenier) and the DSK publication, and B's GitHub repo (GATB/dsk) points back to the same project. Different recorded versions (1.6906 vs 2.x) and license fields (CeCILL-2.0 vs AGPL-3.0) do not distinguish the software entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://gatb.inria.fr/software/dsk/",
+      "finding": "The DSK page states 'DSK is a k-mer counting software, similar to Jellyfish... DSK can count k-mers of large Illumina datasets on laptops and desktop computers', matching record A's description verbatim, and cites the DSK publication by Rizk, Lavenier, Chikhi — the same authors listed in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GATB/dsk",
+      "finding": "The repository README describes DSK as a k-mer counter with the same functionality (large k support, low disk/memory usage) and lists homepage gatb.inria.fr/software/dsk/, connecting B's repository to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors list",
+      "finding": "Both records share overlapping author sets including Rayan Chikhi and Guillaume Rizk, consistent with the same DSK project (contributors @rchikhi, @rizkg, @clemaitre on GitHub).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gatb.inria.fr/software/dsk/",
+      "finding": "The current DSK project is distributed under AGPL v3, matching record B's license, while record A lists CeCILL-2.0 for version 1.6906 — a version-era difference, not a distinct-software indicator.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's original homepage (http://minia.genouest.org/dsk/) was not opened directly; the connection is instead established via the matching description and authors on gatb.inria.fr/software/dsk/."
+  ],
+  "seconds": 20.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/GATB/dsk",
+      "loaded": true,
+      "final": "https://github.com/GATB/dsk",
+      "status": 200
+    },
+    {
+      "requested": "https://gatb.inria.fr/software/dsk/",
+      "loaded": true,
+      "final": "https://gatb.inria.fr/software/dsk/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GATB/dsk",
+      "final": "https://github.com/GATB/dsk",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gatb.inria.fr/software/dsk/",
+      "final": "https://gatb.inria.fr/software/dsk/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9851,
+    "output_tokens": 994
+  }
+}

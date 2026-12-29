@@ -1,0 +1,71 @@
+{
+  "pair_id": "anvil/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the NHGRI AnVIL platform itself (the cloud-based genomic data science lab-space at anvilproject.org), while record B identifies the Bioconductor AnVIL R package, which is a client interface to AnVIL web services — a distinct, related software artifact rather than the same entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (anvilproject.org)",
+      "finding": "A describes the NHGRI AnVIL project/platform for accessing data, running analysis tools, and collaborating; its website confirms AnVIL is the cloud-based genomic analysis platform (Terra, Galaxy, Bioconductor, Dockstore integrations).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Bioconductor/AnVIL (README)",
+      "finding": "B's repository is an R package providing 'an interface to AnVIL web services', distributed via Bioconductor — software that interoperates with the AnVIL platform, not the platform itself.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repositories and downloads (bioconductor.org, git.bioconductor.org/packages/AnVIL)",
+      "finding": "B is the Bioconductor R package AnVIL with its own versioned releases (1.14.0–1.23.8) and Bioconda/bioconductor distribution channels; no overlap in authors or repositories with A (A lists Schatz and Philippakis of the AnVIL project).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct documentation of a relationship between the two records was supplied; the distinction is inferred from each record's own websites and descriptions."
+  ],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Bioconductor/AnVIL",
+      "loaded": true,
+      "final": "https://github.com/Bioconductor/AnVIL",
+      "status": 200
+    },
+    {
+      "requested": "https://anvilproject.org/",
+      "loaded": true,
+      "final": "https://anvilproject.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Bioconductor/AnVIL",
+      "final": "https://github.com/Bioconductor/AnVIL",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://anvilproject.org/",
+      "final": "https://anvilproject.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13038,
+    "output_tokens": 593
+  }
+}

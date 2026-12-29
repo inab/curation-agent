@@ -1,0 +1,78 @@
+{
+  "pair_id": "krakentaxonomyreport/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy tool page for record B explicitly cites the GitHub repository https://github.com/blankenberg/Kraken-Taxonomy-Report (record A) as its reference, and the tool exposes the identical command-line options (e.g. --show-zeros, --sanitize-names, --cluster, --taxonomy) found in the underlying script kraken_taxonomy_report.py from that repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fkraken_taxonomy_report%2Fkraken_taxonomy_report%2F0.0.2",
+      "finding": "References section of the Galaxy tool page cites 'Blankenberg, D. (2016). Kraken Taxonomy Report. https://github.com/blankenberg/Kraken-Taxonomy-Report', the exact repository URL from record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tools_id=...",
+      "finding": "Galaxy tool exposes options --show-zeros, --header-line, --cluster, --summation, --sanitize-names, --taxonomy, --show-rank, matching the options of kraken_taxonomy_report.py in the blankenberg repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "finding": "The GitHub repository contains kraken_taxonomy_report.py, a Python script that turns Kraken classified reads into tabular taxonomy abundance tables, with the same options as the Galaxy wrapper.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description / B.description",
+      "finding": "Both records share the identical description 'View reports of classification for multiple samples' and matching version numbers (0.0.3).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy wrapper is maintained under the IUC toolshed repository rather than blankenberg's own, but the underlying tool and cited source are identical."
+  ],
+  "criterion": 2,
+  "seconds": 18.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "loaded": true,
+      "final": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fkraken_taxonomy_report%2Fkraken_taxonomy_report%2F0.0.2",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fkraken_taxonomy_report%2Fkraken_taxonomy_report%2F0.0.2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "final": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fkraken_taxonomy_report%2Fkraken_taxonomy_report%2F0.0.2",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fkraken_taxonomy_report%2Fkraken_taxonomy_report%2F0.0.2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 12676,
+    "output_tokens": 848
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "pair_id": "rnaspace/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The RNAspace SourceForge project homepage explicitly states that \"a public web site http://rnaspace.org has been created\" using the RNAspace environment, and B's web URL is rnaspace.org; the descriptions (ncRNA annotation) match and the contact in B (Marie-Josée Cros) is a listed developer on the project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://rnaspace.sourceforge.net/",
+      "finding": "The SourceForge RNAspace homepage states a public web site http://rnaspace.org was created for online annotation, directly linking record A's project to record B's website.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnaspace",
+      "finding": "SourceForge project RNAspace, a collaborative platform for non-protein-coding RNA annotation, matching the description in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors field of record B",
+      "finding": "Record B lists Marie-Josée Cros (INRA) as contact; she is listed as an RNAspace developer on the SourceForge project page.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://rnaspace.sourceforge.net/",
+      "loaded": true,
+      "final": "http://rnaspace.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://rnaspace.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://rnaspace.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaspace",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnaspace",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaspace",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnaspace/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://rnaspace.sourceforge.net/",
+      "final": "http://rnaspace.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/rnaspace",
+      "final": "https://sourceforge.net/projects/rnaspace",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7013,
+    "output_tokens": 480
+  }
+}

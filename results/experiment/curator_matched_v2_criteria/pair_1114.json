@@ -1,0 +1,135 @@
+{
+  "pair_id": "whatif/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A describes the WHAT IF molecular modelling package for protein structure analysis, while record B describes the \"PDB Related Databases\" collection (DSSP, PDBREPORT, HSSP, PDBFINDER, PDB_REDO) hosted on the CMBI servers. Despite the similar names, shared host institution and shared \"WHAT IF\" label, the two records describe distinct entities: a modelling software package versus a set of databases and web services produced by multiple underlying programs.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is described as a molecular modelling package specialized in working with proteins, ligands, nucleic acids, etc. — the WHAT IF modelling software.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is described as a series of PDB-related databases (DSSP secondary structures, PDBREPORT quality reports, HSSP alignments, PDBFINDER summaries, PDB_REDO re-refined structures), not a modelling package.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Web URLs of records A and B",
+      "finding": "A points to http://swift.cmbi.ru.nl/whatif/ (the WHAT IF tool page), while B points to http://swift.cmbi.ru.nl/servers/html/index.html (the CMBI servers/databases index).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://swift.cmbi.ru.nl/whatif/, http://swift.cmbi.ru.nl/servers/html/index.html, http://swift.cmbi.ru.nl/servers/html/modserver_help1.html, http://swift.cmbi.ru.nl/teach/WHATIF/",
+      "finding": "All displayed links were inaccessible (site appears down), so no live confirmation of either page's content was possible.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "All linked pages (swift.cmbi.ru.nl) were inaccessible, so the actual content and relationship between the WHAT IF package and the PDB Related Databases servers could not be verified online.",
+    "Both records share the CMBI hosting domain, the WHAT IF name/label, and Gert Vriend's CMBI affiliation, which leaves some ambiguity as to whether B is an alternative registration of the WHAT IF tool's server interface rather than a separate entity."
+  ],
+  "criterion": 1,
+  "seconds": 47.5,
+  "page_failures": 4,
+  "visits": [
+    {
+      "requested": "http://swift.cmbi.ru.nl/servers/html/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/servers/html/index.html"
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/servers/html/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/whatif/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/whatif/"
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/whatif/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/servers/html/modserver_help1.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/servers/html/modserver_help1.html"
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/servers/html/modserver_help1.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/teach/WHATIF/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/teach/WHATIF/"
+    },
+    {
+      "requested": "http://swift.cmbi.ru.nl/teach/WHATIF/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://swift.cmbi.ru.nl/servers/html/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/servers/html/index.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://swift.cmbi.ru.nl/whatif/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/whatif/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://swift.cmbi.ru.nl/servers/html/modserver_help1.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/servers/html/modserver_help1.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://swift.cmbi.ru.nl/teach/WHATIF/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://swift.cmbi.ru.nl/teach/WHATIF/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 7922,
+    "output_tokens": 2844
+  }
+}

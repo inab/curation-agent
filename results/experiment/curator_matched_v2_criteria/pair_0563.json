@@ -1,0 +1,78 @@
+{
+  "pair_id": "miamexpress/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MIAMExpress, the EBI's MIAME-compliant microarray data submission tool. The SourceForge project's own external website link points to the EBI MIAMExpress site (http://www.ebi.ac.uk/miamexpress/), matching the same EBI service documented in the bio.tools record; the descriptions (\"Submission tool for Microarray experiments\" / \"Compliant microarray data submission tool\") and the EBI web locations are consistent with a single tool hosted at EBI with its code mirrored on SourceForge.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/miamexpress",
+      "finding": "The SourceForge project 'MIAMExpress' is a 'Submission tool for Microarray experiments' whose declared external web site is http://www.ebi.ac.uk/miamexpress/, the EBI MIAMExpress page.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web URL",
+      "finding": "Record A's web link http://www.ebi.ac.uk/miamexpress/ is the EBI MIAMExpress site, the same location the SourceForge project points to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/documentation URL",
+      "finding": "Record B points to http://www.ebi.ac.uk/microarray/MIAMExpress/miamexpress.html, an EBI page for the same MIAMExpress microarray submission tool, with a matching purpose ('Compliant microarray data submission tool').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original EBI MIAMExpress web pages are no longer live (the URLs now redirect to ArrayExpress/BioStudies pages), so the live pages could not directly confirm the shared identity; the decision rests on the matched EBI URLs, tool name, purpose and SourceForge's declared link to the EBI site."
+  ],
+  "criterion": 2,
+  "seconds": 17.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/miamexpress",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/miamexpress",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/miamexpress",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/miamexpress/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/microarray/MIAMExpress/miamexpress.html",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/miamexpress",
+      "final": "https://sourceforge.net/projects/miamexpress",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/microarray/MIAMExpress/miamexpress.html",
+      "final": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8295,
+    "output_tokens": 879
+  }
+}

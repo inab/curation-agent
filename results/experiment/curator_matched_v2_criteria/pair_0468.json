@@ -1,0 +1,58 @@
+{
+  "pair_id": "kallisto/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web and documentation URLs are pages of the pachterlab.github.io/kallisto site, which is the project homepage for the same GitHub repository (pachterlab/kallisto) listed in record B; the descriptions, name and license match.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A: Web field",
+      "finding": "A's web link is https://pachterlab.github.io/kallisto/about.html, part of the same project site as B's https://pachterlab.github.io/kallisto.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pachterlab.github.io/kallisto/about.html",
+      "finding": "The about page describes kallisto as a pseudoalignment-based RNA-Seq transcript abundance quantification tool from the Pachter Lab, matching A's description; the page's Source link points to the pachterlab/kallisto repository listed in B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B: License field",
+      "finding": "Both records list the BSD-2-Clause license and the name kallisto.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no authors or repository link directly, so the identity rests on the shared pachterlab.github.io/kallisto site and matching descriptions."
+  ],
+  "criterion": 2,
+  "seconds": 11.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pachterlab.github.io/kallisto/about.html",
+      "loaded": true,
+      "final": "https://pachterlab.github.io/kallisto/about.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pachterlab.github.io/kallisto/about.html",
+      "final": "https://pachterlab.github.io/kallisto/about.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6999,
+    "output_tokens": 522
+  }
+}

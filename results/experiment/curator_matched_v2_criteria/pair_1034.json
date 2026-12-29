@@ -1,0 +1,72 @@
+{
+  "pair_id": "tracer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's webpage (tree.bio.ed.ac.uk/software/tracer) explicitly directs users to the current Tracer site at beast.community/tracer and to the GitHub repository beast-dev/tracer, which are exactly the distribution points listed in record B. Both describe the same MCMC trace analysis tool for BEAST/MrBayes output.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://tree.bio.ed.ac.uk/software/tracer/",
+      "finding": "The Edinburgh Tracer page states Tracer is no longer distributed from this site, points to http://beast.community/tracer and to the GitHub repository beast-dev/tracer for downloads and source.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://beast.community/tracer",
+      "finding": "The beast.community Tracer page describes the same tool (MCMC trace from MrBayes, BEAST, LAMARC etc.), version 1.7.2, downloadable from github.com/beast-dev/tracer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes Tracer as a graphical tool for visualization and diagnostics of MCMC output reading MrBayes and BEAST files, matching B's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists version and authors as unknown, so identity rests on the description and the redirect from the Edinburgh page."
+  ],
+  "criterion": 2,
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://tree.bio.ed.ac.uk/software/tracer/",
+      "loaded": true,
+      "final": "https://tree.bio.ed.ac.uk/software/tracer/",
+      "status": 200
+    },
+    {
+      "requested": "https://beast.community/tracer",
+      "loaded": true,
+      "final": "https://beast.community/tracer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://tree.bio.ed.ac.uk/software/tracer/",
+      "final": "https://tree.bio.ed.ac.uk/software/tracer/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://beast.community/tracer",
+      "final": "https://beast.community/tracer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7430,
+    "output_tokens": 478
+  }
+}

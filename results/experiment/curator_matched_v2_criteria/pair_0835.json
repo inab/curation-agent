@@ -1,0 +1,84 @@
+{
+  "pair_id": "rnaseqr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a C++ command-line/GUI program for Linux on SourceForge (author \"tomwalk\", GPLv3, registered 2011, last updated 2016), while record B is the Bioconductor/GitHub R package RNASeqR for a two-group RNA-Seq workflow (authors Kuan-Hao Chao and Leroy Hood, Artistic-2.0). They share only a similar name; the language, authors, licenses and functionality differ, so they are distinct projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnaseqr",
+      "finding": "SourceForge project 'RNAseqR' is C++ software for Linux, GPLv3 license, maintained by SourceForge user 'tomwalk', registered 2011-11-18, last updated 2016-03-28.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnaseqr",
+      "finding": "Project description focuses on expression analysis of unreplicated libraries with negative binomial CDF and Stekel R statistic - distinct purpose from B's automated two-group case-control workflow.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description and web links",
+      "finding": "Record B is an R package on Bioconductor (RNASeqR) with a six-step automated RNA-Seq workflow, Artistic-2.0 license, authored by Kuan-Hao Chao and Leroy Hood at ISB.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B fields",
+      "finding": "No shared authors, no shared repository/homepage links, different programming languages (C++ vs R) and different licenses (GPLv3 vs Artistic-2.0).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The http://hood.systemsbiology.net/RNASEQR/RNASEQR_manual.html documentation link in record B could not be retrieved (redirects to the ISB homepage), so any historical relationship between the ISB 'RNASEQR' documentation and the SourceForge C++ tool could not be verified."
+  ],
+  "criterion": 1,
+  "seconds": 27.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqr",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnaseqr",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqr",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnaseqr/",
+      "status": 200
+    },
+    {
+      "requested": "http://hood.systemsbiology.net/RNASEQR/RNASEQR_manual.html",
+      "loaded": true,
+      "final": "https://isbscience.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/rnaseqr",
+      "final": "https://sourceforge.net/projects/rnaseqr",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://hood.systemsbiology.net/RNASEQR/RNASEQR_manual.html",
+      "final": "https://isbscience.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11505,
+    "output_tokens": 1341
+  }
+}

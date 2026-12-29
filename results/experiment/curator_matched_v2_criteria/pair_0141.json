@@ -1,0 +1,92 @@
+{
+  "pair_id": "celltypesanalysis/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is a bio.tools entry pointing to the Galaxy tool-suite directory in container-galaxy-sc-tertiary, whose .shed.yml explicitly describes it as wrappers for the cell-types-analysis tools suite and links to https://github.com/ebi-gene-expression-group/cell-types-analysis, which is exactly record B's repository (also distributed via Bioconda). Same developer group and matching descriptions confirm they are the same underlying tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "finding": "The Galaxy suite's .shed.yml says it wraps 'the cell-types-analysis tools suite' and points to https://github.com/ebi-gene-expression-group/cell-types-analysis, and its description text matches record A's bio.tools description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "finding": "Suite owned by ebi-gxa; commits by asolovyev12, matching record B author Andrey Solovyev from the same ebi-gene-expression-group organisation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B's repository is https://github.com/ebi-gene-expression-group/cell-types-analysis, the URL cited by record A's Galaxy wrapper.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 16.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis",
+      "loaded": true,
+      "final": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/tree/main/tools/tertiary-analysis/cell-types-analysis",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ebi-gene-expression-group/cell-types-analysis/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ebi-gene-expression-group/cell-types-analysis/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ebi-gene-expression-group/cell-types-analysis/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis",
+      "final": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/tree/main/tools/tertiary-analysis/cell-types-analysis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ebi-gene-expression-group/cell-types-analysis/blob/main/README.md",
+      "final": "https://github.com/ebi-gene-expression-group/cell-types-analysis/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "final": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15891,
+    "output_tokens": 653
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "pair_id": "aroma.affymetrix/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (biotools \"aroma.affymetrix\", website aroma-project.org) and record B (bioconda r-aroma.affymetrix / CRAN / GitHub HenrikBengtsson/aroma.affymetrix) describe the same R package: aroma-project.org itself describes \"aroma.affymetrix,\" and the B repo's README explicitly links to The Aroma Project (http://www.aroma-project.org/) — A's website. Matching name, function, website, and project connect them directly.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://aroma-project.org/",
+      "finding": "The Aroma Project site (A's website) describes aroma.affymetrix as an R package for analyzing Affymetrix data sets, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HenrikBengtsson/aroma.affymetrix",
+      "finding": "The B-record repository README links to 'The Aroma Project' at http://www.aroma-project.org/, the same project site cited in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository: https://github.com/HenrikBengtsson/aroma.affymetrix",
+      "finding": "B's repository is the CRAN package aroma.affymetrix (cran.r-project.org/package=aroma.affymetrix) by Henrik Bengtsson, the same package named and described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions match: R analysis of large Affymetrix microarray data sets, unlimited arrays of various chip types.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A does not list authors, version, or a repository, so the link rests on the shared name, website, and function rather than direct identifiers in A."
+  ],
+  "seconds": 16.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/HenrikBengtsson/aroma.affymetrix",
+      "loaded": true,
+      "final": "https://github.com/HenrikBengtsson/aroma.affymetrix",
+      "status": 200
+    },
+    {
+      "requested": "http://aroma-project.org/",
+      "loaded": true,
+      "final": "http://aroma-project.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/HenrikBengtsson/aroma.affymetrix",
+      "final": "https://github.com/HenrikBengtsson/aroma.affymetrix",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://aroma-project.org/",
+      "final": "http://aroma-project.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10878,
+    "output_tokens": 716
+  }
+}

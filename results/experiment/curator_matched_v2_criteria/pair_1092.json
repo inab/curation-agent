@@ -1,0 +1,59 @@
+{
+  "pair_id": "viguno/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for viguno build directly from the release tarballs hosted in the varfish-org/viguno GitHub repository (the download URLs point to https://github.com/varfish-org/viguno/archive/v0.4.0.tar.gz), so record B is a package distribution of the tool described in record A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "B Download field",
+      "finding": "Bioconda download links point to https://github.com/varfish-org/viguno/archive/v0.2.1.tar.gz and v0.4.0.tar.gz, i.e. releases of record A's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B Name and Version fields",
+      "finding": "Both records are named 'viguno' with overlapping versions (0.4.0, 0.3.2, 0.2.1 etc.).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/viguno/README.html",
+      "finding": "Bioconda package page for viguno lists the same versions (0.4.0, 0.3.2, 0.3.1, 0.2.1, 0.2.0, 0.1.6) as record A, confirming the recipe packages the same releases.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists 'bihealth/varfish-org' as repository/homepage, which appears to be a stale or incorrect metadata entry (the actual code is at varfish-org/viguno); license is listed as MIT in B vs Apache 2.0 in A, possibly due to packaging files.",
+    "Bioconda README page does not explicitly state the source repository, only that the recipe corresponds to the viguno package; the connection is established via the download field in record B."
+  ],
+  "criterion": 2,
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/viguno/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/viguno/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/viguno/README.html",
+      "final": "https://bioconda.github.io/recipes/viguno/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6410,
+    "output_tokens": 629
+  }
+}

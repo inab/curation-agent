@@ -1,0 +1,138 @@
+{
+  "pair_id": "megapath/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge project (sourceforge.net/projects/megapath) is the same MegaPath pathogen-detection tool as record B's GitHub repository HKU-BAL/MegaPath: the SourceForge files page describes entry script \"runMegapath.sh\" with an option-for-option identical usage string (-1/-2, -p, -t, -c, -s, -o, -L, -d, -S, -H, -A) to the one in the GitHub README. This is a direct match corroborated by the identical descriptions and HKU affiliation in both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/megapath/files/",
+      "finding": "SourceForge MegaPath files page describes an entry script runMegapath.sh with options matching the GitHub HKU-BAL/MegaPath README usage exactly (-p output prefix, -t threads, -c NT alignment score cutoff, -s SPIKE filter, -o SPIKE overlap, -L max read length, -d database, -S ribosome filter, -H human filter, -A assembly & protein alignment).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HKU-BAL/MegaPath",
+      "finding": "GitHub repository HKU-BAL/MegaPath hosts MegaPath, 'Sensitive and rapid pathogen detection using metagenomic NGS data', with runMegaPath.sh usage matching the SourceForge description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's biotools description ('Sensitive and rapid pathogen detection using metagenomic NGS data...') matches record B's GitHub/bioconda description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "Record' authors (Chi-Ming Leung, HKU; Edward Lui, HKU) share HKU affiliations, consistent with one HKU-based project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page itself contains no description text linking it to the GitHub project; the connection rests on the identical runMegapath.sh usage documented on the SourceForge files page.",
+    "A direct author overlap between the two records is not documented; record A lists Chi-Ming Leung while record B lists Edward Lui, both from HKU."
+  ],
+  "seconds": 37.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/HKU-BAL/MegaPath",
+      "loaded": true,
+      "final": "https://github.com/HKU-BAL/MegaPath",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/megapath/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/megapath/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/megapath",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/megapath",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/megapath",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/megapath/",
+      "status": 200
+    },
+    {
+      "requested": "https://megapath.sourceforge.io/",
+      "loaded": true,
+      "final": "https://megapath.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://megapath.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/megapath/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/megapath/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/megapath/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/megapath/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/megapath/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/HKU-BAL/MegaPath",
+      "final": "https://github.com/HKU-BAL/MegaPath",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/megapath/README.html",
+      "final": "https://bioconda.github.io/recipes/megapath/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/megapath",
+      "final": "https://sourceforge.net/projects/megapath",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://megapath.sourceforge.io/",
+      "final": "https://megapath.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/megapath/files/",
+      "final": "https://sourceforge.net/projects/megapath/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 46944,
+    "output_tokens": 1476
+  }
+}

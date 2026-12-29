@@ -1,0 +1,47 @@
+{
+  "pair_id": "pscan/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the NIH tool \"p-scan\" (Peak quantification using Statistical Comparative ANalysis) by Munson, Prabhu, and Young, whereas record B identifies PSCAN2020, a protein-structure-guided gene-level association method by Tang et al. (2020, Genome Biology). The authors, functionality, and publication history are entirely disjoint, so these are different software entities despite the similar names.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (abs.cit.nih.gov/pscan/)",
+      "finding": "A is the NIH p-scan tool for Peak quantification using Statistical Comparative ANalysis, associated with the NIH abs.cit.nih.gov website.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A's authors are P. J. Munson, V. V. Prabhu, and L. Young (NIH helix emails).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is PSCAN2020, code to reproduce simulation studies for protein-structure-guided scans for gene-level association and signal variant detection, tied to the Tang et al. 2020 Genome Biology paper.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors and repository (github.com/tangzheng1/PSCAN)",
+      "finding": "B's authors are Zheng-Zheng Tang, John A. Capra, and GitHub contributors, entirely different people from A's authors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Neither record was corroborated against live sources; the decision rests on the mutually exclusive author sets, functions, and publication histories in the records themselves."
+  ],
+  "seconds": 6.7,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1815,
+    "output_tokens": 490
+  }
+}

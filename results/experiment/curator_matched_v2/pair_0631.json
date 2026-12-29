@@ -1,0 +1,155 @@
+{
+  "pair_id": "nucleosomeprediction/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same nucleosome position prediction software from the Weizmann Genie website: identical name, version 3.0, and effectively identical descriptions. The Galaxy wrapper in record A's repository explicitly cross-references the bio.tools record (xref type \"bio.tools\" = nucleosome_prediction) and requires the bioconda package \"nucleosome_prediction\" version 3.0 that record B describes, directly connecting the two records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Record B name/version/description fields",
+      "finding": "Both records are named nucleosome_prediction, report version 3.0, and share matching descriptions ('submit a genomic sequence and receive a prediction of the nucleosome positions on it').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/nucleosome_prediction.xml",
+      "finding": "The Galaxy tool XML in record A's repository contains an xref to bio.tools nucleosome_prediction (record A) and a requirement on the bioconda package nucleosome_prediction version 3.0 (the package in record B), linking both records to the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "finding": "The bioconda recipe page (record B) lists homepage https://genie.weizmann.ac.il/software/nucleo_prediction.html and version 3.0, matching the Weizmann Genie software referenced by record A's web URL and version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/.shed.yml",
+      "finding": "The shed.yml in record A's repository gives homepage_url https://genie.weizmann.ac.il/software/nucleo_exe.html and the same description text found in record B, tying the Galaxy/bio.tools view to the bioconda distribution.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Weizmann Genie website pages (nucleo_exe.html and nucleo_prediction.html) were temporarily unavailable, so the upstream homepage content could not be inspected directly.",
+    "The depot.galaxyproject.org source archive link was inaccessible."
+  ],
+  "seconds": 29.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://genie.weizmann.ac.il/software/nucleo_exe.html",
+      "loaded": true,
+      "final": "https://genie.weizmann.ac.il/software/nucleo_exe.html",
+      "status": 200
+    },
+    {
+      "requested": "https://genie.weizmann.ac.il/software/nucleo_prediction.html",
+      "loaded": true,
+      "final": "https://genie.weizmann.ac.il/software/nucleo_prediction.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "loaded": true,
+      "final": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "status": 200
+    },
+    {
+      "requested": "https://depot.galaxyproject.org/software/nucleosome_prediction/nucleosome_prediction_3.0_src_all.tar.bz2",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "https://depot.galaxyproject.org/software/nucleosome_prediction/nucleosome_prediction_3.0_src_all.tar.bz2",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/nucleosome_prediction.xml",
+      "loaded": true,
+      "final": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/nucleosome_prediction.xml",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://genie.weizmann.ac.il/software/nucleo_exe.html",
+      "final": "https://genie.weizmann.ac.il/software/nucleo_exe.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://genie.weizmann.ac.il/software/nucleo_prediction.html",
+      "final": "https://genie.weizmann.ac.il/software/nucleo_prediction.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "final": "https://bioconda.github.io/recipes/nucleosome_prediction/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "final": "https://github.com/bgruening/galaxytools/tree/master/tools/nucleosome_prediction",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://depot.galaxyproject.org/software/nucleosome_prediction/nucleosome_prediction_3.0_src_all.tar.bz2",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/nucleosome_prediction.xml",
+      "final": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/nucleosome_prediction.xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/.shed.yml",
+      "final": "https://github.com/bgruening/galaxytools/blob/master/tools/nucleosome_prediction/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 7,
+    "input_tokens": 18248,
+    "output_tokens": 1054
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "pair_id": "ucscnettoaxt/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the UCSC Genome Browser kent-source utility nettoAxt: the Bioconda package builds it directly from the UCSC kent tree, and the Galaxy record (ucsc_nettoaxt, version 482+galaxy0) is a Galaxy wrapper of the same executable—Bioconda itself packages kent version 482 (ucsc-nettoaxt 482-0)—so this is just a version difference of the same codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Bioconda package ucsc-nettoaxt, version 377, converts net (and chain) to axt, built from UCSC kent source",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "finding": "Bioconda recipe documents the tool as UCSC kent-source nettoAxt with available versions including 377 and 482, and links to ucscGenomeBrowser/kent",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Galaxy tool named ucsc_nettoaxt / netToAxt, version 482+galaxy0, matching the same UCSC kent utility at version 482",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record provides minimal metadata (no repository link), but the exact tool-name match and matching kent version numbering (482) leave little ambiguity."
+  ],
+  "criterion": 3,
+  "seconds": 15.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5843,
+    "output_tokens": 751
+  }
+}

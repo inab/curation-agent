@@ -1,0 +1,62 @@
+{
+  "pair_id": "finder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is TROLL, a lightweight SSR (microsatellite) finder based on a modified Aho-Corasick algorithm, while record B is FINDER, a gene annotation pipeline from RNA-Seq data built by Banerjee, Andorf and colleagues — entirely different purposes, authors, codebases and publications.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Description",
+      "finding": "A describes 'The Tandem Repeat Occurrence Locator -- TROLL -- a light weight SSR finder based on a slight modification of the Aho-Corasick algorithm'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Description",
+      "finding": "B describes 'an automated software package to annotate eukaryotic genes from RNA-Seq data and associated protein sequences'.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sagnikbanerjee15/Finder",
+      "finding": "The GitHub repository confirms FINDER is a gene annotation pipeline using STAR, PsiCLASS, BRAKER2 etc., developed by Sagnik Banerjee and Carson M. Andorf, unrelated to TROLL/SSR finding.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sagnikbanerjee15/Finder",
+      "finding": "Publication cited: Banerjee et al., 'FINDER: an automated software package to annotate eukaryotic genes from RNA-Seq data and associated protein sequences', BMC Bioinformatics.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 10.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sagnikbanerjee15/Finder",
+      "loaded": true,
+      "final": "https://github.com/sagnikbanerjee15/Finder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sagnikbanerjee15/Finder",
+      "final": "https://github.com/sagnikbanerjee15/Finder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9634,
+    "output_tokens": 520
+  }
+}

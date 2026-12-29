@@ -1,0 +1,148 @@
+{
+  "pair_id": "ulysses/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies an electromagnetics simulation/visualization tool on SourceForge (electric/magnetic fields from transformer stations, transmission lines), while record B describes a genomics tool for detecting low-frequency structural variations in sequencing libraries. These are functionally unrelated software sharing only the name \"Ulysses\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is software for calculation and visualization of electric and magnetic fields emitted by electric objects like transformer stations, high voltage lines and sub-terrain cables.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a chimeric python/R tool for detection of low-frequency structural variations in large insert-size sequencing libraries (bioinformatics).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ulysses",
+      "finding": "The SourceForge project 'Ulysses' (maintainer killaitis, C++, last update 2013) matches record A's description of an electromagnetics field calculation/visualization program, with no connection to the LCQB/UPMC genomics tool site referenced by record B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web link",
+      "finding": "B's website is http://www.lcqb.upmc.fr/ulysses/ (LCQB, UPMC, genomics lab), entirely unrelated to the SourceForge electromagnetics project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The project websites ulysses.sourceforge.net and www.lcqb.upmc.fr/ulysses/ were inaccessible, but the descriptions and hosting pages are sufficient to distinguish the two entities."
+  ],
+  "seconds": 57.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://ulysses.sourceforge.net/",
+      "loaded": true,
+      "final": "http://ulysses.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://ulysses.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://ulysses.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://ulysses.sourceforge.net/bottom.html",
+      "method": "plain_http",
+      "final": "https://ulysses.sourceforge.net/bottom.html",
+      "status": 200
+    },
+    {
+      "requested": "https://ulysses.sourceforge.net/title.html",
+      "method": "plain_http",
+      "final": "https://ulysses.sourceforge.net/title.html",
+      "status": 200
+    },
+    {
+      "requested": "https://ulysses.sourceforge.net/rightBorder.html",
+      "method": "plain_http",
+      "final": "https://ulysses.sourceforge.net/rightBorder.html",
+      "status": 200
+    },
+    {
+      "requested": "https://ulysses.sourceforge.net/menu.html",
+      "method": "plain_http",
+      "final": "https://ulysses.sourceforge.net/menu.html",
+      "status": 200
+    },
+    {
+      "requested": "https://ulysses.sourceforge.net/about.html",
+      "method": "plain_http",
+      "final": "https://ulysses.sourceforge.net/about.html",
+      "status": 200
+    },
+    {
+      "requested": "http://ulysses.sourceforge.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.lcqb.upmc.fr/ulysses/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at http://www.lcqb.upmc.fr/ulysses/"
+    },
+    {
+      "requested": "http://www.lcqb.upmc.fr/ulysses/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ulysses",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ulysses",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ulysses",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ulysses/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ulysses.sourceforge.net/",
+      "final": "http://ulysses.sourceforge.net/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": true,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.lcqb.upmc.fr/ulysses/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_EMPTY_RESPONSE at http://www.lcqb.upmc.fr/ulysses/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/ulysses",
+      "final": "https://sourceforge.net/projects/ulysses",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 7565,
+    "output_tokens": 658
+  }
+}

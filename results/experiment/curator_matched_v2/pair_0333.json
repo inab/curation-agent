@@ -1,0 +1,75 @@
+{
+  "pair_id": "freec/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool: record A's website (boevalab.com/FREEC, now boevalab.inf.ethz.ch/FREEC) describes Control-FREEC and explicitly directs downloads/code to the GitHub repository BoevaLab/FREEC, which is record B's repository; the names (FREEC/control-freec/Control-FREEC), descriptions (CNA and LOH detection from deep-sequencing data), and authors (Valentina Boeva, Carino Gurjao) all match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://boevalab.com/FREEC/",
+      "finding": "Record A's web page describes Control-FREEC and links 'README and code' to https://github.com/BoevaLab/FREEC, which is record B's repository",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BoevaLab/FREEC",
+      "finding": "The GitHub repository is titled FREEC / Control-FREEC, matching both record A's name 'freec' and record B's labels FREEC, Control-FREEC, control-freec",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://boevalab.com/FREEC/ and https://github.com/BoevaLab/FREEC",
+      "finding": "Both pages describe detection of copy-number changes and allelic imbalances (LOH) using deep-sequencing data, with matched publications (PMID 22155870, 21081509) and Valentina Boeva/Carino Gurjao listed as contributors on both",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors vboeva",
+      "finding": "Record A author Valentina Boeva (valentina.boeva@inserm.fr) corresponds to record B author vbeeva/vboeva, matching the GitHub account valeu",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://boevalab.com/FREEC/",
+      "loaded": true,
+      "final": "https://boevalab.inf.ethz.ch/FREEC/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BoevaLab/FREEC",
+      "loaded": true,
+      "final": "https://github.com/BoevaLab/FREEC",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://boevalab.com/FREEC/",
+      "final": "https://boevalab.inf.ethz.ch/FREEC/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BoevaLab/FREEC",
+      "final": "https://github.com/BoevaLab/FREEC",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9767,
+    "output_tokens": 626
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pair_id": "agtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's links (bioconda channel, PyPI, readthedocs documentation) all point to the same project as record B's GitHub repository (Vini2/agtools): the PyPI and Bioconda pages for \"agtools\" confirm the repository, the documentation URL, and the identical description (\"A Software Framework to Manipulate Assembly Graphs\" for GFA-format assembly graphs in metagenomics).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/agtools/README.html",
+      "finding": "Bioconda recipe 'agtools' has homepage Vini2/agtools and documentation https://agtools.readthedocs.io/, matching record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/agtools/",
+      "finding": "PyPI page for agtools links to github.com/Vini2/agtools, Bioconda (anaconda.org/bioconda/agtools), and agtools.readthedocs.io, unifying the URLs listed in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Both records describe the same Python framework for manipulating assembly graphs in GFA format for metagenomic applications, with matching descriptions and documentation URL.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/agtools/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/agtools/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/agtools/",
+      "loaded": true,
+      "final": "https://pypi.org/project/agtools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/agtools/README.html",
+      "final": "https://bioconda.github.io/recipes/agtools/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pypi.org/project/agtools/",
+      "final": "https://pypi.org/project/agtools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11110,
+    "output_tokens": 545
+  }
+}

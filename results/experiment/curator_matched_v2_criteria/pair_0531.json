@@ -1,0 +1,102 @@
+{
+  "pair_id": "mea/cmd__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe a tool named \"mea\" for RNA structures, and B's version 0.6.4.1 matches A's 0.6.4 with an extra build/wrapper revision digit, the typical pattern of a Galaxy wrapper of an underlying tool packaged by Bioconda. The Leipzig homepage referenced by record A is dead, so the identity relies on the name, version correspondence and matching RNA-structure purpose rather than a direct cross-link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A (bioconda_recipes)",
+      "finding": "Package 'mea' version 0.6.4, downloaded from http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B (galaxy_metadata, toolshed)",
+      "finding": "Tool 'mea' version 0.6.4.1, 'Predict MEA structures and compare structures of RNAs'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mea/README.html",
+      "finding": "Bioconda 'mea' package versions listed as 0.6.4-x build revisions, homepage http://www.bioinf.uni-leipzig.de/Software/mea/",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Leipzig homepage and tarball links in record A are dead, so the tool's description could not be confirmed from its original site.",
+    "The Galaxy toolshed record for B could not be opened to verify it points to the Leipzig mea tool.",
+    "The Bioconda description for A ('developed as part of the lab class parameters') contains no functional detail, limiting comparison to name, version and purpose only."
+  ],
+  "criterion": 2,
+  "seconds": 34.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/mea/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/mea/"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/mea/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mea/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mea/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/mea/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/mea/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mea/README.html",
+      "final": "https://bioconda.github.io/recipes/mea/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/mea/mea-0.6.4.tar.gz",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9700,
+    "output_tokens": 1761
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "pbccs/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records use the exact name \"pbccs\" and describe the same distinctive function: generating accurate consensus sequences from PacBio subreads. The ccs.how page (record A's website) confirms ccs \"combines multiple subreads of the same SMOTbell molecule... to produce one highly accurate consensus sequence\" and is installable via the bioconda package pbccs, matching record B's description and CCS label; Version 0.1.0 is likely a wrapper/package version rather than an upstream release.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "Description 'Generate accurate consensus sequence from subreads' with label 'CCS' matches the function of PacBio's ccs tool documented at ccs.how",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccs.how/",
+      "finding": "The ccs tool 'combines multiple subreads of the same SMRTbell molecule... to produce one highly accurate consensus sequence' and 'ccs version 6.4.0 for SQII can be installed via the bioconda package pbccs'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name field",
+      "finding": "Both records are named 'pbccs'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccs.how/",
+      "finding": "ccs.how links to the PacificBiosciences/unanimity repository, corroborating record A's repository field",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no website, repository, or download link to directly tie it to PacBio's unanimity repository; the match rests on name, description, and function",
+    "Record B's version 0.1.0 (likely a Galaxy wrapper version) does not correspond to any upstream ccs release"
+  ],
+  "seconds": 20.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ccs.how/",
+      "loaded": true,
+      "final": "https://ccs.how/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ccs.how/",
+      "final": "https://ccs.how/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4316,
+    "output_tokens": 1058
+  }
+}

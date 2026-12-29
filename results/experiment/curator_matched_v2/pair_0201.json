@@ -1,0 +1,89 @@
+{
+  "pair_id": "cruxtoolkit/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge project and record B's GitHub/Bioconda package are the same Crux mass spectrometry toolkit: the crux.ms website (linked from B) points to B's GitHub repository (github.com/crux-toolkit/crux-toolkit), and both A's SourceForge page and crux.ms cite the identical Park et al. 2008 paper, while shared maintainers (William Stafford Noble, Charles E. Grant) appear in both.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://crux.ms/",
+      "finding": "The crux.ms site (referenced by record B as its web page) links directly to https://github.com/crux-toolkit/crux-toolkit, which is record B's repository, confirming B's records all describe one project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cruxtoolkit",
+      "finding": "The SourceForge project (record A's repository) describes Crux, a tandem mass spectrometry toolkit, and cites the Park et al. 2008 J. Proteome Research paper—identical to the citation in record A's description and on crux.ms.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://crux.ms/",
+      "finding": "crux.ms quotes the same Park/Klammer/Käll/MacCoss/Noble 2008 citation as record A's description, and lists William Stafford Noble (wsnoble) among the supervisors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cruxtoolkit",
+      "finding": "The SourceForge project's admin/maintainer list includes wsnoble and charlesegrant, matching record B's authors William Stafford Noble (wsnoble@uw.edu) and Charles E. Grant (cegrant@uw.edu).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Description vs Record B Description",
+      "finding": "Both describe the same software function: a toolkit/suite for protein tandem mass spectrometry analysis and peptide identification.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's own website (cruxtoolkit.sourceforge.net) was not directly inspected; however, the SourceForge project page confirms the same citation and maintainers, and the GitHub repo in B is the project's current home per crux.ms."
+  ],
+  "seconds": 18.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://crux.ms/",
+      "loaded": true,
+      "final": "https://crux.ms/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cruxtoolkit",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/cruxtoolkit",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cruxtoolkit",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cruxtoolkit/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://crux.ms/",
+      "final": "https://crux.ms/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/cruxtoolkit",
+      "final": "https://sourceforge.net/projects/cruxtoolkit",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8645,
+    "output_tokens": 773
+  }
+}

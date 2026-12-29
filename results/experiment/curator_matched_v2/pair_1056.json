@@ -1,0 +1,64 @@
+{
+  "pair_id": "ucscaxtchain/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the UCSC axtChain utility from the Kent source: record A is a Bioconda recipe packaging axtChain (v455) from hgdownload.cse.ucsc.edu, and record B is the Galaxy toolshed package/wrapper for the same UCSC axtChain executable (v482, matching the Kent src version lineage). The version numbers track the same upstream Kent source releases (Bioconda lists 455, 469, 482...), and both records reference axtChain by the same name and function (\"chain together axt alignments\"), so they are distributions of the same upstream software. Confidence is medium because record B lacks explicit links tying it to the same upstream, relying on name, function, and the Kent version-lineage match.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A: name ucsc-axtchain, version 455, web hgdownload.cse.ucsc.edu/admin/exe/, download userApps.v455.src.tgz",
+      "finding": "Record A packages the UCSC axtChain executable from the Kent userApps source tree, at version 455.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B: name ucsc_axtchain, version 482+galaxy1, label axtChain",
+      "finding": "Record B is the Galaxy distribution of the same UCSC axtChain tool; the '482' version prefix matches the Kent userApps version numbering, and '+galaxy1' indicates the Galaxy wrapper revision.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-axtchain/README.html",
+      "finding": "The Bioconda ucsc-axtchain recipe is 'Chain together axt alignments', homed at https://hgdownload.cse.ucsc.edu/admin/exe, with developer docs pointing to the ucscGenomeBrowser/kent repository, and version history 377, 455, 469, 482, 502 — the same release lineage as Galaxy's 482-based package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-axtchain/README.html",
+      "finding": "Bioconda's Kent-version series (455, 482, 502) directly matches Galaxy's 482 version prefix, confirming both packages draw versions from the same upstream Kent releases.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (galaxy_metadata) provides no explicit repository or homepage linking it to the Kent sources; the connection is inferred from the tool name axtChain, the UCSC-style version prefix 482, and the shared function.",
+    "No direct Galaxy toolshed metadata page was accessible to confirm the wrapper's underlying package dependency."
+  ],
+  "seconds": 179.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-axtchain/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-axtchain/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-axtchain/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-axtchain/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4963,
+    "output_tokens": 1116
+  }
+}

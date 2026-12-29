@@ -1,0 +1,79 @@
+{
+  "pair_id": "footprint/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A is clearly the Ohler lab \"Reproducible footprinting\" pipeline (footprint-pipeline), but record B contains only the name \"footprint\", version 1.0.0 and a \"footprint\" label, with no description, homepage, author or repository. No retrieved source documents a Galaxy ToolShed wrapper of the Ohler pipeline, so shared identity between the Galaxy \"footprint\" and the bioconda \"footprint\" cannot be established or ruled out.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, version, web, download)",
+      "finding": "A is the bioconda package 'footprint' v1.0.1, the Ohler lab reproducible footprinting pipeline, downloaded as footprint-pipeline-1.0.1.tar.gz from bimsbstatic.mdc-berlin.de.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/footprint/README.html",
+      "finding": "The bioconda recipe confirms the Ohler lab homepage and lists versions 1.0.1-0 and 1.0.0-0/-1/-2, showing a 1.0.0 version existed; no Galaxy connection is mentioned.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://ohlerlab.mdc-berlin.de/software/Reproducible_footprinting_139/",
+      "finding": "The Ohler lab software page describes the footprinting pipeline for ATAC-seq/DNase-seq and its installation; it does not mention a Galaxy ToolShed wrapper.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, version, labels)",
+      "finding": "B only provides the name 'footprint', version 1.0.0, and the label 'footprint' from galaxy_metadata/toolshed; it has no description, documentation or links that could connect it to the Ohler pipeline.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B provides no description, author, homepage or repository, so it cannot be tied to the Ohler lab pipeline or to any other footprinting software.",
+    "The name 'footprint'/'footprint' is generic and widely used in genomics; the shared name and the bioconda 1.0.0 version history are consistent with but do not establish a match.",
+    "No ToolShed URL for B was supplied or reachable via the permitted tools, so the Galaxy wrapper's underlying software could not be inspected."
+  ],
+  "seconds": 30.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/footprint/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/footprint/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://ohlerlab.mdc-berlin.de/software/Reproducible_footprinting_139/",
+      "loaded": true,
+      "final": "https://ohlerlab.mdc-berlin.de/software/Reproducible_footprinting_139/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/footprint/README.html",
+      "final": "https://bioconda.github.io/recipes/footprint/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://ohlerlab.mdc-berlin.de/software/Reproducible_footprinting_139/",
+      "final": "https://ohlerlab.mdc-berlin.de/software/Reproducible_footprinting_139/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7784,
+    "output_tokens": 1506
+  }
+}

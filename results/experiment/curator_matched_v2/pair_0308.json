@@ -1,0 +1,99 @@
+{
+  "pair_id": "fastqscreen/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify FastQ Screen (Steven Wingett, Babraham Bioinformatics), distributed via Bioconda and GitHub: record A's name, description (\"screen a library of short reads against a set of reference libraries\" for QC/contamination checks), GPL-3.0 license and \"FastQ Screen\" contact-form author match the FastQ-Screen project documented on the GitHub Pages site and Bioconda recipe that record B links to. This is a corroborating-detail inference from name, matching description, license, and alias.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://stevenwingett.github.io/FastQ-Screen/",
+      "finding": "Official FastQ Screen documentation describes 'a simple application which allows you to search a large sequence dataset against a panel of different genomes... built as a QC check', GPL license, maintained by StevenWingett, installable via Bioconda — matching both records' tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fastq-screen/README.html",
+      "finding": "Bioconda 'fastq-screen' package is the same FastQ Screen tool from StevenWingett/FastQ-Screen, homepage bioinformatics.babraham.ac.uk/projects/fastq_screen, GPL3 — matches record B and the tool described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description field",
+      "finding": "A's description ('screen a library of short reads against a set of reference libraries... QC pipeline... contamination') matches the official FastQ Screen description, and A's labels/author ('FastQ Screen', 'FastQ Screen Contact Form') indicate the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B license fields",
+      "finding": "Both records list GPL-3.0, consistent with FastQ Screen's licensing.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's linked bwhpc wiki page (https://www.bwhpc-c5.de/wiki/index.php/FastQ_screen) was unavailable, so A's documentation link could not be verified directly; identity rests on the name, description, license and corroborating official sources."
+  ],
+  "seconds": 35.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.bwhpc-c5.de/wiki/index.php/FastQ_screen",
+      "loaded": true,
+      "final": "https://wiki.bwhpc.de/e/FastQ_screen",
+      "status": 404
+    },
+    {
+      "requested": "https://www.bwhpc-c5.de/wiki/index.php/FastQ_screen",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://stevenwingett.github.io/FastQ-Screen/",
+      "loaded": true,
+      "final": "https://stevenwingett.github.io/FastQ-Screen/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/fastq-screen/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fastq-screen/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.bwhpc-c5.de/wiki/index.php/FastQ_screen",
+      "final": "https://wiki.bwhpc.de/e/FastQ_screen",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://stevenwingett.github.io/FastQ-Screen/",
+      "final": "https://stevenwingett.github.io/FastQ-Screen/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fastq-screen/README.html",
+      "final": "https://bioconda.github.io/recipes/fastq-screen/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 21317,
+    "output_tokens": 1143
+  }
+}

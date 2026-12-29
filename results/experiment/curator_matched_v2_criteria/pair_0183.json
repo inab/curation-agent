@@ -1,0 +1,46 @@
+{
+  "pair_id": "consent/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe entirely different tools: A is a ligand-based virtual screening tool by Francois Berenger, while B (CONSENT) is a long-read self-correction/assembly polishing tool by Pierre Morisse. They share a similar name but differ in purpose, authors, repositories and licenses.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description: \"Ligand-based virtual screening with consensus queries\"",
+      "finding": "A is a cheminformatics/virtual screening tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description: long read self-correction and assembly polishing",
+      "finding": "B is a genomics long-read error correction tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors: Francois Berenger",
+      "finding": "Different authors and different repositories (UnixJunkie/consent vs morispi/CONSENT).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A license GPL-3.0; B license AGPL-3.0",
+      "finding": "Different licenses.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 5.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2428,
+    "output_tokens": 376
+  }
+}

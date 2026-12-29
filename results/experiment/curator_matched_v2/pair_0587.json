@@ -1,0 +1,75 @@
+{
+  "pair_id": "motifcounter/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a simple bash script on SourceForge that scans BAM reads for repeated motif sequences (e.g., telomere repeats), while record B identifies the Bioconductor R package \"motifcounter\" by Wolfgang Kopp for motif enrichment analysis using position frequency matrices and compound Poisson models — entirely different software that merely shares the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/motifcounter",
+      "finding": "A's software is a 2014 SourceForge bash script ('motif_counter') by user rabadger, licensed Creative commons attribution, for pulling motifs out of BAM files; unrelated to Bioconductor.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and web links",
+      "finding": "B identifies the Bioconductor R package motifcounter by Wolfgang Kopp, an R/Bioconductor package distributed via Bioconductor and bioconda, with versions 1.4.0–1.35.1.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's functionality (bash, BAM read scanning, telomere repeats, CC-BY license, no R/Bioconductor connection) has no overlap with B's position-frequency-matrix motif enrichment analysis.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/motifcounter",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/motifcounter",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/motifcounter",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/motifcounter/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/motifcounter",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/motifcounter",
+      "final": "https://sourceforge.net/projects/motifcounter",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/motifcounter",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16421,
+    "output_tokens": 523
+  }
+}

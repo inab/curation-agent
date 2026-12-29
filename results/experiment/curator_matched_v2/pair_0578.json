@@ -1,0 +1,78 @@
+{
+  "pair_id": "modlamp/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's homepage (modlamp.org, which B links as its web/parent documentation) describes modlAMP, a Python peptide package copyrighted by ETH Zurich with Gisbert Schneider among the authors — matching record A's author (Gisbert Schneide, ETH Zurich email) and A's description of peptide design/classification/visualization. The shared name modlamp/modlAMP plus matching author, institution, and function directly connects both records to the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://modlamp.org/",
+      "finding": "modlamp.org documents modlAMP v4.3.0, a Python package for peptides, copyrighted by ETH Zurich with authors Alex Müller, Gisela Gabernet and Gisbert Schneider (modlab) — identifying record B's software (B lists modlamp.org as its web source) and linking it to record A's author and institution.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A: Authors field",
+      "finding": "Record A lists Gisbert Schneide (gisbert.schneider@pharma.ethz.ch), ETH Zurich, matching the copyright/authorship on modlamp.org.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A: Description/Labels",
+      "finding": "A describes a package for design, classification and visual representation of peptides, labelled modlAMP — matching modlamp.org's modules (sequences, descriptors, plots, analysis) and B's description (peptide design and QSAR studies).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/modlamp/README.html",
+      "finding": "The Bioconda recipe for modlamp lists homepage http://modlamp.org and GitHub alexarnimueller/modlamp, consistent with B being the same modlAMP project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's linked URL (an ETH Zurich DeliveryManagerServlet address) was not inspected, so A's own source page was not directly verified.",
+    "Record B's version fields (4.3.0, 4.3.2) have no counterpart in record A, which lacks version information."
+  ],
+  "seconds": 22.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://modlamp.org/",
+      "loaded": true,
+      "final": "http://modlamp.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/modlamp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/modlamp/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://modlamp.org/",
+      "final": "http://modlamp.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/modlamp/README.html",
+      "final": "https://bioconda.github.io/recipes/modlamp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6777,
+    "output_tokens": 894
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "deeptools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's readthedocs homepage is the official documentation for deepTools and links directly to the same GitHub repository (github.com/deeptools/deepTools) that record B distributes via Bioconda; the tool name, GPL-3.0 license, and descriptions (normalization/visualization of deep-sequencing data) match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://deeptools.readthedocs.io/en/latest/",
+      "finding": "The deepTools documentation page (record A's web link) links to 'code @ github' at github.com/deeptools/deepTools, the same repository as record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://deeptools.readthedocs.io/en/latest/",
+      "finding": "Docs describe deepTools as tools for exploring deep-sequencing data (ChIP-seq, RNA-seq, MNase-seq), matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "License fields",
+      "finding": "Both records list GPL-3.0/GPL3 licenses for deepTools.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Version fields",
+      "finding": "Record B's version list (e.g., 3.5.6, 3.4.3) overlaps with the documentation version list shown on record A's readthedocs page, confirming the same release series.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository of its own; identity was established by following its web link to the shared GitHub repository."
+  ],
+  "criterion": 2,
+  "seconds": 10.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://deeptools.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://deeptools.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://deeptools.readthedocs.io/en/latest/",
+      "final": "https://deeptools.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7818,
+    "output_tokens": 553
+  }
+}

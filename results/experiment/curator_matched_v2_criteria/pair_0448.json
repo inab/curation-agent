@@ -1,0 +1,81 @@
+{
+  "pair_id": "intarna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (the Freiburg RNA Tools IntaRNA server) explicitly links users to \"install IntaRNA locally\" at https://github.com/BackofenLab/IntaRNA, which is exactly the repository underlying record B; both are the IntaRNA RNA-RNA interaction prediction tool from the Backofen/Freiburg group, with B covering later versions (up to 3.4.x) of the same codebase that A's version 1.2.5 belongs to.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://rna.informatik.uni-freiburg.de/IntaRNA/",
+      "finding": "A's homepage (Freiburg IntaRNA web server) links 'install IntaRNA locally' directly to https://github.com/BackofenLab/IntaRNA/#install, the repository of record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version list",
+      "finding": "Record B's version list includes 1.2.5 (record A's version) through v3.4.1, indicating the same versioned software line.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://rna.informatik.uni-freiburg.de/IntaRNA/",
+      "finding": "Both records describe IntaRNA, the RNA-RNA interaction / sRNA target prediction tool from the Freiburg RNA tools family (Backofen lab, rnateam).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's description and authors are sparse (stale bio.tools entry); the Freiburg web page also could not be fully cross-checked against record B's authors beyond the shared Backofen lab affiliation.",
+    "The GitHub README could not be opened directly, but the Freiburg page already provides the decisive cross-link."
+  ],
+  "criterion": 2,
+  "seconds": 20.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://rna.informatik.uni-freiburg.de/IntaRNA/",
+      "loaded": true,
+      "final": "http://rna.informatik.uni-freiburg.de/IntaRNA/Input.jsp;jsessionid=D71B68C244FAB01D3D61F8E4996B4ACB",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BackofenLab/IntaRNA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/IntaRNA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/BackofenLab/IntaRNA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/IntaRNA/",
+      "final": "http://rna.informatik.uni-freiburg.de/IntaRNA/Input.jsp;jsessionid=D71B68C244FAB01D3D61F8E4996B4ACB",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BackofenLab/IntaRNA/blob/main/README.md",
+      "final": "https://github.com/BackofenLab/IntaRNA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11868,
+    "output_tokens": 1073
+  }
+}

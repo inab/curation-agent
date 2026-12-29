@@ -1,0 +1,83 @@
+{
+  "pair_id": "scampi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Both records are named \"scampi\", but they identify entirely different software: A is a molecular-marker (SNP/CAPS/microsatellite) detection tool built in Java at Saarland University by Susanne Pfeifer, while B is a membrane-protein topology predictor developed by Arne Elofsson's group in Stockholm (SCAMPI2).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository",
+      "finding": "A is SCAMPI for detecting SNPs, CAPS markers, microsatellites and primer design, hosted at SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://scampi.sourceforge.net/",
+      "finding": "The SourceForge page confirms SCAMPI is a molecular-marker detection tool for SNPs, CAPS, microsatellites and primer identification, developed by Susanne Pfeifer as a master thesis at Saarland University (Germany), built with Java/Struts/Tomcat/PostgreSQL and BLAST, TRED, Primer3.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://scampi.cbr.su.se/",
+      "finding": "The B website is the SCAMPI/SCAMPI2 membrane-protein topology prediction server, citing Peters et al. 2015 (Bioinformatics) and copyright Arne Elofsson, Stockholm.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and authors",
+      "finding": "B is described as 'Prediction of membrane protein topology from first principles' with author arne@bioinfo.se (Arne Elofsson), matching the web server but not the SourceForge marker-detection tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records share the name 'scampi', but all available evidence (function, authors, homepages) distinguishes them; no connection between the two projects was found."
+  ],
+  "seconds": 11.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://scampi.sourceforge.net/",
+      "loaded": true,
+      "final": "http://scampi.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://scampi.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://scampi.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://scampi.cbr.su.se/",
+      "loaded": true,
+      "final": "https://scampi.cbr.su.se/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://scampi.sourceforge.net/",
+      "final": "http://scampi.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://scampi.cbr.su.se/",
+      "final": "https://scampi.cbr.su.se/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4978,
+    "output_tokens": 614
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pair_id": "srprism/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SRPRISM, NCBI's short read alignment tool by Richa Agarwala and Aleksandr Morgulis: the bio.tools record links to the ncbi/SRPRISM GitHub repository, and the Bioconda recipe packages the same tool from NCBI's FTP site (ftp.ncbi.nlm.nih.gov/pub/agarwala/), just at an older version (2.4.24 vs 3.3.x).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "bio.tools record named srprism, links to https://github.com/ncbi/SRPRISM, author Richa Agarwala (agarwala@ncbi.nlm.nih.gov)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ncbi/SRPRISM",
+      "finding": "GitHub repo describes SRPRISM (Single Read Paired Read Indel Substitution Minimizer), a short read alignment tool; contacts are Morgulis and Agarwala at NCBI",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/srprism/README.html",
+      "finding": "Bioconda recipe 'srprism' is the 'Short Read Alignment Tool' with homepage ftp://ftp.ncbi.nlm.nih.gov/pub/agarwala/srprism/ and Public Domain license, sourced from the NCBI/Agarwala FTP directory",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Bioconda recipe is version 2.4.24 from the older NCBI FTP distribution while GitHub hosts 3.3.x; version difference alone does not imply different software (criterion 3)"
+  ],
+  "criterion": 2,
+  "seconds": 16.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ncbi/SRPRISM",
+      "loaded": true,
+      "final": "https://github.com/ncbi/SRPRISM",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/srprism/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/srprism/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ncbi/SRPRISM",
+      "final": "https://github.com/ncbi/SRPRISM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/srprism/README.html",
+      "final": "https://bioconda.github.io/recipes/srprism/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7960,
+    "output_tokens": 723
+  }
+}

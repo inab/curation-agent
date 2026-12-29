@@ -1,0 +1,58 @@
+{
+  "pair_id": "locarna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools LocARNA) explicitly links its documentation to the GitHub repository s-will/LocARNA, which is the same repository that record B (Bioconda/GitHub) points to; the repository confirms it is the LocARNA RNA structure-based multiple alignment tool by Sebastian Will, matching record A and B in name, purpose, license (GPL-3.0), and authorship.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Documentation field",
+      "finding": "Record A's documentation URL (github.com/s-will/LocARNA/blob/master/README) points into the same repository listed as B's repository and homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/s-will/LocARNA",
+      "finding": "The GitHub repository describes LocARNA as a package for structure-based alignment of RNAs, GPL-3.0 license, main author/contact Sebastian Will, with releases including 2.0.x versions matching B's versions and A's 1.8.x lineage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B name, description, license fields",
+      "finding": "Both records share the name locarna/LocARNA, near-identical descriptions ('Structure-based multiple alignment of RNAs' vs 'Multiple alignment of RNAs') and GPL-3.0 licenses; version differences (1.8.9 vs 2.x) are immaterial per criterion 3.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's original homepage (bioinf.uni-freiburg.de) is not accessible, but the GitHub repository provides sufficient corroboration."
+  ],
+  "criterion": 2,
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/s-will/LocARNA",
+      "loaded": true,
+      "final": "https://github.com/s-will/LocARNA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/s-will/LocARNA",
+      "final": "https://github.com/s-will/LocARNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 12333,
+    "output_tokens": 592
+  }
+}

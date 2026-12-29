@@ -1,0 +1,75 @@
+{
+  "pair_id": "cutadapt/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Marcel Martin's cutadapt tool: identical name, matching description (\"finds and removes adapter sequences...\"), MIT license, Marcel Martin as author, and shared documentation on cutadapt.readthedocs.io. Verified web sources (PyPI page and GitHub repository github.com/marcelm/cutadapt) confirm the same project across the distribution channels referenced by both records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B (name, description, license, author)",
+      "finding": "Both records use the name cutadapt with near-identical descriptions of adapter removal from sequencing reads, MIT license, and Marcel Martin as author.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marcelm/cutadapt (README)",
+      "finding": "The GitHub repository README for marcelm/cutadapt describes 'Cutadapt finds and removes adapter sequences, primers, poly-A tails and other types of unwanted sequence from your high-throughput sequencing reads' under the MIT license, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/cutadapt/",
+      "finding": "The PyPI project page (cited in record A as its web link) links to the GitHub source repository github.com/marcelm/cutadapt (cited in record B) and documentation at cutadapt.readthedocs.io (cited in both records), and credits Marcel Martin as author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web links (cutadapt.readthedocs.io, usegalaxy.eu)",
+      "finding": "Record B's Galaxy toolshed entry (lparsons/cutadapt) is the Galaxy wrapper, which the GitHub README explicitly documents as 'Wrapper for the Galaxy platform' — a distribution channel of the same upstream software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marcelm/cutadapt",
+      "loaded": true,
+      "final": "https://github.com/marcelm/cutadapt",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/cutadapt/",
+      "loaded": true,
+      "final": "https://pypi.org/project/cutadapt/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marcelm/cutadapt",
+      "final": "https://github.com/marcelm/cutadapt",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pypi.org/project/cutadapt/",
+      "final": "https://pypi.org/project/cutadapt/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11522,
+    "output_tokens": 612
+  }
+}

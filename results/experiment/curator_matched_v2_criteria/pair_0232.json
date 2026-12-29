@@ -1,0 +1,77 @@
+{
+  "pair_id": "defuse/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe a tool named \"defuse\"/\"DeFuse\" for identifying fusion transcripts from RNA-Seq data; A's detailed description (gene fusion discovery via discordant paired-end clusters and split reads) is the signature of the DeFuse tool, and B is a Galaxy Tool Shed wrapper for identifying fusion transcripts with the same name and label. This fits the pattern of the same underlying tool distributed via a Galaxy wrapper (criterion 2).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/label",
+      "finding": "Record A is named 'defuse' with label 'DeFuse'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is a gene fusion discovery tool for RNA-Seq using discordant paired-end clusters and split-read alignment.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name/label/description",
+      "finding": "B is a Galaxy toolshed record named 'defuse' (label 'DeFuse') described as 'Identify fusion transcripts', matching A's purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://shahlab.ca/projects/defuse/",
+      "finding": "The record A homepage is no longer reachable, so direct confirmation via the project page was not possible.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The DeFuse homepage (shahlab.ca) is dead/unreachable, so no independent confirmation was available.",
+    "No URL for the Galaxy Tool Shed wrapper was provided, so its exact provenance (which DeFuse version/release it wraps) could not be verified."
+  ],
+  "criterion": 2,
+  "seconds": 22.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://shahlab.ca/projects/defuse/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://shahlab.ca/projects/defuse/"
+    },
+    {
+      "requested": "http://shahlab.ca/projects/defuse/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://shahlab.ca/projects/defuse/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://shahlab.ca/projects/defuse/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "http://shahlab.ca/projects/defuse",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 6290,
+    "output_tokens": 1377
+  }
+}

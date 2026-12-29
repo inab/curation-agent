@@ -1,0 +1,119 @@
+{
+  "pair_id": "slimscape/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge project (\"A Protein Short Linear Motif Analysis Plugin for Cytoscape\", by user kobrien29, tutorial at bioware.ucd.ie) and Record B's SLiMScape v3.0.1 (github.com/slimsuite/SLiMScape) are the same Cytoscape plugin: the apps.cytoscape.org entry linked from B uses the identical subtitle and lists the plugin's authors as Kevin O'Brien (UCD, matching kobrien29/bioware.ucd.ie), Emily Olorin, Richard Edwards, and Denis Shields. The identity connection is inferred via this shared Cytoscape App Store entry, which bridges A's UCD origin and B's slimsuite/UNSW GitHub repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/slimscape",
+      "finding": "SourceForge project 'SLiMScape', subtitled 'A Protein Short Linear Motif Analysis Plugin for Cytoscape', maintained by user kobrien29, registered 2013, tutorial hosted at bioware.ucd.ie.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://apps.cytoscape.org/apps/slimscape",
+      "finding": "Cytoscape App Store entry (linked from B) titled 'SLiMScape — A Protein Short Linear Motif Analysis Plugin for Cytoscape', version 3.0.1 released 2015, authors Kevin O'Brien (University College Dublin), Emily Olorin (UNSW), Richard Edwards (UNSW), Denis Shields (UCD), with the slimsuite GitHub repo as code repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/slimsuite/SLiMScape",
+      "finding": "GitHub repo describes SLiMScape as a Cytoscape plugin for short linear motif analysis with SLiMFinder/SLiMProb/QSLiMFinder, contributors E. Olorin, Sharif Olorin, EdwardsLab (UNSW), v3.0.1 release, linked to rest.slimsuite.unsw.edu.au servers.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. Record B description",
+      "finding": "Both records describe a Cytoscape plugin named SLiMScape adding short linear motif discovery/analysis tools to Cytoscape — same name, same platform, same function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bioware.ucd.ie tutorial page referenced by record A is no longer accessible, so the direct link from the SourceForge project to the current slimsuite GitHub repository is inferred via the Cytoscape App Store entry and author overlap rather than an explicit migration statement.",
+    "The identification of SourceForge user kobrien29 as Kevin O'Brien (UCD) is inferred from the UCD context (bioware.ucd.ie tutorial) and the App Store author list rather than an explicit statement."
+  ],
+  "seconds": 128.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bioware.ucd.ie/slimscape/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioware.ucd.ie/slimscape/"
+    },
+    {
+      "requested": "http://bioware.ucd.ie/slimscape/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/slimscape",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/slimscape",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/slimscape",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/slimscape/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/slimsuite/SLiMScape",
+      "loaded": true,
+      "final": "https://github.com/slimsuite/SLiMScape",
+      "status": 200
+    },
+    {
+      "requested": "http://apps.cytoscape.org/apps/slimscape",
+      "loaded": true,
+      "final": "https://apps.cytoscape.org/apps/slimscape",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioware.ucd.ie/slimscape/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioware.ucd.ie/slimscape/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/slimscape",
+      "final": "https://sourceforge.net/projects/slimscape",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/slimsuite/SLiMScape",
+      "final": "https://github.com/slimsuite/SLiMScape",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://apps.cytoscape.org/apps/slimscape",
+      "final": "https://apps.cytoscape.org/apps/slimscape",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 16111,
+    "output_tokens": 3096
+  }
+}

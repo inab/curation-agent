@@ -1,0 +1,83 @@
+{
+  "pair_id": "methpipe/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same MethPipe bisulfite-sequencing analysis pipeline from Smith Lab (USC). The smithlabresearch.org URLs, GPL-3.0 license, and near-identical functional descriptions (HMR, PMD, HyperMR, AMR detection) match directly, and record B's GitHub repository (smithlabcode/methpipe) confirms the same project, authors (Andrew D. Smith), mailing list, and license.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web/Documentation fields",
+      "finding": "Record A points to http://smithlabresearch.org/software/methpipe/ and the methpipe-manual.pdf at smithlabresearch.org.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Repository fields",
+      "finding": "Record B points to http://smithlabresearch.org/methpipe and the GitHub repository https://github.com/smithlabcode/methpipe, the same Smith Lab project site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smithlabcode/methpipe",
+      "finding": "The GitHub repository README describes 'MethPipe ... computational pipeline for analyzing bisulfite sequencing data (WGBS and RRBS)' with HMR, PMD, HyperMR, and AMR tools — matching record A's description — GPL-3, contact methpipe@googlegroups.com, and Andrew D. Smith at USC, the same mailing list contact listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B license fields",
+      "finding": "Both records list a GPL-3.0(-or-later) license, consistent with the repository's GPL v3+ licensing.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/methpipe/README.html",
+      "finding": "The Bioconda package 'methpipe' links to the smithlabcode/methpipe repository and describes it as 'A pipeline for analyzing DNA methylation data from bisulfite sequencing', matching record B's description and versions up to .0.1.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository, but this is immaterial given the matching website, description, license, and contact details."
+  ],
+  "seconds": 16.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/smithlabcode/methpipe",
+      "loaded": true,
+      "final": "https://github.com/smithlabcode/methpipe",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/methpipe/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/methpipe/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/smithlabcode/methpipe",
+      "final": "https://github.com/smithlabcode/methpipe",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/methpipe/README.html",
+      "final": "https://bioconda.github.io/recipes/methpipe/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9101,
+    "output_tokens": 687
+  }
+}

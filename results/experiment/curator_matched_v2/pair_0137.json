@@ -1,0 +1,83 @@
+{
+  "pair_id": "cellmap/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is the \"Cell Motility Analysis Package\" (SourceForge, GPLv2, C/C++/MATLAB, analyzes timelapse sequences of moving cells), while B is Christian Dallago's \"CellMap\" (GitHub, GPL-3.0, JavaScript web tool for protein-protein interaction and subcellular localization visualization, published in F1000Research 2018). Despite the shared name, the two projects have different repositories, licenses, languages, developers, and functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, repository, download fields",
+      "finding": "A is the Cell Motility Analysis Package on SourceForge that calculates quantities characterizing cell motility from timelapse sequences.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cellmap",
+      "finding": "The SourceForge project is 'Cell Motility Analysis Package', written in C/C++/MATLAB, licensed GPLv2, maintained by bdthaler, chris_h_wiggins, jhofman, last updated 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sacdallago/cellmap",
+      "finding": "B's GitHub repository is a JavaScript 'Protein Localization and Protein-Protein Interaction (PPI) visualization tool' by Christian Dallago, GPL-3.0, cited in F1000Research 2018 — matching record B's description.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web, license fields",
+      "finding": "B is described as a PPI network visualization tool with subcellular localization context, GPL-3.0, hosted at github.com/sacdallago/cellmap — confirmed by the repository README.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The record A project website http://cellmap.sourceforge.net/ was not opened, but the SourceForge page content is sufficient to distinguish the projects."
+  ],
+  "seconds": 13.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sacdallago/cellmap",
+      "loaded": true,
+      "final": "https://github.com/sacdallago/cellmap",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cellmap",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/cellmap",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cellmap",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cellmap/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sacdallago/cellmap",
+      "final": "https://github.com/sacdallago/cellmap",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/cellmap",
+      "final": "https://sourceforge.net/projects/cellmap",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8983,
+    "output_tokens": 634
+  }
+}

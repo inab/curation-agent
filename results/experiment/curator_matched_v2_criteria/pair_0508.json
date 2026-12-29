@@ -1,0 +1,78 @@
+{
+  "pair_id": "mageck/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MAGeCK, a tool for analyzing genome-scale CRISPR-Cas9 knockout screens data. The bio.tools record points to an early Bitbucket repository (johanneskoester/mageck) whose README directs users to the same SourceForge project (https://sourceforge.net/projects/mageck/) and mageck.sourceforge.net that the bioconda record's documentation uses, showing they are the same tool distributed via the same channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/Documentation",
+      "finding": "Points to https://bitbucket.org/johanneskoester/mageck and https://sourceforge.net/projects/mageck/, described as a CRISPR-Cas9 knockout screen gene-identification tool named MAGeCK.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Documentation",
+      "finding": "Points to https://mageck.sourceforge.net/ and repository https://bitbucket.org/liulab/mageck, describing MAGeCK for CRISPR screening data analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/johanneskoester/mageck (README.md)",
+      "finding": "The koester repo is named mageck, its README says 'For a stable version of MAGeCK, please visit https://sourceforge.net/projects/mageck/' and points to mageck.sourceforge.net documentation — the same SourceForge project/links used by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/liulab/mageck (repo description/README)",
+      "finding": "The liulab repo is the main MAGeCK development repository ('Model-based Analysis of Genome-wide CRISPR-Cas9 Knockout'), version history spanning 0.1 to 0.5.9.5, matching the bioconda package version.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The exact relationship between the johanneskoester and liulab Bitbucket repositories (early development repo vs. moved/forked repo) is not explicitly stated, but both serve the same MAGeCK project and shared SourceForge distribution channel."
+  ],
+  "criterion": 2,
+  "seconds": 21.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/johanneskoester/mageck",
+      "loaded": true,
+      "final": "https://bitbucket.org/johanneskoester/mageck/src/master/",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/liulab/mageck",
+      "loaded": true,
+      "final": "https://bitbucket.org/liulab/mageck/src/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/johanneskoester/mageck",
+      "final": "https://bitbucket.org/johanneskoester/mageck/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/liulab/mageck",
+      "final": "https://bitbucket.org/liulab/mageck/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12106,
+    "output_tokens": 875
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "pair_id": "ucscaxtchain/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records package the UCSC Genome Browser command-line utility axtChain (\"Chain together axt alignments\"): record A is a Bioconda recipe of the UCSC userApps source tree, and record B is a Galaxy wrapper (ucsc_axtchain / axtChain) around the same UCSC executable. The only difference is version (455 vs 482), which alone never implies a distinct project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A: description and download URL",
+      "finding": "A packages the UCSC userApps source, described as chaining together axt alignments (axtChain tool from UCSC).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: name and label",
+      "finding": "B is a Galaxy tool named ucsc_axtchain with label axtChain, matching the same UCSC utility's purpose and naming.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B version fields",
+      "finding": "Versions 455 and 482 are successive UCSC source-tree releases, indicating different versions of the same codebase rather than different projects.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record contains no repository or homepage URL, so the exact provenance of the Galaxy wrapper (whether it directly wraps the UCSC executable) was inferred from naming and standard Galaxy practice rather than a link."
+  ],
+  "criterion": 2,
+  "seconds": 8.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1873,
+    "output_tokens": 553
+  }
+}

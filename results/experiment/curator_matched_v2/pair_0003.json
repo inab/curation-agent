@@ -1,0 +1,77 @@
+{
+  "pair_id": "aardvark/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the DavidQuigley/aardvark R package for detecting reversion mutations (Quigley lab, UCSF), while record B identifies PacificBiosciences/aardvark, a Rust tool for comparing/benchmarking variant call sets (Matt Holt et al.). These are distinct projects sharing only the name \"aardvark\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/davidquigley/aardvark (record A's web link)",
+      "finding": "A's repository is an R package (100% R) by David Quigley identifying reversion mutations in DNA sequence data, developed in the Quigley lab at UCSF; citation is Moreno et al. Bioinformatics 2023.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PacificBiosciences/aardvark (record B's repository link)",
+      "finding": "B's repository is a Rust tool (100% Rust) by Matt Holt and Zev Kronenberg at Pacific Biosciences for comparing and benchmarking variant call sets, distributed via bioconda; citation is Holt et al. Genome Biology 2026.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PacificBiosciences/aardvark README",
+      "finding": "B's description 'A tool for sniffing out the differences in vari-Ants' matches the PacificBiosciences repo's variant-comparison functionality, not A's reversion-mutation detection in R.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/davidquigley/aardvark",
+      "finding": "No cross-reference, shared authors, or documented relationship between the DavidQuigley and PacificBiosciences repositories; entirely different author sets, languages, and publications.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records share the name 'aardvark' and MIT license, but this is coincidental; no functional or authorial overlap was found."
+  ],
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/davidquigley/aardvark",
+      "loaded": true,
+      "final": "https://github.com/davidquigley/aardvark",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/PacificBiosciences/aardvark",
+      "loaded": true,
+      "final": "https://github.com/PacificBiosciences/aardvark",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/davidquigley/aardvark",
+      "final": "https://github.com/davidquigley/aardvark",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/PacificBiosciences/aardvark",
+      "final": "https://github.com/PacificBiosciences/aardvark",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14782,
+    "output_tokens": 654
+  }
+}

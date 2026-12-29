@@ -1,0 +1,107 @@
+{
+  "pair_id": "intervalstats/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A (bioconda) is a tool for assessing statistical similarity between sets of genomic intervals, hosted at sonorus.princeton.edu, while record B (Galaxy toolshed) is a tool that computes mean/min/max of interval data in a (Big)Wig file — these describe different functionality under the same name. The Princeton homepage is dead and the bioconda README adds no information about a Galaxy wrapper, so a small residual possibility remains that B is a loosely described wrapper.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Tool for assessing similarity between sets of intervals, with homepage/download at sonorus.princeton.edu, version 1.01",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "Galaxy toolshed entry described as 'Of data in a (Big)Wig file' with label 'Compute mean/min/max of intervals', version 1.0.0, with no repository or links to A's homepage",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "finding": "Bioconda package intervalstats 1.01-0, homepage http://sonorus.princeton.edu/IntervalStats/, purpose 'Tool for assessing similarity between sets of intervals'; no mention of BigWig or Galaxy",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://sonorus.princeton.edu/IntervalStats/",
+      "finding": "Upstream homepage is no longer reachable",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Princeton IntervalStats homepage and tarball are inaccessible, so A's exact functionality could not be confirmed from the original source.",
+    "Record B provides no homepage or repository URL, so the underlying Galaxy tool could not be inspected directly."
+  ],
+  "criterion": 1,
+  "seconds": 34.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://sonorus.princeton.edu/IntervalStats/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://sonorus.princeton.edu/IntervalStats/"
+    },
+    {
+      "requested": "http://sonorus.princeton.edu/IntervalStats/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://sonorus.princeton.edu/IntervalStats/IntervalStats.tar.gz",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://sonorus.princeton.edu/IntervalStats/IntervalStats.tar.gz"
+    },
+    {
+      "requested": "http://sonorus.princeton.edu/IntervalStats/IntervalStats.tar.gz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "final": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sonorus.princeton.edu/IntervalStats/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://sonorus.princeton.edu/IntervalStats/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://sonorus.princeton.edu/IntervalStats/IntervalStats.tar.gz",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://sonorus.princeton.edu/IntervalStats/IntervalStats.tar.gz",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9337,
+    "output_tokens": 1911
+  }
+}

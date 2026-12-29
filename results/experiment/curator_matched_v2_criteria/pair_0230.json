@@ -1,0 +1,72 @@
+{
+  "pair_id": "deepmicro/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The paulzierep/DeepMicro repository is an explicit GitHub fork of minoh0201/DeepMicro; its README states \"Modified from https://github.com/minoh0201/DeepMicro, Added to bioconda, Added wrapper for Galaxy\". Both records describe the same DeepMicro tool (identical descriptions and MIT license), with record B simply being the bioconda/Galaxy distribution of the forked codebase.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/paulzierep/DeepMicro",
+      "finding": "The repository is marked 'forked from minoh0201/DeepMicro' and the README opens with 'Modified from https://github.com/minoh0201/DeepMicro / Added to bioconda / Added wrapper for Galaxy'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/minoh0201/DeepMicro",
+      "finding": "The original repository hosts the same DeepMicro tool with the same description ('deep representation learning framework exploiting various autoencoders...') and MIT license, and cites the DeepMicro publication",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description / B.description",
+      "finding": "Both records carry the identical description 'Deep representation learning for disease prediction based on microbiome data' and MIT license",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct statement from the original authors (minoh0201) acknowledging or redirecting to the paulzierep fork; the fork simply adds bioconda/Galaxy packaging rather than declaring itself a continuation."
+  ],
+  "criterion": 2,
+  "seconds": 20.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/paulzierep/DeepMicro",
+      "loaded": true,
+      "final": "https://github.com/paulzierep/DeepMicro",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/minoh0201/DeepMicro",
+      "loaded": true,
+      "final": "https://github.com/minoh0201/DeepMicro",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/paulzierep/DeepMicro",
+      "final": "https://github.com/paulzierep/DeepMicro",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/minoh0201/DeepMicro",
+      "final": "https://github.com/minoh0201/DeepMicro",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12752,
+    "output_tokens": 907
+  }
+}

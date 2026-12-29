@@ -1,0 +1,58 @@
+{
+  "pair_id": "smtrackr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SMTrackR, an R/Bioconductor package by Satyanarayan Rao's group for visualizing protein-DNA binding on single DNA molecules. The GitHub repo (record B's web link) is clearly the development repository of the same package: it describes \"a Bioconductor package,\" its release tags (e.g. 0.99.4) match the Bioconductor versioning (record A: 0.99.5), and commit messages reference pushing to Bioconductor.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/satyanarayan-rao/SMTrackR",
+      "finding": "GitHub README describes SMTrackR as a Bioconductor package for visualizing protein-DNA binding on individual sequenced DNA molecules, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/satyanarayan-rao/SMTrackR",
+      "finding": "Repo release tag 0.99.4 and commit messages like 'First time trying pushes to Bio…' indicate it is the development repo for the Bioconductor package (record A, version 0.99.5).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B GitHub",
+      "finding": "Both records are tied to Satyanarayan Rao: A lists Satyanarayan Rao as author, and B's GitHub repo is owned by satyanarayan-rao (Satyanarayan Rao).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks version, authors and repository metadata; the direct Bioconductor repo was not opened, but the GitHub evidence is sufficient."
+  ],
+  "criterion": 2,
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/satyanarayan-rao/SMTrackR",
+      "loaded": true,
+      "final": "https://github.com/satyanarayan-rao/SMTrackR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/satyanarayan-rao/SMTrackR",
+      "final": "https://github.com/satyanarayan-rao/SMTrackR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7712,
+    "output_tokens": 551
+  }
+}

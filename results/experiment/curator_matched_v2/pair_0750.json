@@ -1,0 +1,85 @@
+{
+  "pair_id": "protag/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe a Microsoft Office Smart Tag/Add-In tool named \"protag\" for annotating biological objects, and the SourceForge maintainers include \"lmu\" and \"ralfzimmer\" (LMU Munich bioinformatics), matching the B record's LMU ProThesaurus service URL; the identity is inferred from these corroboring, distinctive details.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/protag",
+      "finding": "The SourceForge ProTag project integrates biological web services/online databases into Word, Excel and PowerPoint with smart tagging of biological objects; maintainers include lmu and ralfzimmer (LMU Munich bioinformatics group).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web URL",
+      "finding": "B describes an Office Smart Tags/Add-In solution querying the ProThesaurus Web Service, hosted at services.bio.ifi.lmu.de (LMU bioinformatics).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records describe smart tagging of biological entities within Microsoft Office applications, matching functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The B record's documentation URL (http://services.bio.ifi.lmu.de:1046/prothesaurus/#Documentation) is inaccessible, so the exact tie between ProTag and the ProThesaurus service could not be directly confirmed from B's own source.",
+    "No publication or shared identifier directly linking the SourceForge project to the biotools record is available."
+  ],
+  "seconds": 14.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://protag.sourceforge.net/",
+      "loaded": true,
+      "final": "http://protag.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://protag.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/protag/",
+      "status": 200
+    },
+    {
+      "requested": "http://services.bio.ifi.lmu.de:1046/prothesaurus/#Documentation",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://services.bio.ifi.lmu.de:1046/prothesaurus/#Documentation"
+    },
+    {
+      "requested": "http://services.bio.ifi.lmu.de:1046/prothesaurus/#Documentation",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://protag.sourceforge.net/",
+      "final": "http://protag.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://services.bio.ifi.lmu.de:1046/prothesaurus/#Documentation",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://services.bio.ifi.lmu.de:1046/prothesaurus/#Documentation",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6007,
+    "output_tokens": 708
+  }
+}

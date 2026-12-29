@@ -1,0 +1,83 @@
+{
+  "pair_id": "gtftools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's genemine.org page describes GTFtools v0.9.0 with an option table identical to the README of record B's GitHub repository (RacconC/gtftools), and both list the same contact/author Hongdong Li (hongdong@csu.edu.cn), showing the GitHub repo is a distribution of the same software described in A. The identity is inferred from corroborating, distinctive details (same functionality, option set, version 0.9.0, and MIT license).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.genemine.org/gtftools.php (record A Web field)",
+      "finding": "A's website describes GTFtools, offering Download GTFtools (v0.9.0), with identical command-line options (-h through -v) and contact Hongdong Li, hongdong@csu.edu.cn, Central South University.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/RacconC/gtftools (record B Repository)",
+      "finding": "B's repository README describes GTFtools with the same option table (merged exons, independent introns, gene lengths, cis-SNP, splice sites, TSS regions) and instructs users to contact 'my tutor' Hongdong Li at hongdong@csu.edu.cn.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B fields",
+      "finding": "Both records use the name gtftools, describe 'a set of functions to compute or extract various features of gene models', and carry MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Download field: pypi.io/packages/source/g/gtftools/gtftools-0.9.0.tar.gz; genemine.org download link",
+      "finding": "B distributes gtftools 0.9.0 via PyPI/bioconda, matching version 0.9.0 offered on A's genemine.org site.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools entry lists additional authors (Cui-Xiang Lin, Jiantao Zheng) not confirmed on the genemine page or GitHub repo, but this does not contradict the shared identity.",
+    "The GitHub repo is a re-upload/copy of the original genemine distribution rather than the author's own repository, so authorship attribution differs between records."
+  ],
+  "seconds": 27.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/RacconC/gtftools",
+      "loaded": true,
+      "final": "https://github.com/RacconC/gtftools",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genemine.org/gtftools.php",
+      "loaded": true,
+      "final": "https://www.genemine.org/gtftools.php",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/RacconC/gtftools",
+      "final": "https://github.com/RacconC/gtftools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.genemine.org/gtftools.php",
+      "final": "https://www.genemine.org/gtftools.php",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "http://www.genemine.org/gtftool.php",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13682,
+    "output_tokens": 1306
+  }
+}

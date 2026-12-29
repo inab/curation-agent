@@ -1,0 +1,80 @@
+{
+  "pair_id": "elasticluster/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B (bioconda recipe) builds its elasticluster package directly from record A's repository: its download URL points to https://github.com/chapmanb/elasticluster/archive//8d6d108.tar.gz, and 8d6d108 is the latest commit on the bcbio branch of chapmanb/elasticluster. B is thus a package recipe distributing the same codebase as A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "B Download field",
+      "finding": "Download URL points to https://github.com/chapmanb/elasticluster/archive//8d6d108.tar.gz",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chapmanb/elasticluster",
+      "finding": "Commit 8d6d108 ('Make AzureCloudProvider optional...') is the head of the bcbio branch of chapmanb/elasticluster, matching the tarball in B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version/labels",
+      "finding": "Version 0.1.3bcbio indicates a bcbio (chapmanb) flavored build, consistent with building from chapmanb's repo",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream gc3-uzh-ch repository could not be opened, but this does not affect the verdict since B's build explicitly targets chapmanb's repo."
+  ],
+  "criterion": 2,
+  "seconds": 26.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/chapmanb/elasticluster",
+      "loaded": true,
+      "final": "https://github.com/chapmanb/elasticluster",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/gc3-uzh-ch/elasticluster",
+      "loaded": true,
+      "final": "https://github.com/gc3-uzh-ch/elasticluster",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/gc3-uzh-ch/elasticluster",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/chapmanb/elasticluster",
+      "final": "https://github.com/chapmanb/elasticluster",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/gc3-uzh-ch/elasticluster",
+      "final": "https://github.com/gc3-uzh-ch/elasticluster",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8729,
+    "output_tokens": 1333
+  }
+}

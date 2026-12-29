@@ -1,0 +1,97 @@
+{
+  "pair_id": "biophp/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge project \"biophp\" (the \"SBMI Php Library\"), a systems-biology PHP library maintained by SourceForge users jvf666 and mijaelovic, while Record B identifies biophp.org, a separate BioPHP wiki service founded by Joseba Bikandi (University of the Basque Country) for collaboratively edited PHP bioinformatics tools. The two have different authors, websites, licenses (LGPLv2 vs GPL-2.0) and scope; biophp.org makes no reference to the SourceForge biophp project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://biophp.sourceforge.io/",
+      "finding": "Record A's website resolves to the SourceForge project 'SBMI Php Library' (biophp), a systems-biology PHP library for SBML/SBGN/MathML, maintained by jvf666 and mijaelovic under LGPLv2.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://biophp.org/",
+      "finding": "Record B's website is the BioPHP wiki-like service for PHP bioinformatics classes, functions, and minitools, with downloads hosted on a different SourceForge group (group_id=78551).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://biophp.org/info.html",
+      "finding": "biophp.org was started in December 2005 by Dr. Joseba Bikandi of the University of the Basque Country, with code under GPL v2 — distinct maintainers, history, and license from the SourceForge biophp project in record A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://biophp.org/",
+      "finding": "biophp.org's links to Mark's BioPHP and Lee Katz's biophp show it is aware of other same-named projects, further indicating name collisions are common; no cross-reference links biophp.org to the SourceForge biophp/SBMI library.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records share the name 'biophp', which is the only connection; no documentation links the SourceForge SBMI Php Library to biophp.org."
+  ],
+  "seconds": 15.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://biophp.sourceforge.io/",
+      "loaded": true,
+      "final": "https://biophp.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://biophp.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/biophp/",
+      "status": 200
+    },
+    {
+      "requested": "http://biophp.org/",
+      "loaded": true,
+      "final": "http://biophp.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://biophp.org/info.html",
+      "loaded": true,
+      "final": "http://biophp.org/info.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://biophp.sourceforge.io/",
+      "final": "https://biophp.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://biophp.org/",
+      "final": "http://biophp.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://biophp.org/info.html",
+      "final": "http://biophp.org/info.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 8635,
+    "output_tokens": 692
+  }
+}

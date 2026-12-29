@@ -1,0 +1,58 @@
+{
+  "pair_id": "virgo/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a gene-function-prediction tool (VIRGOPerl) that builds functional linkage networks for yeast and human genes, while record B (VIRGO) is a comprehensive non-redundant gene catalogue for the human vaginal microbiome by Ravel lab; they are distinct projects that simply share the name \"VIRGO\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A predicts gene functions in yeast and human via functional linkage networks; hosted at whipple.cs.vt.edu.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description and web page",
+      "finding": "B is a curated vaginal non-redundant gene catalogue (0.95M genes) for metagenomic/metatranscriptomic analysis by Ravel lab, University of Maryland.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://virgo.igs.umaryland.edu/",
+      "finding": "The B project's site describes a gene catalog of the human vaginal microbiome with a Nature Communications 2019 citation (Ma, France, Crabtree, et al.), confirming no connection to A's FLN-based gene function prediction.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (whipple.cs.vt.edu) was not accessible to directly verify its current content."
+  ],
+  "criterion": 1,
+  "seconds": 10.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://virgo.igs.umaryland.edu/",
+      "loaded": true,
+      "final": "https://virgo.igs.umaryland.edu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://virgo.igs.umaryland.edu/",
+      "final": "https://virgo.igs.umaryland.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4381,
+    "output_tokens": 487
+  }
+}

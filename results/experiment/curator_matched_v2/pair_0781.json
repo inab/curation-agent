@@ -1,0 +1,81 @@
+{
+  "pair_id": "pyrx/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PyRx, the virtual screening software for computational drug discovery; the URLs in each record (pyrx.sourceforge.io in A and pyrx.sourceforge.net in B) serve identical PyRx home pages with matching descriptions and shared SourceForge history, so B's biotools record is a match to A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pyrx.sourceforge.io/ and http://pyrx.sourceforge.net/",
+      "finding": "Both URLs return the same 'PyRx – Python Prescription Virtual Screening Tool' site with identical descriptions, product tiers, and publication lists, directly connecting both records' web links.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records use near-identical descriptions of PyRx as Virtual Screening software for Computational Drug Discovery screening compound libraries against drug targets.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository (sourceforge.net/projects/pyrx) and web site SourceForge branding",
+      "finding": "The PyRx site notes it is a SourceForge award winner and its free versions (0.8 and earlier) are distributed via SourceForge, matching A's SourceForge repository and B's biotools version 0.9.2 free release lineage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 22.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pyrx.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pyrx.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pyrx.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://pyrx.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "http://pyrx.sourceforge.net/",
+      "loaded": true,
+      "final": "http://pyrx.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://pyrx.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://pyrx.sourceforge.io/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pyrx.sourceforge.io/",
+      "final": "https://pyrx.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://pyrx.sourceforge.net/",
+      "final": "http://pyrx.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 18948,
+    "output_tokens": 498
+  }
+}

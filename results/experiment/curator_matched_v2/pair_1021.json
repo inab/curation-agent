@@ -1,0 +1,97 @@
+{
+  "pair_id": "tepeaks/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B (bioconda \"tepeaks\") is directly documented as a build of the GitHub repository in record A: the bioconda recipe's meta.yaml specifies source git_url https://github.com/mhammell-laboratory/TEpeaks. Name, version 0.1, GPL3 license, and the identical description also match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/tepeaks/meta.yaml",
+      "finding": "The bioconda tepeaks recipe's meta.yaml sets source git_url to https://github.com/mhammell-laboratory/TEpeaks (git_rev a0e7bed...), the exact repository identified in record A, and lists the same summary and GPL3 license as in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/version/description; Record B name/version/description",
+      "finding": "Both records give the name TEpeaks/tepeaks, version 0.1, GPL3 license, and the identical description 'Package for including repetitive regions in peak calling from ChIP-seq datasets'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mhammell-laboratory/TEpeaks",
+      "finding": "The GitHub repository README describes TEpeaks version 0.1 as a ChIP-seq peak caller handling multi-mapping reads, from the Hammell Lab (authors Ying Jin, Oliver Tam, Molly Gale Hammell), matching the authors in record A and the hammelllab homepage in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 35.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mhammell-laboratory/TEpeaks",
+      "loaded": true,
+      "final": "https://github.com/mhammell-laboratory/TEpeaks",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/tepeaks",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/tepeaks",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/tepeaks/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/tepeaks/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "final": "https://bioconda.github.io/recipes/tepeaks/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mhammell-laboratory/TEpeaks",
+      "final": "https://github.com/mhammell-laboratory/TEpeaks",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/tepeaks",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/tepeaks",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/tepeaks/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/tepeaks/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 25750,
+    "output_tokens": 934
+  }
+}

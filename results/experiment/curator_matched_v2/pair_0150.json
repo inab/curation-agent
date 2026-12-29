@@ -1,0 +1,63 @@
+{
+  "pair_id": "chiprnaseqpro/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's documentation field explicitly points to the SourceForge project that is record A's repository (https://sourceforge.net/projects/chiprnaseqpro/), and both records share the same name, identical description, and version 1.1. This is a directly documented connection, confirmed by opening the SourceForge page which describes the same ChIP-RNA-seqPRO tool with the same description and v1.1 history.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B 'Documentation' field",
+      "finding": "B's documentation explicitly links to https://sourceforge.net/projects/chiprnaseqpro/, the exact repository in Record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both use the identical title 'ChIP-RNA-seqPRO: A strategy for identifying regions of epigenetic deregulation associated with aberrant transcript splicing and RNA-editing sites' and matching descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/chiprnaseqpro/",
+      "finding": "The SourceForge page confirms a project named ChIP-RNA-seqPRO with matching description, including the note '9/26 : v1.1 Updated MAIN_IV...', matching B's version 1.1 and A's update note.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Mayo Clinic web page in Record B (http://bioinformaticstools.mayo.edu/research/chip-rna-seqpro/) was not retrieved, but the shared SourceForge link and identical name/description/version are decisive."
+  ],
+  "seconds": 9.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/chiprnaseqpro/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/chiprnaseqpro/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/chiprnaseqpro/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/chiprnaseqpro/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/chiprnaseqpro/",
+      "final": "https://sourceforge.net/projects/chiprnaseqpro/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6042,
+    "output_tokens": 506
+  }
+}

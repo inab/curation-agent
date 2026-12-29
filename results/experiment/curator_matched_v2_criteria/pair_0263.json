@@ -1,0 +1,64 @@
+{
+  "pair_id": "dune/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub repository (HectorRDB/Dune) is authored by Hector Roux de Bezieux, who is the author and maintainer of the Bioconductor Dune package in record B, and both describe the same method: merging clusters to increase mean ARI and improve replicability of clustering results.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/Dune",
+      "finding": "Bioconductor Dune is created/maintained by Hector Roux de Bezieux (ORCID 0000-0002-1489-8339) and merges pairs of clusters to increase mean ARI between labels, improving replicability in single-cell RNA-Seq cell type discovery.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (bio.tools)",
+      "finding": "Record A links to https://github.com/HectorRDB/Dune and describes a parameter-free method that iteratively merges clusters to maximize concordance between clusterings, improving replicability.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/Dune (citation)",
+      "finding": "The Bioconductor package's citation (de Bezieux, Street, ..., Dudoit et al. 2020, 'Improving replicability in single-cell RNA-Seq cell type discovery with Dune') includes Sandrine Dudoit, the author listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (bioconda/bioconductor)",
+      "finding": "Record B describes the same functionality: 'Dune merges pairs of clusters to increase mean ARI between labels, improving replicability', matching record A's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor page no field explicitly links the Bioconductor repository to the GitHub repository HectorRDB/Dune, but the shared author, method description and publication linkage make the identity highly probable."
+  ],
+  "criterion": 2,
+  "seconds": 14.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/Dune",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/Dune.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/Dune",
+      "final": "https://bioconductor.org/packages/release/bioc/html/Dune.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7935,
+    "output_tokens": 719
+  }
+}

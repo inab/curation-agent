@@ -1,0 +1,61 @@
+{
+  "pair_id": "atacseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes \"Cloud ATAC\" (NIGMS/UNMC repository of interactive cloud Jupyter tutorials for ATAC-seq and single-cell analysis by Rowley and Guda), while record B is the nf-core/atacseq Nextflow peak-calling/QC pipeline maintained by nf-core; distinct repositories, authors, frameworks, and functionality establish they are different software entities that share only the ATAC-seq application domain.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field / Record B repository field",
+      "finding": "A's only repository is github.com/NIGMS/ATAC-Seq-and-Single-Cell-ATAC-Seq-Analysis; B's repository is github.com/nf-core/atacseq — no shared repository or URL.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NIGMS/ATAC-Seq-and-Single-Cell-ATAC-Seq-Analysis",
+      "finding": "A's repository is a set of Jupyter notebook tutorials for ATAC-seq and single-cell analysis on AWS/GCP/Azure, developed by the University of Nebraska Medical Center under an INBRE/NIGMS grant.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A's authors are M Jordan Rowley and Chittibabu Guda (UNMC); B's authors are nf-core contributors (Patel, Ewels, Garcia, Espinosa-Carrasco, etc.) with no overlap.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and A record description",
+      "finding": "B is a Nextflow-based peak-calling and QC pipeline (versions 1.0.0–2.1.2, MIT license), whereas A is a cloud-based interactive tutorial framework for ATAC-seq analysis — different software type and functionality.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/NIGMS/ATAC-Seq-and-Single-Cell-ATAC-Seq-Analysis",
+      "loaded": true,
+      "final": "https://github.com/NIGMS/ATAC-Seq-and-Single-Cell-ATAC-Seq-Analysis",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/NIGMS/ATAC-Seq-and-Single-Cell-ATAC-Seq-Analysis",
+      "final": "https://github.com/NIGMS/ATAC-Seq-and-Single-Cell-ATAC-Seq-Analysis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10487,
+    "output_tokens": 656
+  }
+}

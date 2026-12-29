@@ -1,0 +1,64 @@
+{
+  "pair_id": "ica/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is \"Insilicos Cloud Army\", a SourceForge project for parallel computation in the Amazon cloud (home of MR-Tandem), while record B covers BIODICA/DeconICA, Independent Component Analysis tools for cancer omics data. They share only the short name \"ica\"; their purposes, authors, repositories and hosting are entirely unrelated.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ica.sourceforge.io/",
+      "finding": "Record A's SourceForge project 'ica' is 'Insilicos Cloud Army', a platform for parallel computation in the Amazon cloud by howbert, pcbrefugee and spacepod, hosting MR-Tandem; written in Python and S/R, last updated 2015.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web/repository fields",
+      "finding": "Record B points to GitHub projects LabBandSB/BIODICA and UrszulaCzerwinska/DeconICA, describing Independent Component Analysis of big omics data by Curie/sysbio authors (Zinovyev, Czerwinska, etc.), with no link to Insilicos Cloud Army or SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web field",
+      "finding": "Record A's homepage and repository are solely on SourceForge; record B's web/repository are solely GitHub/GitHub Pages; no overlap in authors, purpose, or codebase.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B appears to bundle multiple related GitHub repositories (BIODICA, DeconICA, review materials), but that internal ambiguity does not affect the comparison with record A."
+  ],
+  "criterion": 1,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ica.sourceforge.io/",
+      "loaded": true,
+      "final": "https://ica.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://ica.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ica/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ica.sourceforge.io/",
+      "final": "https://ica.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8395,
+    "output_tokens": 538
+  }
+}

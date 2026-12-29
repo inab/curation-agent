@@ -1,0 +1,77 @@
+{
+  "pair_id": "chanjo/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A describes the Chanjo coverage-analysis tool hosted at github.com/Clinical-Genomics/chanjo, and record B is the Bioconda/PyPI distribution of that same project: B's description (\"Coverage analysis tool for clinical sequencing\") matches A's biotools description verbatim, both are MIT-licensed, and B's recipe depends on sambamba and python exactly as A's GitHub project does. The connection is directly corroborated: the GitHub repository is tagged/packaged via bioconda and PyPI, matching B's distribution channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Clinical-Genomics/chanjo",
+      "finding": "The repository README reproduces A's biotools description ('Chanjo is coverage analysis for clinical sequencing... leverages Sambamba to annotate coverage and completeness for a general BED-file'), identifying A's software as the Clinical-Genomics/chanjo project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "finding": "The Bioconda recipe for chanjo (record B's source) describes 'Coverage analysis tool for clinical sequencing', homepage chanjo.co, MIT license, and dependencies including sambamba, python, sqlalchemy — consistent with A's description and the GitHub project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Clinical-Genomics/chanjo (installation section)",
+      "finding": "The Chanjo README instructs installing via 'pip install chanjo' and uses 'conda install --channel bioconda sambamba', showing the project is distributed through the PyPI and bioconda channels that record B points to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B (name, license)",
+      "finding": "Both records use the name 'chanjo', MIT license, and describe coverage analysis for clinical sequencing with Sambamba integration.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's homepage URL (chanjo.co) could not be independently verified as belonging to the project, but the matching description, dependencies, and bioconda packaging of the same package name make this non-essential."
+  ],
+  "seconds": 21.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Clinical-Genomics/chanjo",
+      "loaded": true,
+      "final": "https://github.com/Clinical-Genomics/chanjo",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "final": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Clinical-Genomics/chanjo",
+      "final": "https://github.com/Clinical-Genomics/chanjo",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12014,
+    "output_tokens": 847
+  }
+}

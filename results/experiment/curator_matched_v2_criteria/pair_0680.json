@@ -1,0 +1,70 @@
+{
+  "pair_id": "peakachu/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to tariks/peakachu, a supervised Random Forest framework for chromatin loop detection in Hi-C contact maps, while record B points to tbischler/PEAKachu, an unrelated CLIP-seq peak calling tool with different authors, purpose and license — only the name is similar.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/tariks/peakachu",
+      "finding": "Peakachu by Tarik Salameh et al. (Nat Commun 2020), a Random Forest framework for chromatin loop detection in genome-wide contact maps; MIT license.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tbischler/PEAKachu",
+      "finding": "PEAKachu by Thorsten Bischler and Konrad Förstner is a peak calling tool for CLIP-seq data; ISC license, separate repository and codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link vs Record B repository",
+      "finding": "Record A links to tariks/peakachu while Record B links to tbischler/PEAKachu — different owners, projects, and data domains (chromatin loops vs CLIP-seq peaks).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 11.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/tariks/peakachu",
+      "loaded": true,
+      "final": "https://github.com/tariks/peakachu",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/tbischler/PEAKachu",
+      "loaded": true,
+      "final": "https://github.com/tbischler/PEAKachu",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tariks/peakachu",
+      "final": "https://github.com/tariks/peakachu",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/tbischler/PEAKachu",
+      "final": "https://github.com/tbischler/PEAKachu",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15199,
+    "output_tokens": 419
+  }
+}

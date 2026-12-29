@@ -1,0 +1,85 @@
+{
+  "pair_id": "snooper/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge project SNooPer is administered by jfspinella (Jean-Francois Spinella, the same author listed in the bio.tools record) and links its external website to somaticsnooper.com, matching record B's web link; both records share the same name, description, purpose and GPL-3.0-style licensing.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/snooper",
+      "finding": "SourceForge project named SNooPer is 'Brought to you by: jfspinella' with the description 'A machine learning-based method for somatic variant identification from low-pass next-generation sequencing', identical to record B's description and matching author Jean-Francois Spinella.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/snooper",
+      "finding": "The SourceForge page lists an external site 'SNooPer website' at http://www.somaticsnooper.com/ and 'SNooPer Web Site' at http://snooper.sourceforge.net/, matching record B's web link (https://www.somaticsnooper.com/).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name snooper, the identical description, and GPL licensing; the labels (SNooPer) also match.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The somaticsnooper.com website itself could not be loaded, so the live homepage content could not be directly confirmed."
+  ],
+  "criterion": 2,
+  "seconds": 10.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.somaticsnooper.com/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.somaticsnooper.com/"
+    },
+    {
+      "requested": "https://www.somaticsnooper.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/snooper",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/snooper",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/snooper",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/snooper/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.somaticsnooper.com/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.somaticsnooper.com/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/snooper",
+      "final": "https://sourceforge.net/projects/snooper",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6091,
+    "output_tokens": 513
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "pair_id": "suitor/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the SUITOR R package for selecting the number of mutational signatures via unsupervised cross-validation. Record A's repository (binzhulab/SUITOR, Bin Zhu's lab) presents the identical package and method as the Bioconductor SUITOR package in record B (same title, functions suitor() and suitor_extract_WH, same algorithm and options), and Bin Zhu is an author of the Bioconductor package. The version/distribution-channel differences (standalone 1.0.x tarball vs Bioconductor releases) do not distinguish the entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/binzhulab/SUITOR",
+      "finding": "A's linked repository hosts the R package SUITOR, 'selecting the number of mutational signatures through cross-validation', with functions suitor() and suitor_extract_WH(), authored by binzhulab (Bin Zhu's lab).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/SUITOR",
+      "finding": "The Bioconductor SUITOR package has the same title and description ('An unsupervised cross-validation method to select the optimal number of mutational signature') and lists Bin Zhu as an author.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wheelerb/SUITOR",
+      "finding": "The Bioconductor-side GitHub repository's README uses the same wording and describes the same two main functions (suitor() and suitorExtractWH()), matching the binzhulab repo content.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share Bin Zhu as an author and the identical method name SUITOR; A's authors include Bin Zhu (NIH), also an author of the Bioconductor package in B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit statement in the binzhulab/SUITOR repository linking it to the Bioconductor distribution; the connection is inferred from identical title, function names, shared author Bin Zhu, and matching descriptions.",
+    "The binzhulab repository distributes standalone versions 1.0.0/1.0.1 while Bioconductor releases are 1.4.0+, so the repositories' exact code versions may differ, though the software is the same."
+  ],
+  "seconds": 23.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/binzhulab/SUITOR",
+      "loaded": true,
+      "final": "https://github.com/binzhulab/SUITOR",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/SUITOR",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/SUITOR.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/wheelerb/SUITOR",
+      "loaded": true,
+      "final": "https://github.com/wheelerb/SUITOR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/binzhulab/SUITOR",
+      "final": "https://github.com/binzhulab/SUITOR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/SUITOR",
+      "final": "https://bioconductor.org/packages/release/bioc/html/SUITOR.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/wheelerb/SUITOR",
+      "final": "https://github.com/wheelerb/SUITOR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 14203,
+    "output_tokens": 1046
+  }
+}

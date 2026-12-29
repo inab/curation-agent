@@ -1,0 +1,89 @@
+{
+  "pair_id": "genppi/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify GENPPI, an ab initio protein interaction network generator by Anderson Santos at UFU (santosardr@ufu.br). The SourceForge project (record A) and the GitHub repository (record B's web link) share the same distinctive description, name, license (GPL-3.0), tool ecosystem (GEPHI, Cytoscape, R), and reference to the same project website genppi.facom.ufu.br, so the identity match is directly corroborated.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://genppi.sourceforge.io/",
+      "finding": "SourceForge project 'genppi' is titled 'GENPPI: standalone software for creating protein interaction networks', maintained by 'asantosbioinfo', registered 2022-01-13, GPLv3, with the exact description text given in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/santosardr/genppi",
+      "finding": "GitHub repository santosardr/genppi is 'GENPPI: Ab initio protein interaction network generator' under GPL-3.0, authored by Anderson Santos (santosardr@ufu.br), matching record B's name, description, license, and author.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/santosardr/genppi (README)",
+      "finding": "The GitHub README references the same web interface genppi.facom.ufu.br that the SourceForge project description points to, connecting the two distribution channels to one project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/santosardr/genppi (README)",
+      "finding": "The GitHub README's usage examples (e.g., Corynebacterium pseudotuberculosis test, SIF/DOT outputs, GEPHI/Cytoscape/R visualization) overlap with the SourceForge description's functionality (Corynebacterium networks, GEPHI/Cytoscape/R).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the name genppi/GENPPI and describe standalone software for creating protein interaction networks; record B's biotools description it as 'Ab initio protein interaction network generator', matching the GitHub README title.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page does not explicitly link to the GitHub repository, and the genppi.facom.ufu.br site was not inspected; the connection is inferred from the shared genppi.facom.ufu.br reference and matching descriptions, author, and license."
+  ],
+  "seconds": 20.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://genppi.sourceforge.io/",
+      "loaded": true,
+      "final": "https://genppi.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://genppi.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/genppi/",
+      "status": 200
+    },
+    {
+      "requested": "http://github.com/santosardr/genppi",
+      "loaded": true,
+      "final": "https://github.com/santosardr/genppi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://genppi.sourceforge.io/",
+      "final": "https://genppi.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://github.com/santosardr/genppi",
+      "final": "https://github.com/santosardr/genppi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12735,
+    "output_tokens": 946
+  }
+}

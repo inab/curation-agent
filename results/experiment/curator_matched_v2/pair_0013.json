@@ -1,0 +1,92 @@
+{
+  "pair_id": "admixture/cmd__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the ADMIXTURE population-genetics software: record A is the UCLA biotools record for ADMIXTURE (Alexander et al., ancestry estimation from multilocus SNP), and record B is the Galaxy toolshed/metadata entry for the same-named tool whose description (\"population structure from large SNP genotype datasets\") matches ADMIXTURE's function and whose version 1.23 corresponds to a known ADMIXTURE release. The match is inferred from corroboring details (name, function, version) since the UCLA site itself was inaccessible.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A identifies ADMIXTURE (software.genetics.ucla.edu/admixture/), maximum-likelihood ancestry estimation from multilocus SNP genotypes, same statistical model as STRUCTURE.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name, description, version",
+      "finding": "B is a Galaxy toolshed/metadata entry named 'admixture' described as 'a population structure from large SNP genotype datasets', version 1.23 — a released ADMIXTURE version — matching A's tool in name, function and version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Labels field in both A and B",
+      "finding": "Both records carry the label 'Admixture'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://software.genetics.ucla.edu/admixture/",
+      "finding": "The UCLA ADMIXTURE homepage was inaccessible, so no direct web confirmation of A's site was obtained.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Both UCLA URLs (homepage and manual PDF) were inaccessible, so the connection rests on name, description, and version consistency rather than a retrieved authoritative source.",
+    "Record B lacks an author, repository, or documentation link that would independently tie it to the UCLA ADMIXTURE project."
+  ],
+  "seconds": 21.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://software.genetics.ucla.edu/admixture/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://software.genetics.ucla.edu/admixture/"
+    },
+    {
+      "requested": "http://software.genetics.ucla.edu/admixture/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://software.genetics.ucla.edu/admixture/admixture-manual.pdf",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://software.genetics.ucla.edu/admixture/admixture-manual.pdf"
+    },
+    {
+      "requested": "http://software.genetics.ucla.edu/admixture/admixture-manual.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://software.genetics.ucla.edu/admixture/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://software.genetics.ucla.edu/admixture/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://software.genetics.ucla.edu/admixture/admixture-manual.pdf",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://software.genetics.ucla.edu/admixture/admixture-manual.pdf",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 4328,
+    "output_tokens": 984
+  }
+}

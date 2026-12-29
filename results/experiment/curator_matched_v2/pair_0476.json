@@ -1,0 +1,78 @@
+{
+  "pair_id": "kmerfinder/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the Bioconda package for kmerfinder 3.0.2 (upstream https://bitbucket.org/genomicepidemiology/kmerfinder), and Record B is the Galaxy Tool Shed wrapper \"kmerfinder\" 3.0.2+galaxy0 — the \"+galaxy0\" suffix is the standard Galaxy convention for a wrapper around the same upstream tool version, and both records match on name, exact version (3.0.2), and function (species identification using k-mers). This is a corroborated match rather than a directly documented link, since B provides no explicit upstream URL.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Repository/Download fields",
+      "finding": "A identifies kmerfinder 3.0.2 from genomicepidemiology on Bitbucket, the bioconda packaging of the CGE tool for bacterial species prediction via K-mers.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Version field",
+      "finding": "B identifies 'kmerfinder' version 3.0.2+galaxy0, i.e., a Galaxy toolshed wrapper around upstream kmerfinder version 3.0.2.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Description fields",
+      "finding": "Both descriptions match functionally: A 'Prediction of bacterial species using a fast K-mer algorithm' vs B 'Species identification using kmer'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "finding": "The Bioconda recipe page confirms A's package: kmerfinder 3.0.2-0, homepage https://bitbucket.org/genomicepidemiology/kmerfinder.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository has been renamed to 'speciesfinder' and now only contains a redirect README, so the upstream tool's historical content could not be inspected directly.",
+    "Record B provides no explicit link to the upstream repository, so the connection relies on matching name, exact version 3.0.2, and function plus the Galaxy wrapper versioning convention, rather than a documented cross-reference."
+  ],
+  "seconds": 31.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/genomicepidemiology/kmerfinder",
+      "loaded": true,
+      "final": "https://bitbucket.org/genomicepidemiology/kmerfinder/src/main/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "final": "https://bioconda.github.io/recipes/kmerfinder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/genomicepidemiology/kmerfinder",
+      "final": "https://bitbucket.org/genomicepidemiology/kmerfinder/src/main/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5515,
+    "output_tokens": 1501
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "pair_id": "tagdust/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify TagDust2, the read-extraction tool by Timo Lassmann: record B's GitHub repository is explicitly a maintained fork/continuation of TimoLassmann/tagdust whose README cites the TagDust2 paper matching record A's title/description, author, and GPL-3.0 license.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aradar46/tagdust",
+      "finding": "Repository is forked from TimoLassmann/tagdust; README titled 'TagDust2 (Maintained Fork)' states it is a continuation of the original TagDust2 software by Timo Lassmann and cites Lassmann 2015 'TagDust2: a generic method to extract reads from sequencing data' — matching record A's name, description and author (Timo Lassmann).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "finding": "Bioconda recipe 'tagdust2' (version 2.33.1) packages the aradar46/tagdust fork under GPL-3.0-only, confirming record B describes the bioconda distribution of this same TagDust2 software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name tagdust2, GPL-3.0 license, and the same author Timo Lassmann appears in both author lists (with 'lassmann' and email variants in B).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's website (tagdust.sourceforge.net) was not opened; however, the GitHub fork documentation and shared metadata are sufficient to establish the identity."
+  ],
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aradar46/tagdust",
+      "loaded": true,
+      "final": "https://github.com/aradar46/tagdust",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aradar46/tagdust",
+      "final": "https://github.com/aradar46/tagdust",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "final": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9066,
+    "output_tokens": 765
+  }
+}

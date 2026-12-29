@@ -1,0 +1,78 @@
+{
+  "pair_id": "weeder/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify \"weeder\" version 2.0 with near-identical descriptions (motif discovery in coregulated genes, optimized for ChIP-Seq), and the Bioconda recipe page explicitly cross-links to bio.tools/weeder, directly documenting the connection between the two registries' entries.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B: name, version, description",
+      "finding": "Both records give name 'weeder', version 2.0, and essentially identical descriptions ('Motif discovery... rewritten to be faster and optimized for large ChIP-Seq data'), with GPL-3.0/GPL3 licenses.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/weeder/README.html",
+      "finding": "The Bioconda recipe page for weeder lists a link to 'biotools: weeder' (https://bio.tools/weeder) and homepage http://159.149.160.88/modtools, matching A's documentation URL (159.149.160.51/modtools) and confirming the two records refer to the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/weeder/README.html",
+      "finding": "The Bioconda README repeats the exact description from record A and packages weeder 2.0 with a wrapper script around the weeder2 executable, i.e., a distribution of the same upstream tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The modtools website (http://159.149.160.51/modtools/) could not be retrieved to verify the upstream homepage directly; however, the Bioconda recipe cross-referencing bio.tools and matching metadata suffices."
+  ],
+  "seconds": 61.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/weeder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/weeder/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://159.149.160.51/modtools/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://159.149.160.51/modtools/"
+    },
+    {
+      "requested": "http://159.149.160.51/modtools/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/weeder/README.html",
+      "final": "https://bioconda.github.io/recipes/weeder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://159.149.160.51/modtools/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://159.149.160.51/modtools/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5650,
+    "output_tokens": 604
+  }
+}

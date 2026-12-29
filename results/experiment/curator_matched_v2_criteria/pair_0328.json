@@ -1,0 +1,149 @@
+{
+  "pair_id": "fqtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "The two records describe different FASTQ-manipulation tools that share the name \"fqtools\": record A is a Pasteur-hosted package (v1.1) by Nicolas Joly under the Unlicense, whereas record B is Alastair Droop et al.'s GPL-3.0 fqtools (v2.x, published in Bioinformatics 2016) on GitHub/Bioconda. There is no overlap in authors, license, version line, or cross-references between them.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Record A lists Nicolas Joly (njoly@pasteur.fr) as sole author; Record B lists Alastair Droop, Georgi Petrov and Fabian Klötzl — no authorial overlap.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license field",
+      "finding": "Record A is Unlicense-licensed while Record B is GPL-3.0-or-later, an incompatible licensing provenance for the same codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/alastair-droop/fqtools (README and repo)",
+      "finding": "The GitHub repository credits the fqtools suite entirely to Alastair Droop (citation to Droop 2016, Bioinformatics, DOI 10.1093/bioinformatics/btw088) with contributors Droop, Klötzl and Petrov; no mention of Nicolas Joly, a Pasteur origin, or any v1 lineage.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/alastair-droop/fqtools (releases/tags) and https://bioconda.github.io/recipes/fqtools/README.html",
+      "finding": "Droop's fqtools is released only as v2.x (tags v2.3 and v2.0; Bioconda versions 2.0-7 through 2.0-15), whereas record A is v1.1, consistent with separate version lineages.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link https://bioweb.pasteur.fr/packages/pack@fqtools@1.1",
+      "finding": "The Pasteur bioweb page backing record A returned no content, so the underlying tool behind record A could not be inspected directly.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The bioweb.pasteur.fr page for record A is unavailable (dead/unreachable), so record A's codebase could not be directly examined or compared with Droop's fqtools.",
+    "No publication, README or citation is available for record A, so the verdict rests on the divergent authors, licenses and version lines recorded in the metadata."
+  ],
+  "criterion": 1,
+  "seconds": 157.7,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://bioweb.pasteur.fr/packages/pack@fqtools@1.1",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://bioweb.pasteur.fr/packages/pack@fqtools@1.1"
+    },
+    {
+      "requested": "https://bioweb.pasteur.fr/packages/pack@fqtools@1.1",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/alastair-droop/fqtools",
+      "loaded": true,
+      "final": "https://github.com/alastair-droop/fqtools",
+      "status": 200
+    },
+    {
+      "requested": "https://bioweb.pasteur.fr/packages/pack@fqtools@1.1",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://bioweb.pasteur.fr/packages/pack@fqtools@1.1"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/fqtools/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fqtools/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://doi.org/10.1093/bioinformatics/btw088",
+      "loaded": true,
+      "final": "https://academic.oup.com/bioinformatics/article/32/12/1883/1744334",
+      "status": 403
+    },
+    {
+      "requested": "https://doi.org/10.1093/bioinformatics/btw088",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioweb.pasteur.fr/packages/pack@fqtools@1.1",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://bioweb.pasteur.fr/packages/pack@fqtools@1.1",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/alastair-droop/fqtools",
+      "final": "https://github.com/alastair-droop/fqtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioweb.pasteur.fr/packages/pack@fqtools@1.1",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://bioweb.pasteur.fr/packages/pack@fqtools@1.1",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fqtools/README.html",
+      "final": "https://bioconda.github.io/recipes/fqtools/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://doi.org/10.1093/bioinformatics/btw088",
+      "final": "https://academic.oup.com/bioinformatics/article/32/12/1883/1744334",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bio.tools/fqtools",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 40504,
+    "output_tokens": 7356
+  }
+}

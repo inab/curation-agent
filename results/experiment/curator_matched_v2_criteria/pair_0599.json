@@ -1,0 +1,74 @@
+{
+  "pair_id": "msms/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records share the name \"msms\" but describe entirely unrelated tools: A is a coalescent genetic simulator for population demographics (Gregory Ewing, University of Vienna), while B is a C program from Scripps for computing molecular surfaces geometry.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "A is described as a coalescent simulator supporting demographic models (multiple demes, migration, population splits/merges), with homepage at mabs.at (University of Vienna, Gregory Ewing).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description",
+      "finding": "B is described as 'a program written in the C programming language to compute molecular surfaces', with homepage at mgltools.scripps.edu.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bioconda README page and the Scripps MSMS page could not be retrieved, but the record descriptions alone are decisive."
+  ],
+  "criterion": 1,
+  "seconds": 12.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/msms/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/msms/README.html",
+      "status": 404
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/msms/README.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.mabs.at/ewing/msms/index.shtml",
+      "loaded": true,
+      "final": "https://www.mabs.at/ewing/msms/index.shtml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/msms/README.html",
+      "final": "https://bioconda.github.io/recipes/msms/README.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.mabs.at/ewing/msms/index.shtml",
+      "final": "https://www.mabs.at/ewing/msms/index.shtml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4750,
+    "output_tokens": 372
+  }
+}

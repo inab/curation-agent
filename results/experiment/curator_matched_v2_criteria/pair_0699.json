@@ -1,0 +1,72 @@
+{
+  "pair_id": "phemd/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub repository (wschen/phemd, redirecting to KrishnaswamyLab/phemd) is the development repository for the same R package that is distributed on Bioconductor: its README states PhEMD \"can currently be installed directly through Bioconductor\" and links to the Bioconductor phemd vignette, with commit history mirroring git.bioconductor.org/packages/phemd. Both records also carry essentially identical descriptions of the same tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/wschen/phemd",
+      "finding": "README of the wschen/phemd repo (redirects to KrishnaswamyLab/phemd) says PhEMD is installed via BiocManager::install(\"phemd\") and points to the Bioconductor phemd vignette; commit messages include 'Merge branch master of git.bioconductor.org:packages/phemd'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wschen/phemd",
+      "finding": "Contributor list includes @wschen (William S Chen, the author listed in record B) and the package are both about single-cell sample comparison with EMD",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B description fields",
+      "finding": "Both descriptions describe comparing/relating networks of single-cell samples and generating low-dimensional embeddings using EMD",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bioconductor.org/packages/phemd landing page currently redirects to a removed-packages page (phemd was removed from Bioconductor in release 3.20), so the live Bioconductor package page could not be inspected directly"
+  ],
+  "criterion": 2,
+  "seconds": 16.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/wschen/phemd",
+      "loaded": true,
+      "final": "https://github.com/KrishnaswamyLab/phemd",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/phemd",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/wschen/phemd",
+      "final": "https://github.com/KrishnaswamyLab/phemd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/phemd",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15560,
+    "output_tokens": 618
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "pair_id": "biotransformer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same Bitbucket repository (wishartlab/biotransformer3.0jar) and share the identical version string 3.0.20230403. Record B is the bio.tools/Galaxy wrapper of the same underlying BioTransformer tool from the Wishart lab.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Repository fields of A and B",
+      "finding": "Both records reference the same Bitbucket repository wishartlab/biotransformer3.0jar",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Version fields of A and B",
+      "finding": "Both records carry the same version 3.0.20230403 (B adds Galaxy wrapper revisions)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Description fields of A and B",
+      "finding": "Descriptions match: BioTransformer predicts small molecule metabolism in mammals, gut and environmental microbiota; B is the same tool's web server/Galaxy wrapper presentation",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors field of B",
+      "finding": "B lists Wishart lab authors (David S. Wishart), consistent with the repository owner wishartlab in both records",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "License fields differ (A: GPL3; B: LGPL-3.0), but licensing is inconsistently recorded across sources and is not decisive",
+    "Bitbucket repository links may no longer be accessible, but dead links are not evidence of difference"
+  ],
+  "criterion": 2,
+  "seconds": 5.8,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2456,
+    "output_tokens": 399
+  }
+}

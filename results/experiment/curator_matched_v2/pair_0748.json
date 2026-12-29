@@ -1,0 +1,75 @@
+{
+  "pair_id": "prooverlap/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web link (https://pypi.org/project/prooverlap/) resolves to the same PyPI project page that record B's GitHub repository (ngualand/ProOvErlap) designates as its pip-installable distribution: both describe the same command-line tool for assessing genomic feature proximity/overlap via nonparametric randomization on BED files, by Nicolò Gualandi et al. The PyPI page and GitHub repo corroborate one another with identical name (prooverlap 0.1.2), matching descriptions, and shared authors (Nicolò Gualandi, Claudio Brancolini's lab, UniUd), tying both records to the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's web link is https://pypi.org/project/prooverlap/, the same PyPI project (prooverlap 0.1.2) that record B distributes via its download URL and bioconda recipe.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/prooverlap/",
+      "finding": "The PyPI page for prooverlap lists Homepage, Source, and Bug Tracker all pointing to https://github.com/ngualand/ProOvErlap, the repository in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ngualand/ProOvErlap",
+      "finding": "The GitHub repository describes ProOvErlap with the identical overview text (assessing feature proximity/overlap, non-parametric randomization test, BED-format data, publication-quality figures) as record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/prooverlap/ and https://github.com/ngualand/ProOvErlap",
+      "finding": "Both state ProOvErlap was developed by Nicolò Gualandi in the laboratory of Prof. Claudio Brancolini at Università degli Studi di Udine, matching record A's authors (Nicolò Gualandi, Claudio Brancolini) and record B's GitHub account ngualand.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/prooverlap/",
+      "loaded": true,
+      "final": "https://pypi.org/project/prooverlap/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ngualand/ProOvErlap",
+      "loaded": true,
+      "final": "https://github.com/ngualand/ProOvErlap",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/prooverlap/",
+      "final": "https://pypi.org/project/prooverlap/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ngualand/ProOvErlap",
+      "final": "https://github.com/ngualand/ProOvErlap",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12665,
+    "output_tokens": 663
+  }
+}

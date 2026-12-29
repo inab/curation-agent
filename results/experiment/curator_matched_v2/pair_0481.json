@@ -1,0 +1,106 @@
+{
+  "pair_id": "krakenuniq/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record B identifies the canonical KrakenUniq metagenomics classifier (fbreitwieser/krakenuniq, GPL-3.0, C++/Perl, Breitwieser/Zimin/Salzberg authors), while Record A's web and repository links point to hurwitzlab/krakenuniq, a separate MIT-licensed collection of Python/Shell wrapper scripts (\"Stampede KrakenUniq\") for running KrakenUniq on a cluster, created by Ken Youens-Clark. The two records identify different software entities: a wrapper/deployment scripts repo (A) versus the upstream classifier (B), despite the shared \"krakenuniq\" name and function.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/hurwitzlab/krakenuniq (Record A web/repository)",
+      "finding": "hurwitzlab/krakenuniq is a standalone repo titled 'Stampede KrakenUniq' with MIT license, 17 commits, single contributor kyclark (Ken Youens-Clark), languages Python 84%/Shell 14.6%/Makefile, containing 'scripts' and 'singularity' folders for running KrakenUniq on a cluster — a wrapper/deployment repo, not the classifier source.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fbreitwieser/krakenuniq (Record B repository)",
+      "finding": "fbreitwieser/krakenuniq is the canonical KrakenUniq metagenomics classifier: C++/Perl codebase, GPL-3.0 license, 550 commits, 24 releases (v0.4–v1.0.4), authors Breitwieser/Baker/Salzberg/Zimin, with publications in Genome Biology 2018 and JOSS 2022.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/krakenuniq/README.html (Record B documentation)",
+      "finding": "The Bioconda recipe 'krakenuniq' confirms homepage fbreitwieser/krakenuniq, GPLv3 license, versions up to 1.0.4, matching Record B's identity as the upstream KrakenUniq classifier.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license/authors vs Record B license/authors",
+      "finding": "Record A lists MIT license and author Bonnie L. Hurwitz; Record B lists GPLv3 and authors Zimin, Boulund, Salzberg — inconsistent author sets and licenses distinguishing the two records.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description ('Identification and quantitation of clinically relevant microbes in patient samples') matches the KrakenUniq paper's abstract, suggesting the biotools record may target the canonical KrakenUniq but with web/repo links pointing to the unrelated Hurwitz lab wrapper repo.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A is a biotools record whose description resembles the canonical KrakenUniq, but its web/repository links point to a wrapper repo; it is uncertain whether the biotools record itself intends the canonical KrakenUniq (mis-linked) or the Hurwitz lab wrapper. The detailed contents of hurwitzlab scripts/run.sh could not be retrieved because only displayed links could be opened."
+  ],
+  "seconds": 49.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hurwitzlab/krakenuniq",
+      "loaded": true,
+      "final": "https://github.com/hurwitzlab/krakenuniq",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/fbreitwieser/krakenuniq",
+      "loaded": true,
+      "final": "https://github.com/fbreitwieser/krakenuniq",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/krakenuniq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/krakenuniq/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hurwitzlab/krakenuniq",
+      "final": "https://github.com/hurwitzlab/krakenuniq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/fbreitwieser/krakenuniq",
+      "final": "https://github.com/fbreitwieser/krakenuniq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/krakenuniq/README.html",
+      "final": "https://bioconda.github.io/recipes/krakenuniq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/hurwitzlab/krakenuniq/master/README.md",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hurwitzlab/krakenuniq/master/scripts/run.sh",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 39483,
+    "output_tokens": 2725
+  }
+}

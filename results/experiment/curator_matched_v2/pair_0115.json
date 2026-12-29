@@ -1,0 +1,69 @@
+{
+  "pair_id": "burrito/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records describe two unrelated software projects that happen to share the name \"burrito\": A is the Borenstein Lab web-based microbiome visualization tool, while B is the biocore command-line application wrapper framework. Their documentation, repositories, authors, and licenses all diverge.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://borenstein-lab.github.io/burrito/",
+      "finding": "A's documentation describes BURRITO as a web-based visualization tool for metagenomic/microbiome data, maintained by Borenstein Lab (GitHub repo borenstein-lab/burrito), matching record A (authors, description, website).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/biocore/burrito",
+      "finding": "B's repository confirms it is a BSD-3-Clause Python framework for wrapping command-line applications by Greg Caporaso et al., matching record B and sharing no code, authors, or purpose with the Borenstein Lab BURRITO.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors and licenses",
+      "finding": "A cites Elhanan Borenstein and GPL-3.0; B cites Caporaso/Xu/Rideout and a BSD 3-Clause license, with distinct repositories (borenstein-lab/burrito implied vs biocore/burrito).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://borenstein-lab.github.io/burrito/",
+      "loaded": true,
+      "final": "https://borenstein-lab.github.io/burrito/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/biocore/burrito",
+      "loaded": true,
+      "final": "https://github.com/biocore/burrito",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://borenstein-lab.github.io/burrito/",
+      "final": "https://borenstein-lab.github.io/burrito/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/biocore/burrito",
+      "final": "https://github.com/biocore/burrito",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7246,
+    "output_tokens": 505
+  }
+}

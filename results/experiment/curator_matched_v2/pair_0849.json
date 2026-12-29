@@ -1,0 +1,78 @@
+{
+  "pair_id": "rucs/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the RUCS primer-design tool from the same Bitbucket repository (genomicepidemiology/rucs), whose README states the online CGE service (cge.cbs.dtu.dk/services/RUCS, record B's web link) is \"a direct implementation of this repository\"; the README also lists Martin Christen Frølund Thomsen, matching record B's author.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/genomicepidemiology/rucs/src/master/",
+      "finding": "The repository README is titled 'RUCS - Rapid Identification of PCR Primers Pair for Unique Cores Sequences' and states 'The online tool is a direct implementation of this repository', pointing to https://cge.cbs.dtu.dk/services/rucs/instructions.php",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/genomicepidemiology/rucs/src/master/",
+      "finding": "README lists authors 'Martin Christen Frølund Thomsen, Henrik Hasman, Ole Lund' and Apache-2.0 license, matching record A's license and record B's author",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Repository field",
+      "finding": "Record A's repository (https://bitbucket.org/genomicepidemiology/rucs) is the same repository documented in record B's documentation links",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The CGE service page (https://cge.cbs.dtu.dk/services/RUCS/) could not be retrieved directly, but the repository README explicitly documents the relationship"
+  ],
+  "seconds": 14.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/genomicepidemiology/rucs",
+      "loaded": true,
+      "final": "https://bitbucket.org/genomicepidemiology/rucs/src/master/",
+      "status": 200
+    },
+    {
+      "requested": "https://cge.cbs.dtu.dk/services/RUCS/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://cge.cbs.dtu.dk/services/RUCS/"
+    },
+    {
+      "requested": "https://cge.cbs.dtu.dk/services/RUCS/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/genomicepidemiology/rucs",
+      "final": "https://bitbucket.org/genomicepidemiology/rucs/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cge.cbs.dtu.dk/services/RUCS/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://cge.cbs.dtu.dk/services/RUCS/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8273,
+    "output_tokens": 544
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pair_id": "ucscnettoaxt/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the UCSC Genome Browser \"netToAxt\" utility (kent tools): A is the Bioconda package ucsc-nettoaxt built from UCSC userApps v377, and B is the Galaxy wrapper ucsc_nettoaxt at v482+galaxy0, a later build of the same upstream tool. The version numbers 377 and 482 both correspond to UCSC kent/userApps releases, confirming these are the same software at different versions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description",
+      "finding": "A is 'ucsc-nettoaxt', described as 'Convert net (and chain) to axt' — the UCSC netToAxt utility.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version / download link",
+      "finding": "A's version 377 and source tarball userApps.v377.src.tgz tie it to UCSC userApps release v377 of netToAxt.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "finding": "The Bioconda recipe page confirms ucsc-nettoaxt is built from the UCSC kent source (github.com/ucscGenomeBrowser/kent, v482_base), with versions 366–502 all being UCSC kent releases.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and version",
+      "finding": "B is 'ucsc_nettoaxt' version '482+galaxy0' — a Galaxy wrapper of the same UCSC netToAxt tool, where 482 is a UCSC kent release version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels",
+      "finding": "B's label 'netToAxt' matches the upstream tool name packaged in A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (galaxy_metadata) contains only name, version, and label; no direct link to a repository or website was available to verify the Galaxy wrapper's upstream, so the match rests on the shared tool name, matching function, and UCSC version scheme."
+  ],
+  "seconds": 128.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-nettoaxt/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10887,
+    "output_tokens": 1244
+  }
+}

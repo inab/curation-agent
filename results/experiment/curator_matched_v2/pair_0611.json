@@ -1,0 +1,85 @@
+{
+  "pair_id": "multovl/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MULTOVL, a tool by András Aszódi for detecting multiple overlaps regions in genomic data. The author's own software page (record B's web link) confirms MULTOVL's code is hosted on BitBucket — where record A says the project migrated — and is referenced at bio.tools, directly tying the sourceforge/BitBucket record A to the biotools record B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "MULTOVL suite finds multiple overlaps among genomic regions and has been migrated to BitBucket.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "MULTOVL (v1.3) provides 'Fast detection of multiple overlaps of genome regions', authored by András Aszódi.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.interquadrat.eu/aa/software.php",
+      "finding": "András Aszódi's page describes MULTOVL as a C++ application detecting multiple overlaps of genomic regions, with source available on BitBucket (bitbucket.org/interquadrat/multovl) and GitHub, and states 'The software is referenced at OmicTools and at BioTools' with link https://bio.tools/MULTOVL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.interquadrat.eu/aa/software.php",
+      "finding": "The publication cited is Aszódi (2012) 'MULTOVL: Fast multiple overlaps of genomic regions', Bioinformatics 28: 3318-3319, matching the name and function in both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's BitBucket URL (bitbucket.org/aa117sdf/multovl) could not be opened (page unavailable); the author's page instead lists bitbucket.org/interquadrat/multovl, likely a renamed account, so the exact repository address in record A could not be verified directly."
+  ],
+  "seconds": 20.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.interquadrat.eu/aa/software.php",
+      "loaded": true,
+      "final": "https://www.interquadrat.eu/aa/software.php",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/aa117sdf/multovl",
+      "loaded": true,
+      "final": "https://bitbucket.org/aa117sdf/multovl",
+      "status": 404
+    },
+    {
+      "requested": "https://bitbucket.org/aa117sdf/multovl",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.interquadrat.eu/aa/software.php",
+      "final": "https://www.interquadrat.eu/aa/software.php",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/aa117sdf/multovl",
+      "final": "https://bitbucket.org/aa117sdf/multovl",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5940,
+    "output_tokens": 1085
+  }
+}

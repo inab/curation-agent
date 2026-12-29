@@ -1,0 +1,92 @@
+{
+  "pair_id": "polystest/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The bioconda polystest package (record A's source) is explicitly referenced by the PolySTest GitHub project (record B's source): its README instructs \"conda install -c bioconda polystest\", and the same author (veitveit = Veit Schwämmle), same functionality (shiny app + CLI for statistical testing with missing values), same license (GPL-2), and the same publication DOI 10.1074/mcp.RA119.001777 tie both records to the same software. The Bitbucket repository is simply the earlier home of the same project later hosted at computproteomics/PolySTest.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/computproteomics/PolySTest/blob/main/README.md",
+      "finding": "The PolySTest project README explicitly instructs installing the bioconda package 'polystest' (conda install -c bioconda polystest), directly connecting record B's project to record A's bioconda package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/polystest/README.html",
+      "finding": "The bioconda polystest recipe page links to biotools: polystest and the same paper doi:10.1074/mcp.RA119.001777 cited in the GitHub project, and describes identical functionality (shiny app and command-line tool runsPolySTestCLI.R/run_polystest_app.R).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/computproteomics/PolySTest",
+      "finding": "The GitHub repo's main contributor is veitveit (Veit Schwämmle), the same owner of record A's Bitbucket repository (bitbucket.org/veitveit/polystest), and the repo includes a 'bioconductor version' branch consistent with record B's Bioconductor repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description; Record B description",
+      "finding": "Both records describe the same functionality (shiny app + command-line statistical testing of quantitative omics data with missing values) and both carry GPL-2-family licenses.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository URLs in record A could not be inspected directly; the equivalence rests on the shared author handle (veitveit), bioconda cross-references, and identical descriptions.",
+    "Version sets differ (A: 1.3.4; B: 1.1.0/1.5.2), reflecting different distribution snapshots of the same project, which is expected and not a distinguishing factor."
+  ],
+  "seconds": 26.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/computproteomics/PolySTest/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/computproteomics/PolySTest/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/computproteomics/PolySTest",
+      "loaded": true,
+      "final": "https://github.com/computproteomics/PolySTest",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/polystest/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/polystest/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/computproteomics/PolySTest/blob/main/README.md",
+      "final": "https://github.com/computproteomics/PolySTest/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/computproteomics/PolySTest",
+      "final": "https://github.com/computproteomics/PolySTest",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/polystest/README.html",
+      "final": "https://bioconda.github.io/recipes/polystest/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 21598,
+    "output_tokens": 1228
+  }
+}

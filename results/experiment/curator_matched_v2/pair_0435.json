@@ -1,0 +1,133 @@
+{
+  "pair_id": "idconvert/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A describes the ProteoWizard idconvert tool (converter between pepXML, protXML and mzIdentML), and record B describes a Galaxy Tool Shed tool whose own metadata explicitly identifies it as \"Proteowizard idconvert\" wrapping the ProteoWizard `idconvert` binary; the two records are the upstream tool and its Galaxy wrapper/distribution, directly documented.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/.shed.yml",
+      "finding": "The .shed.yml for the Galaxy tool states 'Proteowizard idconvert' and links to http://proteowizard.sourceforge.net, connecting B's Galaxy tool to A's ProteoWizard idconvert.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/idconvert.xml",
+      "finding": "The Galaxy wrapper declares a requirement on the 'proteowizard' package (version 3.0.9992) and invokes the idconvert binary to convert between mzIdentML, pepXML and protXML — matching A's described functionality (EDAM formats protXML, pepXML, mzIdentML).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "A identifies idconvert as developed by the ProteoWizard team, with website http://proteowizard.sourceforge.net — the same upstream software that B's Galaxy wrapper depends on and cites.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "B's Galaxy Tool Shed URL (toolshed.g2.bx.psu.edu/repos/galaxyp/idconvert/3.0.0) confirms B is the Galaxy Tool Shed distribution of idconvert rather than a separate unrelated package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B is a Galaxy wrapper rather than the upstream command-line tool themselves, so 'same' reflects the documented wrapper/distribution relationship to the same ProteoWizard idconvert software, not an identical codebase.",
+    "The ProteoWizard SourceForge pages listed in record A could not be directly opened (only GitHub links were accessible)."
+  ],
+  "seconds": 55.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools/idconvert",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools/idconvert",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/idconvert.xml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/idconvert.xml",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools",
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools/idconvert",
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/tree/master/tools/idconvert",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/idconvert.xml",
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/idconvert.xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/.shed.yml",
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp/blob/master/tools/idconvert/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "http://proteowizard.sourceforge.net/toolsconvert/idconvert.html",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/galaxyproteomics/tools-galaxyp/master/tools/idconvert/idconvert.xml",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/galaxyproteomics/tools-galaxyp/master/tools/idconvert/.shed.yml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 8,
+    "input_tokens": 74492,
+    "output_tokens": 2521
+  }
+}

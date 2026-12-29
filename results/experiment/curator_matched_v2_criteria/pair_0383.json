@@ -1,0 +1,92 @@
+{
+  "pair_id": "grimer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GRIMER, a microbiome contamination-detection dashboard tool, with nearly identical descriptions, MIT license, and shared authorship (Vitor C. Piro appears in both; B. Renard is Piro's HPI group leader, consistent with the dacs-hpi GitLab namespace). The GitLab repo and the GitHub repo host the same underlying project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "records A and B descriptions",
+      "finding": "Nearly identical descriptions: analysis of microbiome studies with an interactive dashboard integrating annotation, taxonomy and metadata, focused on contamination detection.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A authors / record B authors",
+      "finding": "Vitor C. Piro is listed as author in both records; dacs-hpi is the HPI group of co-author Bernhard Y. Renard.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pirovc/grimer",
+      "finding": "GitHub repository README matches the same GRIMER tool (microbiome dashboard, contamination detection), with releases v1.0.0 and v1.1.0 and pre-print DOI 10.1101/2021.06.22.449360.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/dacs-hpi/grimer",
+      "finding": "GitLab project GRIMER under MIT License, created June 2021, consistent with the pre-print date of the same tool' project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitLab README content could not be displayed due to a GitLab loading error, so the relationship between the two hosting locations is inferred from matching descriptions, authors and naming rather than from an explicit statement."
+  ],
+  "criterion": 2,
+  "seconds": 21.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://gitlab.com/dacs-hpi/grimer",
+      "loaded": true,
+      "final": "https://gitlab.com/dacs-hpi/grimer",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/pirovc/grimer",
+      "loaded": true,
+      "final": "https://github.com/pirovc/grimer",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.com/dacs-hpi/grimer/-/blob/main/README.md",
+      "loaded": true,
+      "final": "https://gitlab.com/dacs-hpi/grimer/-/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gitlab.com/dacs-hpi/grimer",
+      "final": "https://gitlab.com/dacs-hpi/grimer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/pirovc/grimer",
+      "final": "https://github.com/pirovc/grimer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.com/dacs-hpi/grimer/-/blob/main/README.md",
+      "final": "https://gitlab.com/dacs-hpi/grimer/-/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15859,
+    "output_tokens": 856
+  }
+}

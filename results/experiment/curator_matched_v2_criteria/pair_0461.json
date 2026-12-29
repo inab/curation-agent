@@ -1,0 +1,82 @@
+{
+  "pair_id": "jaga/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two SourceForge projects have different maintainers accounts (gragus for j-a-g-a, miguelgarvie for jaga), were registered within a month of each other (March vs April 2004), and describe different libraries: j-a-g-a is a GA/GP API with tutorials, while jaga is a GA package set focused on digital circuit evolution. No links connect them to each other.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/j-a-g-a",
+      "finding": "Maintained by 'gragus', registered 2004-04-09, described as a Java API for GA and GP with tutorials and examples.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/jaga",
+      "finding": "Maintained by 'miguelgarvie', registered 2004-03-18, described as Java packages for applying GAs, exemplified by digital circuit evolution.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/jaga",
+      "finding": "Each project's SourceForge page links to the other only as a 'Recommended/Related Project' with distinct name and description, not as related versions of the same tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/j-a-g-a",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/j-a-g-a",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/j-a-g-a",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/j-a-g-a/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/jaga",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/jaga",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/jaga",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/jaga/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/j-a-g-a",
+      "final": "https://sourceforge.net/projects/j-a-g-a",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/jaga",
+      "final": "https://sourceforge.net/projects/jaga",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8936,
+    "output_tokens": 614
+  }
+}

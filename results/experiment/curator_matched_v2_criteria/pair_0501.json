@@ -1,0 +1,62 @@
+{
+  "pair_id": "lra/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is \"Latronix Regnum Arts – Open Source Faction\", a games and freeware project (Drug Turfs) by the developer \"latronix\", while record B is the LRA long-read sequence aligner from the Chaisson Lab at USC. Despite the shared name \"lra\", they are clearly unrelated software projects with different purposes, authors and hosting.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://lra.sourceforge.net/",
+      "finding": "Record A's project is LRA-OSF, maintained by 'latronix', a games/applications project (Drug Turfs Game and Drug Turfs Library), last updated 2013, GPL v2 licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "Description explicitly describes a game/developer project: 'open source and freeware developer for all sorts of goodies... Drug Turfs Game'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description and repository",
+      "finding": "Record B is described as a 'Long read aligner' hosted at github.com/ChaissonLab/LRA with USC-RL v1.0 license, authored by Mark Chaisson et al.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 10.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://lra.sourceforge.net/",
+      "loaded": true,
+      "final": "http://lra.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://lra.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/lra/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://lra.sourceforge.net/",
+      "final": "http://lra.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8253,
+    "output_tokens": 444
+  }
+}

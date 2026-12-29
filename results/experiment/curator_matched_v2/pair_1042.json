@@ -1,0 +1,128 @@
+{
+  "pair_id": "treemix/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe TreeMix, the population splits/mixtures inference method from genome-wide allele frequency data, and both point to the same Bitbucket repository (bitbucket.org/nygcresearch/treemix), the canonical upstream. The bioconda recipe (B) is a distribution of the same tool that record A (biotools) describes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/nygcresearch/treemix",
+      "finding": "The Bitbucket repo nygcresearch/treemix describes 'TreeMix... a program for the inference of patterns of population splitting and mixing from genome-wide allele frequency data', matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "Record A's web and documentation both point to https://bitbucket.org/nygcresearch/treemix/wiki/Home, the same project's wiki.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Repository field",
+      "finding": "Record B's repository is https://bitbucket.org/nygcresearch/treemix, the same Bitbucket project as record A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B Description fields",
+      "finding": "Descriptions match: 'TreeMix is a method for inferring the patterns of population splits and mixtures in the history of a set of populations' appears in both records (B's description begins with the same sentence as A's).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/treemix/README.html",
+      "finding": "The bioconda recipe page for treemix v1.13 confirms the recipe correspond to the same software with homepage at pritchardlab.stanford.edu/software.html and links to biotools: TreeMix and DOI 10.1371/journal.pgen.1002967.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket wiki page and the pritchardlab.stanford.edu page did not load (page unavailable), so upstream content was verified only via the repository source page.",
+    "The biotools record has no explicit version or publication references to compare with the bioconda record directly; the connection relies on matching names, descriptions, and shared Bitbucket project."
+  ],
+  "seconds": 71.8,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/nygcresearch/treemix/wiki/Home",
+      "loaded": true,
+      "final": "https://bitbucket.org/nygcresearch/treemix/wiki/Home",
+      "status": 404
+    },
+    {
+      "requested": "https://bitbucket.org/nygcresearch/treemix/wiki/Home",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://pritchardlab.stanford.edu/software.html",
+      "loaded": true,
+      "final": "http://web.stanford.edu/group/pritchardlab/home.html/software.html",
+      "status": 404
+    },
+    {
+      "requested": "http://pritchardlab.stanford.edu/software.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/treemix/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/treemix/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/nygcresearch/treemix",
+      "loaded": true,
+      "final": "https://bitbucket.org/nygcresearch/treemix/src/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/nygcresearch/treemix/wiki/Home",
+      "final": "https://bitbucket.org/nygcresearch/treemix/wiki/Home",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://pritchardlab.stanford.edu/software.html",
+      "final": "http://web.stanford.edu/group/pritchardlab/home.html/software.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/treemix/README.html",
+      "final": "https://bioconda.github.io/recipes/treemix/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/nygcresearch/treemix",
+      "final": "https://bitbucket.org/nygcresearch/treemix/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 9742,
+    "output_tokens": 768
+  }
+}

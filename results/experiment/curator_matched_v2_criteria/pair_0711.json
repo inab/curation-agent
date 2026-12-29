@@ -1,0 +1,62 @@
+{
+  "pair_id": "pipet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) and record B (Galaxy Tool Shed metadata) both describe PIPE-T, a Galaxy tool for analyzing RT-qPCR expression data. The GitHub repository referenced by A contains a .shed.yml and documentation explicitly describing distribution via the Galaxy Main ToolShed, matching B's source and description.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web URL",
+      "finding": "A describes PIPE-T, a Galaxy workflow/tool for RT-qPCR miR expression analysis, with GitHub repository igg-molecular-biology-lab/pipe-t.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B (Galaxy metadata, toolshed) describes 'a tool for analyzing RTqPCR expression data' named pipe-t, version 1.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/igg-molecular-biology-lab/pipe-t (README)",
+      "finding": "The repository README states PIPE-T is a Galaxy tool installable from the Main ToolShed, and the repo contains .shed.yml, pipe-t.xml and pipe-t.R, i.e., the Tool Shed package described in B is built from this repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/igg-molecular-biology-lab/pipe-t commit history for .shed.yml",
+      "finding": "The .shed.yml file (Tool Shed metadata) exists in the repository, whose description would populate the Galaxy toolshed record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/igg-molecular-biology-lab/pipe-t",
+      "loaded": true,
+      "final": "https://github.com/igg-molecular-biology-lab/pipe-t",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/igg-molecular-biology-lab/pipe-t",
+      "final": "https://github.com/igg-molecular-biology-lab/pipe-t",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9639,
+    "output_tokens": 686
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "pair_id": "ivar/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to CGR-UNIMORE/iVar, a web2py-based Python web application (\"DataBase of Genomics Variants\") for managing variant annotation/classification, whereas record B is the Andersen lab's ivar, a C++ command-line package for viral amplicon-based sequencing (with versions v1.0–v1.4). They are entirely different codebases with different purposes, licenses (AGPL-3.0 vs GPL-3.0), and authors, sharing only the coincidental name \"ivar\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/CGR-UNIMORE/iVar",
+      "finding": "Record A's repository is a web2py-based Python web application, an SQL-backed database for genomic variants with a web admin interface, AGPL-3.0 license, maintained by CGR-UNIMORE (Federica Cestari et al.).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B documentation/repository links",
+      "finding": "Record B is the Andersen lab's ivar (https://github.com/andersen-lab/ivar), a computational package for viral amplicon-based sequencing with C++/CMake-style releases v1.0.1–v1.4.4, GPL-3.0, distributed via Bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A's description concerns variant annotation/classification management in a database; B's description concerns viral amplicon-based sequencing functions — no overlap in purpose.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 11.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/CGR-UNIMORE/iVar",
+      "loaded": true,
+      "final": "https://github.com/CGR-UNIMORE/iVar",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/CGR-UNIMORE/iVar",
+      "final": "https://github.com/CGR-UNIMORE/iVar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9479,
+    "output_tokens": 574
+  }
+}

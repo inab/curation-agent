@@ -1,0 +1,77 @@
+{
+  "pair_id": "spliceai/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the SpliceAI Pangolin web service (spliceailookup.broadinstitute.org, by Gilbert and King), a variant-annotation website that merely uses SpliceAI and other models as one of several scores; Record B describes the SpliceAI deep-learning tool itself (Illumina/SpliceAI command-line package by Jaganathan/Illumina plus its mobidic fork and bioconda distribution). A web service wrapper built by different authors is a distinct software entity from the underlying tool, even though it consumes SpliceAI predictions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://spliceailookup.broadinstitute.org/",
+      "finding": "The site describes a Broad Institute web tool that reports SpliceAI, Pangolin, PromoterAI, PrimateAI-3D, AlphaMissense, and AlphaGenome scores, listing SpliceAI's GitHub (https://github.com/Illumina/SpliceAI) only as an external link to a model it uses. This identifies record A as a web service distinct from the SpliceAI tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Illumina/SpliceAI",
+      "finding": "The Illumina/SpliceAI repository describes a standalone deep-learning Python command-line package ('A deep learning-based tool to identify splice variants') by Illumina authors (contact Kishore Jaganathan), distributed via pip/bioconda. This identifies record B as the SpliceAI tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Record A's authors are Melissa A. Gilbert and Mary-Claire King, neither of whom appears among record B's authors (Jaganathan, McRae, Illumina, mobidic contributors).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and labels",
+      "finding": "Record A describes a 'web service ... using SpliceAI and Pangolin models' labeled 'SpliceAI Pangolin', whereas record B's description ('A deep learning-based tool to identify splice variants') and repositories identify the tool that implements the models.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools record does not include a GitHub repository for the web service, so the web service's own code repository could not be directly inspected; however, the live website confirms it is a Broad Institute lookup tool using SpliceAI as one of several models."
+  ],
+  "seconds": 18.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://spliceailookup.broadinstitute.org/",
+      "loaded": true,
+      "final": "https://spliceailookup.broadinstitute.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Illumina/SpliceAI",
+      "loaded": true,
+      "final": "https://github.com/Illumina/SpliceAI",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://spliceailookup.broadinstitute.org/",
+      "final": "https://spliceailookup.broadinstitute.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Illumina/SpliceAI",
+      "final": "https://github.com/Illumina/SpliceAI",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9825,
+    "output_tokens": 1008
+  }
+}

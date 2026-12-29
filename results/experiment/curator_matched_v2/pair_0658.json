@@ -1,0 +1,97 @@
+{
+  "pair_id": "pairtools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same pairtools software: the open2c/pairtools GitHub repository (B's repository) names pairtools.readthedocs.io as its documentation and describes the same Hi-C pairs processing suite as record A, and both records list the same core authors (Flyamer, Goloborodko, Galitsyna).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/open2c/pairtools (README)",
+      "finding": "The open2c/pairtools repository (B's repository) links to pairtools.readthedocs.io as its documentation ('Documentation Status: http://pairtools.readthedocs.org/en/latest/'), which is record A's Web field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pairtools.readthedocs.io/",
+      "finding": "The readthedocs site (A's Web) describes pairtools as a command-line framework to process Hi-C data, copyright Open2C, matching B's repository description 'Extract 3D contacts (.pairs) from sequencing alignments.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors; GitHub repo README citation",
+      "finding": "Overlapping authors: A lists Ilya M. Flyamer, Anton Goloborodko, Aleksandra A. Galitsyna; B lists Phlya (Ilya Flyamer), Anton Goloborodko, agalitsyna (Aleksandra Galitsyna); the repo citation names the same author team.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B versions; GitHub releases",
+      "finding": "B's version list (v0.1.0 through v1.1.3) matches the release history of open2c/pairtools, which shows releases up to v1.1.3.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 21.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pairtools.readthedocs.io/",
+      "loaded": true,
+      "final": "https://pairtools.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/open2c/pairtools",
+      "loaded": true,
+      "final": "https://github.com/open2c/pairtools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pairtools.readthedocs.io/",
+      "final": "https://pairtools.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "final": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/open2c/pairtools",
+      "final": "https://github.com/open2c/pairtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17602,
+    "output_tokens": 690
+  }
+}

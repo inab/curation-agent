@@ -1,0 +1,81 @@
+{
+  "pair_id": "theta/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the ThETA R package for transcriptome-driven target discovery (Fortino et al., GPL-3.0, UEFBiomedicalInformaticsLab), while Record B is THetA/theta2 for estimating tumor purity and copy-number aberrations from sequencing data (Raphael group, Brown University, Python/Java/MATLAB). They share only the similar \"theta\" name; functionality, authors, licenses, languages and repositories are all distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A is an R package, 'Transcriptome-driven Efficacy estimates for gene-based TArget discovery', by Vittorio Fortino, GPL-3.0, repo vittoriofortino84/ThETA.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and authors",
+      "finding": "B is 'Tumor Heterogeneity Analysis (THetA/THetA2)' estimating tumor purity and clonal/subclonal copy number aberrations from DNA sequencing data, with authors Satas, Oesper, etc., from Brown University's Raphael/CCMB group, distributed via bioconda as theta2.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/vittoriofortino84/ThETA",
+      "finding": "GitHub repo (redirecting to UEFBiomedicalInformaticsLab/ThETA) confirms A is an R package (96.5% R) for transcriptome-based efficacy scores of target-disease associations, GPL-3.0, authors Vittorio Fortino and Mario Failli.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/raphael-group/THetA",
+      "finding": "GitHub repo confirms B is THetA2 (Python 75.6%/Java/MATLAB), estimating tumor purity and clonal/subclonal copy number aberrations from high-throughput DNA sequencing data, Brown University copyright, citing Oesper/Satas/Raphael papers.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B versions and channel vs Record A",
+      "finding": "B has versions v0.6/v0.7 and bioconda packaging (theta2), whereas A is an R package with no bioconda release; no overlap in version, channels or code.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 46.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/vittoriofortino84/ThETA",
+      "loaded": true,
+      "final": "https://github.com/UEFBiomedicalInformaticsLab/ThETA",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/raphael-group/THetA",
+      "loaded": true,
+      "final": "https://github.com/raphael-group/THetA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/vittoriofortino84/ThETA",
+      "final": "https://github.com/UEFBiomedicalInformaticsLab/ThETA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/raphael-group/THetA",
+      "final": "https://github.com/raphael-group/THetA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11664,
+    "output_tokens": 813
+  }
+}

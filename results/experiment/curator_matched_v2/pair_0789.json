@@ -1,0 +1,69 @@
+{
+  "pair_id": "quantwiziq/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify QuantWiz-IQ: record A is the bioconda packaging of the QuantWiz-IQ proteomics quantitation tool (confirmed by the SourceForge project page), and record B explicitly names QuantWiz-IQ in its description and label (\"Isobaric Quantitation using QuantWiz-IQ\") with the same version 2.0. Record B appears to be a Galaxy/toolshed distribution of the same tool, matching on name, version, and function.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A identifies QuantWiz-IQ, a tool for reporter-based MS/MS quantitation using iTRAQ/TMT tags, version 2.0, GPL, hosted at sourceforge.net/projects/quantwiz.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/quantwiz/",
+      "finding": "The SourceForge project confirms QuantWiz-IQ is a tool for reporter-based MS/MS quantitation using iTRAQ or TMT tags from shotgun proteomics experiments.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "Record B's description ('Isobaric Quantitation using QuantWiz-IQ') and label 'QuantWiz-IQ' explicitly identify the same QuantWiz-IQ tool, at version 2.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version / Record B version",
+      "finding": "Both records specify version 2.0.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (galaxy_metadata/toolshed) lacks a direct URL or upstream link to QuantWiz-IQ's SourceForge page, so the connection relies on the shared name, version, and description; B may be a Galaxy toolshed wrapper of the tool rather than the underlying software itself."
+  ],
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/quantwiz/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/quantwiz/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/quantwiz/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/quantwiz/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/quantwiz/",
+      "final": "https://sourceforge.net/projects/quantwiz/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4943,
+    "output_tokens": 1189
+  }
+}

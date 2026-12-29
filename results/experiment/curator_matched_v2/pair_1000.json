@@ -1,0 +1,57 @@
+{
+  "pair_id": "tacs/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a Java/bio-inspired trust model (Trust Ant Colony System) for P2P and sensor networks hosted on SourceForge, while record B identifies an R package for time-course gene expression analysis by Yoichi Takenaka on GitHub — distinct functionality, authors, and ecosystems. The records share only the lowercase name \"tacs.\"",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository",
+      "finding": "A is 'TACS (Trust Ant Colony System)', a trust model for P2P/ad-hoc/wireless sensor networks based on the Ant Colony System algorithm, hosted at ants.dif.um.es/~felixgm/research/tacs and SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web, authors",
+      "finding": "B is an MIT-licensed tool for 'Time Course Analysis of Control strength ... on gene expression', authored by Yoichi Takenaka, with repository github.com/takenakayoichi/tacs.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/takenakayoichi/tacs",
+      "finding": "The GitHub repository for B is an R package (100% R, with R/ directory, DESCRIPTION, NAMESPACE) by Yoichi Takenaka and Kazuma Mikami, matching B's bioinformatics time-course analysis purpose.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge page and the ants.dif.um.es site for record A were not retrieved; the distinction relies on the records' own descriptions, which are already unambiguous about different functionality, authors, and hosting."
+  ],
+  "seconds": 10.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/takenakayoichi/tacs",
+      "loaded": true,
+      "final": "https://github.com/takenakayoichi/tacs",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/takenakayoichi/tacs",
+      "final": "https://github.com/takenakayoichi/tacs",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5059,
+    "output_tokens": 544
+  }
+}

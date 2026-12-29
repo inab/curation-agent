@@ -1,0 +1,84 @@
+{
+  "pair_id": "atlas/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes ATLAS (Wegmann lab), a GPLv3 ancient-DNA genotyping suite hosted on Bitbucket, while record B describes mykatlas, Phelim Bradley's MIT-licensed Python tool for antibiotic-resistance prediction distributed via PyPI/GitHub. Different authors, licenses, repositories, languages, and functionality distinguish the two entities despite the shared short name \"atlas\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, license, repository, version, description)",
+      "finding": "A is 'atlas' v0.9.9, GPLv3, hosted at bitbucket.org/wegmannlab/atlas, described as a suite of methods to genotype and estimate genetic diversity.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, authors, license, repository, download)",
+      "finding": "B is 'mykatlas' v0.6.1, MIT-licensed, authored by Phelim Bradley et al., hosted at github.com/phelimb/atlas and distributed via PyPI.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phelimb/atlas",
+      "finding": "The GitHub README confirms this is a Python package (99.3% Python) for making probes and genotyping samples for antibiotic resistance (Staphylococcus aureus and Mycobacterium tuberculosis), citing Bradley et al., Nature Communications 2015 — distinct functionality, authors, and language from A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "finding": "The Bioconda mykatlas recipe page links the package to phelimb/atlas and describes it as assisting in antibiotic-resistance discovery with mykrobe, with no link to the Wegmann lab ATLAS.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B repositories and download URLs",
+      "finding": "A's download is bitbucket.org/wegmannlab/atlas; B's is a PyPI tarball for mykatlas — no shared distribution channel, repository, or maintainer.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's Bitbucket wiki/repository links are no longer accessible (Bitbucket removed Mercurial/hosted repos), so A was identified solely from its record metadata.",
+    "Both tools share the short name 'atlas', which is the only point of overlap and could cause confusion, but no connection between them was found."
+  ],
+  "seconds": 18.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/phelimb/atlas",
+      "loaded": true,
+      "final": "https://github.com/phelimb/atlas",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phelimb/atlas",
+      "final": "https://github.com/phelimb/atlas",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "final": "https://bioconda.github.io/recipes/mykatlas/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9348,
+    "output_tokens": 802
+  }
+}

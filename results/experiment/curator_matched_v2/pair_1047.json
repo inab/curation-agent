@@ -1,0 +1,123 @@
+{
+  "pair_id": "trinity/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the Trinity RNA-Seq assembler: record A is the historical SourceForge project \"trinityrnaseq\" (description matches Trinity's Illumina RNA-Seq transcript/isoform reconstruction), and record B is the same software's current GitHub repository (github.com/trinityrnaseq/trinityrnaseq), which I verified describes \"Trinity RNA-Seq de novo transcriptome assembly\" with matching name, function, and Brian Haas (Trinity's original developer) as maintainer. The identical distinctive project name \"trinityrnaseq\" and identical functionality — corroborated by the live GitHub repo and Bioconda recipe page, both describing the Trinity RNA-Seq assembler — establish the same entity; the project simply moved hosting from SourceForge to GitHub.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, description, sourceforge repository)",
+      "finding": "A names the project 'trinityrnaseq' hosted on SourceForge, describing reconstruction of full-length transcripts and alternatively spliced isoforms from Illumina RNA-Seq data — the Trinity RNA-Seq assembler.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/trinityrnaseq/trinityrnaseq",
+      "finding": "The GitHub repository named trinityrnaseq/trinityrnaseq is titled 'Trinity RNA-Seq de novo transcriptome assembly', has releases up to v2.16.5, and lists brianjohnhaas (Brian Haas) as a contributor — matching B's author list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/trinity/README.html",
+      "finding": "The Bioconda 'trinity' package points to github.com/trinityrnaseq/trinityrnaseq and cites the Trinity publications (doi:10.1038/nbt.1883), confirming B refers to the Trinity RNA-Seq assembler.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name 'trinity', description, repository)",
+      "finding": "B's repository is github.com/trinityrnaseq/trinityrnaseq with description 'Trinity RNA-Seq de novo transcriptome assembly', matching A's project name and function exactly.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge pages for trinityrnaseq now redirect to a SourceForge browse page, so a direct on-page statement of the move from SourceForge to GitHub could not be retrieved; identity is established via matching name, description, and the verified GitHub repository.",
+    "Record A lists no authors or publications to cross-check with B's author list."
+  ],
+  "seconds": 381.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://trinityrnaseq.sourceforge.net/",
+      "loaded": true,
+      "final": "http://trinityrnaseq.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://trinityrnaseq.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/trinityrnaseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/trinityrnaseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/trinityrnaseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/trinityrnaseq/trinityrnaseq",
+      "loaded": true,
+      "final": "https://github.com/trinityrnaseq/trinityrnaseq",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/trinity/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/trinity/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://trinityrnaseq.sourceforge.net/",
+      "final": "http://trinityrnaseq.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/trinityrnaseq",
+      "final": "https://sourceforge.net/projects/trinityrnaseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/trinityrnaseq/trinityrnaseq",
+      "final": "https://github.com/trinityrnaseq/trinityrnaseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/trinity/README.html",
+      "final": "https://bioconda.github.io/recipes/trinity/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://sourceforge.net/projects/trinityrnaseq/files/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 79236,
+    "output_tokens": 2425
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "pair_id": "bioutils/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a Java library on SourceForge (\"bioutils\" by akerner, BSD license, last updated 2012) while record B identifies the biocommons bioutils Python package supporting hgvs/uta, distributed via PyPI/bioconda under Apache-2.0. Different languages, licenses, maintainers, and hosting make them distinct projects that share only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioutils",
+      "finding": "A's SourceForge project is a Java bio-informatics library maintained by 'akerner', BSD licensed, registered 2009, last update 2012-11-29.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioutils.sourceforge.net/",
+      "finding": "A's project site confirms it is a Java (Maven-built) collection of bioinformatic classes, unrelated to biocommons.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository field",
+      "finding": "B is the biocommons/bioutils GitHub project, distributed on PyPI and bioconda, providing tools and lookup tables for hgvs and uta, Apache-2.0 licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a Python package (hgvs/uta ecosystem) with versions 0.5.x–0.6.x, whereas A is a Java library — different programming languages, licenses, and communities.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/bioutils",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/bioutils",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioutils",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioutils/",
+      "status": 200
+    },
+    {
+      "requested": "http://bioutils.sourceforge.net/",
+      "loaded": true,
+      "final": "http://bioutils.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://bioutils.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://bioutils.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/bioutils",
+      "final": "https://sourceforge.net/projects/bioutils",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://bioutils.sourceforge.net/",
+      "final": "http://bioutils.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7568,
+    "output_tokens": 538
+  }
+}

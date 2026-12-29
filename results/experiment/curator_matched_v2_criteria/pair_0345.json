@@ -1,0 +1,113 @@
+{
+  "pair_id": "gcta/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GCTA (Genome-wide Complex Trait Analysis) with near-identical purpose (GREML / variance explained by genome-wide SNPs), authored by Jian Yang; the bio.tools homepage (cnsgenomics.com) and Bioconda homepage (yanglab.westlake.edu.cn) reflect the tool's home having moved with Jian Yang's lab, and the Bioconda recipe cross-links the same bio.tools GCTA entry. Version differences (1.91.7beta vs 1.94.1) do not indicate distinct software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B description fields",
+      "finding": "Both records describe GCTA, Genome-wide Complex Trait Analysis, estimating phenotypic variance explained by genome-wide SNPs for complex traits",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gcta/README.html",
+      "finding": "Bioconda recipe homepage is yanglab.westlake.edu.cn/software/gcta and links to bio.tools 'gcta' and DOI 10.1016/j.ajhg.2010.11.011, tying the Bioconda package to the same GCTA tool",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A author field",
+      "finding": "biotools record lists Jian Yang (UQ) as author; Jian Yang's lab later moved to Westlake University, matching the yanglab.westlake.edu.cn homepage in record B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B version fields",
+      "finding": "Version difference (1.91.7beta vs 1.94.1) is a later release of the same codebase",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Homepage URLs (cnsgenomics.com and yanglab.westlake.edu.cn) could not be retrieved directly; the connection between the old and new homepages is inferred from the author's known affiliation move and the cross-link in the Bioconda recipe."
+  ],
+  "criterion": 2,
+  "seconds": 63.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://yanglab.westlake.edu.cn/software/gcta",
+      "loaded": true,
+      "final": "https://yanglab.westlake.edu.cn/software/gcta",
+      "status": 504
+    },
+    {
+      "requested": "https://yanglab.westlake.edu.cn/software/gcta",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://cnsgenomics.com/software/gcta/",
+      "loaded": true,
+      "final": "https://yanglab.westlake.edu.cn/software/gcta/",
+      "status": 504
+    },
+    {
+      "requested": "http://cnsgenomics.com/software/gcta/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/gcta/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gcta/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://yanglab.westlake.edu.cn/software/gcta",
+      "final": "https://yanglab.westlake.edu.cn/software/gcta",
+      "status": 504,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_504",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://cnsgenomics.com/software/gcta/",
+      "final": "https://yanglab.westlake.edu.cn/software/gcta/",
+      "status": 504,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_504",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gcta/README.html",
+      "final": "https://bioconda.github.io/recipes/gcta/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://cnsgenomics.com/software/gcta/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 10128,
+    "output_tokens": 855
+  }
+}

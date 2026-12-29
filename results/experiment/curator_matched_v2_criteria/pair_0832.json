@@ -1,0 +1,56 @@
+{
+  "pair_id": "rnasamba/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe (A) and the bio.tools/GitHub records (B) both describe RNAsamba, a deep-learning coding-potential tool by Antônio Camargo, and the GitHub README explicitly lists bioconda/conda (\"conda install -c conda-forge -c bioconda rnasamba\") as an installation channel for the same tool. Descriptions, license (GPL-3), version 0.2.5, and shared links (apcamargo.github.io/RNAsamba, rnasamba.lge.ibi.unicamp.br) match.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B records",
+      "finding": "Both records use the name rnasamba, describe computing coding potential of RNA transcript sequences using deep learning, and use GPL-3 license",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/apcamargo/RNAsamba README",
+      "finding": "The RNAsamba README instructs installing via bioconda ('conda install -c conda-forge -c bioconda rnasamba'), linking the bioconda package to this repository",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/apcamargo/RNAsamba",
+      "finding": "Repository description, latest release 0.2.5, and GitHub Pages docs (https://apcamargo.github.io/RNAsamba/) match both records' URLs and versions",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/apcamargo/RNAsamba",
+      "loaded": true,
+      "final": "https://github.com/apcamargo/RNAsamba",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/apcamargo/RNAsamba",
+      "final": "https://github.com/apcamargo/RNAsamba",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10418,
+    "output_tokens": 552
+  }
+}

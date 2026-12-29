@@ -1,0 +1,72 @@
+{
+  "pair_id": "fpocket/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same fpocket software for detecting small-molecule binding pockets in protein structures: record A is the bio.tools entry for the fpocket web server, and record B is a Galaxy ToolShed wrapper (version 4.0.0+galaxy0) exposing the same underlying fpocket tool under the identical name and purpose. This is one tool distributed through different channels (criterion 2).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Name / B.Name",
+      "finding": "Both records use the exact software name 'fpocket'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description vs B.Description",
+      "finding": "Both describe detection of small-molecule pockets / potential binding sites in protein structures, the core purpose of fpocket.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Sources of record / B.Version",
+      "finding": "B is a Galaxy ToolShed wrapper of fpocket 4.0.0, consistent with the same fpocket codebase (versioned releases up to 4.x), only hosted/distributed differently.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Documentation",
+      "finding": "A record links to the fpocket service at bioserv.rpbs.univ-paris-diderot.fr, the recognized fpocket resource.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bioserv.rpbs.univ-paris-diderot.fr page was inaccessible, so the homepage could not be directly confirmed.",
+    "No explicit cross-reference (e.g., a link from the Galaxy wrapper to the fpocket project) was available in the B record."
+  ],
+  "criterion": 2,
+  "seconds": 42.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "loaded": false,
+      "error": "Page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "requested": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioserv.rpbs.univ-paris-diderot.fr/services/fpocket/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Timeout 30000ms exceeded.",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4059,
+    "output_tokens": 725
+  }
+}

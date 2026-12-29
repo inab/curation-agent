@@ -1,0 +1,57 @@
+{
+  "pair_id": "shapeit/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes SHAPEIT, an Oxford statistical-genetics tool for genotype/sequence phasing (authors marchini@stats.ox.ac.uk, zagury@cnam.fr), while record B describes Silicos IT's shape_it, an LGPL cheminformatics tool for aligning molecular shapes (confirmed by the Bioconda recipe page: \"Shape alignment against a database of molecules\" with an OpenBabel dependency). These are different software entities that share a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, web URL, authors",
+      "finding": "SHAPEIT is a haplotype estimation/phasing tool for genotype or sequencing data from Oxford's mathgen site; authors include marchini@stats.ox.ac.uk and zagury@cnam.fr.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "finding": "The Bioconda recipe for shape_it describes 'Shape alignment against a database of molecules', LGPL license, homepage at silicos-it.be, depending on openbabel — a cheminformatics tool unrelated to genotype phasing.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B license and homepage",
+      "finding": "Record B's LGPL license and silicos-it.be S3 homepage match the cheminformatics shape_it, not SHAPEIT (which is distributed via the Oxford mathgen site with different licensing).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Oxford mathgen SHAPEIT page was not opened, but its identity is clear from the record's description and author affiliations; no cross-links to shape_it exist in either record."
+  ],
+  "seconds": 93.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "final": "https://bioconda.github.io/recipes/shape_it/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5063,
+    "output_tokens": 520
+  }
+}

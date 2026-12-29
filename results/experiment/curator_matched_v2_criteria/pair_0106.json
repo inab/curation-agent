@@ -1,0 +1,90 @@
+{
+  "pair_id": "bowtie/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's repository, downloads and documentation all point to BenLangmead/bowtie, the same codebase as the Bowtie 1 project documented on A's SourceForge homepage; the SourceForge page itself links that exact GitHub repository, and B's listed versions (1.2.x–1.3.1) match the Bowtie 1 release history. The \"bowtie_remove_rrna_wrapper\" Galaxy/bioconda packaging is a distribution of the same underlying tool, with Ben Langmead listed in both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://bowtie-bio.sourceforge.net/index.shtml",
+      "finding": "The Bowtie SourceForge homepage links 'Bowtie GitHub repository' to https://github.com/BenLangmead/bowtie, tying A's homepage to B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BenLangmead/bowtie",
+      "finding": "GitHub repo description is 'An ultrafast memory-efficient short read aligner', matching A's description of Bowtie.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://bowtie-bio.sourceforge.net/index.shtml",
+      "finding": "Release history on the homepage lists versions 1.2.0, 1.2.1, 1.2.2, 1.2.3, 1.3.0, 1.3.1, matching the versions listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/labels",
+      "finding": "Record B lists Ben Langmead (langmea@cs.jhu.edu), the author of record A, and its labels describe aligning reads using bowtie.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BenLangmead/bowtie LICENSE",
+      "finding": "Bowtie 1.2.2+ is under the Artistic License 2.0, matching the Artistic-2.0 license in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's name 'bowtie_remove_rrna_wrapper' and Galaxy-oriented description ('Remove rRNA using Bowtie') refer to a Galaxy wrapper around Bowtie rather than the aligner core; this is treated as the same software distribution per the Galaxy-wrapper provision, but the wrapper's own code was not directly inspected."
+  ],
+  "criterion": 2,
+  "seconds": 29.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://bowtie-bio.sourceforge.net/index.shtml",
+      "loaded": true,
+      "final": "http://bowtie-bio.sourceforge.net/index.shtml",
+      "status": 200
+    },
+    {
+      "requested": "http://bowtie-bio.sourceforge.net/index.shtml",
+      "method": "plain_http",
+      "final": "https://bowtie-bio.sourceforge.net/index.shtml",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BenLangmead/bowtie",
+      "loaded": true,
+      "final": "https://github.com/BenLangmead/bowtie",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bowtie-bio.sourceforge.net/index.shtml",
+      "final": "http://bowtie-bio.sourceforge.net/index.shtml",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BenLangmead/bowtie",
+      "final": "https://github.com/BenLangmead/bowtie",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 19807,
+    "output_tokens": 1497
+  }
+}

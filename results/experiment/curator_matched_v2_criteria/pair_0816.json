@@ -1,0 +1,78 @@
+{
+  "pair_id": "repeatfinder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge RepeatFinder by \"extropy\" (GPLv2, C, 2006) for finding microsatellite repeats in FASTA, while record B is Rob Edwards' MIT-licensed pydna_repeatfinder on GitHub that finds direct and inverted DNA repeats; they share only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/repeatfinder",
+      "finding": "SourceForge project by 'extropy', registered 2006, license GPLv2, language C, purpose: non-overlapping matches of microsatellite DNA from FASTA.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/linsalrob/repeatfinder/blob/main/README.md",
+      "finding": "Rob Edwards' pydna_repeatfinder is a stand-alone program to find repeats in DNA sequences, noting similarity to a PhiSpy module; MIT licensed; installed as pydna_repeatfinder via bioconda/PyPI.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/linsalrob/repeatfinder/blob/main/README.md",
+      "finding": "No mention of the SourceForge RepeatFinder or any relationship to it; different authors (extropy vs linsalrob), licenses (GPLv2 vs MIT), and functionality (microsatellites vs direct/inverted repeats).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project's own homepage (repeatfinder.sourceforge.net) was not opened separately, but the SourceForge project page provided sufficient distinguishing evidence."
+  ],
+  "criterion": 1,
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/repeatfinder",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/repeatfinder",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/repeatfinder",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/repeatfinder/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/linsalrob/repeatfinder/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/linsalrob/repeatfinder/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/repeatfinder",
+      "final": "https://sourceforge.net/projects/repeatfinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/linsalrob/repeatfinder/blob/main/README.md",
+      "final": "https://github.com/linsalrob/repeatfinder/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9079,
+    "output_tokens": 619
+  }
+}

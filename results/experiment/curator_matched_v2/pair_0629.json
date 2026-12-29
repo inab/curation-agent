@@ -1,0 +1,78 @@
+{
+  "pair_id": "ngsrelate/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe NgsRelate, a tool by Ida Moltke and colleagues for estimating pairwise relatedness from NGS genotype likelihoods, and the ANGSD/NgsRelate GitHub repository (record B) explicitly documents the popgen.dk wiki page (record A's web link) as the project's software page, tying the two records to the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records list Ida Moltke (ida@binf.ku.dk) as an author of ngsrelate.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both descriptions state the tool infers relatedness coefficients for pairs of individuals from NGS data using genotype likelihoods.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ANGSD/NgsRelate README",
+      "finding": "The GitHub README (B's repository) references the popgen.dk wiki NgsRelate pages, including the old-version link http://www.popgen.dk/software/index.php?title=NgsRelate&oldid=694, which is the same wiki A's web URL points to; the contacts (thorfinn@binf.ku.dk, k.hanghoej@snm.ku.dk, ida@binf.ku.dk) match the authors listed in B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The popgen.dk page in record A could not be retrieved directly (page content unavailable); the connection to B's GitHub repository was established via the GitHub README's cross-reference to the popgen.dk wiki and matching authors/descriptions."
+  ],
+  "seconds": 24.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.popgen.dk/software/index.php/NgsRelate",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.popgen.dk/software/index.php/NgsRelate"
+    },
+    {
+      "requested": "http://www.popgen.dk/software/index.php/NgsRelate",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ANGSD/NgsRelate",
+      "loaded": true,
+      "final": "https://github.com/ANGSD/NgsRelate",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.popgen.dk/software/index.php/NgsRelate",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.popgen.dk/software/index.php/NgsRelate",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ANGSD/NgsRelate",
+      "final": "https://github.com/ANGSD/NgsRelate",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11732,
+    "output_tokens": 680
+  }
+}

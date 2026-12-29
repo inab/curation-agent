@@ -1,0 +1,58 @@
+{
+  "pair_id": "splitcode/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The readthedocs documentation (record A's web link) is the official docs for the pachterlab/splitcode repository (record B's repository), sharing the same description (\"flexible parsing, interpreting, and editing of technical sequences\"), the same name, and overlapping author teams (Pachter, Sullivan). Both records describe the same command-line tool distributed via pip/bioconda.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://splitcode.readthedocs.io/",
+      "finding": "The readthedocs documentation is for splitcode, copyright 'Delaney K. Sullivan, Lior Pachter', citing Sullivan & Pachter 2024 Bioinformatics, and links directly to https://github.com/pachterlab/splitcode.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description vs B.description",
+      "finding": "Both records describe splitcode as a tool for flexible parsing, interpretation, and editing of (technical) sequencing reads.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.repository / B.web",
+      "finding": "Record B's repository is github.com/pachterlab/splitcode, which is the same project documented at splitcode.readthedocs.io (record A's web link).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists only Lior Pachter as author and gives no repository URL, but the readthedocs link and matching description/name establish the connection."
+  ],
+  "criterion": 2,
+  "seconds": 11.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://splitcode.readthedocs.io/",
+      "loaded": true,
+      "final": "https://splitcode.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://splitcode.readthedocs.io/",
+      "final": "https://splitcode.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6888,
+    "output_tokens": 548
+  }
+}

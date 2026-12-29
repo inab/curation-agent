@@ -1,0 +1,94 @@
+{
+  "pair_id": "formatmetaphlan2output/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The .shed.yml inside record A's GitHub repository explicitly identifies the toolshed tool as name \"format_metaphlan2_output\" with owner \"bebatut\" — exactly the toolshed repo/version referenced by record B — and both records share matching descriptions of the MetaPhlAn2 output formatting tool. Record A's repo is thus the source repository for the same toolshed deployment shown in B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/bgruening/galaxytools/blob/master/tools/format_metaphlan2_output/.shed.yml",
+      "finding": "The .shed.yml in record A's linked repository states name: format_metaphlan2_output, owner: bebatut, and description 'Format MetaPhlAn2 outputs to extract abundance at different taxonomic levels', identifying it as the bebatut toolshed tool that record B points to.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbebatut%2Fformat_metaphlan2_output%2Fformat_metaphlan2_output%2F0.1.0",
+      "finding": "The Galaxy tool page for the bebatut repository shows tool 'Format MetaPhlAn2' version 0.1.0 with help text 'This tool format output files of MetaPhlan2 containing community content (abundance) at all taxonomic levels (from kingdom to strains)', matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bgruening/galaxytools/tree/master/tools/format_metaphlan2_output",
+      "finding": "The tool files (format_metaphlan2_output.py, .xml, .shed.yml) in the bgruening repo were committed by bebatut (with gallardoalba) via 'Transfer tools from ASaiM repository', linking A's repository content to the bebatut-owned toolshed tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version, so exact version-level correspondence with B's 0.1.0/0.2.0 cannot be confirmed, though the repository clearly hosts the same tool under the bebatut owner."
+  ],
+  "seconds": 29.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bgruening/galaxytools/tree/master/tools/format_metaphlan2_output",
+      "loaded": true,
+      "final": "https://github.com/bgruening/galaxytools/tree/master/tools/format_metaphlan2_output",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbebatut%2Fformat_metaphlan2_output%2Fformat_metaphlan2_output%2F0.1.0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbebatut%2Fformat_metaphlan2_output%2Fformat_metaphlan2_output%2F0.1.0",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bgruening/galaxytools/blob/master/tools/format_metaphlan2_output/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/bgruening/galaxytools/blob/master/tools/format_metaphlan2_output/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bgruening/galaxytools/tree/master/tools/format_metaphlan2_output",
+      "final": "https://github.com/bgruening/galaxytools/tree/master/tools/format_metaphlan2_output",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbebatut%2Fformat_metaphlan2_output%2Fformat_metaphlan2_output%2F0.1.0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbebatut%2Fformat_metaphlan2_output%2Fformat_metaphlan2_output%2F0.1.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bgruening/galaxytools/blob/master/tools/format_metaphlan2_output/.shed.yml",
+      "final": "https://github.com/bgruening/galaxytools/blob/master/tools/format_metaphlan2_output/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolsshed.g2.bx.psu.edu%2Frepos%2Fbebatut%2Fformat_metaphlan2_output%2Fformat_metaphlan2_output%2F0.1.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolhev.g2.bx.psu.edu%2Frepos%2Fbebatut%2Fformat_metaphlan2_output%2Fformat_metaphlan2_output%2F0.1.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 22666,
+    "output_tokens": 1411
+  }
+}

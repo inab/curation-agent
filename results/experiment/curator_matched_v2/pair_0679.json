@@ -1,0 +1,77 @@
+{
+  "pair_id": "pdbtools/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Harms lab pdbtools (command-line Python scripts for wwPDB structure manipulation, documented at harmslab/pdbtools), while record B identifies pdb-tools-web, the web server/interface built around the HADDOCKING group's pdb-tools. The haddocking/pdb-tools README explicitly distinguishes its tools from the Harms lab tools of the same name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/harmslab/pdbtools",
+      "finding": "Record A's documentation URL and description match the Harms lab 'pdbtools' project ('A set of tools for manipulating and doing calculations on wwPDB macromolecule structure files'), owned by Mike Harms.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/haddocking/pdb-tools",
+      "finding": "The haddocking/pdb-tools README explicitly states: 'Looking for the other pdb-tools? The Harms lab maintains a set of tools also called pdbtool, which perform a slightly different set of functions' and links to harmslab/pdbtools, confirming that the Harms lab tools (record A) and the haddocking tools (underlying record B) are distinct projects.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/haddocking/pdb-tools",
+      "finding": "The haddocking project is maintained by the Bonvin/HADDOCKING group (Rodrigues, Teixeira, Bonvin et al., citation to F1000Research 2018), while record A's Harmslab project is by Mike Harms — different authors, repositories, and licenses (GPL-3.0 vs Apache-2.0).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B is a 'user-friendly interface' (web server) built on the haddocking pdb-tools, a wrapper rather than the same software as the Harms lab command-line toolset in record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's web link (code.google.com/p/pdb-tools/) is an archived Google Code page that could not be consulted directly; however A's description and documentation URL tie it clearly to the Harms lab pdbtools."
+  ],
+  "seconds": 31.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/harmslab/pdbtools",
+      "loaded": true,
+      "final": "https://github.com/harmslab/pdbtools",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/haddocking/pdb-tools",
+      "loaded": true,
+      "final": "https://github.com/haddocking/pdb-tools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/harmslab/pdbtools",
+      "final": "https://github.com/harmslab/pdbtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/haddocking/pdb-tools",
+      "final": "https://github.com/haddocking/pdb-tools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14878,
+    "output_tokens": 1618
+  }
+}

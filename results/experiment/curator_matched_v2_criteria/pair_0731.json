@@ -1,0 +1,72 @@
+{
+  "pair_id": "polystest/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The bioconda recipe (A) and the bio.tools/Bioconductor/GitHub records (B) describe the same tool: the GitHub repository (by the same author, veitveit/Veit Schwämmle) is the official source for the bioconda package it explicitly references ('conda install -c bioconda polystest'), and both describe the same PolySTest shiny app/CLI for statistical testing of omics data with missing values, citing the same publication (doi 10.1074/mcp.RA119.001777). The Bitbucket URL in record A was the earlier hosting, now the GitHub repository under the same author account.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/computproteomics/PolySTest",
+      "finding": "README describes PolySTest as shiny app and command-line tool, cites Schwämmle et al. 10.1074/mcp.RA119.001777, and says the easiest option is Docker image 'or as bioconda package' with 'conda install -c bioconda polystest'; repository owner is veitveit (Veit Schwämmle), same author implied by record A's bitbucket URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/polystest/README.html",
+      "finding": "Bioconda recipe page links directly to biotools: polystest, the same publication doi 10.1074/mcp.RA119.001777, and describes the same tool (shiny app + CLI for statistical testing with missing values), matching record B's identifiers.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records describe the same software: PolySTest, a shiny web app and command-line tool for statistical testing of quantitative omics data with incorporation of missing values.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository URL in record A is no longer accessible to directly confirm it is the precursor of the GitHub repository, but the shared author (veitveit), bioconda cross-reference, and identical descriptions make the link clear."
+  ],
+  "criterion": 2,
+  "seconds": 19.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/computproteomics/PolySTest",
+      "loaded": true,
+      "final": "https://github.com/computproteomics/PolySTest",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/polystest/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/polystest/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/computproteomics/PolySTest",
+      "final": "https://github.com/computproteomics/PolySTest",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/polystest/README.html",
+      "final": "https://bioconda.github.io/recipes/polystest/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11771,
+    "output_tokens": 879
+  }
+}

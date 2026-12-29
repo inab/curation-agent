@@ -1,0 +1,77 @@
+{
+  "pair_id": "hmmcopy/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the standalone C++ HMMCopy command-line programs (bioconda package \"hmmcopy\", v0.1.1, distributed from compbio.bccrc.ca), while record B is the Bioconductor R package HMMcopy (v1.16.0–1.56.0, R git repository). A's own description states it is \"used with bioconductor-hmmcopy,\" documenting a companion (upstream read-count preparation vs. downstream bias correction) relationship rather than shared identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is 'C++ based programs for analyzing BAM files and preparing read counts -- used with bioconductor-hmmcopy', explicitly positioning it as a companion to B rather than the same software.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "finding": "The bioconda package 'hmmcopy' (v0.1.1-x) is the C++ suite with homepage http://compbio.bccrc.ca/software/hmmcopy, distributed separately from the R package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/release/bioc/html/HMMcopy.html",
+      "finding": "B is the Bioconductor R package HMMcopy (current v1.56.0, source repo git.bioconductor.org/packages/HMMcopy, R >= 2.10 dependency), a distinct distribution and language from the C++ programs.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/repository fields",
+      "finding": "Both records share authors/affiliation (Daniel Lai, Sohrab Shah, BCCRC) and the same overall copy-number analysis domain, confirming a related-project family but not a single software entity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The original project homepage (compbio.bccrc.ca/software/hmmcopy) and the HMMCopy.zip download were not directly inspected; identity is resolved from the package metadata and registry pages, which are sufficient to distinguish the C++ suite from the R package."
+  ],
+  "seconds": 27.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/HMMcopy",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/HMMcopy.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "final": "https://bioconda.github.io/recipes/hmmcopy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/HMMcopy",
+      "final": "https://bioconductor.org/packages/release/bioc/html/HMMcopy.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10129,
+    "output_tokens": 1195
+  }
+}

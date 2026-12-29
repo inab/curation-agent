@@ -1,0 +1,75 @@
+{
+  "pair_id": "pydna/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's PyPI page (https://pypi.org/project/pydna, formerly pypi.python.org/pypi/pydna) resolves to the pydna package authored by Björn F. Johansson whose linked repository is github.com/pydna-group/pydna — the same repository family as record B (BjornFJohansson/pydna and pydna-group/pydna are the transferred/same repo). Descriptions (restriction digestion, PCR, Gibson assembly, homologous recombination) match, so both records describe the pydna cloning simulation library, differing only in version (1.0.1 vs 3.x–5.x).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/pydna/",
+      "finding": "The PyPI 'pydna' project (record A's web link) is authored by Björn F. Johansson, maintained by 'bjorn' and 'manulera', and links to repository github.com/pydna-group/pydna — the same repos listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pydna-group/pydna",
+      "finding": "The GitHub repository describes pydna as simulating primer design, PCR, restriction digestion, ligation, Gibson assembly and homologous recombination — matching record A's description and the pydna-group repo referenced from the PyPI page.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/download fields",
+      "finding": "Record B lists both github.com/BjornFJohansson/pydna and github.com/pydna-group/pydna as repositories, and B's author list (Björn Johansson, Manuel Lera-Ramirez) matches the PyPI maintainers, indicating the same project across its repo rename.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version field",
+      "finding": "Record A references version 1.0.1 while record B references v3.x–v5.x; version differences alone do not distinguish software identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [],
+  "seconds": 22.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.python.org/pypi/pydna",
+      "loaded": true,
+      "final": "https://pypi.org/project/pydna/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BjornFJohansson/pydna",
+      "loaded": true,
+      "final": "https://github.com/pydna-group/pydna",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.python.org/pypi/pydna",
+      "final": "https://pypi.org/project/pydna/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BjornFJohansson/pydna",
+      "final": "https://github.com/pydna-group/pydna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 19984,
+    "output_tokens": 732
+  }
+}

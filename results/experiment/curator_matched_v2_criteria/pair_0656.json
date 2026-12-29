@@ -1,0 +1,72 @@
+{
+  "pair_id": "orthomcl/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe OrthoMCL. Record B packages orthomclSoftware-v2.0.9 from orthomcl.org, while record A points to the stajichlab/OrthoMCL GitHub repo, which is built directly on the same unmodified v2.0.9 codebase (the repo contains orthomclSoftware-v2.0.9.tar.gz and commits marked \"Original: v2.0.9 unmodified\") with added SQLite support — the same tool hosted in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/stajichlab/OrthoMCL",
+      "finding": "The repository contains the file orthomclSoftware-v2.0.9.tar.gz (commit message 'unmodifed v2.0.9') and directories marked 'Original: v2.0.9 unmodified', i.e. the same v2.0.9 codebase that record B packages, with added SQLite support (README: 'Modifying OrthoMCL to run with SQLite in addition to the current functionality with MySQL and Oracle').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web URL / Record B download URL",
+      "finding": "Record A links to the OrthoMCL software on GitHub and record B downloads orthomclSoftware-v2.0.9 from orthomcl.org; both are the OrthoMCL orthology tool for grouping protein sequences by orthology/paralogy.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "finding": "Bioconda recipe 'orthomcl' versions are all 2.0.9 builds with homepage http://orthomcl.org/orthomcl/, matching the original OrthoMCL project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The stajichlab repo adds SQLite modifications not present in the original v2.0.9 release, but these are presented as enhancements to the same pipeline rather than a separate tool."
+  ],
+  "criterion": 2,
+  "seconds": 29.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/stajichlab/OrthoMCL",
+      "loaded": true,
+      "final": "https://github.com/stajichlab/OrthoMCL",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/stajichlab/OrthoMCL",
+      "final": "https://github.com/stajichlab/OrthoMCL",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "final": "https://bioconda.github.io/recipes/orthomcl/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 14064,
+    "output_tokens": 1616
+  }
+}

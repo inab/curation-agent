@@ -1,0 +1,55 @@
+{
+  "pair_id": "mpralib/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web link (https://mpralib.readthedocs.io/) is the official documentation for MPRAlib, and that page directly links to Record B's repository (https://github.com/kircherlab/MPRAlib), the bioconda recipe, and PyPI package \"mpralib\" — all of which are B's identifiers. Both describe the MPRA data analysis library maintained by Max Schubach / kircherlab.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://mpralib.readthedocs.io/",
+      "finding": "The MPRAlib documentation site linked in record A lists https://github.com/kircherlab/MPRAlib as its repository, along with bioconda recipe and PyPI links matching record B's identifiers.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://mpralib.readthedocs.io/",
+      "finding": "Describes MPRAlib as 'a Python library and CLI for processing MPRA (Massively Parallel Reporter Assay) data', matching A's description of MPRA data processing and B's 'Library to analyse, filter and plot MPRA count data'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B's repository is https://github.com/kircherlab/MPRAlib, the same repository linked from A's documentation site.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://mpralib.readthedocs.io/",
+      "loaded": true,
+      "final": "https://mpralib.readthedocs.io/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://mpralib.readthedocs.io/",
+      "final": "https://mpralib.readthedocs.io/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5900,
+    "output_tokens": 547
+  }
+}

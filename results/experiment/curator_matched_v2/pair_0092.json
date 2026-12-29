@@ -1,0 +1,88 @@
+{
+  "pair_id": "biomodels/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge project \"bio-models\" (XML/UML object models for sequence variome, phenotype and biobanking data, maintained by jmuilu, mswertz, tadamusiak, last updated 2013), while record B identifies the EMBL-EBI BioModels Database of published mathematical models, hosted at ebi.ac.uk/biomodels and backed by a separate SourceForge project \"biomodels\" (maintainers cviji, mglont, niko-rodrigue, perkeo). These are two distinct projects with different purposes, maintainers, websites and licenses.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bio-models.sourceforge.io/",
+      "finding": "The 'bio-models' SourceForge project is XML/UML object for sequence variome, phenotype and biobanking data, brought by jmuilu, mswertz, tadamusiak, last updated 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/biomodels",
+      "finding": "The 'biomodels' SourceForge project is the BioModels Database (data resource for published mathematical models), maintainers cviji, mglont, niko-rodrigue, perkeo, website http://www.ebi.ac.uk/biomodels/ — matching record B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web field",
+      "finding": "B's primary web links point to EBI (www.ebi.ac.uk/biomodels) and its description is the BioModels mathematical-model database, with no link to bio-models.sourceforge.io.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The similar names ('bio-models' vs 'biomodels') and both being bioinformatics projects on SourceForge could cause confusion, but the retrieved project pages clearly distinguish them."
+  ],
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bio-models.sourceforge.io/",
+      "loaded": true,
+      "final": "https://bio-models.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://bio-models.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bio-models/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/biomodels",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/biomodels",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/biomodels",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/biomodels/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bio-models.sourceforge.io/",
+      "final": "https://bio-models.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/biomodels",
+      "final": "https://sourceforge.net/projects/biomodels",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://sourceforge.net/projectsspelling/none",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14180,
+    "output_tokens": 747
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pair_id": "coconet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two CoCoNet repositories describe unrelated tools with distinct purposes, authors and codebases: A (KIT-MBS/coconet) predicts RNA contacts using coevolution and a shallow CNN under an MIT license, while B (Puumanamana/CoCoNet) is \"Composition and Coverage Network\", a viral metagenome binning tool under Apache-2.0 with its own publication and author (Arisdakessian et al.).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/KIT-MBS/coconet",
+      "finding": "README describes 'RNA contact prediction using Coevolution and Convolutional Neural Network', MIT license, Python package with RNA datasets, authors MehariBZ and oskar-taubert.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Puumanamana/CoCoNet",
+      "finding": "README describes 'CoCoNet (Composition and Coverage Network)', a deep learning tool for binning viral metagenome contigs, Apache-2.0 license, citing Arisdakessian et al. 2021 Bioinformatics; contributor PuumanamanaCedric.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A authors/repository",
+      "finding": "Record A lists author Alexander Schug and repository github.com/KIT-MBS/coconet for RNA contact prediction.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B authors/repository",
+      "finding": "Record B lists authors Mahdi Belcaid and Cedric, distributed as coconet-binning for viral metagenome binning.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 13.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/KIT-MBS/coconet",
+      "loaded": true,
+      "final": "https://github.com/KIT-MBS/coconet",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Puumanamana/CoCoNet",
+      "loaded": true,
+      "final": "https://github.com/Puumanamana/CoCoNet",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/KIT-MBS/coconet",
+      "final": "https://github.com/KIT-MBS/coconet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Puumanamana/CoCoNet",
+      "final": "https://github.com/Puumanamana/CoCoNet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10824,
+    "output_tokens": 620
+  }
+}

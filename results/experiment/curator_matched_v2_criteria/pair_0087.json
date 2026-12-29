@@ -1,0 +1,76 @@
+{
+  "pair_id": "biokit/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Bioconda recipe for the Python package \"biokit\" on PyPI, maintained by Thomas Cokelaer (BSD, visualisation/statistics tools for biological datasets), whereas record B is BioKIT by Jacob L. Steenwyk et al., a command-line toolkit for molecular sequence analysis with its own GitHub repo, MIT licence and a Genetics publication (Steenwyk et al. 2022). They share only the name and are entirely distinct projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://pypi.python.org/pypi/biokit",
+      "finding": "PyPI 'biokit' (v0.5.0) is by Thomas Cokelaer, BSD licence, a Python library of bioinformatics/visualisation tools, related to BioServices and sequana; repository github.com/biokit/biokit",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/JLSteenwyk/BioKIT",
+      "finding": "BioKIT is a command-line toolkit for molecular sequence analysis by Jacob L. Steenwyk (MIT), distributed on PyPI as jlsteenwyk-biokit, published in Genetics (Steenwyk et al. 2022)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A (bioconda_recipes)",
+      "finding": "Version 0.5.0, BSD licence, PyPI download link for biokit-0.5.0.tar.gz",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B (biotools, github)",
+      "finding": "BioKIT versions up to v1.x, MIT licence, repository JLSteenwyk/BioKIT, anaconda channel jlsteenwyk",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 20.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://pypi.python.org/pypi/biokit",
+      "loaded": true,
+      "final": "https://pypi.org/project/biokit/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/JLSteenwyk/BioKIT",
+      "loaded": true,
+      "final": "https://github.com/JLSteenwyk/BioKIT",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://pypi.python.org/pypi/biokit",
+      "final": "https://pypi.org/project/biokit/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/JLSteenwyk/BioKIT",
+      "final": "https://github.com/JLSteenwyk/BioKIT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13370,
+    "output_tokens": 784
+  }
+}

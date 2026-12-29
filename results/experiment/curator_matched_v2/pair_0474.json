@@ -1,0 +1,81 @@
+{
+  "pair_id": "kma/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same KMA software: they share the identical name, an essentially identical description, Apache-2.0 license, and point to the same Bitbucket repository (https://bitbucket.org/genomicepidemiology/kma). The Bioconda recipe page (record B's documentation) explicitly cross-links biotools: kma (record A's source), confirming the connection; the version difference (1.4.0 vs 1.4.14) only reflects different release snapshots of the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B 'Web'/'Repository' fields",
+      "finding": "Both records reference the Bitbucket repository https://bitbucket.org/genomicepidemiology/kma.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B 'Description' and 'License' fields",
+      "finding": "Identical descriptions ('KMA is mapping a method designed to map raw reads directly against redundant databases...') and Apache-2.0 license in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/kma/README.html",
+      "finding": "The Bioconda recipe page for kma lists its homepage as the same Bitbucket repository and explicitly links 'biotools: kma', connecting record B's packaging to record A's bio.tools record.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
+      "finding": "The repository README describes KMA with the same functionality and license, matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B 'Version' fields",
+      "finding": "Versions differ (1.4.0 vs 1.4.14), but these are release snapshots of the same software, consistent with the shared repository.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [],
+  "seconds": 21.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/kma/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/kma/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
+      "loaded": true,
+      "final": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/kma/README.html",
+      "final": "https://bioconda.github.io/recipes/kma/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
+      "final": "https://bitbucket.org/genomicepidemiology/kma/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15648,
+    "output_tokens": 652
+  }
+}

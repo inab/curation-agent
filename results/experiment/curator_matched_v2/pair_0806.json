@@ -1,0 +1,109 @@
+{
+  "pair_id": "readseq/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies Don Gilbert's original public-domain readseq (Java command-line tool, version 2.1.30, distributed from iubio.bio.indiana.edu), while record B identifies the Ribosomal Database Project's GPL-3.0 ReadSeq library (rdpstaff/ReadSeq, versions 2.0.x, maintained by RDP staff). They are separate bioconda packages recipes with distinct upstream sources, maintainers, licenses, and version series, so they are distinct software entities (a possible upstream/derivative relationship notwithstanding).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A is 'readseq', version 2.1.30, public domain, downloaded from http://iubio.bio.indiana.edu/soft/molbio/readseq/java/readseq.jar — Don Gilbert's original Java readseq.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/readseq/README.html",
+      "finding": "The 'readseq' bioconda recipe is a distinct package: homepage http://iubio.bio.indiana.edu/soft/molbio/readseq/java/, license LicenseRef-Public-Domain, versions 2.1.30-x.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "finding": "The 'rdp-readseq' bioconda recipe is a separate package from 'readseq': homepage rdpstaff/ReadSeq, license GPL-3.0-only, versions 2.0.2-x.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rdpstaff/ReadSeq",
+      "finding": "The rdpstaff/ReadSeq repository is described as a sequence reading library developed by the Ribosomal Database Project, licensed GPL-3.0, with contributors Qiong Wang and Santosh Kumar G — RDP staff, not Don Gilbert/iubio.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "finding": "The EBI link redirects to the Job Dispatcher general site and no longer identifies which readseq it distributes; it does not establish a connection between A and B.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [],
+  "seconds": 49.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/rdpstaff/ReadSeq",
+      "loaded": true,
+      "final": "https://github.com/rdpstaff/ReadSeq",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/readseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/readseq/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rdpstaff/ReadSeq",
+      "final": "https://github.com/rdpstaff/ReadSeq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/readseq/README.html",
+      "final": "https://bioconda.github.io/recipes/readseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "final": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 20576,
+    "output_tokens": 2413
+  }
+}

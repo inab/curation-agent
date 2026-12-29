@@ -1,0 +1,138 @@
+{
+  "pair_id": "rnashapes/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify RNAshapes, the Bielefeld (CeBiTec/BiBiServ) tool for RNA abstract shape analysis: record A points to the BiBiServ2 web service (version 3.3.0) and record B's Bioconda recipe for \"rnashapes\" lists the same BiBiServ page (bibiserv.cebitec.uni-bielefeld.de/rnashapes) as homepage, shares version 3.3.0 among its releases, and provides the matching RNA shape-abstraction description.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A lists http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes, a BiBiServ service for 'RNA abstract shape analysis', version 3.3.0, label include RNAshapes.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/documentation fields",
+      "finding": "B lists https://bibiserv.cebitec.uni-bielefeld.de/rnashapes as its web/homepage, includes version 3.3.0 among versions 3.3.0/3.3.2/3.4.0, and labels RNAshapes/rnashapes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "finding": "The Bioconda rnashapes recipe homepage is https://bibiserv.cebitec.uni-bielefeld.de/rnashapes, the same BiBiServ service record B points to; its description verbatim matches record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bibiserv.cebitec.uni-bielefeld.de/rnashapes (opened)",
+      "finding": "The URL resolves to the current BiBiServ (Bielefeld University Bioinformatics Server) site, whose RNA tools section includes the shape-based RNA tools developed there, consistent with both records' BiBiServ association.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "finding": "The recipe cites doi 10.1093/bioinformatics/btu649 and repository jlab/fold-grammars, connecting the Bioconda rnashapes package to the RNAshapes/fold-grammars software from the Bielefeld group.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original record A URL on bibiserv2.cebitec.uni-bielefeld.de could not be opened directly (page content unavailable), so the connection rests on the shared BiBiServ service, matching name/labels, version 3.3.0, and the Bioconda recipe homepage.",
+    "The BiBiServ site has been reorganized (RNAshapes is now presented under 'Shapes Studio'), so exact page-level confirmation of the historical BiBiServ2 RNAshapes service was not possible."
+  ],
+  "seconds": 51.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bibiserv.cebitec.uni-bielefeld.de/rnashapes",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes"
+    },
+    {
+      "requested": "http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "status": 200
+    },
+    {
+      "requested": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bibiserv.cebitec.uni-bielefeld.de/rnashapes",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "final": "https://bioconda.github.io/recipes/rnashapes/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bibiserv2.cebitec.uni-bielefeld.de/rnashapes",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 29995,
+    "output_tokens": 1552
+  }
+}

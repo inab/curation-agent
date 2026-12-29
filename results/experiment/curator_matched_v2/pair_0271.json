@@ -1,0 +1,77 @@
+{
+  "pair_id": "eig/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the EIGENSOFT package: record A's Harvard Price Lab software page documents EIGENSOFT as combining the Patterson et al. 2006 population genetics methods and the Price et al. 2006 EIGENSTRAT stratification correction, exactly matching record B's GitHub repository (DReichLab/EIG), whose README describes EIGENSOFT implementing those same two papers with version history up to 9.0.0.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes EIGENSOFT combining Patterson et al. 2006 population genetics methods and the EIGENSTRAT correction method (Price et al. 2006), PCA-based stratification correction.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.hsph.harvard.edu/alkes-price/software/",
+      "finding": "The Price Lab software page (A's web link) hosts EIGENSOFT, described as combining the Patterson et al. 2006 methods and Price et al. 2006 EIGENSTRAT correction, with versions 6.1.3–7.2.1 available for download.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/DReichLab/EIG",
+      "finding": "The DReichLab/EIG repository README (B's web link) states 'EIGENSOFT version 9.0.0' and that it implements Patterson et al. 2006 PLoS Genet and Price et al. 2006 Nat Genet (EIGENSTRAT stratification correction), with version history covering 6.1.1 through 9.0.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/DReichLab/EIG (FAQ/contact section)",
+      "finding": "The repository's contact section links to the Harvard EIGENSOFT FAQ (https://www.hsph.harvard.edu/alkes-price/eigensoft-frequently-asked-questions/), connecting B's repository to the same Harvard/Price lab EIGENSOFT documented in A's web link.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version and lists 'Unknown' as author, but the matching name, identical descriptions citing the same two papers, and the cross-linked FAQ leave identity well established."
+  ],
+  "seconds": 19.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.hsph.harvard.edu/alkes-price/software/",
+      "loaded": true,
+      "final": "https://hsph.harvard.edu/research/price-lab/software/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/DReichLab/EIG",
+      "loaded": true,
+      "final": "https://github.com/DReichLab/EIG",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.hsph.harvard.edu/alkes-price/software/",
+      "final": "https://hsph.harvard.edu/research/price-lab/software/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/DReichLab/EIG",
+      "final": "https://github.com/DReichLab/EIG",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13669,
+    "output_tokens": 792
+  }
+}

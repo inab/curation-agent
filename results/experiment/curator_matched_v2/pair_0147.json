@@ -1,0 +1,83 @@
+{
+  "pair_id": "chemsearch/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"Chemical search in SQL\" (registered 2008, maintainer \"susdali\", GPLv2, Oracle/PostgreSQL SQL-based), while record B is the gem-net/chemsearch Flask/RDKit application by Stephen Gaffney and colleagues at Yale (GPL-3.0). Distinct repositories, licenses, technology stacks, maintainers, and eras with no documented relationship — they are different software that share only the name and a broad cheminformatics function.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://chemsearch.sourceforge.io/",
+      "finding": "SourceForge project 'Chemical search in SQL', brought to you by susdali, registered 2008-11-18, last update 2014-07-02, GPLv2 license, SQL on Oracle/PostgreSQL.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gem-net/chemsearch",
+      "finding": "Record B identifies gem-net/chemsearch, a Python/Flask web app powered by RDKit, GPL-3.0, with Google Workspace integration, whose sole contributor is Stephen Gaffney (sggaffney) — matching record B's authors (Gaffney, Smaga, Schepartz, Townsend).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description matches the SourceForge project: database creator/loader plus web application, SMILES/SMARTS substructure, similarity, stereochemistry on Oracle/PostgreSQL.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B license and authors",
+      "finding": "Record B lists GPL-3.0 and Yale authors including stephen.gaffney@yale.edu, matching the GitHub repository's GPLv3 LICENSE and sole contributor sggaffney, but not the SourceForge project's GPLv2/susdali.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No evidence of any documented relationship (e.g., fork, rename, or successor) between the SourceForge chemsearch project and the gem-net/chemsearch repository; the difference is inferred from distinct maintainers, licenses, and technology stacks rather than an explicit cross-reference."
+  ],
+  "seconds": 18.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://chemsearch.sourceforge.io/",
+      "loaded": true,
+      "final": "https://chemsearch.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://chemsearch.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/chemsearch/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/gem-net/chemsearch",
+      "loaded": true,
+      "final": "https://github.com/gem-net/chemsearch",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://chemsearch.sourceforge.io/",
+      "final": "https://chemsearch.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/gem-net/chemsearch",
+      "final": "https://github.com/gem-net/chemsearch",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12086,
+    "output_tokens": 859
+  }
+}

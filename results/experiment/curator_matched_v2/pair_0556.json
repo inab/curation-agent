@@ -1,0 +1,91 @@
+{
+  "pair_id": "methylsig/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation link points to the README in the GitHub repository sartorlab/methylSig, which is exactly the repository listed in record B, and that README explicitly states methylSig is a Bioconductor package with development happening at that GitHub URL. Both records describe an R package for DNA methylation analysis of bisulfite sequencing data under the same name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "A's documentation points to https://github.com/sartorlab/methylSig/blob/master/README.md",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B lists https://github.com/sartorlab/methylSig as the GitHub repository, the same repo as A's documentation link",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sartorlab/methylSig/blob/devel/README.md",
+      "finding": "README confirms 'methylSig is available from Bioconductor' and 'Development happens on GitHub at https://github.com/sartorlab/methylSig', linking the GitHub repo to the Bioconductor methylSig package that B describes",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sartorlab/methylSig/blob/devel/README.md",
+      "finding": "README describes methylSig as a method for testing differential methylation in WGBS/RRBS experiments, matching A's description of an R package for bis-seq/RRBS analysis",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A lists Maureen A. Sartor, matching the 'sartorlab' GitHub organization shared by both records",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The sartorlab.ccmb.med.umich.edu website (record A's primary web link) was inaccessible and could not be verified directly."
+  ],
+  "seconds": 19.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/sartorlab/methylSig/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/sartorlab/methylSig/blob/devel/README.md",
+      "status": 200
+    },
+    {
+      "requested": "http://sartorlab.ccmb.med.umich.edu/node/17",
+      "loaded": true,
+      "final": "https://sartorlab.ccmb.med.umich.edu/node/17",
+      "status": 404
+    },
+    {
+      "requested": "http://sartorlab.ccmb.med.umich.edu/node/17",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sartorlab/methylSig/blob/master/README.md",
+      "final": "https://github.com/sartorlab/methylSig/blob/devel/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sartorlab.ccmb.med.umich.edu/node/17",
+      "final": "https://sartorlab.ccmb.med.umich.edu/node/17",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8994,
+    "output_tokens": 750
+  }
+}

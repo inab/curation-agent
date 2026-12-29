@@ -1,0 +1,75 @@
+{
+  "pair_id": "structure/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a Java framework for 2D molecular visualization by SourceForge user r_apodaca, while record B identifies the STRUCTURE population-genetics program from the Pritchard Lab at Stanford; despite the shared name, functionality, authors, and distribution channels are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/structure",
+      "finding": "Record A's repository is a Java molecular-visualization framework maintained by SourceForge user r_apodaca, last updated 2013, LGPL licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://web.stanford.edu/group/pritchardlab/structure.html",
+      "finding": "Record B's software is the Pritchard Lab STRUCTURE program for analyzing multi-locus genotype data to infer population structure, written by Pritchard, Stephens, Donnelly, Falush, Hubisz and others.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B descriptions and URLs",
+      "finding": "A's description (2D molecular visualization in Java based on Octet) and web link (depth-first.com) share nothing with B's description (population structure from genotype data) and Stanford links; no overlap in authors, licenses, or repositories.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://web.stanford.edu/group/pritchardlab/structure.html",
+      "loaded": true,
+      "final": "https://web.stanford.edu/group/pritchardlab/structure.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/structure",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/structure",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/structure",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/structure/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://web.stanford.edu/group/pritchardlab/structure.html",
+      "final": "https://web.stanford.edu/group/pritchardlab/structure.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/structure",
+      "final": "https://sourceforge.net/projects/structure",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8485,
+    "output_tokens": 545
+  }
+}

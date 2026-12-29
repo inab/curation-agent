@@ -1,0 +1,83 @@
+{
+  "pair_id": "tssv/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's description is verbatim the README text of the GitHub repository jfjlaros/tssv cited by record B, and both records identify a program named tssv doing targeted characterisation of short structural variation; A's documentation link on git.lumc.nl (j.f.j.laros/tssv, the LUMC-hosted precursor of the same author's project) is consistent with the same software lineage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Description field",
+      "finding": "A describes tssv as a 'Program that does targeted characterisation of short structural variation. It can be used for STR analysis, or any other type of targeted analysis. It characterises any variation between a set of user-defined markers.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jfjlaros/tssv",
+      "finding": "The GitHub repository README states 'TSSV is a program that does targeted characterisation of short structural variation. It can be used for STR analysis, or any other type of targeted analysis. It characterises any variation between a set of user-defined markers.' — an exact match to record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Web/Repository fields",
+      "finding": "B identifies the software as jfjlaros/tssv on GitHub, MIT-licensed, with versions v1.0.0–v1.1.2 and authors Jeroen F.J. Laros and Redmar van den Berg.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/tssv/README.html",
+      "finding": "The Bioconda recipe page for tssv states 'Targeted characterisation of short structural variation.' with homepage j fjlaros/tssv, confirming the package matches the GitHub project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A, Documentation field",
+      "finding": "A links to https://git.lumc.nl/j.f.j.laros/tssv/blob/master/README.md, an LUMC-hosted repository by the same author (j.f.j.laros = Jeroen F.J. Laros, also listed as a B author), indicating the same project at an earlier hosting location.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The LUMC GitLab link in record A could not be opened to directly verify the old repository, but the verbatim description match and shared author/repository name make the identity well-supported."
+  ],
+  "seconds": 70.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jfjlaros/tssv",
+      "loaded": true,
+      "final": "https://github.com/jfjlaros/tssv",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/tssv/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/tssv/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jfjlaros/tssv",
+      "final": "https://github.com/jfjlaros/tssv",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/tssv/README.html",
+      "final": "https://bioconda.github.io/recipes/tssv/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8896,
+    "output_tokens": 946
+  }
+}

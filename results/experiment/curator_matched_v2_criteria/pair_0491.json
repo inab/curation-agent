@@ -1,0 +1,85 @@
+{
+  "pair_id": "lipidwrapper/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe LipidWrapper, a tool by Jacob Durrant in Rommie E. Amaro's lab (UCSD) for building lipid-bilayer models of arbitrary/curved geometry. Record A's SourceForge project (owned by \"jdurrant\") explicitly credits both Durrant and the Amaro lab, matching the authors and description in record B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "SourceForge project page for lipidwrapper",
+      "finding": "Description states 'LipidWrapper, written by Jacob Durrant in the lab of Rommie E. Amaro, is capable of creating curved membrane models...'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/lipidwrapper",
+      "finding": "Project page: 'Create lipid-bilayer models of arbitrary geometry', brought to you by jdurrant; web site link is the same nbcr.net page listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description/authors",
+      "finding": "bio.tools record describes 'An Algorithm for Generating Large-Scale Membranes Models of Arbitrary Geometry' with author Rommie E. Amaro (UCSD), matching the SourceForge tool's purpose and lab.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools web/documentation links (rocce-vm0.ucsd.edu) and the nbcr.net page were not directly verifiable (dead/unavailable pages), but the shared name, author, purpose and hosting institution provide sufficient match."
+  ],
+  "criterion": 2,
+  "seconds": 23.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/"
+    },
+    {
+      "requested": "http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lipidwrapper",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/lipidwrapper",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lipidwrapper",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/lipidwrapper/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://rocce-vm0.ucsd.edu/data/sw/hosted/lipidwrapper/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/lipidwrapper",
+      "final": "https://sourceforge.net/projects/lipidwrapper",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6851,
+    "output_tokens": 568
+  }
+}

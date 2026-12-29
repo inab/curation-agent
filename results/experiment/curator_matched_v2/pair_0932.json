@@ -1,0 +1,71 @@
+{
+  "pair_id": "snpsandgo/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the SNPs&GO server from the University of Bologna (biocomp.unibo.it): identical names/labels (\"SNPs and GO\"), the same distinctive description text (\"prediction of single point protein mutations likely to be involved in the insurgence of diseases in humans\"), and web links that resolve to the same live server page.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A 'Description' field",
+      "finding": "A's description text is verbatim contained in B's description, confirming shared descriptive content.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://snps-and-go.biocomp.unibo.it/snps-and-go/index.html (A) and https://snps-and-go.biocomp.unibo.it/snps-and-go/ (B)",
+      "finding": "Both URLs serve the identical SNPs&GO server homepage ('Predicting Human Disease-related Mutations in Proteins with Functional Annotations') hosted at biocomp.unibo.it.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B 'Labels' fields",
+      "finding": "Both records carry the label 'SNPs and GO', the same server name.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks version and author information, so a version-level correspondence cannot be confirmed; identity is established at the software-entity level."
+  ],
+  "seconds": 9.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://snps-and-go.biocomp.unibo.it/snps-and-go/",
+      "loaded": true,
+      "final": "https://snps-and-go.biocomp.unibo.it/snps-and-go/",
+      "status": 200
+    },
+    {
+      "requested": "http://snps-and-go.biocomp.unibo.it/snps-and-go/index.html",
+      "loaded": true,
+      "final": "https://snps-and-go.biocomp.unibo.it/snps-and-go/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://snps-and-go.biocomp.unibo.it/snps-and-go/",
+      "final": "https://snps-and-go.biocomp.unibo.it/snps-and-go/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://snps-and-go.biocomp.unibo.it/snps-and-go/index.html",
+      "final": "https://snps-and-go.biocomp.unibo.it/snps-and-go/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4328,
+    "output_tokens": 449
+  }
+}

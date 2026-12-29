@@ -1,0 +1,76 @@
+{
+  "pair_id": "wattos/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge record explicitly points to the Google Code project (code.google.com/p/wattos) as the project's current location, and both records carry identical descriptions and name (Wattos, Java programs for structural biology and NMR spectroscopy, PDB/BMRB data). This is the same software hosted in two places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/wattos",
+      "finding": "SourceForge page states 'As of 2008-05-15, this project can be found here' linking to http://code.google.com/p/wattos/",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/wattos/",
+      "finding": "Google Code project 'wattos' has the identical description: collection of Java programs for Structural Biology and NMR Spectroscopy, PDB and BMRB",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description / B Description",
+      "finding": "Both records describe 'Wattos', a collection of mostly Java programs for structural biology and NMR spectroscopy analyzing PDB/BMRB data",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://code.google.com/archive/p/wattos/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/wattos/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/wattos",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/wattos",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/wattos",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/wattos/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://code.google.com/archive/p/wattos/",
+      "final": "https://code.google.com/archive/p/wattos/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/wattos",
+      "final": "https://sourceforge.net/projects/wattos",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6924,
+    "output_tokens": 438
+  }
+}

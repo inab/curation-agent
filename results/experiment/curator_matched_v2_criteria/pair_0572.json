@@ -1,0 +1,58 @@
+{
+  "pair_id": "mirureader/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) directly lists https://github.com/phglab/MIRUReader as the tool's website, and the GitHub README confirms MIRUReader performs in-silico 24-locus MIRu-VNTR typing for MTBC from long reads and assembled genomes — matching both records' descriptions. The Galaxy record (B) is a wrapper for the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "bio.tools record points to https://github.com/phglab/MIRUReader",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phglab/MIRUReader README",
+      "finding": "Repo description 'In-silico MIRU-VNTR typing using long reads'; README states it identifies 24-locus MIRU-VNTR for MTBC from ONT/PacBio reads and also works on assembled genomes",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Galaxy record describes MIRUReader performing in-silico MIRU-VNTR typing using assembled genomes, consistent with the GitHub tool's functionality",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks an explicit repository URL, but its name, purpose and version align with the same tool"
+  ],
+  "criterion": 2,
+  "seconds": 10.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/phglab/MIRUReader",
+      "loaded": true,
+      "final": "https://github.com/phglab/MIRUReader",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phglab/MIRUReader",
+      "final": "https://github.com/phglab/MIRUReader",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6397,
+    "output_tokens": 509
+  }
+}

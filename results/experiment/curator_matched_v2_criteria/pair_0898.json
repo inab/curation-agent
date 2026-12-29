@@ -1,0 +1,62 @@
+{
+  "pair_id": "seurat/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Java somatic-mutation and allelic-imbalance tool for paired tumor/normal data (moved to a Google Sites page), while record B is the Satija lab R package for single-cell RNA-seq QC and analysis. The two tools share the name \"seurat\" but have unrelated purposes, authors, languages and hosting, so they are distinct projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's Seurat is an sequence analysis program for somatic mutation and allelic imbalance discovery in paired tumor and normal genome and transcriptome data",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B's Seurat is an R package for QC, analysis and exploration of single-cell RNA-seq data, hosted by the Satija lab at satijalab.org/seurat",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/seurat",
+      "finding": "The SourceForge project is written in Java, last updated 2013, by maintainer 'antoy', and redirects to https://sites.google.com/site/seuratsomatic/ — no relation to the Satija lab single-cell package",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 9.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/seurat",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/seurat",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/seurat",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/seurat/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/seurat",
+      "final": "https://sourceforge.net/projects/seurat",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8212,
+    "output_tokens": 475
+  }
+}

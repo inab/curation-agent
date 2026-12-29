@@ -1,0 +1,84 @@
+{
+  "pair_id": "age/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Alexej Abyzov's AGE aligner for sequences with structural variants: record A's Gerstein lab page hosts the AGE downloads under a CC BY-NC license, and record B's GitHub repo (a fork of abyzovlab/AGE, committed by abyzov) contains the identical README describing the same SV-alignment tool and author. B is a packaging (bioconda recipe) distribution of the same AGE software shown in A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://sv.gersteinlab.org/age (redirects to http://archive2.gersteinlab.org/proj/sv/age/)",
+      "finding": "AGE download page for the SV-alignment tool under Creative Commons Attribution-NonCommercial license, consistent with A's license field and A's description",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marghoob/AGE",
+      "finding": "README describes 'Software AGE implements optimal algorithms for aligning genomic sequences with structural variations', citing Bioinformatics 2011;27(5):595-603 by A. Abyzov, matching record A's description of the same tool",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marghoob/AGE",
+      "finding": "Repo is forked from abyzovlab/AGE with first commit by user 'abyzov', tying record B's author 'abyzovlab' (Alexej Abyzov, abyzov.alexej@mayo.edu) to record A's author Abyzov Alexej (Abyzov.Alexej@mayo.edu)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description; Record B description",
+      "finding": "Descriptions are near-verbatim identical: 'algorithm for optimal alignment of sequences with SVs'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license; https://github.com/marghoob/AGE/blob/master/license.rtf and record B license",
+      "finding": "Both records carry Creative Commons-style licenses (CC-BY-NC-4.0 vs CCPL), consistent with the same underlying software",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bioconda recipe name 'age-metasv' suggests this is the AGE distribution packaged for use with MetaSV, but this is a distribution channel difference rather than a distinct software entity",
+    "Record A lists no version while record B is version 2015.01.29.3; version information in A is missing, so exact version correspondence cannot be confirmed"
+  ],
+  "seconds": 23.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marghoob/AGE",
+      "loaded": true,
+      "final": "https://github.com/marghoob/AGE",
+      "status": 200
+    },
+    {
+      "requested": "http://sv.gersteinlab.org/age",
+      "loaded": true,
+      "final": "http://archive2.gersteinlab.org/proj/sv/age/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marghoob/AGE",
+      "final": "https://github.com/marghoob/AGE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sv.gersteinlab.org/age",
+      "final": "http://archive2.gersteinlab.org/proj/sv/age/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16280,
+    "output_tokens": 1088
+  }
+}

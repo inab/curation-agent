@@ -1,0 +1,102 @@
+{
+  "pair_id": "cassis/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe distinct software that happens to share the name \"cassis\": A is a secondary-metabolite gene cluster prediction tool from the Leibniz-HKI group (Shelest; sbi.hki-jena.de), while B is a genomic rearrangement breakpoint detection package (Lemaitre et al. 2008; pbil.univ-lyon1.fr), confirmed by the bioconda recipe page.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A describes 'Cluster assignment by islands of sites', a tool to predict secondary metabolite gene clusters around an anchor gene, hosted at sbi.hki-jena.de with author Ekaterina Shelest.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/cassis/README.html",
+      "finding": "The bioconda recipe page for cassis confirms B's identity: 'Detection of genomic rearrangement breakpoints', homepage http://pbil.univ-lyon1.fr/software/Cassis/, GPL3, version 0.0.20120106, citing Lemaitre et al. 2008.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B publication/description",
+      "finding": "A's author (Shelest, Leibniz-HKI) and function (SM gene cluster prediction) match none of B's authors (Lemaitre et al.) or function (breakpoint detection).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "https://sbi.hki-jena.de/cassis/ and http://pbil.univ-lyon1.fr/software/Cassis/ were inaccessible, so B's upstream homepage could not be directly inspected.",
+    "A's project page could not be retrieved to directly confirm its scope beyond the supplied biotools metadata."
+  ],
+  "seconds": 16.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/cassis/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/cassis/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sbi.hki-jena.de/cassis/",
+      "loaded": true,
+      "final": "https://sbi.hki-jena.de/cassis/",
+      "status": 403
+    },
+    {
+      "requested": "https://sbi.hki-jena.de/cassis/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://pbil.univ-lyon1.fr/software/Cassis/",
+      "loaded": true,
+      "final": "http://pbil.univ-lyon1.fr/software/Cassis/",
+      "status": 404
+    },
+    {
+      "requested": "http://pbil.univ-lyon1.fr/software/Cassis/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/cassis/README.html",
+      "final": "https://bioconda.github.io/recipes/cassis/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sbi.hki-jena.de/cassis/",
+      "final": "https://sbi.hki-jena.de/cassis/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://pbil.univ-lyon1.fr/software/Cassis/",
+      "final": "http://pbil.univ-lyon1.fr/software/Cassis/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 7970,
+    "output_tokens": 726
+  }
+}

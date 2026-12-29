@@ -1,0 +1,86 @@
+{
+  "pair_id": "easycluster/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The SourceForge EasyCluster is a Java protein-sequences clustering tool maintained by \"ahmed\", whereas the bio.tools EasyCluster is Picardi's Python program for clustering ESTs/FL-cDNAs against genomic sequences — different codebases, authors and purposes despite the shared name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/easycluster",
+      "finding": "SourceForge project EasyCluster: a simple protein sequences clustering tool written in Java, brought by user 'ahmed', last updated 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B (biotools)",
+      "finding": "bio.tools EasyCluster: a Python program by Ernesto Picardi (University of Bari) that creates gene-oriented clusters of ESTs/FL-cDNAs given a genomic sequence.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://srv00.recas.ba.infn.it/easycluster/",
+      "finding": "Project website for record B is unreachable, so no cross-reference to the SourceForge project could be checked.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The bio.tools project web site (srv00.recas.ba.infn.it/easycluster/) is unavailable, preventing direct confirmation of an independent project site, but the descriptive, language, and authorship evidence is sufficient."
+  ],
+  "criterion": 1,
+  "seconds": 12.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/easycluster",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/easycluster",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/easycluster",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/easycluster/",
+      "status": 200
+    },
+    {
+      "requested": "http://srv00.recas.ba.infn.it/easycluster/",
+      "loaded": true,
+      "final": "https://rediportal.cloud.ba.infn.it/easycluster/",
+      "status": 404
+    },
+    {
+      "requested": "http://srv00.recas.ba.infn.it/easycluster/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/easycluster",
+      "final": "https://sourceforge.net/projects/easycluster",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://srv00.recas.ba.infn.it/easycluster/",
+      "final": "https://rediportal.cloud.ba.infn.it/easycluster/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6039,
+    "output_tokens": 519
+  }
+}

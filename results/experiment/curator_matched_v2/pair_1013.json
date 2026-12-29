@@ -1,0 +1,75 @@
+{
+  "pair_id": "taxor/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Taxor software: A's linked bioconda taxor recipe page lists the GitHub repo https://github.com/JensUweUlrich/Taxor (Jens-Uwe Ulrich) as its homepage, which is exactly B's web/repository, and both share the same author and description.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/taxor/README.html",
+      "finding": "The bioconda taxor recipe page (linked as A's web and B's documentation) lists its homepage as JensUweUlrich/Taxor, i.e. https://github.com/JensUweUlrich/Taxor, which is B's repository — directly connecting A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/JensUweUlrich/Taxor",
+      "finding": "The GitHub repo README describes Taxor as 'Fast and space-efficient taxonomic classification of long reads' with hierarchical interleaved XOR filters and an EM-based read reassignment algorithm, matching the descriptions in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records list Jens-Uwe Ulrich (jens-uwe.ulrich@hpi.de) as author, and the GitHub repo's sole contributor is Jens-Uwe Ulrich.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/taxor/README.html",
+      "finding": "Bioconda taxor versions (0.1.1 through 0.2.1) match the versions listed in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 59.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/taxor/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/taxor/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/JensUweUlrich/Taxor",
+      "loaded": true,
+      "final": "https://github.com/JensUweUlrich/Taxor",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/taxor/README.html",
+      "final": "https://bioconda.github.io/recipes/taxor/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/JensUweUlrich/Taxor",
+      "final": "https://github.com/JensUweUlrich/Taxor",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16053,
+    "output_tokens": 724
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "pair_id": "fastqsplitter/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Scala-based biopet/fastqsplitter (v0.1, BIOPET tool suite), while record B's bioconda recipe packages the distinct Python project LUMC/fastqsplitter (v1.2.0, distributed on PyPI). They share the name and general function, but are separate codebases in different languages with no documented identity link.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/biopet/fastqsplitter",
+      "finding": "biopet/fastqsplitter is written 100% in Scala, is part of the BIOPET tool suite developed at LUMC by the SASC team, with release v0.1 and contributors Peter van 't Hof, Ruben Vorderman, and Davy Cats. This identifies record A's software.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LUMC/fastqsplitter",
+      "finding": "LUMC/fastqsplitter is a separate repository written 100% in Python, with contributors Ruben Vorderman and Sander Bollen, installable via pip/conda. This identifies record B's software; no reference to the biopet Scala tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fastqsplitter/README.html",
+      "finding": "The bioconda recipe 'fastqsplitter' (versions up to 1.2.0) has homepage LUMC/fastqsplitter, matching record B's repository and version 1.2.0, and pointing to the PyPI source distribution.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download field",
+      "finding": "Record B's download URL (pypi.io/packages/source/f/fastqsplitter/fastqsplitter-1.2.0.tar.gz) and PyPI-based distribution tie it to the Python package, not the Scala GitHub release v0.1 of record A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/biopet/fastqsplitter vs https://github.com/LUMC/fastqsplitter",
+      "finding": "Both projects share the same name, MIT license, overlapping purpose (splitting FASTQ files evenly) and one overlapping contributor (Ruben Vorderman), consistent with two related but separate implementations.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both projects share the name 'fastqsplitter' and overlapping authorship (Ruben Vorderman contributed to both repositories), so the Python tool could be a conceptual successor/rewrite of the Scala tool, but no documented link between the two repositories was found; the two records therefore describe distinct software entities."
+  ],
+  "seconds": 36.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/LUMC/fastqsplitter",
+      "loaded": true,
+      "final": "https://github.com/LUMC/fastqsplitter",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/fastqsplitter/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fastqsplitter/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/biopet/fastqsplitter/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/biopet/fastqsplitter/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/biopet/fastqsplitter/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/biopet/fastqsplitter",
+      "loaded": true,
+      "final": "https://github.com/biopet/fastqsplitter",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LUMC/fastqsplitter",
+      "final": "https://github.com/LUMC/fastqsplitter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fastqsplitter/README.html",
+      "final": "https://bioconda.github.io/recipes/fastqsplitter/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/biopet/fastqsplitter/blob/main/README.md",
+      "final": "https://github.com/biopet/fastqsplitter/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/biopet/fastqsplitter",
+      "final": "https://github.com/biopet/fastqsplitter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 18373,
+    "output_tokens": 1741
+  }
+}

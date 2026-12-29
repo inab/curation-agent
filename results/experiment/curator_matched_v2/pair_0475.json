@@ -1,0 +1,77 @@
+{
+  "pair_id": "kmc/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the k-mer counting utility KMC from the REFRESH Bioinformatics Group at Silesian University of Technology: record A's website is the REFRESH group page, while the GitHub repository in record B explicitly states KMC is a REFRESH group project, and record B lists Sebastian Deorowicz (sebastian.deorowicz@polsl.pl), the same author/email recorded in A. The Bioconda recipe for record B also links to bio.tools:kmc with the identical description used in A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/refresh-bio/kmc (README)",
+      "finding": "The repository describes KMC, a disk-based k-mer counting program, and states 'KMC is one of many projects developed by REFRESH Bioinformatics Group', connecting record B to the REFRESH group site used as record A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B author list",
+      "finding": "Record B includes Sebastian Deorowicz (sebastian.deorowicz@polsl.pl), the same person/email recorded as the author in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/kmc/README.html",
+      "finding": "The Bioconda recipe for the kmc package (record B's distribution channel) links to bio.tools:kmc and repeats the description 'KMC is a utility designed for counting k-mers', matching record A's description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. record B description and GitHub README",
+      "finding": "Both records describe the same functionality: counting k-mers in sequencing reads, with record B adding 'filtering of reads' consistent with kmc_tools in the same software suite.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's original website (sun.aei.polsl.pl/REFRESH) was not directly fetched; the connection was established via the GitHub README's REFRESH group attribution and shared author instead."
+  ],
+  "seconds": 19.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/refresh-bio/kmc",
+      "loaded": true,
+      "final": "https://github.com/refresh-bio/kmc",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/kmc/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/kmc/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/refresh-bio/kmc",
+      "final": "https://github.com/refresh-bio/kmc",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/kmc/README.html",
+      "final": "https://bioconda.github.io/recipes/kmc/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12315,
+    "output_tokens": 815
+  }
+}

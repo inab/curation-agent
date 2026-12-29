@@ -1,0 +1,75 @@
+{
+  "pair_id": "ara/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies ARA-CNN, a Python Bayesian deep learning model for histopathological image classification (github.com/animgoeth/ARA-CNN, MIT license), while record B identifies ARA (Automated Record Analysis), a Perl pipeline for exploring NCBI SRA sequence datasets (github.com/maurya-anand/ARA, GPL-3.0). These are distinct software projects that merely share the \"ARA\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field / github.com/animgoeth/ARA-CNN",
+      "finding": "Record A points to animgoeth/ARA-CNN, a Python implementation of a Bayesian deep learning model (ARA-CNN) for histopathological image classification, MIT licensed, authored by Ewa Szczurek's group.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/maurya-anand/ARA",
+      "finding": "Record B points to maurya-anand/ARA, 'ARA (Automated Record Analysis) : An automatic pipeline for exploration of SRA datasets with sequences as a query' — a Perl pipeline for nucleic acid sequence data, GPL-3.0, citing a GigaScience 2023 paper.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors vs. Record A author",
+      "finding": "Record A and B have entirely different author sets (Ewa Szczurek vs. Anand Maurya, Wojciech Karlowski, Maciej Szymanski) and conflicting licenses (MIT vs. GPL-3.0).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A labels/description vs. Record B EDAM datatypes",
+      "finding": "A's domain is histopathological image classification; B's domain is nucleic acid sequence from NCBI SRA — different functionality and data types.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/maurya-anand/ARA",
+      "loaded": true,
+      "final": "https://github.com/maurya-anand/ARA",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/animgoeth/ARA-CNN",
+      "loaded": true,
+      "final": "https://github.com/animgoeth/ARA-CNN",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/maurya-anand/ARA",
+      "final": "https://github.com/maurya-anand/ARA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/animgoeth/ARA-CNN",
+      "final": "https://github.com/animgoeth/ARA-CNN",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15027,
+    "output_tokens": 667
+  }
+}

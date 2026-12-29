@@ -1,0 +1,71 @@
+{
+  "pair_id": "arboreto/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation site (arboreto.readthedocs.io) explicitly links to github.com/tmoerman/arboreto as its source code, and that repository links back to the same readthedocs site; both records describe the same GRN-inference library (GRNBoost2/GENIE3, Dask-based, BSD-3-Clause) at different versions. The connection is directly documented via mutual cross-links.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://arboreto.readthedocs.io/",
+      "finding": "A's documentation site lists 'Source code at Github' pointing to github.com/tmoerman/arboreto, and mirrors B's repository content (GRNBoost2/GENIE3 algorithms, Dask scheduler, BSD 3-Clause License, Thomas Moerman copyright).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tmoerman/arboreto",
+      "finding": "The repository that B identifies links back to arboreto.readthedocs.io as its documentation and describes the same library ('A scalable python-based framework for gene regulatory network inference using tree-based ensemble regressors', distributed via Bioconda and PyPI).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name/license/version fields",
+      "finding": "Both records use the name 'arboreto', the BSD-3-Clause license, and versions 0.1.5 (A) vs 0.1.6 (B) of the same package — a version difference alone does not distinguish entities.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Author lists differ (A: Stein Aerts; B: Chris Flerin, Thomas Moerman, et al.); the readthedocs/GitHub content shows Thomas Moerman as lead and Aerts as SCENIC co-author, so A's author field likely reflects the aertslab affiliation rather than a distinct software project."
+  ],
+  "seconds": 16.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://arboreto.readthedocs.io/",
+      "loaded": true,
+      "final": "https://arboreto.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/tmoerman/arboreto",
+      "loaded": true,
+      "final": "https://github.com/tmoerman/arboreto",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://arboreto.readthedocs.io/",
+      "final": "https://arboreto.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/tmoerman/arboreto",
+      "final": "https://github.com/tmoerman/arboreto",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10100,
+    "output_tokens": 685
+  }
+}

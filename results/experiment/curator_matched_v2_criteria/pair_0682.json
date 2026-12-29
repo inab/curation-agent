@@ -1,0 +1,56 @@
+{
+  "pair_id": "pegs/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PEGS (Peak-set Enrichment of Gene-Sets) with the same authors, and the documentation page linked from record A (pegs.readthedocs.io) shows the same version history (through 0.6.6) as the Bioconda package in record B. Record A's readthedocs documentation is the same tool as the fls-bioinformatics-core/pegs GitHub/Bioconda distribution.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A / B author lists",
+      "finding": "Identical author sets (Mudassar Iqbal, A. Louise Hunter, Shen-hsi Yang, Andrew D. Sharrocks, Peter Briggs) and identical tool name and acronym PEGS.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pegs.readthedocs.io/en/latest/",
+      "finding": "The readthedocs page (record A's web link) documents PEGS with a version history through 0.6.6 (2023-12-07), matching the Bioconda versions listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both descriptions match: Peak-set Enrichment of Gene-Sets for calculating gene cluster enrichments from peak data at different genomic distances.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pegs.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://pegs.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pegs.readthedocs.io/en/latest/",
+      "final": "https://pegs.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7720,
+    "output_tokens": 481
+  }
+}

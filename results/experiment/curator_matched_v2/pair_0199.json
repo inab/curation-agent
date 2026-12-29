@@ -1,0 +1,55 @@
+{
+  "pair_id": "crosscontaminationbarcodefilter/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same Galaxy tool in the IUC tools repository: A's web URL and B's documentation link resolve to the same .shed.yml, whose name is \"crosscontamination_barcode_filter\" and whose long description matches A's description verbatim. A's name variant \"cross-contamination_barcode_filter\" is a minor naming difference, not a distinct tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-iuc/blob/main/tools/crosscontamination_barcode_filter/.shed.yml",
+      "finding": "The .shed.yml declares name: crosscontamination_barcode_filter, owner: iuc, and a long_description matching record A's description word-for-word; it is the repository A's web URL and B's documentation link both point to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web URL and Record B documentation link",
+      "finding": "Both records reference the same GitHub location in galaxyproject/tools-iuc, tools/crosscontamination_barcode_filter.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-iuc/blob/main/tools/crosscontamination_barcode_filter/.shed.yml",
+      "finding": "The repository also contains crosscontamination_barcode_filter.xml, the Galaxy tool wrapper for this tool, confirming a single Galaxy tool entity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-iuc/blob/main/tools/crosscontamination_barcode_filter/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-iuc/blob/main/tools/crosscontamination_barcode_filter/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-iuc/blob/main/tools/crosscontamination_barcode_filter/.shed.yml",
+      "final": "https://github.com/galaxyproject/tools-iuc/blob/main/tools/crosscontamination_barcode_filter/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3821,
+    "output_tokens": 506
+  }
+}

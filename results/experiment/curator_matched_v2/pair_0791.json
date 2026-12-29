@@ -1,0 +1,77 @@
+{
+  "pair_id": "quasr/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A identifies QUASR, a standalone Python3/Java NGS pipeline hosted on SourceForge (GPLv3), while B identifies QuasR, an R/Bioconductor package for short-read quantification developed by the FMI computational biology group (GPL-2) — distinct projects sharing only a similar name and the NGS domain.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/quasr",
+      "finding": "Record A's project is a Python3 (v6.X) / Java (v7.X) lightweight NGS pipeline for viral data hosted on SourceForge, last updated 2013, GPLv3, maintainer sw10.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/QuasR.html",
+      "finding": "Record B's entity is QuasR, an R package in Bioconductor since 2.12, authors Lerch, Smith, Soneson, Gaidatzis, Stadler (FMI), GPL-2, with its own GitHub repo (fmicompbio/QuasR) and publication (Gaidatzis et al. 2015, Bioinformatics).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B fields",
+      "finding": "No shared authors, repositories, versions, or distribution channels between the two records; A is SourceForge-hosted Python/Java, B is Bioconductor/GitHub R, with disjoint version and license information (GPLv3 vs GPL-2).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The similar-sounding names (QUASR vs QuasR) cause the potential confusion, but no overlap in authors, code, or history was found linking the two projects."
+  ],
+  "seconds": 17.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/quasr",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/quasr",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/quasr",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/quasr/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/QuasR.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/QuasR.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/quasr",
+      "final": "https://sourceforge.net/projects/quasr",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/QuasR.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/QuasR.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14378,
+    "output_tokens": 736
+  }
+}

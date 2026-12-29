@@ -1,0 +1,80 @@
+{
+  "pair_id": "myrimatch/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the MyriMatch MS/MS peptide-identification search engine: A is the bio.tools record for the Vanderbilt MSRC MyriMatch source distribution, and B is a Galaxy Tool Shed wrapper that explicitly runs Myrimatch (\"Performs protein identification via database search using MyriMatch\"), sharing the name, description function, and labels. The connection is corroborated by B's Galaxy page citing the MyriMatch defining publication (Tabb et al. 2007), matching A's tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fmyrimatch%2Fmyrimatch%2F3.0.11579.0",
+      "finding": "The Galaxy tool is named MyriMatch ('Identify peptides in tandem mass spectra'), states it 'Performs protein identification via database search using MyriMatch', and cites Tabb, D. L., et al. (2007), the defining MyriMatch publication — the same MS/MS search engine described in record A ('Another free MS/MS search engine').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A labels/name vs Record B labels/name",
+      "finding": "Both records use the names/aliases 'myrimatch' and 'MyriMatch', and both describe peptide identification from tandem mass spectra.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fmyrimatch%2Fmyrimatch%2F3.0.11579.0",
+      "finding": "The Galaxy tool's version (3.0.11579.0) and its dependency on 'bumbershoot' (version 3_0_11579) place it within the Bumbershoot distribution that packages MyriMatch 3.x, consistent with record A's Vanderbilt MSRC MyriMatch source.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Vanderbilt MSRC MyriMatch source page linked in record A is no longer accessible, so A's upstream website could not be inspected directly.",
+    "Record A is a bio.tools entry while record B is a Galaxy Tool Shed wrapper; identity rests on the shared name, function, version lineage, and the Galaxy tool's explicit citation of the MyriMatch publication."
+  ],
+  "seconds": 29.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fmyrimatch%2Fmyrimatch%2F3.0.11579.0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fmyrimatch%2Fmyrimatch%2F3.0.11579.0",
+      "status": 200
+    },
+    {
+      "requested": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "loaded": true,
+      "final": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "status": 404
+    },
+    {
+      "requested": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fmyrimatch%2Fmyrimatch%2F3.0.11579.0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fmyrimatch%2Fmyrimatch%2F3.0.11579.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "final": "https://medschool.vanderbilt.edu/msrc-bioinformatics/myrimatch-source",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8319,
+    "output_tokens": 1163
+  }
+}

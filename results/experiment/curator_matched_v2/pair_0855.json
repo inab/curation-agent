@@ -1,0 +1,106 @@
+{
+  "pair_id": "sailfish/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Sailfish alignment-free isoform quantification tool by Patro, Mount, and Kingsford (confirmed by the CMU/Lane Center project page and readthedocs documentation). Record B is the Galaxy toolshed wrapper \"sailfish\" by bgruening (v0.10.1.1) described as \"Transcript quantification from RNA-seq data\" — matching Sailfish's name, function, and version numbering — i.e., a Galaxy distribution of the same upstream Sailfish software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "finding": "Project page confirms Sailfish is an alignment-free tool for estimating isoform abundances from RNA-seq reads, developed by Rob Patro, Stephen Mount, and Carl Kingsford; this identifies record A's software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sailfish.readthedocs.io/en/master/",
+      "finding": "Sailfish documentation on readthedocs, matching record A's documentation link; the tool's function is transcript/isoform quantification from RNA-seq.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and name",
+      "finding": "Record B is named 'sailfish' and is described as 'Transcript quantification from RNA-seq data', matching record A's Sailfish's distinctive name and function; version 0.10.1.1 is consistent with Sailfish's version history.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field (toolshed.g2.bx.psu.edu/repos/bgruening/sailfish)",
+      "finding": "Record B is a Galaxy toolshed wrapper of sailfish maintained by bgruening, a distribution of the same upstream Sailfish software rather than a distinct tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed/usegalaxy.eu page for record B could not be retrieved, so the wrapper's upstream software could not be directly verified from the source itself."
+  ],
+  "seconds": 41.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "loaded": true,
+      "final": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "status": 200
+    },
+    {
+      "requested": "http://sailfish.readthedocs.io/en/master/",
+      "loaded": true,
+      "final": "https://sailfish.readthedocs.io/en/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "final": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sailfish.readthedocs.io/en/master/",
+      "final": "https://sailfish.readthedocs.io/en/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tools.wrapped%2Ctoolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tools.wrapped,toolshed.g2.bx.psu.edu/repos/bgruening/sailfish/sailfish/0.10.1.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tools.wrapped,tool.wrapped",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tools.wrapped,tool.wrapped",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tools.wrapped,toolshed.g2.bx.psu.edu/repos/bgruening/sailfish/sailfish/0.10.1.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu/repos/bgruening/sailfish/sailfish/0.10.1.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 9,
+    "tool_calls": 9,
+    "input_tokens": 28955,
+    "output_tokens": 2267
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "pair_id": "tefinder/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "A can be firmly identified as the URGI TE_finder suite (release 2.x, REPET/URGI-Anagen), but B (a Galaxy toolshed wrapper \"te_finder\" v1.0.1+galaxy1) offers only a matching name, a broad TE-related description and a version string that does not correspond to any URGI TE_finder release (all 2.x), so shared identity cannot be established from the permitted evidence.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, version, web, download)",
+      "finding": "A is bioconda package 'tefinder' version 2.32, download a te_finder_light-2.32 tarball from URGI and points to the URGI-Anagen forge repos.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "finding": "The bioconda packages tefinder 2.32 has homepage https://forge.inrae.fr/urgi/urgi-anagen/te_finder, license CeCILL, and depends on blast.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder (project pages, tags and branches)",
+      "finding": "The URGI-Anagen TE_finder repos is 'a suite of C++ programs developed for transposable element search and their annotation in large eukaryotic genome sequences', with tags 2.27 through release-2.34.2 (no 1.0.x tags).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (galaxy_metadata/tool",
+      "finding": "B is a Galaxy tools entry named te_finder versions 1.0.1+galaxy1, description 'Transposable element insertions finder', with no URL, repository, authors or other links connecting it to URGI/forge.inrae.fr.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tags",
+      "finding": "URGI TE_finder's released versions are 2.27, 2.28, 2.29, 2.31, 2.31.1, 2.33, 2.34, 2.34.1, 2.34.2 — there is no 1.0.1 releases, so B's versions does not match URGI's version history.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "B's Galaxy Tool Shed entry could not be inspected because B provides no URL and search/URL constructions are not permitted, so the upstream identity of the te_finder 1.0.1 wrapper is unverified.",
+    "The URGI forge pages did not render repository files (README/CHANGELOG contents), so descriptions and version history beyond tags/branches were only partially verified.",
+    "It remains possible that B is a Galaxy wrappers around the URGI TE_finder with an independent wrapper version (the '+galaxy1' suffix convention does not guarantee the upstream versions numbering matches), or that it wraps an unrelated tool also called te_finder/TEfinder."
+  ],
+  "seconds": 1315.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://forgemia.inra.fr/urgi-anagen/te_finder",
+      "loaded": true,
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder",
+      "status": 200
+    },
+    {
+      "requested": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tags",
+      "loaded": true,
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tags",
+      "status": 200
+    },
+    {
+      "requested": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/blob/master/CHANGELOG",
+      "loaded": true,
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/blob/master/CHANGELOG",
+      "status": 200
+    },
+    {
+      "requested": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tree/master",
+      "loaded": true,
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tree/master",
+      "status": 200
+    },
+    {
+      "requested": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/blob/master/README.md",
+      "loaded": true,
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/blob/master/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/branches",
+      "loaded": true,
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/branches",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "final": "https://bioconda.github.io/recipes/tefinder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://forgemia.inra.fr/urgi-anagen/te_finder",
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tags",
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tags",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/blob/master/CHANGELOG",
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/blob/master/CHANGELOG",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tree/master",
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/tree/master",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/blob/master/README.md",
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/branches",
+      "final": "https://forge.inrae.fr/urgi/urgi-anagen/te_finder/-/branches",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 8,
+    "tool_calls": 7,
+    "input_tokens": 80052,
+    "output_tokens": 13858
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "pair_id": "hap.py/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's description matches the README of the Illumina/hap.py GitHub repository (the source of record B) verbatim, including the exact sentence \"This is a set of programs based on htslib to benchmark variant calls against gold standard truth datasets.\" Both records share the name hap.py, and the version ranges overlap (v0.3.14, v0.3.15 etc.), confirming the same underlying tool distributed via bio.tools, Bioconda, and GitHub.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Illumina/hap.py",
+      "finding": "GitHub README states 'This is a set of programs based on htslib to benchmark variant calls against gold standard truth datasets', identical to record A's description; the tool is hap.py, version 0.3.7+",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description field",
+      "finding": "A's description is word-for-word the same as the Illumina/hap.py README description given in B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B versions",
+      "finding": "B's version list includes v0.3.14, matching A's version v0.3.14",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A does not include a direct repository URL in its metadata, so identification relies on matching name, description and version rather than an explicit link"
+  ],
+  "criterion": 2,
+  "seconds": 15.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/Illumina/hap.py/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Illumina/hap.py/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Illumina/hap.py/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/Illumina/hap.py",
+      "loaded": true,
+      "final": "https://github.com/Illumina/hap.py",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Illumina/hap.py/blob/main/README.md",
+      "final": "https://github.com/Illumina/hap.py/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/Illumina/hap.py",
+      "final": "https://github.com/Illumina/hap.py",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bio.tools/hap.py",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 18325,
+    "output_tokens": 599
+  }
+}

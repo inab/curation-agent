@@ -1,0 +1,43 @@
+{
+  "pair_id": "ucscmafaddirows/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records wrap the same UCSC Kent-utils tool mafAddIRows: the bioconda recipe packages the UCSC userApps binary, and the Galaxy record is a Galaxy wrapper of the same UCSC tool (name ucsc_mafaddirows, label mafAddIRows, version 482+galaxy0 indicating the UCSC source revision plus a Galaxy wrapper revision). Both distribute the same underlying command-line tool, just through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "Bioconda recipe 'ucsc-mafaddirows' described as \"Add 'i' rows to a maf\", sourced from UCSC hgdownload userApps v377.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/labels",
+      "finding": "Galaxy record 'ucsc_mafaddirows' with label 'mafAddIRows' and version 482+galaxy0, consistent with Galaxy's versioning scheme for wrappers of UCSC tools at a given kent source revision.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "finding": "UCSC download location hosting the mafAddIRows executable that both distributions package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record's description and repository fields are empty, so the exact wrapped source cannot be directly confirmed from the metadata alone.",
+    "No link was available to the Galaxy tool shed entry to verify the wrapper's underlying command."
+  ],
+  "criterion": 2,
+  "seconds": 10.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1889,
+    "output_tokens": 627
+  }
+}

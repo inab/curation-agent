@@ -1,0 +1,75 @@
+{
+  "pair_id": "hermes/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Java-based Hermes bioinformatics workflow execution engine (akintsakis/Hermes, authored by Athanassios Kintsakis), while record B identifies the R/Bioconductor package hermes (insightsengineering/hermes) for RNA-seq data analysis. They share only the name and Apache-2.0 license; repositories, languages, authors, and functionality are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A's description is a 'describe once, run anywhere' bioinformatics workflow system for hybrid clouds; author is Athanassios Kintsakis; web/documentation point to akintsakis/Hermes.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ElsevierSoftwareX/SOFTX-D-17-00022",
+      "finding": "A's repository is a fork of akintsakis/Hermes, written 99.1% in Java, for containerized bioinformatics workflow execution (confirmed by README).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B is an R/Bioconductor package 'hermes' for preprocessing, analyzing, and reporting of RNA-seq data, hosted at insightsengineering/hermes and Bioconductor, with authors from F. Hoffmann-La Roche/Insights Engineering.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/insightsengineering/hermes/",
+      "finding": "B's repository is an R package (99.6% R) for RNA-seq analysis, distinct codebase, authors, and ecosystem from the Java workflow engine in A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ElsevierSoftwareX/SOFTX-D-17-00022",
+      "loaded": true,
+      "final": "https://github.com/ElsevierSoftwareX/SOFTX-D-17-00022",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/insightsengineering/hermes/",
+      "loaded": true,
+      "final": "https://github.com/insightsengineering/hermes/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ElsevierSoftwareX/SOFTX-D-17-00022",
+      "final": "https://github.com/ElsevierSoftwareX/SOFTX-D-17-00022",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/insightsengineering/hermes/",
+      "final": "https://github.com/insightsengineering/hermes/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17962,
+    "output_tokens": 742
+  }
+}

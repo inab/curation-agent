@@ -1,0 +1,108 @@
+{
+  "pair_id": "snpomatic/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SNP-o-matic: A's website (snpomatic.sourceforge.net) is the official project page whose description matches A verbatim, and that same software is now hosted at GitHub magnusmanske/snpomatic (B's repository), confirmed by the SourceForge \"snpomatic\" project (B's listed repository/download) declaring it moved to that exact GitHub repo. The descriptions match verbatim across A's site and B's GitHub README.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://snpomatic.sourceforge.net/",
+      "finding": "A's linked website is the official SNP-o-matic page; its description ('fast, memory-efficient, and stringent read mapping tool ... emphasis on genotyping') matches record A's description verbatim, identifying A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/snpomatic",
+      "finding": "The SourceForge project 'snpomatic' (B's listed repository/download URL) states the project has moved to GitHub and links to https://github.com/magnusmanske/snpomatic, the repo in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/magnusmanske/snpomatic",
+      "finding": "B's repository README describes 'SNP-o-matic is a fast, stringent short-read mapping software' with a doc/ manual, matching both A's site description and B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Authors' field",
+      "finding": "A lists a Sanger contact address (mm6@sanger.ac.uk), consistent with the SNP-o-matic project's Sanger team page linked from the A website.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The old SVN group_id link from A's site could not be fetched directly, but the hostname snpomatic.sourceforge.net and the SourceForge project pages establish the connection sufficiently."
+  ],
+  "seconds": 30.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://snpomatic.sourceforge.net/",
+      "loaded": true,
+      "final": "http://snpomatic.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://snpomatic.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://snpomatic.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/magnusmanske/snpomatic",
+      "loaded": true,
+      "final": "https://github.com/magnusmanske/snpomatic",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/snpomatic",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/snpomatic",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/snpomatic",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/snpomatic/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://snpomatic.sourceforge.net/",
+      "final": "http://snpomatic.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/magnusmanske/snpomatic",
+      "final": "https://github.com/magnusmanske/snpomatic",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/snpomatic",
+      "final": "https://sourceforge.net/projects/snpomatic",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://sourceforge.net/scm/?type=svn&group_id=256020",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 19198,
+    "output_tokens": 1206
+  }
+}

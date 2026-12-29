@@ -1,0 +1,107 @@
+{
+  "pair_id": "whokaryote/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool: the GitHub README (record B's repository) for Whokaryote lists the same two clone URLs — git.wur.nl/lotte.pronk/whokaryote (which is the modern equivalent of A's git.wageningenur.nl/lotte.pronk/whokaryote, the same WUR-hosted project) and github.com/LottePronk/whokaryote — and both records describe the identical function (classifying metagenomic contigs as eukaryotic/prokaryotic) with Lotte Pronk as author.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/LottePronk/whokaryote (README Installation section)",
+      "finding": "The README instructs: 'git clone https://git.wur.nl/lotte.pronk/whokaryote.git (or git clone https://github.com/LottePronk/whokaryote.git)', explicitly documenting that these are the same repository, connecting A's WUR git URL and B's GitHub repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LottePronk/whokaryote (README)",
+      "finding": "Publication cited is 'Pronk, Lotte J U, and Marnix H Medema. Whokaryote: distinguishing eukaryotic and prokaryotic contigs in metagenomes based on gene structures.' Microbial genomics 2022.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and authors",
+      "finding": "A's description 'Distinguishing eukaryotic and prokaryotic contigs in metagenomes based on gene structure' matches the publication title and B's description 'Classify metagenomic contigs as eukaryotic or prokaryotic'; authors Lotte Pronk and Marnix Medema match the publication and the GitHub contributors (Lotte Pronk, Brandon Seah, Dirk-Jan van Workum).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LottePronk/whokaryote (license badge)",
+      "finding": "The GitHub repository shows an AGPL-3.0 license (matching B), while record A lists GPL-3.0 — a minor metadata discrepancy in A that does not affect identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The WUR git server (git.wageningenur.nl / git.wur.nl) was inaccessible, so the identity of A's web link rests on the GitHub README's clone-URL documentation and the assumption that git.wageningenur.nl is the older name of git.wur.nl (Wageningen University & Research).",
+    "License mismatch (GPL-3.0 in A vs AGPL-3.0 in B) is unexplained but only a minor inconsistency, likely a metadata error in A."
+  ],
+  "seconds": 76.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/LottePronk/whokaryote",
+      "loaded": true,
+      "final": "https://github.com/LottePronk/whokaryote",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/LottePronk/whokaryote/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/LottePronk/whokaryote/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/LottePronk/whokaryote/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://git.wageningenur.nl/lotte.pronk/whokaryote",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://git.wageningenur.nl/lotte.pronk/whokaryote"
+    },
+    {
+      "requested": "https://git.wageningenur.nl/lotte.pronk/whokaryote",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LottePronk/whokaryote",
+      "final": "https://github.com/LottePronk/whokaryote",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/LottePronk/whokaryote/blob/main/README.md",
+      "final": "https://github.com/LottePronk/whokaryote/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://git.wageningenur.nl/lotte.pronk/whokaryote",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://git.wageningenur.nl/lotte.pronk/whokaryote",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14279,
+    "output_tokens": 1104
+  }
+}

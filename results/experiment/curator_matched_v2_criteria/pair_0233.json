@@ -1,0 +1,78 @@
+{
+  "pair_id": "defuse/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the deFuse gene-fusion discovery tool for RNA-Seq data (Andrew McPherson, SourceForge/Bitbucket), and record B is a Galaxy toolshed wrapper named \"defuse\" described as \"Identify fusion transcripts\", which matches deFuse's purpose exactly. A Galaxy wrapper around the same underlying tool is the same software distributed in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/dranew/defuse/src/master/",
+      "finding": "The deFuse repository README states it is 'a software package for gene fusion discovery using RNA-Seq data', matching B's description 'Identify fusion transcripts'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/defuse",
+      "finding": "The SourceForge project (A) is the same deFuse gene fusion discovery tool by amcpherson, with development on bitbucket.org/dranew/defuse.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and description",
+      "finding": "Record B is named 'defuse' with description 'Identify fusion transcripts', consistent with A's gene fusion discovery purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no homepage or repository link to directly confirm it wraps the deFuse tool, but the name and functional description match."
+  ],
+  "criterion": 2,
+  "seconds": 24.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://bitbucket.org/dranew/defuse",
+      "loaded": true,
+      "final": "https://bitbucket.org/dranew/defuse/src/master/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/defuse",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/defuse",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/defuse",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/defuse/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bitbucket.org/dranew/defuse",
+      "final": "https://bitbucket.org/dranew/defuse/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/defuse",
+      "final": "https://sourceforge.net/projects/defuse",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12802,
+    "output_tokens": 939
+  }
+}

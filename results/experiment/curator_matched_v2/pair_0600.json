@@ -1,0 +1,92 @@
+{
+  "pair_id": "mspc/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the MSPC tool itself (the standalone peak-calling software, historically hosted at Polimi and now at Genometric/MSPC), while record B identifies rmspc, a Bioconductor R package whose own description states it \"runs MSPC software using R\" — i.e., B is an R wrapper/interface around the very tool described in A, making them distinct but related software entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B description (bioconda_recipes, bioconductor)",
+      "finding": "B's description explicitly states 'The rmspc package runs MSPC (Multiple Sample Peak Calling) software using R', identifying B as a wrapper rather than the MSPC tool themselves.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "finding": "The Bioconductor page for rmspc describes an R package (version 1.8.0, system requirements .NET 6.0) that runs the MSPC software; it has its own package name 'rmspc', its own Bioconductor release cycle, and depends on R packages (processx, rtracklayer, GenomicRanges).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.bioinformatics.deib.polimi.it/genomic_computing/MSPC/ (redirected)",
+      "finding": "Opening record A's Polimi MSPC URL resolves to https://genometric.github.io/MSPC/, the current site of the Genometric/MSPC tool, indicating A's MSPC and the MSPC wrapped by rmspc are the same underlying tool.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors",
+      "finding": "Both records list Vahid Jalili among the authors, corroborating that the wrapped MSPC tool and the wrapper stem from the same developer, but not changing the wrapper-vs-tool distinction.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The original Polimi MSPC website content was only observed via a redirect to genometric.github.io/MSPC/, so the historical A website was not directly inspected.",
+    "Record B aggregates multiple sources (bioconda_recipes, bioconductor, github) and lists the Genometric/MSPC repository alongside the rmspc package, blurring which entity B primarily identifies; the decisive text, however, is the rmspc description and Bioconductor package metadata."
+  ],
+  "seconds": 51.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.bioinformatics.deib.polimi.it/genomic_computing/MSPC/",
+      "loaded": true,
+      "final": "https://genometric.github.io/MSPC/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "status": 200
+    },
+    {
+      "requested": "https://genometric.github.io/MSPC/",
+      "loaded": true,
+      "final": "https://genometric.github.io/MSPC/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinformatics.deib.polimi.it/genomic_computing/MSPC/",
+      "final": "https://genometric.github.io/MSPC/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://genometric.github.io/MSPC/",
+      "final": "https://genometric.github.io/MSPC/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 10018,
+    "output_tokens": 2912
+  }
+}

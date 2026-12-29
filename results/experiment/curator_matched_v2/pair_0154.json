@@ -1,0 +1,75 @@
+{
+  "pair_id": "chromhmm/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's project website (compbio.mit.edu/ChromHMM) explicitly links to github.com/jernst98/ChromHMM as the ChromHMM source code repository, and that GitHub repo (record B's repository) matches B's version history and description verbatim, shares the same author (Jason Ernst), GPL-3 license, and manual (ChromHMM_manual.pdf). This is a directly documented connection corroborated by matching distinctive details.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://compbio.mit.edu/ChromHMM",
+      "finding": "Record A's project website states 'ChromHMM source code is available on GitHub here' with a link to https://github.com/jernst98/ChromHMM, identifying the GitHub repo in record B as ChromHMM's source repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://compbio.mit.edu/ChromHMM",
+      "finding": "The website's description ('ChromHMM is software for learning and characterizing chromatin states...') matches record B's description verbatim, and lists GPL 3 license and contact Jason Ernst, matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jernst98/ChromHMM",
+      "finding": "The GitHub repository contains ChromHMM.jar, ChromHMM.zip, ChromHMM_manual.pdf, and versionlog.txt with 15 tagged releases (v1.14–v1.28), consistent with record B's version list; sole contributor is jernst98 (Jason Ernst), matching both records' author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name ChromHMM (aliases/labels), identical author (Jason Ernst, jason.ernst@ucla.edu), and GPL-3.0 license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://compbio.mit.edu/ChromHMM",
+      "loaded": true,
+      "final": "https://compbio.mit.edu/ChromHMM/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jernst98/ChromHMM",
+      "loaded": true,
+      "final": "https://github.com/jernst98/ChromHMM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://compbio.mit.edu/ChromHMM",
+      "final": "https://compbio.mit.edu/ChromHMM/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jernst98/ChromHMM",
+      "final": "https://github.com/jernst98/ChromHMM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7976,
+    "output_tokens": 673
+  }
+}

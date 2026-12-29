@@ -1,0 +1,42 @@
+{
+  "pair_id": "siriuscsifingerid/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SIRIUS/CSI:FingerID: A is the SIRIUS software package distributed via Bioconda, and B is a Galaxy toolshed wrapper of the same SIRIUS-CSI:FingerID tool for metabolite identification by mass spectrometry. The version difference (4.9.8+galaxy4 vs 5.8.6) is not a reason to treat them as different, and the Galaxy wrapper points to the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "Record A is the SIRIUS framework integrating CSI:FingerID, CANOPUS, ZODIAC, from bioconda recipe 'sirius-csifingerid'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B label and description",
+      "finding": "Record B is labelled 'SIRIUS-CSI:FingerID' and is used to identify metabolites using single and tandem mass spectrometry, matching A's tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B versions",
+      "finding": "Versions differ (4.9.8+galaxy4 vs 5.8.6), which under criterion 3 is not a difference of software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no explicit links to the SIRIUS homepage or repository, so the connection rests on matching name, label and purpose."
+  ],
+  "criterion": 2,
+  "seconds": 8.8,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2040,
+    "output_tokens": 615
+  }
+}

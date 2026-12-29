@@ -1,0 +1,78 @@
+{
+  "pair_id": "mmdb/db",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a genomic resource for the banana family (Musaceae) hosted at genomicsres.org, while record B describes NCBI's Molecular Modeling Database of experimentally determined 3D structures. They share only the name/label \"MMDB\" but differ completely in function, hosting organization, authors, and websites, so they are distinct entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a 'Genomic Resource for the Improvement of the Family Musaceae' at http://www.genomicsres.org/mmdb/ with authors Manosh Kumar Biswas and Guiming Deng.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web and documentation fields",
+      "finding": "B is NCBI's Molecular Modeling Database of experimentally determined 3D structures at ncbi.nlm.nih.gov, authored by Stephen H. Bryant (NCBI).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml",
+      "finding": "The NCBI page confirms MMDB is a database of experimentally resolved structures of proteins, RNA, and DNA derived from the PDB, maintained by NCBI's Structure Group, matching record B and sharing nothing with A's Musaceae genomics scope.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The record A website http://www.genomicsres.org/mmdb/ was inaccessible, but its distinctive description, authors, and scope already distinguish it from B."
+  ],
+  "seconds": 9.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.genomicsres.org/mmdb/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genomicsres.org/mmdb/"
+    },
+    {
+      "requested": "http://www.genomicsres.org/mmdb/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml",
+      "loaded": true,
+      "final": "https://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.genomicsres.org/mmdb/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genomicsres.org/mmdb/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml",
+      "final": "https://www.ncbi.nlm.nih.gov/Structure/MMDB/mmdb.shtml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8319,
+    "output_tokens": 482
+  }
+}

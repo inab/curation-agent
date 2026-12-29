@@ -1,0 +1,58 @@
+{
+  "pair_id": "dagchainer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's GitHub repository is explicitly a fork of the original SourceForge DAGchainer project, made \"only minor changes to compile on macOS\" and a Makefile for bioconda packaging; it keeps the same name, purpose, original authors and original project page, i.e. it carries the same underlying tool forward and merely hosts/distributes it elsewhere.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/kullrich/dagchainer",
+      "finding": "README states 'Fork of the DAGchainer project https://sourceforge.net/projects/dagchainer' and lists the original SourceForge project page (http://dagchainer.sourceforge.net/) and original admins Joshua Orvis and Brian Haas.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kullrich/dagchainer",
+      "finding": "Repository description and commits indicate only minor changes ('only minor changes made to compile on macOS', '#created Makefile for bioconda'), no divergence in goals or functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B records",
+      "finding": "Both records share the name 'dagchainer' and the identical description of identifying chains of gene pairs sharing conserved order via a DAG.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original SourceForge project page was not directly inspected (it may be stale or inactive), but the fork's own documentation explicitly acknowledges and links to the original."
+  ],
+  "criterion": 4,
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/kullrich/dagchainer",
+      "loaded": true,
+      "final": "https://github.com/kullrich/dagchainer",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/kullrich/dagchainer",
+      "final": "https://github.com/kullrich/dagchainer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6818,
+    "output_tokens": 712
+  }
+}

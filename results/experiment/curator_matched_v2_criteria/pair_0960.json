@@ -1,0 +1,58 @@
+{
+  "pair_id": "splicemap/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SpliceMap, an RNA-seq splice junction detection tool from the Stanford Wong lab, sharing identical descriptions and the same homepage (web.stanford.edu/group/wonglab/SpliceMap). The Bioconda recipe explicitly links to the bio.tools record (https://bio.tools/splicemap), confirming they refer to the same software distributed via different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description vs record B description",
+      "finding": "Both records carry the identical description text for the SpliceMap splice junction detection tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Web field of both records",
+      "finding": "Both records point to the same homepage at web Stanford Wong lab SpliceMap URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "finding": "The Bioconda recipe page lists a 'Links' section with 'biotools: splicemap' (https://bio.tools/splicemap) and the DOI 10.1093/nar/gkq211, tying the conda package to the bio.tools record.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Stanford Wong lab homepage was not directly opened; the decision rests on matching metadata and the Bioconda recipe's cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 10.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "final": "https://bioconda.github.io/recipes/splicemap/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6085,
+    "output_tokens": 446
+  }
+}

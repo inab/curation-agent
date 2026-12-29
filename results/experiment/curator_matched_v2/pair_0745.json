@@ -1,0 +1,126 @@
+{
+  "pair_id": "probe/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a protein-protein docking pose scoring web server (PROBE) hosted at IISc by Pralay Mitra, while record B describes the Richardson lab's \"probe\" tool for evaluating protein interatomic packing, distributed via GitHub/bioconda from Duke's kinemage site. Same name, but they are distinct software entities with different authors, functionality, and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a web server for refining, scoring and ranking protein-protein docking poses using a regression model, hosted at pallab.serc.iisc.ernet.in/probe with author Pralay Mitra.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B is a tool to 'Evaluate and visualize protein interatomic packing' hosted at Duke's kinemage site and GitHub (rlabduke/probe), Apache 2.0, with authors including Russ Taylor et al.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rlabduke/probe",
+      "finding": "The GitHub repo confirms B's identity: 'Evaluate and visualize proteins interatomic packing' with homepage kinemage.biochem.duke.edu/software/probe.php, Apache-2.0 license, and version 2.18 release — no connection to the IISc docking server in record A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/probe/README.html",
+      "finding": "Bioconda recipe 'probe' describes 'Evaluate and visualize protein interatomic packing' with homepage kinemage.biochem.duke.edu/software/probe/ and developer docs at rlabduke/probe, matching B and matching nothing in A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors fields of records A and B",
+      "finding": "A's sole contact is Pralay Mitra (IISc); B's authors include Russ/Russell Taylor and many Duke/cctbx-affiliated contributors, with no overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's website (http://pallab.serc.iisc.ernet.in/probe) and Duke kinemage page were inaccessible during this check, but the record metadata alone is sufficient to distinguish the two entities."
+  ],
+  "seconds": 20.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://kinemage.biochem.duke.edu/software/probe.php",
+      "loaded": true,
+      "final": "http://kinemage.biochem.duke.edu/software/probe.php",
+      "status": 404
+    },
+    {
+      "requested": "http://kinemage.biochem.duke.edu/software/probe.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://pallab.serc.iisc.ernet.in/probe",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://pallab.serc.iisc.ernet.in/probe"
+    },
+    {
+      "requested": "http://pallab.serc.iisc.ernet.in/probe",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/rlabduke/probe",
+      "loaded": true,
+      "final": "https://github.com/rlabduke/probe",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/probe/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/probe/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://kinemage.biochem.duke.edu/software/probe.php",
+      "final": "http://kinemage.biochem.duke.edu/software/probe.php",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://pallab.serc.iisc.ernet.in/probe",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://pallab.serc.iisc.ernet.in/probe",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/rlabduke/probe",
+      "final": "https://github.com/rlabduke/probe",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/probe/README.html",
+      "final": "https://bioconda.github.io/recipes/probe/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 17440,
+    "output_tokens": 850
+  }
+}

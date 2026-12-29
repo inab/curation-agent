@@ -1,0 +1,62 @@
+{
+  "pair_id": "source/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Stanford's SOURCE, a genomics database for clones and ESTs from human, mouse and rat, while record B (fairease-source / FAIR-EASE Source) is an oceanographic Python package for reprocessing in situ sea observations and evaluating OGCM data. They share only the name \"SOURCE\" but have entirely different purposes, authors, domains and codebases.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Stanford Online Universal Resource for Clones and ESTs pools publicly available data for clones, GenBank accessions or genes from human, mouse and rat.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Sea Observations Utility for Reprocessing, Calibration and Evaluation (SOURCE) manages in situ observations and model data from Ocean General Circulation Models.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fair-ease/Source",
+      "finding": "The FAIR-EASE Source repository is a Python 3 oceanography package developed within the RITMARE project by INGV, citing a Frontiers in Marine Science article about sea observation processing.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "Record A's web page is source.stanford.edu with Princeton-based support contact, distinct from the fair-ease GitHub repository of record B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 10.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/fair-ease/Source",
+      "loaded": true,
+      "final": "https://github.com/fair-ease/Source",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fair-ease/Source",
+      "final": "https://github.com/fair-ease/Source",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10462,
+    "output_tokens": 467
+  }
+}

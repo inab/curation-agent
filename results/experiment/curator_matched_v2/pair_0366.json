@@ -1,0 +1,91 @@
+{
+  "pair_id": "getmlst/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Galaxy tool \"getmlst\" from phac-nml: record A's web link points to the phac-nml/galaxy_tools getmlst directory, and that directory's getmlst.xml declares tool id/name \"getmlst\" version 0.1.4.1 with description identical to record B's (\"Download MLST datasets by species from pubmlst.org\", also in .shed.yml). Version 0.2.0 in record A is a minor discrepancy but is insufficient to distinguish identities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/getmlst.xml",
+      "finding": "Tool declaration: <tool id=\"getmlst\" name=\"getmlst\" version=\"0.1.4.1\"> with description 'Download MLST datasets by species from pubmlst.org', matching record B's name, version 0.1.4.1, and description",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "finding": ".shed.yml gives name: getmlst, owner: nml, categories: Sequence Analysis — consistent with a Galaxy toolshed entry as in record B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's web link points to https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst, the same Galaxy tool directory, tying record A to this tool",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "finding": "Directory contains getmlst.pl and getmlst.xml; help text states GetMLST downloads MLST datasets from pubmlst.org, matching both records' functionality",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists version 0.2.0 while the repository's current master shows tool version 0.1.4.1; no tagged 0.2.0 release was inspected, so the version lineage is not fully confirmed (version differences alone are insufficient to distinguish)."
+  ],
+  "seconds": 25.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/getmlst.xml",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/getmlst.xml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "final": "https://github.com/phac-nml/galaxy_tools/tree/master/tools/getmlst",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "final": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/getmlst.xml",
+      "final": "https://github.com/phac-nml/galaxy_tools/blob/master/tools/getmlst/getmlst.xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10144,
+    "output_tokens": 1322
+  }
+}

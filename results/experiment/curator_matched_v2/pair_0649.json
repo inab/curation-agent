@@ -1,0 +1,68 @@
+{
+  "pair_id": "openpepxl/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A describes OpenPepXL, a cross-link identification tool implemented in C++ within OpenMS; record B's Galaxy tool is a wrapper around that same OpenMS OpenPepXL tool, confirmed by the Galaxy page's OpenMS documentation link, OpenMS 2.3 requirement, and OpenMS/Kohlbacher reference. This is a direct identity of the underlying software, with record B representing its Galaxy distribution.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A identifies OpenPepXL as a protein-protein cross-link identification tool implemented in C++ as part of OpenMS, with web https://openms.org/openpepxl and authors Eugen Netz and Oliver Kohlbacher.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B tool id",
+      "finding": "B's tool id (e.g., toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openpepxl/OpenPepXL/2.3.0) indicate a Galaxy wrapper of the OpenMS OpenPepXL tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fopenms_openpepxl%2FOpenPepXL%2F2.3.0",
+      "finding": "The Galaxy page for B's tool links its help to OpenMS documentation (UTILS_OpenPepXL.html), lists 'openms (Version 2.3)' as a requirement, and cites the OpenMS framework paper with Kohlbacher as co-author — tying B's tool to the same OpenMS OpenPepXL software described in A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B labels/names",
+      "finding": "Both records use the name 'openpepxl' and the label 'OpenPepXL', and both describe protein-protein cross-link identification with labeled linkers functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B is a Galaxy wrapper/distribution rather than the native tool itself; the verdict treats the underlying OpenMS OpenPepXL software as the shared entity, which is the standard interpretation for such wrapper records."
+  ],
+  "seconds": 19.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fopenms_openpepxl%2FOpenPepXL%2F2.3.0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fopenms_openpepxl%2FOpenPepXL%2F2.3.0",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fopenms_openpepxl%2FOpenPepXL%2F2.3.0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fopenms_openpepxl%2FOpenPepXL%2F2.3.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fopenms_openpepxl%2FOpenPepXL%2F2.3.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8619,
+    "output_tokens": 1000
+  }
+}

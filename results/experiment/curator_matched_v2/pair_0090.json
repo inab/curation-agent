@@ -1,0 +1,90 @@
+{
+  "pair_id": "biome/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a C++ library for individual-based simulations hosted on SourceForge (by mhinsch), while record B is the BioMe web platform for statistics on metal binding sites hosted at metals.zesoi.fer.hr with support contact at FER Zagreb — entirely different software, functionality, authors, and hosting despite the shared \"biome\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A is a SourceForge C++ library for (individual-based) simulations, repository https://sourceforge.net/projects/biome",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B (BioMe, from biotools) is a web-based platform for calculating statistical properties of metals binding sites, hosted at http://metals.zesoi.fer.hr/, maintained by mile.sikic@fer.hr",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://biome.sourceforge.io/ (SourceForge project page)",
+      "finding": "Confirms A's project: Biome is a C++ library for individual-based simulations by maintainer mhinsch, last updated 2014 — no connection to a metal-binding-site web platform",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://metals.zesoi.fer.hr/",
+      "finding": "BioMe website content was unavailable, but its described function (metal binding site statistics) and hosting domain already distinguish it from the simulation library",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The BioMe website (http://metals.zesoi.fer.hr/) was inaccessible, but the record's own description is sufficient to distinguish it."
+  ],
+  "seconds": 23.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://biome.sourceforge.io/",
+      "loaded": true,
+      "final": "https://biome.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://biome.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/biome/",
+      "status": 200
+    },
+    {
+      "requested": "http://metals.zesoi.fer.hr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://metals.zesoi.fer.hr/"
+    },
+    {
+      "requested": "http://metals.zesoi.fer.hr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://biome.sourceforge.io/",
+      "final": "https://biome.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://metals.zesoi.fer.hr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://metals.zesoi.fer.hr/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5547,
+    "output_tokens": 592
+  }
+}

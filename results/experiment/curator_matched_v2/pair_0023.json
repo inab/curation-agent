@@ -1,0 +1,132 @@
+{
+  "pair_id": "alignme/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify AlignMe, a tool for aligning distantly related membrane proteins (with gap/weight sets and profile-based alignments), and record A's SourceForge project is maintained by \"forrestlab\" whose external site is forrestlab.org/AlignMe — the same Forrest lab software that hosts the bioinfo.mpg.de/AlignMe pages referenced by record B, matching the shared distinctive name and function. The connection is inferred from corroborating details (name, membrane-protein alignment functionality, and common Forrest-lab/MPI hosting) since the external pages themselves were inaccessible.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description",
+      "finding": "AlignMe, C++ program aligning distantly related membrane proteins using substitution matrices, PSSMs, hydrophobicity scales and profiles",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "AlignMe examines detailed similarity between homologous membrane proteins with predefined gap/weight sets optimized for membrane proteins",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/alignme",
+      "finding": "The SourceForge project 'AlignMe' (Alignment of membrane proteins) is maintained by 'forrestlab' and links to the Forrest lab site forrestlab.org/AlignMe, tying record A to the Forrest lab software",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web and documentation fields",
+      "finding": "Record B points to bioinfo.mpg.de/AlignMe, an institutional server page for the same AlignMe membrane protein alignment software",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "External websites (forrestlab.org/AlignMe and bioinfo.mpg.de/AlignMe, including the FAQ page) were inaccessible, so cross-links between the SourceForge project and the bioinfo.mpg.de pages could not be directly verified."
+  ],
+  "seconds": 47.5,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/alignme",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/alignme",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/alignme",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/alignme/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bioinfo.mpg.de/AlignMe",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://www.bioinfo.mpg.de/AlignMe"
+    },
+    {
+      "requested": "http://www.bioinfo.mpg.de/AlignMe",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.forrestlab.org/AlignMe",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.forrestlab.org/AlignMe"
+    },
+    {
+      "requested": "http://www.forrestlab.org/AlignMe",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.bioinfo.mpg.de/AlignMe/faq.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://www.bioinfo.mpg.de/AlignMe/faq.html"
+    },
+    {
+      "requested": "http://www.bioinfo.mpg.de/AlignMe/faq.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/alignme",
+      "final": "https://sourceforge.net/projects/alignme",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.bioinfo.mpg.de/AlignMe",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://www.bioinfo.mpg.de/AlignMe",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.forrestlab.org/AlignMe",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.forrestlab.org/AlignMe",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.bioinfo.mpg.de/AlignMe/faq.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://www.bioinfo.mpg.de/AlignMe/faq.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 15015,
+    "output_tokens": 2415
+  }
+}

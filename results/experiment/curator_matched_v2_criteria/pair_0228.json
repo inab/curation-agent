@@ -1,0 +1,64 @@
+{
+  "pair_id": "decontaminator/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is the Galaxy toolshed wrapper (version 1.0.0+galaxy0) of the same Decontaminator tool described in record A: both share the identical name and description, and the linked GitHub repository (cbib/decontaminator) contains a decontaminator_galaxy directory showing the Galaxy distribution comes from the same codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B description fields",
+      "finding": "Both records use the identical description: 'Decontaminator is a deep learning helping tool that filters out phage or fungi contigs from plant virome RNAseq assemblies.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbib/decontaminator (repository contents)",
+      "finding": "The repository contains both the core tool and a 'decontaminator_galaxy' directory, confirming the Galaxy wrapper is a distribution of the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbib/decontaminator (README)",
+      "finding": "The README describes the same purpose ('deep learning contamination filtering tool') and MIT-licensed project matching record A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version field",
+      "finding": "B's version string '1.0.0+galaxy0' follows the Bioconda/Galaxy wrapper versioning convention, indicating a packaged distribution of the same underlying tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed record itself was not directly opened; the link between A and B is inferred from the matching description, name, and the Galaxy directory in the shared repository."
+  ],
+  "criterion": 2,
+  "seconds": 11.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cbib/decontaminator",
+      "loaded": true,
+      "final": "https://github.com/cbib/decontaminator",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cbib/decontaminator",
+      "final": "https://github.com/cbib/decontaminator",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7309,
+    "output_tokens": 585
+  }
+}

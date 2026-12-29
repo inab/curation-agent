@@ -1,0 +1,81 @@
+{
+  "pair_id": "evidencemodeler/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe EVidenceModeler (EVM), the evidence-based consensus gene structure annotation tool, with near-identical descriptions. A's web URL (the EVidenceModeler.github.io repo) is the web documentation repository for the same project, whose README redirects to the wiki of the EVidenceModeler/EVidenceModeler code repository listed in B; both live under the same GitHub org and share author Brian Haas.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes EVM software combining ab initio gene predictions and protein/transcript alignments into weighted consensus gene structures.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes the same functionality nearly verbatim: combines ab initio gene predictions, protein alignments, and transcript alignments into weighted consensus gene structures.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EVidenceModeler/EVidenceModeler.github.io (README)",
+      "finding": "The A-linked github.io repository is 'web documentation for EVM' and points to the wiki of https://github.com/EVidenceModeler/EVidenceModeler, which is B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "finding": "The code repository B points to is 'source code for EVM' under the EVidenceModeler GitHub org, matching A's EVidenceModeler org web link; both repositories are contributed to by brianjohnhaas (Brian Haas), matching B's listed authors.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B versions and repository fields",
+      "finding": "B lists versions including EVidenceModeler-v2.1.0 with a download link to the GitHub repo's v2.1.0 release, consistent with the same project's release history.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "loaded": true,
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "loaded": true,
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9440,
+    "output_tokens": 757
+  }
+}

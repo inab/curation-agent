@@ -1,0 +1,78 @@
+{
+  "pair_id": "visse/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A describes the visse.cloud webserver, whose backend is the separate MIT-licensed vissEServerRpkg repository, while record B is the GPL-3 Bioconductor vissE R package. The webserver is a distinct codebase and separate project (own repository, releases and license) that merely uses the vissE package, so the records refer to different software entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ahmohamed/vissEServerRpkg",
+      "finding": "The repo behind record A is described as 'Backend R package for visse.cloud', with an MIT LICENSE and its own releases (e.g. NAR2023-release), i.e. a separate project from the vissE Bioconductor package.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/license fields",
+      "finding": "Record B is the Bioconductor vissE package (GPL-3, repo DavisLaboratory/vissE), a distinct repository and codebase from vissEServerRpkg.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ahmohamed/vissEServerRpkg/blob/master/Dockerfile",
+      "finding": "A Dockerfile commit in vissEServerRpkg says 'Install devel versions of vissE', indicating the web erver backend depends on the vissE package as a library rather than being the same codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/DavisLaboratory/vissE/blob/main/README.md",
+      "finding": "The Bioconductor vissE package is a standalone R package for summarising gene-set enrichment analyses, distributed via Bioconductor, not a webserver.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The visse.cloud website itself was not accessible, so the relationship between the web erver and the Bioconductor package is inferred from repository metadata; the two projects share overlapping authors (Ahmed Mohamed, Dharmesh Bhuva) and the same underlying vissE algorithm, which could support a 'same' verdict under a broader definition."
+  ],
+  "criterion": 6,
+  "seconds": 35.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ahmohamed/vissEServerRpkg",
+      "loaded": true,
+      "final": "https://github.com/ahmohamed/vissEServerRpkg",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/DavisLaboratory/vissE/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/DavisLaboratory/vissE/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ahmohamed/vissEServerRpkg",
+      "final": "https://github.com/ahmohamed/vissEServerRpkg",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/DavisLaboratory/vissE/blob/main/README.md",
+      "final": "https://github.com/DavisLaboratory/vissE/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10642,
+    "output_tokens": 1854
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "gentle/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"gentle-m\" for GENtle, a genetics/biochemistry tool administered by magnus_manske. Record B's GitHub repository GENtle-persons/gentle-m is the same GENtle software continued by the same community (Magnus Manske as original author, Steffen Möller as maintainer), with commits explicitly \"Importing version 1.9.4 as found in Debian\" and the same GPL-2.0 license and C++ codebase. Both records describe the same tool hosted in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gentle-m",
+      "finding": "SourceForge project GENtle, administered by magnus_manske, GPL-2.0, C++ bioinformatics tool matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GENtle-persons/gentle-m",
+      "finding": "GitHub repo GENtle-persons/gentle-m is 'GENtle - Open Source Cloning Tool' with the same feature set (DNA/amino acid editing, plasmid maps, restriction/ligation, PCR), GPL-2.0+ license, C++ language, and contributors Magnus Manske and Steffen Möller.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GENtle-persons/gentle-m (commit history)",
+      "finding": "Repository history contains commits such as 'Importing version 1.9.4 as found in Debian' and files like Bitmap-Vorlagen.ppt, tips_de.txt, tips_en.txt, indicating the GitHub repo carries forward the original GENtle codebase that record B distributes at versions 1.9.4/1.9.5.alpha1.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/repository fields",
+      "finding": "Record B links to both http://gentle.magnusmanske.de/ (the original GENtle homepage of Magnus Manske) and the GENtle-persons/gentle-m GitHub repository, tying the bioconda/biotools 'gentle' record to the same project as the SourceForge GENtle.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page shows no explicit pointer to the GitHub repository, but the overlapping authors (Magnus Manske), identical functionality, license, and the imported Debian version history make the connection clear."
+  ],
+  "criterion": 2,
+  "seconds": 20.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/GENtle-persons/gentle-m",
+      "loaded": true,
+      "final": "https://github.com/GENtle-persons/gentle-m",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gentle-m",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gentle-m",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gentle-m",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gentle-m/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GENtle-persons/gentle-m",
+      "final": "https://github.com/GENtle-persons/gentle-m",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/gentle-m",
+      "final": "https://sourceforge.net/projects/gentle-m",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14523,
+    "output_tokens": 830
+  }
+}

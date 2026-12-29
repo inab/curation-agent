@@ -1,0 +1,83 @@
+{
+  "pair_id": "intarna/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe IntaRNA, the RNA-RNA interaction / sRNA target prediction tool from Backofen's group at the University of Freiburg. The B-side GitHub repository and bioconda recipe confirm this lineage (BackofenLab/IntaRNA, Freiburg webserver, Backofen authorship), and B's version list explicitly includes 1.2.5, the version recorded in A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/labels",
+      "finding": "A is IntaRNA, 'sRNA target prediction', linked to rna.informatik.uni-freiburg.de, with authors Patrick Wright, Rolf Backofen, University Freiburg, rnateam; version 1.2.5.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B versions",
+      "finding": "B's version list includes 1.2.5, the exact version recorded in A, tying the two version histories together.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/IntaRNA (README)",
+      "finding": "The repository identified by B describes IntaRNA, 'efficient RNA-RNA interaction prediction', developed by Prof. Backofen's bioinformatics group at Freiburg University, and points to the Freiburg RNA tools IntaRNA webserver (the same webserver A cites via rna.informatik.uni-freiburg.de).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/intarna/README.html",
+      "finding": "The bioconda 'intarna' package (a B-side source) lists its homepage as BackofenLab/IntaRNA and links to biotools:intarna and the Backofen publications (e.g. 10.1093/nar/gkx279, 10.1093/bioinformatics/btn544) for IntaRNA.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B galaxy toolshed link",
+      "finding": "B's Galaxy toolshed repository is owned by 'rnateam', the same organization listed among A's authors, corroborating shared provenance.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's linked web pages (rna.informatik.uni-freiburg.de/IntaRNA and Help.jsp) were not opened directly; the connection to B rests on matching names, authors, institution, functionality, and the shared Freiburg webserver references found in B's sources."
+  ],
+  "seconds": 32.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/BackofenLab/IntaRNA",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/IntaRNA",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/intarna/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/intarna/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BackofenLab/IntaRNA",
+      "final": "https://github.com/BackofenLab/IntaRNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/intarna/README.html",
+      "final": "https://bioconda.github.io/recipes/intarna/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15002,
+    "output_tokens": 917
+  }
+}

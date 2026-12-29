@@ -1,0 +1,58 @@
+{
+  "pair_id": "virulign/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy wrapper metadata entry for \"virulign\" with version \"1.1.1+galaxy0\", the standard Galaxy convention for wrapping version 1.1.1 of the underlying tool, which matches Record A's bioconda package for virulign 1.1.1 (the same GitHub repo hosts the v1.1.1 release). Both records therefore distribute the same VIRULIGN tool, criterion 2.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Version is 1.1.1+galaxy0, the Galaxy wrapper convention indicating the wrapped tool version is 1.1.1",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name fields",
+      "finding": "Both records use the identical name \"virulign\"",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mirand863/virulign",
+      "finding": "The linked GitHub repo hosts VIRULIGn v1.1.1, matching record A's bioconda package version",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains only name, version and label, with no repository or documentation links to confirm the exact upstream source"
+  ],
+  "criterion": 2,
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/mirand863/virulign",
+      "loaded": true,
+      "final": "https://github.com/mirand863/virulign",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mirand863/virulign",
+      "final": "https://github.com/mirand863/virulign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6346,
+    "output_tokens": 695
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "pair_id": "bolt/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two \"bolt\" records describe entirely different software: A is Optys Tech's proprietary cloud-based peptide search engine for MS/MS proteomics (author Amol Prakash), while B is an open-source genomic structural variant (SV) caller in C++ by Sakkayaphab Piwluang. The shared name is the only overlap.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, author, license",
+      "finding": "A is a proprietary cloud-based peptide search engine for MS/MS sequencing by Amol Prakash, hosted at optystech.com.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.optystech.com/",
+      "finding": "The Optys Tech site describes Bolt as a cloud-based peptide search engine (J Am Soc Mass Spectrom 2019; Prakash et al.), confirming record A's identity as a proteomics search engine.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sakkayaphab/bolt",
+      "finding": "The GitHub repository for record B is 'bolt is a general-purpose SV caller', written in C++ under GPLv3 by a single contributor, Sakkayaphab Piwluang, with no proteomics connection.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B identifies a genomics structural-variant caller with MIT/GPL-3.0 licensing, bioconda distribution, and author Sakkayaphab Piwluang, with no overlap in functionality, authorship, license, or distribution channel with record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The optystech.com page does not explicitly enumerate Bolt's author by name on the product page, but the cited publication (Prakash et al.) and record A's author field (Amol Prakash) align with the record's self-identification."
+  ],
+  "seconds": 17.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sakkayaphab/bolt",
+      "loaded": true,
+      "final": "https://github.com/sakkayaphab/bolt",
+      "status": 200
+    },
+    {
+      "requested": "http://www.optystech.com/",
+      "loaded": true,
+      "final": "http://www.optystech.com/#",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sakkayaphab/bolt",
+      "final": "https://github.com/sakkayaphab/bolt",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.optystech.com/",
+      "final": "http://www.optystech.com/#",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9819,
+    "output_tokens": 640
+  }
+}

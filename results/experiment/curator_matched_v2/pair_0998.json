@@ -1,0 +1,106 @@
+{
+  "pair_id": "syzygy/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same Broad Institute Syzygy tool: record A's SourceForge project explicitly lists the Broad Institute Syzygy website (http://www.broadinstitute.org/software/syzygy) as its external site — the same site cited by record B as its web link — and the descriptions (toolkit for analysis of targeted/pooled resequencing data; identifying variants from pooled sequencing) match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/syzygy",
+      "finding": "The SourceForge project 'Syzygy' (recorded by A, with matching description 'toolkit for the analysis of targeted (pooled/individual) resequencing datasets') lists its external web site as http://www.broadinstitute.org/software/syzygy, identical to record B's Web field. Maintainers include mrivasbroad (Broad Institute username), tying the SourceForge project to the Broad Institute.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A Web field; record B Web field",
+      "finding": "Both records point to the same Broad Institute Syzygy site (http://www.broadinstitute.org/software/syzygy / http://software.broadinstitute.org/software/syzygy/).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A Description; record B Description",
+      "finding": "Descriptions align: A describes a toolkit for analysis of targeted (pooled/individual) resequencing datasets; B describes software to identify variants from pooled sequencing data — the same domain and function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Broad Institute Syzygy web pages (record B's Web, Documentation links, and the Syzygy_2011.pdf) were inaccessible, so the connection rests on the SourceForge project's declared Broad Institute link plus matching name, description, and functionality rather than a live page confirming both records."
+  ],
+  "seconds": 18.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://software.broadinstitute.org/software/syzygy/",
+      "loaded": true,
+      "final": "https://software.broadinstitute.org/software/syzygy/",
+      "status": 500
+    },
+    {
+      "requested": "http://software.broadinstitute.org/software/syzygy/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/syzygy",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/syzygy",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/syzygy",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/syzygy/",
+      "status": 200
+    },
+    {
+      "requested": "http://software.broadinstitute.org/software/syzygy/sites/default/files/Syzygy_2011.pdf",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "http://software.broadinstitute.org/software/syzygy/sites/default/files/Syzygy_2011.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://software.broadinstitute.org/software/syzygy/",
+      "final": "https://software.broadinstitute.org/software/syzygy/",
+      "status": 500,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_500",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/syzygy",
+      "final": "https://sourceforge.net/projects/syzygy",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://software.broadinstitute.org/software/syzygy/sites/default/files/Syzygy_2011.pdf",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9956,
+    "output_tokens": 907
+  }
+}

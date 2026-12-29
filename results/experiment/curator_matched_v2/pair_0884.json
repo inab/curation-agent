@@ -1,0 +1,75 @@
+{
+  "pair_id": "seeker/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe entirely different software that happens to share the name \"seeker\": A is a Python deep-learning tool for discriminating bacterial vs. phage genomes (gussow/seeker, GPL-3.0, Gussow/Koonin), while B is an R package for fetching and processing RNA-seq/transcriptome data (hugheylab/seeker, MIT, Hughey Lab). Different authors, repositories, languages, licenses, and functionality confirm distinct entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/gussow/seeker",
+      "finding": "Repository for A's tool: Python package for alignment-free discrimination of bacterial vs. phage genomes via LSTM deep learning, GPL-3.0 license, contributors gussow and noamaus, citation Auslander/Gussow et al. NAR 2020.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hugheylab/seeker",
+      "finding": "Repository for B's tool: an R package for fetching and processing sequencing data, especially RNA-seq and microarray data, MIT license, contributors jakejh, JSchoenbachler, jacorvar, released on CRAN, site seeker.hugheylab.org.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (Web, Repository, Authors, License)",
+      "finding": "A identifies a phage-genome deep-learning tool with web portal seeker.pythonanywhere.com and repository gussow/seeker, GPL-3.0, authors Gussow and Koonin.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (Web, Repository, Authors, License)",
+      "finding": "B identifies an R/CRAN package for transcriptome data with repository hugheylab/seeker and site seeker.hugheylab.org, MIT license, authors Jake Hughey, Josh Schoenbachler, jacorvar.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 71.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/gussow/seeker",
+      "loaded": true,
+      "final": "https://github.com/gussow/seeker",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/hugheylab/seeker",
+      "loaded": true,
+      "final": "https://github.com/hugheylab/seeker",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gussow/seeker",
+      "final": "https://github.com/gussow/seeker",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/hugheylab/seeker",
+      "final": "https://github.com/hugheylab/seeker",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11623,
+    "output_tokens": 636
+  }
+}

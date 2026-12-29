@@ -1,0 +1,72 @@
+{
+  "pair_id": "funtoonorm/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GreenwoodLab/funtooNorm GitHub repository (record A) is the development source for the Bioconductor funtooNorm package (record B): its README explicitly instructs installing funtooNorm from Bioconductor, and its commits (\"update for bioconductor 3.15\") tie it to the Bioconductor releases. Both records describe the same R package for 450K methylation normalization by the same McGill group (Celia Greenwood, Kathleen Klein).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/GreenwoodLab/funtooNorm",
+      "finding": "README provides Bioconductor installation instructions (biocLite(\"funtooNorm\")) and repository history contains commits titled 'update for bioconductor 3.15', linking the GitHub repo to the Bioconductor package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/funtooNorm",
+      "finding": "Bioconductor funtooNorm authors include Celia Greenwood and Kathleen Klein (McGill), the same lab/author group as record A; package purpose (normalizing Illumina 450K data correcting for tissue/cell type) matches record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the name funtooNorm and give near-identical descriptions of normalizing Illumina 450K data across tissues/cell types.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version, and its GitHub repo is at version 1.00.1 while Bioconductor is at 1.38.0, but version differences alone are not evidence of distinct software."
+  ],
+  "criterion": 2,
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/funtooNorm",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/funtooNorm.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/GreenwoodLab/funtooNorm",
+      "loaded": true,
+      "final": "https://github.com/GreenwoodLab/funtooNorm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/funtooNorm",
+      "final": "https://bioconductor.org/packages/release/bioc/html/funtooNorm.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/GreenwoodLab/funtooNorm",
+      "final": "https://github.com/GreenwoodLab/funtooNorm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16311,
+    "output_tokens": 642
+  }
+}

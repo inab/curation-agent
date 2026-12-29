@@ -1,0 +1,75 @@
+{
+  "pair_id": "jannovar/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (biotools \"jannovar\") and Record B (\"jannovar-cli\" from bioconda/github) describe the same Jannovar software project from Charité: A's project page links directly to the same repository (github.com/charite/jannovar) and documentation (jannovovar.readthedocs.io) that B identifies, and B is simply the jannovar-cli command-line distribution of that same repo (the Maven artifact de/charite/compbio/jannovar-cli sits within the same project).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://charite.github.io/software-jannovar.html",
+      "finding": "A's linked project page describes Jannovar and directs downloads/source to https://github.com/charite/jannovar and the readthedocs manual, tying A to the same repository B points to.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/charite/jannovar",
+      "finding": "The repository B points to is the Jannovar project ('Functional variant files annotation in Java') and contains a jannovar-cli subdirectory, showing B's jannovar-cli is the CLI module/distribution of the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Web field; Record B Web/Repository/Download fields",
+      "finding": "Both records share the readthedocs documentation URL and the charite/jannovar GitHub repository; B's Maven download path de/charite/compbio/jannovar-cli matches A's author contact compbio@charite.de.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/jannovar-cli/README.html",
+      "finding": "B's installation instructions via Bioconda are for the jannovar-cli package of the same Jannovar project, consistent with the GitHub repo's 'Install with Bioconda' badge.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/charite/jannovar",
+      "loaded": true,
+      "final": "https://github.com/charite/jannovar",
+      "status": 200
+    },
+    {
+      "requested": "http://charite.github.io/software-jannovar.html",
+      "loaded": true,
+      "final": "http://charite.github.io/software-jannovar.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/charite/jannovar",
+      "final": "https://github.com/charite/jannovar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://charite.github.io/software-jannovar.html",
+      "final": "http://charite.github.io/software-jannovar.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11740,
+    "output_tokens": 885
+  }
+}

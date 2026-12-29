@@ -1,0 +1,106 @@
+{
+  "pair_id": "fastphylo/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository's README explicitly calls fastphylo.sourceforge.net \"our old web site,\" confirming the project moved from SourceForge to GitHub; both records share the same name, description (implementing \"Fast Computation of Distance Estimators\" and \"Fast Neighbor Joining\"), MIT license, and overlapping authors (arvestad, malagori, eriksjolund).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/arvestad/FastPhylo (README)",
+      "finding": "README says \"we refer to the docs at our old web site: fastphylo.sourceforge.net\", identifying SourceForge as the project's former home.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/fastphylo",
+      "finding": "SourceForge project fastphylo implements \"Fast Computation of Distance Estimators\" and \"Fast Neighbor Joining\"; maintained by arvestad, eriksjolund, malagori under MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arvestad/FastPhylo",
+      "finding": "GitHub repo FastPhylo has the same description, MIT license, and contributors arvestad, eriksjolund, brainstorm.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions mention the same algorithms \"Fast Computation of Distance Estimators\" and \"Fast Neighbor Joining\".",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The old SourceForge homepage fastphylo.sourceforge.net was not directly accessible, but the GitHub README explicitly references it as the old site, which is decisive."
+  ],
+  "criterion": 2,
+  "seconds": 17.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/arvestad/FastPhylo/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/arvestad/FastPhylo/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/arvestad/FastPhylo/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/fastphylo",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/fastphylo",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/fastphylo",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/fastphylo/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/arvestad/FastPhylo",
+      "loaded": true,
+      "final": "https://github.com/arvestad/FastPhylo",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/arvestad/FastPhylo/blob/main/README.md",
+      "final": "https://github.com/arvestad/FastPhylo/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/fastphylo",
+      "final": "https://sourceforge.net/projects/fastphylo",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/arvestad/FastPhylo",
+      "final": "https://github.com/arvestad/FastPhylo",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16827,
+    "output_tokens": 716
+  }
+}

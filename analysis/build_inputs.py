@@ -102,9 +102,10 @@ def main():
         "round3": args.labels_repo / "rounds/round_3/analysis/annotations_long.csv",
         "screening": args.labels_repo / "data/rule_screening.csv",
         "records": args.labels_repo / "data/enriched_pairs.14052026.json",
+        "reviewed": args.labels_repo / "data/manual_adjudications.json",
         "blocklist": args.labels_repo / "data/pairs_to_ignore_bug.json",
         "pair_ids": REPO / "curator_condition/experiment_pair_ids.json",
-        "tuning_ids": REPO / "curation_agent_pilot_16/pilot_pair_ids.json",
+        "tuning_ids": REPO / "curator_condition/pilot_pair_ids.json",
     }
     ids = json.loads(src["pair_ids"].read_text())
     tuning = set(json.loads(src["tuning_ids"].read_text()))
@@ -130,6 +131,8 @@ def main():
 
     screen = read(src["screening"])
     flagged = set(screen.loc[screen.apply(record_based, axis=1), "pair_uid"])
+    # Pairs the study lead reviewed on 23 Dec, when the rule on rewrites was written down.
+    reviewed = {a["pair_uid"] for a in json.loads(src["reviewed"].read_text())["adjudications"]}
     records = json.loads(src["records"].read_text())
     rows = []
     for uid in ids:
@@ -140,7 +143,7 @@ def main():
             "label_before_round3": before.at[uid, "final_label"],
             "ignore_bucket": final.at[uid, "ignore_bucket"],
             "missing_link": not (has_link(a) and has_link(b)), "galaxy": is_galaxy(a) or is_galaxy(b),
-            "flagged": uid in flagged,
+            "flagged": uid in flagged, "reviewed": uid in reviewed,
             "shared_url_baseline": "Same" if urls(a) & urls(b) else "Different"})
     verdicts = [r for run, folder in RUNS.items() for r in agent_rows(run, args.results / folder, ids)]
 
@@ -162,7 +165,8 @@ def main():
     (args.output / "provenance.json").write_text(json.dumps(provenance, indent=1) + "\n")
 
     text = "".join(p.read_text() for p in args.output.iterdir() if p.suffix in (".csv", ".json")).lower()
-    if any(n.lower() in text for n in names):
+    # Labels that are already coded (A01 to A16) map to themselves and are not names.
+    if any(n.lower() in text for n in names if n != code[n]):
         for p in args.output.glob("*.csv"):
             p.unlink()
         sys.exit("An annotator name leaked into the snapshot; the CSV files were deleted")

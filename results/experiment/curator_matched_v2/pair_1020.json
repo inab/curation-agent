@@ -1,0 +1,114 @@
+{
+  "pair_id": "tenet/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Both records share only the name \"TENET\": A describes an SVM-based tool computing topological features to characterize known targets, hosted on a personal Google Sites page (cosbyntu), while B is the Rhie lab's R/Bioconductor package \"TENET (Tracing regulatory Element Networks using Epigenetic Traits)\" for correlating DNA methylation and gene expression. The methodologies, purposes, authors, and distribution channels are entirely incompatible.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's TENET computes topological features and uses an SVM-based approach to identify predictive topological features characterizing known targets",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link (sites.google.com/site/cosbyntu/softwares/tenet)",
+      "finding": "A's project site is a personal Google Sites page, distinct from any Bioconductor/GitHub presence; the site and its documentation viewer require Google sign-in and could not be inspected",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rhielab/TENET",
+      "finding": "B's repository is the R package TENET (Tracing regulatory Element Networks using Epigenetic Traits), which identifies TFs/REs by correlating differences in gene expression and RE DNA methylation, distributed via Bioconductor and rhielab GitHub",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors (Rhie Lab, USC; Daniel Mullen; Zexun Wu; Ethan Nelson-Moore; Suhn Rhie; A Wokaty)",
+      "finding": "B has fully identified authors and maintainers, none of which match A's unknown authorship",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's Google Sites web page and its Google Docs documentation link both require sign-in and could not be accessed, so A's tool could only be characterized from its record description",
+    "No direct link exists between A's cosbyntu site and B's Rhie lab repositories beyond the shared name TENET"
+  ],
+  "seconds": 154.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sites.google.com/site/cosbyntu/softwares/tenet",
+      "loaded": true,
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/cosbyntu/softwares/tenet&followup=https://sites.google.com/site/cosbyntu/softwares/tenet&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1010328902:1797938212705924",
+      "status": 200
+    },
+    {
+      "requested": "https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb3NieW50dXxneDozYmJlNDEyNDY5OGNlY2Vm",
+      "loaded": true,
+      "final": "https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb3NieW50dXxneDozYmJlNDEyNDY5OGNlY2Vm",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rhielab/TENET/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/rhielab/TENET/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/rhielab/TENET/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/rhielab/TENET",
+      "loaded": true,
+      "final": "https://github.com/rhielab/TENET",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sites.google.com/site/cosbyntu/softwares/tenet",
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/cosbyntu/softwares/tenet&followup=https://sites.google.com/site/cosbyntu/softwares/tenet&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1010328902:1797938212705924",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb3NieW50dXxneDozYmJlNDEyNDY5OGNlY2Vm",
+      "final": "https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb3NieW50dXxneDozYmJlNDEyNDY5OGNlY2Vm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rhielab/TENET/blob/main/README.md",
+      "final": "https://github.com/rhielab/TENET/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/rhielab/TENET",
+      "final": "https://github.com/rhielab/TENET",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 17236,
+    "output_tokens": 1982
+  }
+}

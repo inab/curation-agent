@@ -1,0 +1,87 @@
+{
+  "pair_id": "mirplant/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same miRPlant tool by Jiyuan An and colleagues: the Australian Prostate Centre project page for miRPlant (record B's web/documentation target) states it extends miRDeep* to plants, matching B's description almost verbatim, cites the same BMC Bioinformatics 2014 paper listed in record A, and links the active download to the same SourceForge project (https://sourceforge.net/projects/mirplant) used in record A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.australianprostatecentre.org/research/software/mirplant",
+      "finding": "miRPlant page says 'we have developed miRPlant which extends miRDeep* to various plant species by adopting suitable strategies to identify hairpin excision regions and hairpin structure filtering for plants' — matching record B's description — and cites An et al., BMC Bioinformatics 2014 15(1):275, the same citation given in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.australianprostatecentre.org/research/software/mirplant",
+      "finding": "The page lists its download location as 'new version in sourceforge http://sourceforge.net/projects/mirplant', which is record A's repository field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/mirplant",
+      "finding": "The SourceForge project (record A's repository) is titled 'miRPlant: An Integrated Tool for Identification of Plant miRNA' and carries the same An et al. 2014 citation, confirming both records describe this project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records identify Jiyuan An as the contact/author (j.an@qimrberghofer.edu.au in A; j.an@qut.edu.au in B, the same address given on the project page), consistent with one project across an institutional move.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 54.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/mirplant",
+      "loaded": false,
+      "error": "Page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mirplant",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mirplant/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mirplant",
+      "method": "sourceforge_api",
+      "summary_available": true
+    },
+    {
+      "requested": "http://www.australianprostatecentre.org/research/software/mirplant",
+      "loaded": true,
+      "final": "http://www.australianprostatecentre.org/research/software/mirplant",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/mirplant",
+      "final": null,
+      "status": null,
+      "served": "summary",
+      "plain_http": true,
+      "problems": [
+        "browser_error:Page.goto: Timeout 30000ms exceeded."
+      ]
+    },
+    {
+      "url": "http://www.australianprostatecentre.org/research/software/mirplant",
+      "final": "http://www.australianprostatecentre.org/research/software/mirplant",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6473,
+    "output_tokens": 1082
+  }
+}

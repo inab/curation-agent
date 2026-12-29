@@ -1,0 +1,115 @@
+{
+  "pair_id": "ucscnetfilter/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the UCSC kent-source netFilter command-line utility: A is the Bioconda package ucsc-netfilter (description \"Filter out parts of net. What passes.\"), which builds netFilter from the UCSC kent source; B is the Galaxy-side distribution of the same tool (name ucsc_netfilter, label netFilter, version 482+galaxy0, where 482 is a kent-source version that Bioconda also packages). The name, tool label, and kent version numbering align across both channels, so the match is inferred from corroboring distinctive details rather than a direct cross-reference.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, version, description)",
+      "finding": "A is the bioconda package ucsc-netfilter v377, described as 'Filter out parts of net. What passes.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-netfilter/README.html",
+      "finding": "Bioconda's ucsc-netfilter package is built from UCSC userApps/kent source (homepage hgdownload.cse.ucsc.edu/admin/exe, source repo ucscGenomeBrowser/kent), and its version list includes both 377 and 482, matching the two records' version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/",
+      "finding": "The UCSC distribution includes a netFilter binary whose usage statement reads 'netFilter - Filter out parts of net. What passes filter goes to standard output', matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, versions, labels)",
+      "finding": "B is named ucsc_netfilter with label 'netFilter' and version 482+galaxy0, consistent with Galaxy packaging of UCSC kent-source tool version 482.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains only name, version, and labels with no URL, repository, documentation, or description, so the connection to the UCSC netFilter tool rests on naming, label, and version rather than an explicit documented link.",
+    "No direct cross-reference (e.g., a Galaxy tool-shed entry tying ucsc_netfilter to the bioconda package or the kent source) was accessible."
+  ],
+  "seconds": 1348.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-netfilter/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-netfilter/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "loaded": true,
+      "final": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ucscGenomeBrowser/kent",
+      "loaded": true,
+      "final": "https://github.com/ucscGenomeBrowser/kent",
+      "status": 200
+    },
+    {
+      "requested": "http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/",
+      "loaded": true,
+      "final": "http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-netfilter/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-netfilter/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "final": "http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ucscGenomeBrowser/kent",
+      "final": "https://github.com/ucscGenomeBrowser/kent",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/",
+      "final": "http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils",
+      "offset": 0
+    },
+    {
+      "url": "http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/FOOTER.txt",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 10,
+    "tool_calls": 10,
+    "input_tokens": 203485,
+    "output_tokens": 6157
+  }
+}

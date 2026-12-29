@@ -1,0 +1,124 @@
+{
+  "pair_id": "automatrix/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Despite the shared name \"auto-matrix\"/\"AutoMatrix\", the two records describe unrelated tools: A (SourceForge) is a Java tool for predicting key transcription factors in microarray experiments (maintainers benny77/khippe), while B (bio.tools, Tillier lab) is a set of Matlab scripts computing instantaneous substitution rate matrices for use with Phylip, hosted on the Tillier lab page with a download link to AutoMatrix.tar.gz. Same name, entirely different purpose, implementation, and authors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/auto-matrix",
+      "finding": "AutoMATRIX is a Java/Java Swing tool to predict key transcription factors in microarray experiments, brought by SourceForge users benny77 and khippe.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://wwwlabs.uhnresearch.ca/labs/tillier/software.htm#6",
+      "finding": "The Tillier lab AutoMatrix is a Matlab script computing instantaneous rate matrices and eigen decompositions from substitution count matrices for Phylip, associated with Veerassamy/Smith/Tillier J. Comp. Biol. 2003.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description vs record B description",
+      "finding": "Descriptions, implementations, hosting sites and authors have no overlap; only the name is shared.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's project homepage (auto-matrix.sourceforge.net) is no longer accessible, but the SourceForge project page provides sufficient information."
+  ],
+  "criterion": 1,
+  "seconds": 24.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://auto-matrix.sourceforge.net/",
+      "loaded": true,
+      "final": "http://auto-matrix.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://auto-matrix.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://auto-matrix.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://auto-matrix.sourceforge.net/home.html",
+      "method": "plain_http",
+      "final": "https://auto-matrix.sourceforge.net/home.html",
+      "status": 200
+    },
+    {
+      "requested": "https://auto-matrix.sourceforge.net/head_home.html",
+      "method": "plain_http",
+      "final": "https://auto-matrix.sourceforge.net/head_home.html",
+      "status": 200
+    },
+    {
+      "requested": "https://auto-matrix.sourceforge.net/home.html",
+      "method": "plain_http",
+      "final": "https://auto-matrix.sourceforge.net/home.html",
+      "status": 200
+    },
+    {
+      "requested": "http://auto-matrix.sourceforge.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.uhnresearch.ca/labs/tillier/software.htm#6",
+      "loaded": true,
+      "final": "https://wwwlabs.uhnresearch.ca/labs/tillier/software.htm#6",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/auto-matrix",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/auto-matrix",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/auto-matrix",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/auto-matrix/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://auto-matrix.sourceforge.net/",
+      "final": "http://auto-matrix.sourceforge.net/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": true,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.uhnresearch.ca/labs/tillier/software.htm#6",
+      "final": "https://wwwlabs.uhnresearch.ca/labs/tillier/software.htm#6",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/auto-matrix",
+      "final": "https://sourceforge.net/projects/auto-matrix",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 19512,
+    "output_tokens": 842
+  }
+}

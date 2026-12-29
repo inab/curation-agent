@@ -40,14 +40,16 @@ def draft(r):
     a, orig, url, same = (acc[k]["decisive"] for k in ("criteria", "original", "shared_url", "always_same"))
     unc, unr = r["unclear_pairs"]["criteria"], r["unresolved_pairs"]["criteria"]
     sens = r["sensitivity"]
-    cost = p["cost"]
+    cost, rev, hi = p["cost"], sens["without_reviewed_pairs"], r["high_confidence_by_label"]
+    ag, th = y["all"], y["decisive"]
+    n_unc = ag["n_comparisons"] - th["n_comparisons"]
     return f"""# Agent vs. human curation: Methods and Results (draft)
 
 ## Methods
 
 ### Agent and conditions
 
-The agent (model glm5.3-fp8, at most 15 model requests and 12 page loads per pair) received the same panel as the annotators and could open only links visible in it or on pages it had already opened. It answered *Same*, *Different* or *Unclear*, with a confidence level. In the main condition its prompt contained the annotation guide that the annotators had been given. A second run used our original prompt, which did not contain the guide. Each prompt was run once on every pair.
+The agent (model glm5.3-fp8, at most 15 model requests and 12 tool calls per pair) received the same panel as the annotators and could open only links visible in it or on pages it had already opened. It answered *Same*, *Different* or *Unclear*, with a confidence level. In the main condition its prompt contained the annotation guide that the annotators had been given. A second run used our earlier prompt, without the guide. Each prompt was run once on every pair.
 
 ### Pairs and human labels
 
@@ -63,7 +65,7 @@ On pairs with a final label of *Same* or *Different*, we report accuracy, precis
 
 ### Intervals
 
-Intervals are 95% percentile intervals from {r['bootstrap']['n']:,} bootstrap resamples of conflict blocks. Counts within subgroups have Wilson intervals. We set no threshold for success. The analysis was fixed before any verdict was compared with a human label. The choice of the guide-based prompt as the main condition was made after the human labels were complete, but before that comparison.
+Intervals are 95% percentile intervals from {r['bootstrap']['n']:,} bootstrap resamples of conflict blocks. Counts within subgroups have Wilson intervals. We set no threshold for success. The analysis was fixed before any verdict was compared with a human label. The choice of the prompt with the guide as the main condition was made after the human labels were complete, but before that comparison. Two additions made after scoring are marked as exploratory.
 
 ## Results
 
@@ -77,7 +79,7 @@ Where two annotators agreed ({y['all']['n_comparisons']} comparisons), the agent
 
 ### Accuracy
 
-The agent gave the final label in {pct(a['accuracy'])} of the {acc['criteria']['n_decisive']} pairs labelled *Same* or *Different*, with a macro-F1 of {num(a['macro_f1'])} and α of {num(a['alpha'])} (Figure 2, Table 2). The shared-URL baseline reached {pct(url['accuracy'])} and always answering *Same* {pct(same['accuracy'])}.
+The agent gave the final label in {pct(a['accuracy'])} of the {acc['criteria']['n_decisive']} pairs labelled *Same* or *Different*, with a macro-F1 of {num(a['macro_f1'])} and α of {num(a['alpha'])} (Figure 2, Table 2). For comparison, the shared-URL baseline reached {pct(url['accuracy'])} and always answering *Same* {pct(same['accuracy'])}.
 
 ### Direction of the errors
 
@@ -85,11 +87,13 @@ The agent called {pct(a['false_same'], 1)} of *Different* pairs *Same*, and {pct
 
 ### *Unclear* and unresolved pairs
 
-The agent answered *Unclear* for {t3['agent_verdicts']['Unclear']} of the {d['round3_pairs']} round 3 pairs, whereas {100 * x['label_shares']['Unclear']:.0f}% of the annotators' labels were *Unclear*. Of the {unc['n']} pairs with a final label of *Unclear*, it called {unc['Same']['k']} *Same* and {unc['Different']['k']} *Different*. Of the {unr['n']} unresolved pairs, it called {unr['Same']['k']} *Same* and {unr['Different']['k']} *Different*. These verdicts cannot be scored.
+The agent answered *Unclear* for {t3['agent_verdicts']['Unclear']} of the {d['round3_pairs']} round 3 pairs, whereas {100 * x['label_shares']['Unclear']:.0f}% of the annotators' labels were *Unclear*. Of the {unc['n']} pairs with a final label of *Unclear*, it called {unc['Same']['k']} *Same* and {unc['Different']['k']} *Different*. Of the {unr['n']} unresolved pairs, it called {unr['Same']['k']} *Same* and {unr['Different']['k']} *Different*. The verdicts on unresolved pairs cannot be scored. In round 3, annotators agreed on *Unclear* in {n_unc} comparisons, and the agent never abstained on these pairs.
+
+In an exploratory check, the agent reported high confidence for {sh(hi["Unclear"])} pairs labelled *Unclear* and {sh(hi["Unresolved"])} unresolved pairs, compared with {sh(hi["Same"])} pairs labelled *Same* and {sh(hi["Different"])} pairs labelled *Different*.
 
 ### Effect of the guide
 
-With the original prompt, accuracy was {pct(orig['accuracy'])}. The guide changed it by {points(p['accuracy_difference'])}: {p['only_criteria_right']} pairs were right only with the guide and {p['only_original_right']} only without it (exact McNemar p = {p['mcnemar_p']:.2g}). The two runs gave the same verdict on {sh(p['same_verdict'])}. The agent opened {cost['criteria']['pages_per_pair']:.1f} pages per pair with the guide and {cost['original']['pages_per_pair']:.1f} without it (Table 3).
+Without the guide, accuracy was {pct(orig['accuracy'])}. The guide changed it by {points(p['accuracy_difference'])}: {p['only_criteria_right']} pairs were right only with the guide and {p['only_original_right']} only without it (exact McNemar p = {p['mcnemar_p']:.2g}). The two runs gave the same verdict on {sh(p['same_verdict'])}. The agent opened {cost['criteria']['pages_per_pair']:.1f} pages per pair with the guide and {cost['original']['pages_per_pair']:.1f} without it (Table 3).
 
 ### Where the agent was right
 
@@ -97,13 +101,16 @@ Accuracy was {sh(g['confidence']['High']['correct'])} when the agent reported hi
 
 ### Sensitivity
 
-Accuracy was {pct(sens['without_ignore_bucket']['decisive']['accuracy'])} without the pairs tagged for a possible pairing error, and {pct(sens['labels_before_round3']['decisive']['accuracy'])} against the labels as they stood before round 3. The original prompt's three-label difference from the annotators was {points(o['three_label']['difference'])}.
+Accuracy was {pct(sens['without_ignore_bucket']['decisive']['accuracy'])} without the pairs tagged for a possible pairing error, and {pct(sens['labels_before_round3']['decisive']['accuracy'])} against the labels as they stood before round 3. Without the guide, the three-label difference from the annotators was {points(o['three_label']['difference'])}.
+
+In an exploratory check, we left out {rev['n_removed']} pairs that the study lead had reviewed when writing down the rule on rewritten tools. Accuracy was {pct(rev['accuracy']['decisive']['accuracy'])} and the three-label difference {points(rev['round3']['difference'])}.
 
 ### Limitations
 
 - Most final labels come from one annotator, so some disagreements will be label errors rather than agent errors. We did not review disagreements blind.
 - The study lead developed the agent and was also one of the annotators.
-- The guide-based prompt was written after the round 3 labels were complete.
+- The prompt with the guide was written after the round 3 labels were complete. Its rule on rewritten tools follows wording that the study lead wrote down while reviewing pairs on which annotators had disagreed.
+- The agent almost never answered *Unclear*, so its verdicts do not show which pairs people could not settle. Its confidence was lower on those pairs, but still high for most of them.
 - Pages were loaded live, months after some of the annotation, and may have changed.
 - Each prompt was run once with one model, so we do not measure variation between runs.
 - Annotators may have used knowledge or searches that the agent did not have.
@@ -111,7 +118,7 @@ Accuracy was {pct(sens['without_ignore_bucket']['decisive']['accuracy'])} withou
 ## Figure captions
 
 1. **Agreement in round 3.** (A) Match rate with an annotator, for the agent and for other annotators; n is the number of pairs. (B) Match rate with two annotators who agree, for the agent and for the third annotator; n is the number of comparisons. Bars show 95% bootstrap intervals.
-2. **Agent verdicts by human final label** (guide-based prompt). Percentages are of each row. Unresolved pairs have no final label.
+2. **Agent verdicts by human final label** (prompt with the guide). Percentages are of each row. Unresolved pairs have no final label.
 3. **Errors by direction**, for both prompts and the two baselines, with 95% bootstrap intervals.
 4. **Agent accuracy by group** on pairs labelled *Same* or *Different*, with 95% Wilson intervals.
 

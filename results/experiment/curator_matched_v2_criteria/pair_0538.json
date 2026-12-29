@@ -1,0 +1,78 @@
+{
+  "pair_id": "mendelscan/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MendelScan, a Java tool for prioritizing candidate variants in family-based studies of inherited disease, with the same name and purpose. The GitHub repository (genome/mendelscan, maintained by dkoboldt) uses the Java package path src/net/sf/mendelscan, indicating the SourceForge-originated codebase, and the SourceForge project is also brought to users by dkoboldt.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://mendelscan.sourceforge.io/",
+      "finding": "SourceForge project: 'MendelScan is a tool for prioritizing candidate variants in family-based studies of inherited disease', Java, brought to you by dkoboldt.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/genome/mendelscan",
+      "finding": "GitHub repo describes 'Analyze exome data for Mendelian disorders', Java codebase with source tree src/net/sf/mendelscan (net.sf naming indicates SourceForge origin), contributors include dkoboldt, Nathan Nutter, Jared Tobin.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records describe the same tool function: prioritizing/analyzing variants for Mendelian inherited disease in family-based exome studies.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original GMT website (gmt.genome.wustl.edu/mendelscan/) is dead, so direct cross-referencing of the homepage was not possible."
+  ],
+  "criterion": 2,
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://mendelscan.sourceforge.io/",
+      "loaded": true,
+      "final": "https://mendelscan.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://mendelscan.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mendelscan/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/genome/mendelscan",
+      "loaded": true,
+      "final": "https://github.com/genome/mendelscan",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://mendelscan.sourceforge.io/",
+      "final": "https://mendelscan.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/genome/mendelscan",
+      "final": "https://github.com/genome/mendelscan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9443,
+    "output_tokens": 596
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "pair_id": "gtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the IBM/Tsirigos \"GenomicTool\" C/C++ platform hosted at code.google.com/p/ibm-cbc-genomic-tool with the `gtools` binary, while record B is Daniel Fischer's independent R/C++ \"GenomicTools\" package, described as a continuation of the \"GeneticTools\" package. They have different authors, repositories, codebases, and stated origins, so they are distinct projects despite the similar names.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A: 'GenomicTool: A flexible computational platform for analyzing genomic data' by A. Tsirigo (IBM), hosted on Google Code with a GitHub mirror at tsirigos/ibm-cbc-genomic-tools.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tsirigos/ibm-cbc-genomic-tools/blob/master/README",
+      "finding": "README confirms the Tsirigos C/C++ tool ('GenomicTool') installed via make from source, unrelated to any Fischer project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fischuu/GenomicTools",
+      "finding": "B's repository is an R/C++ package by Daniel Fischer ('fischuu'), stated as the continuation of the genomic analysis part of the GeneticTools package, with no mention of Tsirigos or IBM.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fischuu/GenomicTools",
+      "finding": "B's repo has no fork relationship to A's repository (0 forks, single contributor fischuu).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's original Google Code site is defunct; metadata link http://code.google.com/p/ibm-cbc-genomic-tool/ could not be directly inspected, but its GitHub mirror README confirms the tool's identity and authorship."
+  ],
+  "criterion": 1,
+  "seconds": 18.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/fischuu/GenomicTools/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/fischuu/GenomicTools/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/fischuu/GenomicTools/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/fischuu/GenomicTools",
+      "loaded": true,
+      "final": "https://github.com/fischuu/GenomicTools",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/tsirigos/ibm-cbc-genomic-tools/blob/master/README",
+      "loaded": true,
+      "final": "https://github.com/tsirigos/ibm-cbc-genomic-tools/blob/master/README",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fischuu/GenomicTools/blob/main/README.md",
+      "final": "https://github.com/fischuu/GenomicTools/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/fischuu/GenomicTools",
+      "final": "https://github.com/fischuu/GenomicTools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/tsirigos/ibm-cbc-genomic-tools/blob/master/README",
+      "final": "https://github.com/tsirigos/ibm-cbc-genomic-tools/blob/master/README",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/fischuu/GenomicTool",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 9947,
+    "output_tokens": 843
+  }
+}

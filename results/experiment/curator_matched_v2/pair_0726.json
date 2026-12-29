@@ -1,0 +1,81 @@
+{
+  "pair_id": "plek/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same PLEK tool: the bioconda recipe (B) has its homepage at https://sourceforge.net/projects/plek, the exact project A's web field points to, and the bioconda page cross-references biotools:plek (A's source). Descriptions, license (GPL-3.0), and the versioned tarball PLEK.1.2.tar.gz match the shared SourceForge project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plek/README.html",
+      "finding": "The bioconda recipe page lists homepage https://sourceforge.net/projects/plek, matching A's Web field, and its description ('Predictor of long non-coding RNAs and mRNAs based on k-mer scheme') matches A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plek/README.html",
+      "finding": "The bioconda page contains a 'Links: biotools: plek' cross-reference (https://bio.tools/plek), explicitly connecting record B to A's biotools record.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/plek/files/PLEK.1.2.readme.txt/download",
+      "finding": "The PLEK readme on SourceForge confirms the tool is 'predictor of lncRNAs and mRNAs based on k-mer scheme', version 1.2, GPLv3 licensed, authored by Aimin Li and Junying Zhang (A's listed author), hosted at the SourceForge project both records reference.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/plek/files/PLEK.1.2.tar.gz",
+      "finding": "The file PLEK.1.2.tar.gz exists on the shared SourceForge project, matching B's download URL and version 1.2.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/plek/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/plek/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/plek/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/plek/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/plek/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/plek/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/plek/README.html",
+      "final": "https://bioconda.github.io/recipes/plek/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/plek/files/",
+      "final": "https://sourceforge.net/projects/plek/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10017,
+    "output_tokens": 683
+  }
+}

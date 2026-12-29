@@ -2,19 +2,20 @@
 
 A Pydantic AI agent for scientific software identity resolution. Given two metadata records, it determines whether they describe the same software entity, optionally gathering evidence from public web resources. 
 
+This repository holds the two experiment runs reported in the paper, `curator_matched_v2` and `curator_matched_v2_criteria`, and their comparison with human labels:
+
+1. [Curator-matched condition](#curator-matched-condition): how the agent was run (`curator_condition/`).
+2. [Comparison with human labels](#comparison-with-human-labels): statistics, tables, figures and draft (`analysis/`).
+
+`src/curation_agent/` also contains features these runs did not use; see [Not used in these runs](#not-used-in-these-runs).
+
 ## Main components
 
 - **Agent** — [Pydantic AI](https://pydantic.dev/docs/ai/overview/): Agent orchestration, tool calling, structured outputs and validation.
-  -  Web retrieval — `fetch_url()`:
-       - HTTPX for HTTP requests.
-       - [Trafilatura](https://trafilatura.readthedocs.io/en/latest/) and BeautifulSoup for readable content and link extraction.
-       - Custom API adapters for GitHub, SourceForge, Galaxy and ToolShed.  
-       - [Crawl4AI](https://crawl4ai.com/) as an optional browser-based fallback.
-  - Web search — `search_web()`: [Tavily API](https://www.tavily.com/) for discovering additional evidence sources.
+  - One tool, `open_link`: headless Chromium (Playwright) opens links displayed to the curator, with HTTPX for SourceForge pages and the GitHub and SourceForge API adapters as fallback.
 
 - **Model inference** — [Gepeto (BSC)](https://gepeto.bsc.es/): External inference provider accessed through the OpenAI-compatible API of Open WebUI. Currently using `glm5.3-fp8`.
   
-- **Persistent cache** — [SQLite](https://docs.python.org/3/library/sqlite3.html): Stores web retrievals and search results, with expiration, versioning and three execution modes (`cached`, `live`, `replay`).
 - **Observability** — [Langfuse](https://langfuse.com/): Independently deployed Docker service, integrated through OpenTelemetry for monitoring agent executions, model requests, tool calls, token consumption and latency.
 - **Data validation** — [Pydantic](https://pydantic.dev/): Structured metadata inputs and curation outputs, including decision, confidence, brief explanation, evidence and limitations.
 - **Dependency management** — [uv](https://docs.astral.sh/uv/): Reproducible Python environment and dependency management.
@@ -39,15 +40,6 @@ LLM_MODEL=glm5.3-fp8
 
 # Web retrieval
 GITHUB_TOKEN=
-TAVILY_API_KEY=
-ENABLE_BROWSER_FALLBACK=false
-
-# SQLite cache
-CACHE_MODE=cached
-CACHE_DB_PATH=cache/retrieval.sqlite
-CACHE_TTL_SECONDS=604800
-CACHE_FAILURE_TTL_SECONDS=600
-CACHE_VERSION=1
 
 # Optional observability
 LANGFUSE_ENABLED=false
@@ -56,90 +48,77 @@ LANGFUSE_PUBLIC_KEY=
 LANGFUSE_SECRET_KEY=
 ```
 
-Use the exact model ID available through Gepeto. A GitHub token is recommended for batch retrieval; a Tavily key is required for live web search. For optional browser fallback, install browser dependencies with `uv run crawl4ai-setup`.
+Use the exact model ID available through Gepeto. A GitHub token is recommended for batch retrieval. Install the browser with `uv run playwright install chromium`.
 
-## Usage
+## Curator-matched condition
 
-From the repository root:
+`curator_condition/run.py` gives the agent the same view as the human curators. It loads each pair's original Label Studio panel (`curator_condition/panels.json`) in headless Chromium. The agent receives only the panel's visible text and links, not the metadata records. Its single tool, `open_link`, opens links displayed in the panel or on pages already opened, and returns the page's visible text and links in 25,000-character chunks. Search, constructed URLs and outside evidence are not permitted.
 
 ```bash
-uv run python -m tests.test_curation
+# Experiment: every pair in curator_condition/experiment_pair_ids.json
+PYTHONPATH=. uv run python curator_condition/run_experiment.py --limit 3     # quick check
+PYTHONPATH=. uv run python curator_condition/run_experiment.py [--concurrency N]
+PYTHONPATH=. uv run python curator_condition/run_experiment.py --summarize-only
+PYTHONPATH=. uv run python curator_condition/run_experiment.py --prompt criteria   # with the curators' criteria
+
+# Pilot: the 16 pairs in curator_condition/pilot_pair_ids.json
+PYTHONPATH=. uv run python curator_condition/run.py --limit 3 [--output results/pilot/<name>]
 ```
 
-Or use the Python interface:
+The experiment has two prompts. Retrieval, limits and pairs are the same in both:
 
-```python
-from pathlib import Path
-from src.models import CurationInput
-from src.agent import disambiguate
-from src.observability import setup_observability
+| `--prompt` | Instructions | Results in `results/experiment/` |
+| --- | --- | --- |
+| `original` (default) | The agent's own prompt | `curator_matched_v2/` |
+| `criteria` | The human annotators' criteria written into the prompt (`criteria.py`). Each verdict also records the `criterion` applied | `curator_matched_v2_criteria/` |
 
-langfuse = setup_observability()
-try:
-    pair = CurationInput.model_validate_json(
-        Path("data/example.json").read_text(encoding="utf-8")
-    )
-    output = disambiguate(pair, mode="url_only")
-    print(output.model_dump_json(indent=2))
-finally:
-    if langfuse is not None:
-        langfuse.flush()
-```
+The `criteria` run is the main one in the [comparison with human labels](#comparison-with-human-labels).
 
-Input is a JSON array containing exactly two records, each with `_id` and `data` fields. Additional metadata is preserved by the input schema.
+The experiment's pair list (`experiment_pair_ids.json`) holds all 1,124 `pair_uid`s in `consolidated/final_labels.csv` of `software-id-resolution`, including the 16 pilot pairs, the unresolved pairs and the 170 pairs of round 3. The 33 pairs in `dropped_pairs.csv` are excluded. Labels are not needed to run; join them at analysis time. Each results folder has one `pair_NNNN.json` per pair numbered by its position in the list, plus:
 
-Output fields:
+- `manifest.json`: a fingerprint of the configuration (condition, model, usage limits, prompt, pair list, panels and the code that decides what the agent sees), and the git commit and start time of each run. A run refuses to resume if the fingerprint changed, unless `--force` is given, which records the change.
+- `page_failures.csv`: every link the agent opened but could not read as a curator would have, with what it received instead and why.
+- `run_summary.json`: verdicts, unfinished pairs, logged model failures and errors, page failures by cause and by host, and token usage.
+
+Pairs that fail with an unexpected error are logged to `pair_errors.jsonl` and retried on the next run.
+
+- Browser traffic goes through a loopback SOCKS5 proxy (`public_proxy.py`) that allows only public addresses on ports 80 and 443. Only GET, HEAD and OPTIONS requests are allowed, and downloads and service workers are blocked.
+- SourceForge's Cloudflare blocks the automated browser but serves plain HTTP clients. Every browser request to `sourceforge.net`, `*.sourceforge.net` or `*.sourceforge.io` (pages, stylesheets, scripts) is therefore fetched with the repository's HTTP client and served back to the browser, which renders it as usual. Redirects are followed by the HTTP client, and a `<base href>` keeps relative links and meta refreshes resolving against the final URL. These fetches are logged with `"method": "plain_http"`.
+- Sites behind a Cloudflare bot challenge (`cf-mitigated: challenge`), other than SourceForge, stay unreadable: the challenge never clears for the automated browser, although a curator's normal browser passes it. These pages are recorded as `cloudflare_challenge`, so the gap can be measured.
+- A page that fails, returns an error status, is empty or looks blocked falls back to the GitHub or SourceForge API summary for repository and project landing pages. Summaries contain prose only, with URLs and hostnames removed, so they cannot reveal links the curator did not see. Pilot results go to `results/pilot/curator_matched_v2/` by default.
+- Each result records the verdict, every visit, a `pages` entry for every link opened (`served` is `page`, `summary` or `unavailable`, with the `problems` met on the way: HTTP status, Cloudflare bot challenge, empty or blocked page, browser error, plain HTTP error, no adapter), links the agent asked for that were not displayed (`rejected_links`), token usage and elapsed time. Pairs that run out of budget keep the same logs under `budget_exhausted/`.
+- The agent may request several links at once; they are read one at a time in the same tab. After a failed load the tab is replaced, because Chromium's late error page otherwise interrupts the next navigation. Pilot results produced before this fix lost some readable pages this way. Finished cases are skipped, and a run refuses to resume into a folder that belongs to another pair list or condition, so use a new `--output` after changing retrieval behaviour.
+
+### Output fields
 
 - `decision`: `same`, `different` or `unclear`.
 - `confidence`: `high`, `medium` or `low` (self-reported, not calibrated).
+- `criterion`: the criterion applied (`criteria` prompt only).
 - `why`: brief explanation in one or two sentences.
 - `evidence`: findings, source references and their relation to the decision.
 - `limitations`: missing information or unresolved ambiguities.
 
-### Investigation modes
+## Comparison with human labels
 
-| Mode | Metadata | URL retrieval | Web search |
-| --- | --- | --- | --- |
-| `metadata_only` | Yes | No | No |
-| `url_only` | Yes | Yes | No |
-| `web_search` | Yes | Yes | Yes |
-
-Default limits: 15 model requests and 12 tool calls per run. `url_only` disables search but does not enforce a per-case URL allowlist; it is not strictly equivalent to the human browsing protocol.
-
-## Web retrieval
-
-The agent exposes tools `fetch_url(url)` and `search_web(query)`. Retrieval is independent of the agent framework.
-
-| Resource | Method |
-| --- | --- |
-| GitHub repositories | REST API and README |
-| SourceForge projects | Allura REST API |
-| Galaxy tools | Galaxy Tools API |
-| Galaxy ToolShed | Repository and revision metadata APIs |
-| Other websites | HTTPX, Trafilatura and BeautifulSoup |
-| Browser fallback | Crawl4AI (optional) |
-| Web search | Tavily | 
-
-The retrieval system follows a hierarchical strategy, prioritising domain-specific API adapters (GitHub, SourceForge, Galaxy and ToolShed) to obtain structured and reliable information. When no suitable adapter is available or API retrieval fails, it falls back to HTTPX, Trafilatura and BeautifulSoup for readable content and link extraction. If static extraction is unsuccessful or insufficient, Crawl4AI can optionally be used for browser-based rendering of dynamic webpages. All retrieval results are cached in SQLite to minimise redundant requests and improve reproducibility.
-
-URL retrieval returns readable content, outgoing links, source URLs, retrieval method, status, errors and truncation information. Default limits are 10 MiB per HTTP response, 25,000 readable characters and 80 links. Oversized text may be returned partially; oversized structured JSON/XML responses are rejected.
-
-## Persistent cache
-
-Both retrieval tools use SQLite (`cache/retrieval.sqlite` by default). No separate database service is required. Historical results and timestamps are retained.
-
-| `CACHE_MODE` | Behaviour |
-| --- | --- |
-| `cached` | Reuse unexpired results; fetch and store on misses. |
-| `live` | Always retrieve and store a new result. |
-| `replay` | Use stored results, including expired entries; no new web retrieval. |
-
-Successful results expire after seven days and failures after ten minutes by default. Increment `CACHE_VERSION` when retrieval behaviour changes. Replay selects the latest matching entry rather than a frozen experiment snapshot, and does not disable remote inference.
+`analysis/` compares both experiment runs with the human labels from `software-id-resolution`, and holds every script behind the paper's statistics, tables and figures. From the repository root:
 
 ```bash
-CACHE_MODE=cached uv run python -m tests.test_cache
-CACHE_MODE=replay uv run python -m tests.test_cache
+uv run --group analysis python analysis/run_all.py    # analysis/input/ -> analysis/output/
 ```
+
+This needs only the frozen snapshot in `analysis/input/`, not the annotation repository or the raw results. The output is `results.json`, tables (CSV and LaTeX), figures (PDF, SVG and PNG) and a Methods/Results draft, `agent_vs_human.md`. The 16 pilot pairs are excluded because they were used to tune the agent.
+
+The snapshot identifies annotators only by code (A01 to A16), but it does contain their individual labels. See [`analysis/README.md`](analysis/README.md) for the scripts and how to refresh the snapshot, and section 0 of [`curator_condition/ANALYSIS_PLAN.md`](curator_condition/ANALYSIS_PLAN.md) for the decisions made before scoring and the changes made after it.
+
+## Not used in these runs
+
+`src/curation_agent/` is a general agent that the runs share code with. They use its original prompt, output model, model provider, HTTP client, GitHub and SourceForge adapters and tracing. They do not use:
+
+- the investigation modes `metadata_only`, `url_only` and `web_search` (`disambiguate()` in `agent.py`), or their tools `fetch_url` and `search_web`;
+- the URL allowlist (`retrieval/access.py`), Tavily search (`retrieval/search.py`) and the SQLite cache (`retrieval/cache.py`);
+- the Crawl4AI fallback, and the Galaxy and ToolShed adapters, which are not enabled.
+
+This code stays because the files the runs import depend on it, and `manifest.json` records the hash of several of them.
 
 ## Langfuse observability
 
@@ -156,50 +135,33 @@ For a new deployment, follow the [official Langfuse Docker Compose guide](https:
 
 Open the dashboard (typically `http://localhost:3000` locally), select or create a project, generate API keys and configure `LANGFUSE_BASE_URL`, `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY` and `LANGFUSE_ENABLED=true` in the agent's `.env`.
 
-Call `setup_observability()` before building the agent and flush the client before exit. Pydantic AI uses OpenTelemetry to record model requests and tool calls; cache operations emit custom `retrieval.cache` spans. Set `LANGFUSE_ENABLED=false` to run without tracing.
+Pydantic AI uses OpenTelemetry to record model requests and tool calls. Set `LANGFUSE_ENABLED=false` to run without tracing.
 
 If the agent runs in Docker, use a reachable Langfuse hostname rather than assuming `localhost` refers to the host.
 
 ## Tests
 
-```bash
-uv run python -m tests.test_inference
-uv run python -m tests.test_retrieval
-uv run python -m tests.test_search
-uv run python -m tests.test_cache
-uv run python -m tests.test_curation
-```
+Tests for the analysis, on made-up labels (offline):
 
-These smoke tests cover inference and tool calling, URL retrieval, search, caching and end-to-end curation.
+```bash
+uv run --group analysis python -m unittest tests.test_analysis
+```
 
 ## Repository structure
 
 ```text
-src/
-├── agent.py
-├── config.py
-├── models.py
-├── provider.py
-├── observability.py
-├── tools.py
-└── retrieval/
-    ├── models.py
-    ├── http.py
-    ├── adapters.py
-    ├── web.py
-    ├── search.py
-    └── cache.py
-tests/       # Smoke tests
-data/        # Input records
-results/     # Experimental outputs
-cache/       # Persistent SQLite cache
+curator_condition/        # The two runs: panels, pair lists, prompts, browser, proxy; and the analysis plan
+analysis/                 # Agent vs. human comparison: scripts, input snapshot, outputs
+results/experiment/       # Raw results and logs of the two runs
+src/curation_agent/       # Agent code shared with the runs
+tests/                    # Tests for the analysis
 ```
 
-For portable deployment, retain `uv.lock` and persist the `data/`, `results/` and `cache/` directories. Use a local filesystem for SQLite and stop writers or use its backup API before transferring the database.
+`data/` (not in git) holds input records for the general agent; neither the runs nor the analysis read it.
 
 ## Security and limitations
 
 - URL validation, redirect checks and response limits are preliminary defences, not complete SSRF protection. Use network-level egress restrictions for unattended execution.
-- Keep browser fallback disabled unless appropriately isolated. Treat retrieved content as untrusted data.
-- Use minimally scoped credentials and public information in external search queries. Restrict access to Langfuse traces, which may contain full inputs and retrieved evidence.
-- Retrieval failures and truncation can affect decisions. The input schema has not been validated against the entire dataset.
+- Treat retrieved content as untrusted data.
+- Use minimally scoped credentials. Restrict access to Langfuse traces, which may contain full inputs and retrieved evidence.
+- Retrieval failures and truncation can affect decisions.

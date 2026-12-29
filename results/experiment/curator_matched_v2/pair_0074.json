@@ -1,0 +1,104 @@
+{
+  "pair_id": "bedgraphtobigwig/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A is identifiable as the ENCODE-DCC bedGraphToBigWig utility documented under the ENCODE-DCC/kentUtils UCSC command-line tools, while record B is a Galaxy toolshed entry with the same lowercase name but a different description (\"Convert Ribosome Profile BED File to a BigWig\") and no link to ENCODE or kentUtils; nothing retrieved establishes that B wraps or distributes A's tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A biotools entry",
+      "finding": "A names 'bedgraphtobigwig', described as converting bedGraph to bigWig, with documentation at ENCODE-DCC/kentUtils; identifies A with the ENCODE distribution of UCSC tools.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ENCODE-DCC/kentUtils",
+      "finding": "kentUtils is described as 'UCSC command line bioinformatic utilities', confirming A's underlying tool family (bedGraphToBigWig is among these binaries).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B galaxy_metadata/toolshed entry",
+      "finding": "B is a Galaxy toolshed tool 'bedgraphtobigwig' version 1.2 described as 'Convert Ribosome Profile BED File to a BigWig', with no repository, author, or documentation link to ENCODE or kentUtils.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "finding": "The ENCODE software page for A was inaccessible, so its description of the tool could not be compared with B's.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The ENCODE project software page for A returned no content, preventing direct confirmation of A's description and versioning.",
+    "Record B provides no documentation URL or repository, so the underlying implementation behind the Galaxy wrapper could not be checked.",
+    "Without toolshed access it cannot be determined whether B's Galaxy tool wraps the same UCSC bedGraphToBigWig binary that A documents, or a different tool that coincidentally shares the name."
+  ],
+  "seconds": 41.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "loaded": true,
+      "final": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "status": 405
+    },
+    {
+      "requested": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ENCODE-DCC/kentUtils",
+      "loaded": true,
+      "final": "https://github.com/ENCODE-DCC/kentUtils",
+      "status": 200
+    },
+    {
+      "requested": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "loaded": true,
+      "final": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "status": 405
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "final": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "status": 405,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_405",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ENCODE-DCC/kentUtils",
+      "final": "https://github.com/ENCODE-DCC/kentUtils",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "final": "https://www.encodeproject.org/software/bedgraphtobigwig/",
+      "status": 405,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_405",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9917,
+    "output_tokens": 1852
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "pair_id": "particlestats/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge project and homepage (particlestats.sourceforge.net) link directly to particlestats.com — the website in record B — for downloads of the same software (e.g., http://www.particlestats.com/ParticleStats_v2_build_0058.tar.gz), and both records describe the same ParticleStats software by Russell Hamilton for analyzing X,Y coordinates of tracked RNA/particle motility. The SourceForge project is maintained by \"darogan,\" matching B's author Russell Hamilton (darogan.co.uk user guide, same Russell.Hamilton email).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://particlestats.sourceforge.net/",
+      "finding": "ParticleStats homepage by Russell S. Hamilton, Vendra & Davis, describing software that inputs X,Y coordinates of particles in time and outputs motility parameters, graphs and statistical analyses — matching both records' descriptions. Download links point to www.particlestats.com (e.g., http://www.particlestats.com/ParticleStats_v2_build_0058.tar.gz), which is record B's web site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/particlestats",
+      "finding": "SourceForge project (A's repository) is 'Brought to you by: darogan', consistent with record B's author Russell Hamilton whose user guide is hosted at darogan.co.uk and who is listed with the same name/email on both. Project summary text matches A's description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/web fields",
+      "finding": "Record B names Russell Hamilton as author and points to www.particlestats.com and a user guide on darogan.co.uk; these tie to the same person and website family that record A's SourceForge project and homepage reference.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.particlestats.com/",
+      "finding": "particlestats.com itself was unreachable in this run, but its connection to the SourceForge project is independently documented on the SourceForge homepage, which lists particlestats.com as the download host for the same software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The www.particlestats.com homepage could not be retrieved, so B's description of the web server interface could not be directly inspected.",
+    "The B record (bio.tools) describes a web-server interface while A's SourceForge page describes downloadable Python modules; both are documented aspects of the same ParticleStats project rather than separate entities."
+  ],
+  "seconds": 24.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.particlestats.com/",
+      "loaded": true,
+      "final": "https://forsale.godaddy.com/forsale/www.particlestats.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&",
+      "status": 200
+    },
+    {
+      "requested": "http://www.particlestats.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://particlestats.sourceforge.net/",
+      "loaded": true,
+      "final": "http://particlestats.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://particlestats.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://particlestats.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/particlestats",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/particlestats",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/particlestats",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/particlestats/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.particlestats.com/",
+      "final": "https://forsale.godaddy.com/forsale/www.particlestats.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "blocked_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://particlestats.sourceforge.net/",
+      "final": "http://particlestats.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/particlestats",
+      "final": "https://sourceforge.net/projects/particlestats",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8253,
+    "output_tokens": 1092
+  }
+}

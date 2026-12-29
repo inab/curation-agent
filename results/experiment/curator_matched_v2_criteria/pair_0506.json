@@ -1,0 +1,79 @@
+{
+  "pair_id": "macpepdb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage URL (https://macpepdb.mpc.rub.de/) redirects to https://macpepdb.cubimed.rub.de/, the live site of the MaCPepDB database matching record B's web URL. Both records share the same description (\"A Database to Quickly Access All Tryptic Peptides of the UniProtKB\") and the same underlying project, hosted by the medbioinf GitHub repositories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://macpepdb.mpc.rub.de/",
+      "finding": "Opening record A's URL resolves to https://macpepdb.cubimed.rub.de/ with content 'Welcome to MaCPepDB - Mass Centric Peptide Database', the same live site as record B's web link",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://macpepdb.cubimed.rub.de/",
+      "finding": "The live site cites DOI 10.1021/acs.jproteome.0c00967, matching the publication referenced in the GitHub README in record B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "descriptions of A and B",
+      "finding": "Both records use the identical description 'A Database to Quickly Access All Tryptic Peptides of the UniProtKB' and the same label MaCPepDB",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "finding": "The repository README describes MaCPepDB, the mass-centric peptide database digesting UniProt proteins, corresponding to the web application served at the above URL",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks author, repository and version information that would corroborate the link directly from its own metadata",
+    "The GitHub README notes the current repository is a Rust rewrite of a previous Python implementation (github.com/mpc-bioinformatics/macpepdb), but both records point to the currently maintained MaCPepDB service, so this does not affect the verdict"
+  ],
+  "criterion": 2,
+  "seconds": 21.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://macpepdb.mpc.rub.de/",
+      "loaded": true,
+      "final": "https://macpepdb.cubimed.rub.de/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://macpepdb.mpc.rub.de/",
+      "final": "https://macpepdb.cubimed.rub.de/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "final": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9028,
+    "output_tokens": 730
+  }
+}

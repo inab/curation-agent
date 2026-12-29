@@ -1,0 +1,83 @@
+{
+  "pair_id": "oligomap/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records share only the name \"oligomap\": A is a SourceForge C tool (GPLv2, registered 2002) for engineering restriction sites into oligonucleotides via silent mutagenesis, while B is the Zavolan lab's GitHub/Bioconda tool (GPL-3.0) for matching small RNAs against sequence databases. Their functionality, maintainers, repositories, and licenses are entirely distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/oligomap",
+      "finding": "SourceForge project OLIGOMAP: 'tool to help researchers engineer restriction sites into oligonucleotides using silent mutagenesis and reverse translation algorithms', written in C, GPLv2, maintained by ppawel, registered 2002-10-26, last updated 2016-07-23.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "finding": "zavolanlab oligomap: 'program for fast identification of nearly-perfect matches of small RNAs in sequence databases', citing Berninger et al. 2008, GPL-3.0, maintained by deliaBlue and Alex Kanitz.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A describes restriction-site engineering via silent mutagenesis; B describes small-RNA match finding in sequence databases — unrelated functions.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web (sourceforge) vs Record B repository (github)",
+      "finding": "A points to SourceForge (ppawel); B points to github.com/zavolanlab/oligomap with authors deliaBlue and Iris Mestres — no overlapping authors, repositories, or cross-references between the two projects.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page is no longer directly maintained (last update 2016), so no upstream/migration cross-reference is possible, but nothing suggests a lineage connection."
+  ],
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://oligomap.sourceforge.io/",
+      "loaded": true,
+      "final": "https://oligomap.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://oligomap.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/oligomap/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://oligomap.sourceforge.io/",
+      "final": "https://oligomap.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "final": "https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8380,
+    "output_tokens": 695
+  }
+}

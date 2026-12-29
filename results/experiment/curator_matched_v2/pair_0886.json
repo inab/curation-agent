@@ -1,0 +1,113 @@
+{
+  "pair_id": "segemehl/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify segemehl, the short-read mapper from the University of Leipzig Bioinformatics group. The connection is directly documented: bio.tools' segemehl entry (A's source, matching A's exact description, contact, and hoffmann.bioinf.uni-leipzig.de URL) is cross-linked from the Bioconda segemehl recipe that supplies B's description, homepage, and versions, and both records' domains (hoffmann.bioinf.uni-leipzig.de and bioinf.uni-leipzig.de) belong to the same Leipzig institute.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bio.tools/segemehl",
+      "finding": "The bio.tools page for segemehl shows the exact description, contact (steve@bioinf.uni-leipzig.de), and URL (hoffmann.bioinf.uni-leipzig.de/LIFE/segemehl.html) given in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "finding": "The Bioconda segemehl recipe (matching record B's description 'Short read mapping with gaps.', homepage http://www.bioinf.uni-leipzig.de/Software/segemehl, and GPL-3.0-or-later license) explicitly links to bio.tools segemehl (record A's source) and to usegalaxy.eu segemehl (record B's Galaxy source).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the distinctive tool name 'segemehl' and describe the same functionality (short read mapping with insertions/deletions) hosted under bioinf.uni-leipzig.de domains.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The two Leipzig homepage URLs (hoffmann.bioinf.uni-leipzig.de/LIFE/segemehl.html and www.bioinf.uni-leipzig.de/Software/segemehl) were not directly retrievable (page content unavailable), but the bio.tools cross-link via the Bioconda recipe bridges them."
+  ],
+  "seconds": 93.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://hoffmann.bioinf.uni-leipzig.de/LIFE/segemehl.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hoffmann.bioinf.uni-leipzig.de/LIFE/segemehl.html"
+    },
+    {
+      "requested": "http://hoffmann.bioinf.uni-leipzig.de/LIFE/segemehl.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/segemehl",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/segemehl"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/segemehl",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/segemehl",
+      "loaded": true,
+      "final": "https://bio.tools/segemehl",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://hoffmann.bioinf.uni-leipzig.de/LIFE/segemehl.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hoffmann.bioinf.uni-leipzig.de/LIFE/segemehl.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/segemehl",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/segemehl",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "final": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/segemehl",
+      "final": "https://bio.tools/segemehl",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 14097,
+    "output_tokens": 915
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "pair_id": "pasha/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PASHA, a parallel short-read assembler for large genomes using de Bruijn graphs, and both point to the same SourceForge project pages (pasha.sourceforge.net / .io). Record B's documentation and web links resolve to the very homepage opened above, which matches record A's project exactly.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name and description",
+      "finding": "Both records are named 'pasha'/'PASHA' and carry essentially identical descriptions of a parallel short read assembler for large genomes using de Bruijn graphs.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pasha.sourceforge.io/ (resolves to homepage.htm)",
+      "finding": "The project homepage confirms PASHA's purpose and links to the same SourceForge project page (sourceforge.net/projects/pasha), which record A lists as its repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://pasha.sourceforge.net/homepage.htm#installation (record B documentation link)",
+      "finding": "Record B's documentation URL points to the installation section of the same homepage describing the same PASHA tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pasha.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pasha.sourceforge.net/homepage.htm#latest",
+      "status": 200
+    },
+    {
+      "requested": "https://pasha.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://pasha.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://pasha.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://pasha.sourceforge.net/homepage.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://pasha.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://pasha.sourceforge.net/homepage.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pasha.sourceforge.io/",
+      "final": "https://pasha.sourceforge.net/homepage.htm#latest",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6593,
+    "output_tokens": 446
+  }
+}

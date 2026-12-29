@@ -1,0 +1,63 @@
+{
+  "pair_id": "recetoxmsfinder/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the RECETOX recetox-msfinder project: A's repository README directly links to the Galaxy Tool Shed tool recetox_msfinder (the software B describes), and B's name, version lineage (3.5.2+galaxy4/5), and description of fragment peak annotation match the same Galaxy-accessible MS-FINDER copy documented in A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/RECETOX/recetox-msfinder (README)",
+      "finding": "The repo README of record A's linked GitHub repository states it is 'a modified copy of MS-FINDER ... to make the tool accessible in Galaxy' and links to the Galaxy Tool Shed tool 'toolshed.g2.bx.psu.edu/repos/recetox/recetox_msfinder/recetox_msfinder/3.5.2+galaxy0', which is the tool described in record B (galaxy_metadata/toolshed).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web field",
+      "finding": "Record A's web link points to the GitHub repository RECETOX/recetox-msfinder, whose README matches A's description (modified MS-FINDER for Galaxy, CC-BY 4.0 assemblies).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B version fields",
+      "finding": "Both records share the same base version 3.5.2 (A: v3.5.2-rcx0; B: v3.5.2+galaxy4/5), consistent with the same software packaged for Galaxy; the repo releases also use rcx tags (v3.5.2-rcx2).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B's description ('Annotation of fragment peaks in mass spectral libraries') is consistent with MS-FINDER's peak annotation functionality exposed by MsfinderConsoleApp in the repo A links to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B lacks an explicit repository URL, so the link is inferred via the matching name, version lineage, and the README's Galaxy Tool Shed link; B's exact repo link is not present in B's metadata."
+  ],
+  "seconds": 21.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/RECETOX/recetox-msfinder",
+      "loaded": true,
+      "final": "https://github.com/RECETOX/recetox-msfinder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/RECETOX/recetox-msfinder",
+      "final": "https://github.com/RECETOX/recetox-msfinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8105,
+    "output_tokens": 1171
+  }
+}

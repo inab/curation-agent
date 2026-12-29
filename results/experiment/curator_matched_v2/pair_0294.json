@@ -1,0 +1,97 @@
+{
+  "pair_id": "exparna/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for \"exparna\" (record B's source) explicitly links to the biotools entry \"exparna\" (record A's source), and both records describe the same Backofen-lab software: record A credits Rolf Backofen/University Freiburg, while record B's repository is BackofenLab/ExpaRNA, whose README matches record A's description of structure-motif-based RNA comparison (LCS-EPM).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/exparna/README.html",
+      "finding": "The Bioconda recipe for exparna (versions 1.0.1-*) links to 'biotools: exparna' (https://bio.tools/exparna), the same biotools entry record A comes from, and lists BackofenLab/ExpaRNA as homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/ExpaRNA",
+      "finding": "The repository README describes ExpaRNA as pairwise RNA comparison based on exact sequence-structure matches using LCS-EPM, matching record A's description 'structure motif based alignment generation' and record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field; record B repository owner",
+      "finding": "Record A credit Rolf Backofen and University Freiburg, and record B's repository is hosted under BackofenLab, the same research group.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/ExpaRNA",
+      "finding": "The repository tags include 1.0.1, consistent with record B's version list (1.0, 1.0.1) and close to record A's version 1.0.0 — a distribution/version difference, not a distinct software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 24.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/BackofenLab/ExpaRNA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/ExpaRNA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/BackofenLab/ExpaRNA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/exparna/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/exparna/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BackofenLab/ExpaRNA",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/ExpaRNA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BackofenLab/ExpaRNA/blob/main/README.md",
+      "final": "https://github.com/BackofenLab/ExpaRNA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/exparna/README.html",
+      "final": "https://bioconda.github.io/recipes/exparna/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BackofenLab/ExpaRNA",
+      "final": "https://github.com/BackofenLab/ExpaRNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13928,
+    "output_tokens": 1001
+  }
+}

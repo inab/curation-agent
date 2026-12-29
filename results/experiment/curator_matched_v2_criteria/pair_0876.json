@@ -1,0 +1,80 @@
+{
+  "pair_id": "scoregene/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes \"ScoreGene\", a gene-expression analysis toolkit from the Hebrew University compbio lab, while record B points to SiWolf/SCORE, a Snakemake/Docker RNA-seq pipeline (\"Smart Consensus Of RNA Expression\") for detecting differentially expressed genes in bacteria by Torsten Semmler. The two have different purposes, authors, and codebases; their similar names (\"scoregene\" vs \"score-gene\") are coincidental.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description/web",
+      "finding": "ScoreGene is a data analysis toolkit for gene expression from cs.huji.ac.il, version 1.0, authors unknown.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description/web",
+      "finding": "score-gene is a consensus tool for detecting differentially expressed genes in bacteria (Smart Consensus Of RNA Expression), GPL-3.0, hosted at github.com/SiWolf/SCORE by Torsten Semmler.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SiWolf/SCORE",
+      "finding": "The SCORE repository is an R/Python Snakemake workflow distributed via Docker and GitHub, associated with the publication Wolf et al. 2020 Bioinformatics (doi:10.1093/bioinformatics/btaa681); it has no relation to the HUJI ScoreGene toolkit.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The ScoreGenes homepage (http://www.cs.huji.ac.il/labs/compbio/scoregenes/) is dead and could not be inspected, but the metadata descriptions are sufficient to distinguish the tools."
+  ],
+  "criterion": 1,
+  "seconds": 13.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/SiWolf/SCORE",
+      "loaded": true,
+      "final": "https://github.com/SiWolf/SCORE",
+      "status": 200
+    },
+    {
+      "requested": "http://www.cs.huji.ac.il/labs/compbio/scoregenes/",
+      "loaded": true,
+      "final": "https://www.cs.huji.ac.il/labs/compbio/scoregenes/",
+      "status": 403
+    },
+    {
+      "requested": "http://www.cs.huji.ac.il/labs/compbio/scoregenes/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/SiWolf/SCORE",
+      "final": "https://github.com/SiWolf/SCORE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.cs.huji.ac.il/labs/compbio/scoregenes/",
+      "final": "https://www.cs.huji.ac.il/labs/compbio/scoregenes/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8853,
+    "output_tokens": 621
+  }
+}

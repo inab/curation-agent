@@ -1,0 +1,58 @@
+{
+  "pair_id": "konezumiaid/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) describes KOnezumi-AID, a gRNA design tool for Target-AID mediated genome editing, with a PyPI web link; Record B points to the GitHub repository aki2274/KOnezumi-AID, whose README describes the exact same tool (gRNA design for multiplex KO mouse using Target-AID) and explicitly lists installation via Bioconda and PyPI. Both records describe the same software distributed through multiple channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (https://pypi.org/project/KOnezumiAID/)",
+      "finding": "A is a gRNA design tool for Target-AID mediated genome editing, hosted on PyPI as KOnezumiAID.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository (https://github.com/aki2274/KOnezumi-AID)",
+      "finding": "B's GitHub repository hosts the same tool with versions v0.3.6.1 etc., distributed via Bioconda and PyPI.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aki2274/KOnezumi-AID README",
+      "finding": "The README states 'KOnezumi-AID is the command-line tool to automate the gRNA design for multiplex KO mouse using Target-AID' and gives installation via Bioconda ('conda install ... konezumiaid') and PyPI ('pip install MOnezumiAID' / 'pip install KOnezumiAID'), matching both records' descriptions and distribution channels.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A has no version, authors, or repository fields; the match is established by name, purpose, and the PyPI link confirmed by the GitHub README."
+  ],
+  "criterion": 2,
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aki2274/KOnezumi-AID",
+      "loaded": true,
+      "final": "https://github.com/aki2274/KOnezumi-AID",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aki2274/KOnezumi-AID",
+      "final": "https://github.com/aki2274/KOnezumi-AID",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10134,
+    "output_tokens": 582
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "pair_id": "pbsim/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe pbsim v1.0.3, a PacBio read simulator, with the same Google Code project as homepage; the Bioconda recipe links directly to the code.google.com/pbsim project, which is also the bio.tools record's web link, and both descriptions match the published Bioinformatics paper's tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Web / B Web",
+      "finding": "Both records point to the same Google Code project (code.google.com/p/pbsim/ and its archive URL), and both list version 1.0.3.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description / B Description",
+      "finding": "Both describe a tool that simulates PacBio reads (CCS/CLR simulation in A; 'PBSIM simulates PacBio reads' in B).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "finding": "The Bioconda pbsim recipe page lists the homepage as https://code.google.com/archive/p/pbsim, confirming the Bioconda package packages the same Google Code project referenced by record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Documentation",
+      "finding": "Record A cites the Bioinformatics publication (doi article 29/1/119) for pbsim, consistent with the published PacBio read simulator described in both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original Google Code project page is archived/dead, so the upstream project details could not be inspected directly.",
+    "Authors are listed as 'Unknown' in record A, so authorship could not be cross-checked."
+  ],
+  "criterion": 2,
+  "seconds": 11.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "final": "https://bioconda.github.io/recipes/pbsim/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5584,
+    "output_tokens": 536
+  }
+}

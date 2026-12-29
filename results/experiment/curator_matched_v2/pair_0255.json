@@ -1,0 +1,116 @@
+{
+  "pair_id": "dorado/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A identifies Oxford Nanopore's Dorado basecaller (github.com/nanoporetech/dorado, confirmed live as \"Oxford Nanopore's Basecaller\" for ONT reads), and record B is a Galaxy-packaged distribution of a tool named dorado whose upstream version component 0.9.5 matches a genuine Dorado release (31 March 2025) in the upstream changelog, with the \"+<git commit>+galaxy1\" suffix matching Galaxy's wrapper-versioning convention around an upstream release. The identity connection is inferred from corroborating name, domain, version, and packaging convention rather than a direct cross-link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools): name, description, web",
+      "finding": "A describes 'dorado', a basecaller for Oxford Nanopore reads, with website https://github.com/nanoporetech/dorado.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nanoporetech/dorado README",
+      "finding": "The repository confirms Dorado is 'a high-performance, easy-to-use, open source analysis engine for Oxford Nanopore reads' and 'Oxford Nanopore's Basecaller', so record A identifies this specific software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nanoporetech/dorado/blob/release-v2.2/CHANGELOG.md",
+      "finding": "The upstream changelog documents a Dorado release [0.9.5] (31 March 2025), matching the upstream version component of record B's package version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata): version 0.9.5+bd7fb217+galaxy1",
+      "finding": "B's version string follows the Galaxy convention of '<upstream version> + <upstream build/commit> + galaxyN', indicating a Galaxy package of dorado 0.9.5 — a distribution of the same underlying tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record (B) provides no explicit URL or description tying it to nanoporetech/dorado; the match rests on the shared name 'dorado', the upstream version 0.9.5 present in the dorado release history, and the Galaxy versioning convention.",
+    "The commit hash bd7fb217 in B's version could not be directly verified as a dorado commit, because opening constructed commit URLs was not permitted by the tools.",
+    "Older release pages of the dorado repository could not be paginated with the available tools, so the v0.9.5 tag and its commit were confirmed via the CHANGELOG.md rather than the release/tag pages."
+  ],
+  "seconds": 131.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/nanoporetech/dorado",
+      "loaded": true,
+      "final": "https://github.com/nanoporetech/dorado",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nanoporetech/dorado/tags",
+      "loaded": true,
+      "final": "https://github.com/nanoporetech/dorado/tags",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nanoporetech/dorado/releases",
+      "loaded": true,
+      "final": "https://github.com/nanoporetech/dorado/releases",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nanoporetech/dorado/blob/release-v2.2/CHANGELOG.md",
+      "loaded": true,
+      "final": "https://github.com/nanoporetech/dorado/blob/release-v2.2/CHANGELOG.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/nanoporetech/dorado",
+      "final": "https://github.com/nanoporetech/dorado",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nanoporetech/dorado/tags",
+      "final": "https://github.com/nanoporetech/dorado/tags",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nanoporetech/dorado/releases",
+      "final": "https://github.com/nanoporetech/dorado/releases",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nanoporetech/dorado/blob/release-v2.2/CHANGELOG.md",
+      "final": "https://github.com/nanoporetech/dorado/blob/release-v2.2/CHANGELOG.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/nanoporetech/dorado/commit/bd7fb217",
+      "offset": 0
+    },
+    {
+      "url": "https://github.com/nanoporetech/dorado/releases?page=6",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 8,
+    "tool_calls": 7,
+    "input_tokens": 150170,
+    "output_tokens": 6871
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "pair_id": "hotspot3d/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe HotSpot3D, the 3D mutation proximity analysis tool by Beifang Niu and the Ding lab. The GitHub repository (ding-lab/hotspot3d), which backs the Bioconda package, explicitly points users to A's web page (http://niulab.scgrid.cn/HotSpot3D/) as the HotSpot3D webservice, and its listed author (Beifang Niu) matches the biotools record. Descriptions of both records match the tool's function.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ding-lab/hotspot3d README",
+      "finding": "The README states the webservice is at http://niulab.scgrid.cn/HotSpot3D/ (A's web link), identifying A's page as the HotSpot3D web service for the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ding-lab/hotspot3d README",
+      "finding": "The GitHub README describes HotSpot3D as a 3D proximity tool for identifying mutation hotspots, matching the descriptions in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ding-lab/hotspot3d",
+      "finding": "The README lists 'Author: Beifang Niu, John Wallis, Adam D Scott, Sohini Sengupta, & Amila Weerasinghe', and Beifang commits include 'provide hotspot3d webservice'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A author field vs Record B authors",
+      "finding": "Beifang Niu (niubf@cnic.cn / beifang.cn@gmail.com) appears as an author in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/hotspot3d/README.html",
+      "finding": "The Bioconda recipe packages the same ding-lab/hotspot3d codebase, tying record B directly to that GitHub repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web page (http://niulab.scgrid.cn/HotSpot3D/) was inaccessible directly, but the GitHub README links to it as the HotSpot3D webservice."
+  ],
+  "criterion": 2,
+  "seconds": 31.6,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/ding-lab/hotspot3d/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ding-lab/hotspot3d/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ding-lab/hotspot3d/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://niulab.scgrid.cn/HotSpot3D/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://niulab.scgrid.cn/HotSpot3D/"
+    },
+    {
+      "requested": "http://niulab.scgrid.cn/HotSpot3D/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ding-lab/hotspot3d",
+      "loaded": true,
+      "final": "https://github.com/ding-lab/hotspot3d",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/hotspot3d/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/hotspot3d/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ding-lab/hotspot3d/blob/main/README.md",
+      "final": "https://github.com/ding-lab/hotspot3d/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://niulab.scgrid.cn/HotSpot3D/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://niulab.scgrid.cn/HotSpot3D/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ding-lab/hotspot3d",
+      "final": "https://github.com/ding-lab/hotspot3d",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/hotspot3d/README.html",
+      "final": "https://bioconda.github.io/recipes/hotspot3d/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 15373,
+    "output_tokens": 1106
+  }
+}

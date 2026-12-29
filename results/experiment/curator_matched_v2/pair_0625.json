@@ -1,0 +1,119 @@
+{
+  "pair_id": "newickutils/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the \"Newick Utils / Newick Utilities\" shell tool suite for Newick-formatted phylogenetic trees by the same author/maintainer, tjunier (Thomas Junier): record A points to the SourceForge project newickutils (\"Brought to you by: tjunier\", \"Shell tools for Newick-formatted trees\", C, command-line), and record B points to tjunier's GitHub repo newick_utils, whose README describes the same suite and whose contributor list includes tjunier. This is an inferred match based on identical author, matching names, and matching functionality — the SourceForge project appears to be the earlier home of the software now developed on GitHub.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/newickutils",
+      "finding": "Record A's SourceForge project 'Newick Utils' is described as 'Shell tools for Newick-formatted trees' in C, command-line, registered 2008, and is 'Brought to you by: tjunier' (A's repository source).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tjunier/newick_utils",
+      "finding": "Record B's GitHub repository tjunier/newick_utils is owned by the same developer tjunier (Thomas Junier) and its README describes 'a suite of programs for working with Newick-formatted phylogenetic trees'; the repo about text is 'shell tools for processing phylogenetic trees'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tjunier/newick_utils (contributors)",
+      "finding": "GitHub contributor list for record B's repository includes tjunier (Thomas Junier) and richelbilderbeek, matching record B's author field; the same author 'tjunier' maintains record A's SourceForge project, linking both records to the same person's software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/newick_utils/README.html",
+      "finding": "Bioconda package page for newick_utils (from which record B is sourced) describes the same 'Newick Utilities' suite of Unix shell tools for processing phylogenetic trees distributed under the BSD License, consistent with record B's description and the GitHub repo's BSD-3-Clause license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page does not contain an explicit link to the GitHub repository, so the connection rests on shared author (tjunier), name, and matching functionality rather than a documented migration.",
+    "The SourceForge page lists GPLv2 while the GitHub repo and Bioconda record list BSD(-3-Clause) licenses; this discrepancy is unexplained but licensing differences alone do not distinguish the entities.",
+    "The SourceForge project page renders identically for the project web site URL, giving no additional independent page content to confirm the migration."
+  ],
+  "seconds": 31.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/newickutils",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/newickutils",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/newickutils",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/newickutils/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/tjunier/newick_utils",
+      "loaded": true,
+      "final": "https://github.com/tjunier/newick_utils",
+      "status": 200
+    },
+    {
+      "requested": "http://newickutils.sourceforge.net/",
+      "loaded": true,
+      "final": "http://newickutils.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://newickutils.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/newickutils/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/newick_utils/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/newick_utils/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/newickutils",
+      "final": "https://sourceforge.net/projects/newickutils",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/tjunier/newick_utils",
+      "final": "https://github.com/tjunier/newick_utils",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://newickutils.sourceforge.net/",
+      "final": "http://newickutils.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/newick_utils/README.html",
+      "final": "https://bioconda.github.io/recipes/newick_utils/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 21537,
+    "output_tokens": 1387
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "ngs.plot/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy Tool Shed repository hosting record B's tools (ngs.plot v1.0.0, replot, intro) lists its homepage as https://github.com/shenlab-sinai/ngsplot and describes the same ngs.plot visualization tool (tested with ngs.plot v2.47.1) that record A documents via bio.tools and the shenlab-sinai GitHub repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://toolshed.g2.bx.psu.edu/view/ngsplot/ngsplot",
+      "finding": "Tool Shed repo 'ngsplot/ngsplot' provides Galaxy wrappers for ngs.plot tools (ngs.plot v1.0.0, replot v1.0.0, ngs.plot_intro) and points to https://github.com/shenlab-sinai/ngsplot as homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "finding": "The ngs.plot README explicitly links to the Galaxy Tool Shed repository (toolshed.g2.bx.px.psu.edu/view/ngsplot/ngsplot) as the distribution channel for the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link and description",
+      "finding": "Record A (bio.tools) documents ngs.plot with the same description text and links to the shenlab-sinai GitHub repository as documentation.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B itself contains almost no metadata (only name and source labels), so the link to record A's tool was established via the Tool Shed repository linked from the ngs.plot README rather than from record B directly."
+  ],
+  "criterion": 2,
+  "seconds": 24.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "loaded": true,
+      "final": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/p/ngsplot/",
+      "loaded": true,
+      "final": "https://github.com/shenlab-sinai/ngsplot",
+      "status": 200
+    },
+    {
+      "requested": "https://toolshed.g2.bx.psu.edu/view/ngsplot/ngsplot",
+      "loaded": true,
+      "final": "https://toolshed.g2.bx.psu.edu/view/ngsplot/ngsplot",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "final": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/p/ngsplot/",
+      "final": "https://github.com/shenlab-sinai/ngsplot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/view/ngsplot/ngsplot",
+      "final": "https://toolshed.g2.bx.psu.edu/view/ngsplot/ngsplot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 33147,
+    "output_tokens": 936
+  }
+}

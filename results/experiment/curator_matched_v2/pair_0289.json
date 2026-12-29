@@ -1,0 +1,105 @@
+{
+  "pair_id": "excludonfinder/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The ExcludonFinder web server (record A) explicitly links its CLI version to the GitHub repository Alvarosmb/ExcludonFinder (record B's repository), and both share the same authors/publication (Sanmartín, Iturbe, Rodríguez-Beltrán & Lasa) and matching functionality (E. coli K-12 example, coverage threshold 0.5, GFF/FASTA/FASTQ inputs). The web interface and bioconda/GitHub distribution are two distribution channels of the same tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://excludonfinder-unavarra.com/cli-tool/",
+      "finding": "The web server's CLI Tool page links 'View on GitHub' to https://github.com/Alvarosmb/ExcludonFinder, directly connecting record A's website to record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Alvarosmb/ExcludonFinder (Citation section)",
+      "finding": "GitHub README citation lists 'Alvaro Sanmartin, Pablo Iturbe, Jeronimo Rodriguez-Beltran, Iñigo Lasa. ExcludonFinder: Mapping Transcriptional Overlaps Between Neighboring Gene', matching the authors of record A (Iñigo Lasa, Universidad de Navarra).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://excludonfinder-unavarra.com/publications/",
+      "finding": "The web server's publication page cites Sanmartín et al. (2025) 'ExcludonFinder: mapping transcriptional overlap between neighboring genes', NAR 53(14), the same publication referenced in the GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://excludonfinder-unavarra.com/ and https://github.com/Alvarosmb/ExcludonFinder",
+      "finding": "Both describe excludon identification from RNA-seq coverage with identical parameters (coverage threshold 0.5, E. coli K-12 MG1655 example, FASTA/GFF/FASTQ inputs, long-read support), confirming the same software behind both the web interface and the GitHub/bioconda distribution.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A describes the web-server interface while record B describes the underlying GitHub/bioconda CLI distribution; identity holds at the project level, with interface differences only."
+  ],
+  "seconds": 21.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Alvarosmb/ExcludonFinder",
+      "loaded": true,
+      "final": "https://github.com/Alvarosmb/ExcludonFinder",
+      "status": 200
+    },
+    {
+      "requested": "https://excludonfinder-unavarra.com/",
+      "loaded": true,
+      "final": "https://excludonfinder-unavarra.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://excludonfinder-unavarra.com/cli-tool/",
+      "loaded": true,
+      "final": "https://excludonfinder-unavarra.com/cli-tool/",
+      "status": 200
+    },
+    {
+      "requested": "https://excludonfinder-unavarra.com/publications/",
+      "loaded": true,
+      "final": "https://excludonfinder-unavarra.com/publications/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Alvarosmb/ExcludonFinder",
+      "final": "https://github.com/Alvarosmb/ExcludonFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://excludonfinder-unavarra.com/",
+      "final": "https://excludonfinder-unavarra.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://excludonfinder-unavarra.com/cli-tool/",
+      "final": "https://excludonfinder-unavarra.com/cli-tool/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://excludonfinder-unavarra.com/publications/",
+      "final": "https://excludonfinder-unavarra.com/publications/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 16349,
+    "output_tokens": 992
+  }
+}

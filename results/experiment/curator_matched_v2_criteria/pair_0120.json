@@ -1,0 +1,100 @@
+{
+  "pair_id": "canopy/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "The canopy2 README states it is \"a faster and more memory-efficient implementation of the canopy clustering approach described by Nielsen et al. (2014)\" and \"a reimplementation based on the original code by Piotr Dworzynski\", maintained since 2019 by Falk Hildebrand in a separate repository — while record A points to Dworzynski's original mgs-canopy-algorithms project on Bitbucket. This is a reimplementation released as a separate tool (criterion 6).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/canopy2",
+      "finding": "README states: 'This is a faster and more memory-efficient implementation of the canopy clustering approach described by Nielsen et al. in Nature Biotechnology (2014)' and 'The reimplementation is based on the original code by Piotr Dworzynski and has since been improved and maintained by Falk Hildebrand'",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/canopy2",
+      "finding": "Copyright lines: 2013-2014 Piotr Dworzynski (DTU) for the original code and 2019-2024 Falk Hildebrand (Quadram Institute) for canopy2, showing distinct codebases and release timelines",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "Record A links to the original mgs-canopy-algorithms wiki on Bitbucket (HeyHo, i.e. Dworzynski's project), not the hildebra/canopy2 GitHub repository",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Description covers the same canopy-clustering algorithm family (Pearson correlation space, seed points, canopy walk), consistent with the same underlying approach but not shared code identity",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket page for the original mgs-canopy-algorithms project (record A's homepage) is not accessible, so the original project's own metadata could not be inspected",
+    "No publication or author field is given in record A, so its identity rests on the Bitbucket link and the algorithm description"
+  ],
+  "criterion": 6,
+  "seconds": 31.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/hildebra/canopy2",
+      "loaded": true,
+      "final": "https://github.com/hildebra/canopy2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "final": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/hildebra/canopy2",
+      "final": "https://github.com/hildebra/canopy2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bitbucket.org/HeyHo/mgs-canopy-algorithms/wiki/Home",
+      "offset": 0
+    },
+    {
+      "url": "https://bitbucket.org/HeyHo/mgs-canopy-algorithms/wiki/Home",
+      "offset": 0
+    },
+    {
+      "url": "https://bitbucket.org/HeyHo/mgs-canopy-algorithms/wiki/Home",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 31733,
+    "output_tokens": 1785
+  }
+}

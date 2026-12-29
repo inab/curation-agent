@@ -1,0 +1,72 @@
+{
+  "pair_id": "plannotate/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) and Record B (Bioconda) both describe pLannotate, the plasmid annotation webserver/CLI from the Barrick lab. A's repository (barricklab/pLannotate) is a GitHub fork of B's repository (mmcguffi/pLannotate) containing the same commits and history, and both repositories link to the same homepage plannotate.barricklab.org and the same DOI (10.1093/nar/gkab374).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/barricklab/pLannotate",
+      "finding": "The barricklab/pLannotate repository shown in record A is 'forked from mmcguffi/pLannotate', shares the same commits (e.g. fa77888 by mmcguffi), and links to http://plannotate.barricklab.org/ and DOI 10.1093/nar/gkab374.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mmcguffi/pLannotate",
+      "finding": "The mmcguffi/pLannotate repository shown in record B is the same pLannotate project: description 'Webserver and command line tool for annotating engineered plasmids', homepage plannotate.barricklab.org, same DOI, and contributors include mmcguffi and jeffreybarrick.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B description and license fields",
+      "finding": "Both records describe a web server for automatically annotating engineered plasmids under GPL-3.0, with B adding the command-line tool role.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists only Jeffrey E. Barrick as author while B lists the full development team; this is a metadata granularity difference, not a contradiction, and the barricklab repo README states pLannotate was developed by Matt McGuffie at the Barrick lab."
+  ],
+  "criterion": 2,
+  "seconds": 16.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/barricklab/pLannotate",
+      "loaded": true,
+      "final": "https://github.com/barricklab/pLannotate",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mmcguffi/pLannotate",
+      "loaded": true,
+      "final": "https://github.com/mmcguffi/pLannotate",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/barricklab/pLannotate",
+      "final": "https://github.com/barricklab/pLannotate",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mmcguffi/pLannotate",
+      "final": "https://github.com/mmcguffi/pLannotate",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16609,
+    "output_tokens": 706
+  }
+}

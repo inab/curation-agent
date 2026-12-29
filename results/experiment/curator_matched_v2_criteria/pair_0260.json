@@ -1,0 +1,78 @@
+{
+  "pair_id": "dsk/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) describes DSK, the k-mer counter by Chikhi, Rizk and Lavenier, while record B is the GATB/dsk GitHub project of the same k-mer counting tool by the same authors group. The old DSK page (minia.genouest.org/dsk/) presents versions up to 2.1.0 of the same tool and links to GATB-hosted downloads, showing that the project simply moved to the GATB/GitHub home; version differences (1.6906 vs 2.x) never justify \"different\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://minia.genouest.org/dsk/",
+      "finding": "The old DSK page hosts versions through 2.1.0 of the same tool and links to gatb-tools.gforge.inria.fr downloads, showing the project continued under the GATB hosting shown in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records list the same core authors (Rayan Chikhi, Guillaume Rizk, Dominique Lavenier) and both describe DSK as a k-mer counting tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GATB/dsk",
+      "finding": "The GitHub repository describes DSK as a k-mer counter, matching the description in record A, and points to the same GATB homepage (gatb.inria.fr/software/dsk/).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://minia.genouest.org/dsk/",
+      "finding": "Release note: 'Transitioned to a new codebase (using the GATB library), version 2.0.1' — the same tool name, authors and purpose continued across the codebase transition.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A references the older minia.genouest.org page and version 1.6906, while record B reflects the current GATB/GitHub hosting (v2.x); the two records differ in version, licence and author list details, which is expected metadata variation between sources."
+  ],
+  "criterion": 3,
+  "seconds": 30.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://minia.genouest.org/dsk/",
+      "loaded": true,
+      "final": "https://minia.genouest.org/dsk/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/GATB/dsk",
+      "loaded": true,
+      "final": "https://github.com/GATB/dsk",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://minia.genouest.org/dsk/",
+      "final": "https://minia.genouest.org/dsk/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/GATB/dsk",
+      "final": "https://github.com/GATB/dsk",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10736,
+    "output_tokens": 1596
+  }
+}

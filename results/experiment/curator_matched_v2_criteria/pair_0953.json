@@ -1,0 +1,78 @@
+{
+  "pair_id": "speckle/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to the GitHub repo Oshlack/speckle, whose README explicitly states the package has \"moved\" to github.com/phipsonlab — Belinda Phipson's lab repo. The Bioconductor/Bioconda speckle package (record B) is maintained by the same author, Belinda Phipson, carries the same GPL-3 license, near-identical description, and the same propeller/Bioinformatics citation, so both records describe the same underlying tool distributed through different hosts.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Oshlack/speckle README",
+      "finding": "The README states 'the speckle packages has moved to the following repository: https://github.com/phipsonlab', showing the project is continued under Phipson's lab repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/speckle",
+      "finding": "The Bioconductor package speckle is authored/maintained by Belinda Phipson (WEHI), the same contributor who authored the Oshlack/speckle repo, with the identical description, GPL-3 license and propeller Bioinformatics 2022 citation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description vs B description",
+      "finding": "Both records describe the speckle package for analysing cell type proportions in single cell RNA-seq data with matching wording (differences in cell type proportions, anticipation of future functions).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors / B authors",
+      "finding": "Both records list Belinda Phipson among the authors, and both are GPL-3 licensed.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's bio.tools metadata lacks version information, and the Bioconductor record does not explicitly cite the GitHub repository URL in its metadata fields."
+  ],
+  "criterion": 2,
+  "seconds": 19.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/speckle",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/speckle.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Oshlack/speckle",
+      "loaded": true,
+      "final": "https://github.com/Oshlack/speckle",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/speckle",
+      "final": "https://bioconductor.org/packages/release/bioc/html/speckle.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Oshlack/speckle",
+      "final": "https://github.com/Oshlack/speckle",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11918,
+    "output_tokens": 808
+  }
+}

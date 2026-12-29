@@ -1,0 +1,75 @@
+{
+  "pair_id": "uniprot/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the UniProt knowledgebase itself (the protein database consortium at uniprot.org, described via its NAR publication \"The universal protein knowledgebase in 2021\"), while record B describes a third-party Python client library/Galaxy tool (\"uniprot.py\" by Bosco Ho et al.) that retrieves identifiers and metadata from the UniProt website. The client are wrappers around A's service, not the same entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A: description, web, license (CC-BY-4.0)",
+      "finding": "A is the UniProt universal protein knowledgebase, a data resource published in NAR 2021, with CC-BY-4.0 license — the database/consortium product, not a software package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.uniprot.org/",
+      "finding": "The uniprot.org website is the UniProt Knowledgebase (Swiss-Prot/TrEMBL, UniRef, UniParc) run by the EBI/PIR/SIB consortium — a database, confirming record A and B's target as data resources rather than the Python client.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/boscoh/uniprot",
+      "finding": "The GitHub repository boscoh/uniprot is a Python library providing an interface to the UniProt website (ID mapping, metadata fetching), by Bosco Ho with contributors James Knight and Nader Morshed — matching record B's authors, BSD license and description 'retrieve protein sequence identifiers and metadata from http://uniprot.org'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B: description, repository, authors",
+      "finding": "Record B's description ('Retrieve protein sequence identifiers and metadata from http://uniprot.org'), its GitHub repository boscoh/uniprot, PyPI download and BSD license identify it as the uniprot Python package (a client for the UniProt service), not the UniProt knowledgebase itself.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 32.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/boscoh/uniprot",
+      "loaded": true,
+      "final": "https://github.com/boscoh/uniprot",
+      "status": 200
+    },
+    {
+      "requested": "https://www.uniprot.org/",
+      "loaded": true,
+      "final": "https://www.uniprot.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/boscoh/uniprot",
+      "final": "https://github.com/boscoh/uniprot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.uniprot.org/",
+      "final": "https://www.uniprot.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11687,
+    "output_tokens": 692
+  }
+}

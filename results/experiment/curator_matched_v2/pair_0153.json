@@ -1,0 +1,55 @@
+{
+  "pair_id": "chord/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is an R package for removing single-cell doublets via AdBoost, hosted at github.com/13308204545/Chord by Gui-Bo Li, whereas record B is the UMCUGenetics/CHORD R package for predicting homologous recombination deficiency from mutation contexts — different repos, authors, and purposes despite the shared \"Chord\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes an R package using AdBoost to integrate doublet-detection methods for single-cell data; repository is github.com/13308204545/Chord, author Gui-Bo Li.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UMCUGenetics/CHORD (README)",
+      "finding": "B's repository is CHORD: Classifier of HOmologous Recombination Deficiency, a random forest model predicting HRD from somatic mutation contexts, authored by Luan Nguyen et al. (Nat Commun 2020).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B's repository, authors (Luan Nguyen, Peter Diakumis), and versions (2.00/2.03) all pertain to the UMCUGenetics HRD classifier, with no connection to doublet removal or Gui-Bo Li.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/UMCUGenetics/CHORD",
+      "loaded": true,
+      "final": "https://github.com/UMCUGenetics/CHORD",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/UMCUGenetics/CHORD",
+      "final": "https://github.com/UMCUGenetics/CHORD",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 12035,
+    "output_tokens": 627
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "pair_id": "vplg/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the VPLG (Visualization of Protein-Ligand Graphs) software from the Frankfurt molecular bioinformatics group. Record A's SourceForge project \"vplg\" states the project moved to GitHub MolBIFFM/PTGLtools, whose homepage is bioinformatik.uni-frankfurt.de/tools/vplg/ — the same URL record B uses as its website. That site (now titled PTGLgraphComputation) explicitly says the software was \"formerly labeled VPLG\", confirming the rename rather than a new project. The functional descriptions in A and B are nearly identical (PDB coordinates + DSSP assignment based protein graph computation).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "VPLG is command line software computing and visualizing protein graphs from PDB atom coordinates and DSSP SSE assignments; project moved to github.com/MolBIFFM/PTGLtools.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and Web field",
+      "finding": "B describes a graph-based model of protein structure on the super-secondary level using PDB coordinates and DSSP assignments, with website http://www.bioinformatik.uni-frankfurt.de/tools/vplg/index.html — matching A's description in function and naming.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.bioinformatik.uni-frankfurt.de/tools/vplg/index.html (record B website)",
+      "finding": "The page (redirecting to the PTGLgraphComputation page) states 'PTGLgraphComputation (formerly labeled VPLG or PLCC)', showing VPLG is the former name of this software and linking to the PTGLtools GitHub repo and PTGL web server named in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/MolBIFFM/PTGLtools (record A web link)",
+      "finding": "The repository is titled 'PTGLtools (formerly labeled VPLG)', is a fork of dfsp-spirit/vplg, lists its homepage as bioinformatik.uni-frankfurt.de/tools/vplg/, and contains PTGLgraphComputation — the direct successor of the VPLG SourceForge project referenced by record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Software renamed over time (VPLG → PTGLtools / PTGLgraphComputation), so older links (e.g., the original vplg SourceForge wiki) may no longer reflect current hosting; identity is still traceable via the documented renames and redirects chain."
+  ],
+  "seconds": 53.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.bioinformatik.uni-frankfurt.de/tools/vplg/index.html",
+      "loaded": true,
+      "final": "https://www.bioinformatik.uni-frankfurt.de/tools/PTGLgraphComputation/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/MolBIFFM/PTGLtools",
+      "loaded": true,
+      "final": "https://github.com/MolBIFFM/PTGLtools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinformatik.uni-frankfurt.de/tools/vplg/index.html",
+      "final": "https://www.bioinformatik.uni-frankfurt.de/tools/PTGLgraphComputation/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/MolBIFFM/PTGLtools",
+      "final": "https://github.com/MolBIFFM/PTGLtools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10450,
+    "output_tokens": 1003
+  }
+}

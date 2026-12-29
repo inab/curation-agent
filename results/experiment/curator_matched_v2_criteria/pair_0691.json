@@ -1,0 +1,62 @@
+{
+  "pair_id": "percolator/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge page is explicitly a binary download site for percolator, stating the source code is hosted at https://github.com/percolator/percolator — exactly the repository (and tool) described in record B. The lead author Lukas Käll (lukas_kall on SourceForge) matches the authors listed in B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/percolator",
+      "finding": "SourceForge page states the source code is hosted at github.com/percolator/percolator and lists Apache License V2.0, matching record B's repository and license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/percolator",
+      "finding": "Project maintained by lukas_kall (Lukas Käll), who also appears among the authors in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B repository",
+      "finding": "Both records concern 'percolator', a proteomics post-processor / peptide identification tool; B's repository URL is the same GitHub project cited by A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/percolator",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/percolator",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/percolator",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/percolator/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/percolator",
+      "final": "https://sourceforge.net/projects/percolator",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9214,
+    "output_tokens": 441
+  }
+}

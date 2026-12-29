@@ -1,0 +1,92 @@
+{
+  "pair_id": "smalt/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is SMALT, the Sanger read-aligner (confirmed by the Sanger tool page and its authors Ponstingl/Ning, GPLv3). Record B is the Galaxy Tool Shed \"smalt\" wrapper whose version 0.7.6+galaxy1 corresponds exactly to the upstream SMALT 0.7.6 release, with matching name and read-mapping function, so B is a Galaxy distribution of the same underlying software as A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.sanger.ac.uk/tool/smalt/",
+      "finding": "Confirms record A's identity: SMALT from the Sanger Institute, GPLv3, by Hannes Ponstingl and Zemin Ning, distributed as smalt-0.7.6.tar.gz from sourceforge/projects/smalt",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "B's version 0.7.6+galaxy1 uses the Galaxy wrapper convention where 0.7.6 is the upstream tool version, matching SMALT release 0.7.6 shown on the Sanger page",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description 'map query reads (FASTA/FASTQ) format onto the reference sequences' matches SMALT's documented read-mapping functionality",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/projects/smalt/files/smalt_manual.pdf",
+      "finding": "Manual PDF page was inaccessible (page content unavailable)",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The SMALT manual PDF link could not be retrieved.",
+    "No direct link in record B (e.g., a Tool Shed URL or upstream citation) was available to verify the wrapper's upstream, so the connection rests on the matching name, function, and version."
+  ],
+  "seconds": 78.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.sanger.ac.uk/science/tools/smalt-0",
+      "loaded": true,
+      "final": "https://www.sanger.ac.uk/tool/smalt/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/projects/smalt/files/smalt_manual.pdf",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/smalt/files/smalt_manual.pdf",
+      "status": 403
+    },
+    {
+      "requested": "http://sourceforge.net/projects/smalt/files/smalt_manual.pdf",
+      "method": "plain_http",
+      "error": "ValueError"
+    },
+    {
+      "requested": "http://sourceforge.net/projects/smalt/files/smalt_manual.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.sanger.ac.uk/science/tools/smalt-0",
+      "final": "https://www.sanger.ac.uk/tool/smalt/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sourceforge.net/projects/smalt/files/smalt_manual.pdf",
+      "final": "https://sourceforge.net/projects/smalt/files/smalt_manual.pdf",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "plain_http_error:ValueError",
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4434,
+    "output_tokens": 1356
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "pair_id": "deepdr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe distinct projects: A (deepDR, ChengF-Lab) is a network-based drug repositioning tool predicting drug-disease associations, while B (shinyDeepDR, Chen lab) predicts tumor drug response from genomic profiles, with different authors, labs, and publications.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "deepDR by Feixiong Cheng (ChengF-Lab), network-based deep learning for in silico drug repositioning",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ChengF-Lab/deepDR/blob/master/README.md",
+      "finding": "deepDR paper: 'deepDR: A network-based deep learning approach to in silico drug repositioning'; predicts drug-disease associations from drug-related networks (MDA/cVAE)",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chenlabgccri/DeepDR/blob/main/README.md",
+      "finding": "B's repository DeepDR predicts drug response of tumors/cell lines from mutation and gene expression profiles via transfer learning; cites Chiu et al. BMC Med Genomics 2019 (DeepDEP)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "shinyDeepDR authors are Yidong Chen and Yu-Chiao Chiu (chenlabgccri), from a different lab than Feixiong Cheng",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/chenlabgccri/DeepDR/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/chenlabgccri/DeepDR/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ChengF-Lab/deepDR/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/ChengF-Lab/deepDR/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/chenlabgccri/DeepDR/blob/main/README.md",
+      "final": "https://github.com/chenlabgccri/DeepDR/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ChengF-Lab/deepDR/blob/master/README.md",
+      "final": "https://github.com/ChengF-Lab/deepDR/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/ChengF-Lab/deepdr/blob/master/README.md",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9825,
+    "output_tokens": 737
+  }
+}

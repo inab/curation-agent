@@ -1,0 +1,99 @@
+{
+  "pair_id": "ngsreports/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A (bio.tools \"ngsreports\") is named after and describes the ngsReports Bioconductor packages for managing FastQC/NGS log files, and its sole web link point to the companion shinyNgsreports GUI repo built by the same authors around the same ngsReports project. Record B is the same ngsReports software distributed via Bioconductor, GitHub (smped/ngsReports) and Bioconda, so the records describe the same underlying software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "Record A is named 'ngsreports' and described as 'A Bioconductor package for managing FastQC reports and other NGS related log files', matching the ngsReports package that record B distributes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UofABioinformaticsHub/shinyNgsreports (README)",
+      "finding": "shinyNgsreports is the companion Shiny GUI for the ngsReports R package, built by the same author group (CMWbio/Chris Ward and smped/Stevie Pederson) and citing the same Ward et al. ngsReports publication.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UofABioinformaticsHub/ngsReports (README)",
+      "finding": "The original UofA ngsReports repo states 'The R package ngsReports is no longer hosted at this URL. Please go to https://github.com/steveped/ngsReports' showing the project continued at what is now smped/ngsReports (record B).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smped/ngsReports (README)",
+      "finding": "The current ngsReports repo presents the Shiny app as part of the ngsReports project ('The ngsReports shiny apps can be installed here'), confirming the shiny repo belongs to the same software ecosystem as record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors/description",
+      "finding": "Record A and B share the same core authors (Ward, To, Pederson) and the same purpose (managing FastQC and other NGS log files in R).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's only web link points to shinyNgsreports, a separate companion R packages distinct from the ngsReports base packages, so A's identity with the ngsReports packages rests on its name and description rather than its web link.",
+    "shinyNgsreports supports only FastQC reports and appears tied to the older 1.x ngsReports, while record B describes the 2.x Bioconductor packages."
+  ],
+  "criterion": 2,
+  "seconds": 118.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "loaded": true,
+      "final": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/smped/ngsReports",
+      "loaded": true,
+      "final": "https://github.com/smped/ngsReports",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/UofABioinformaticsHub/ngsReports",
+      "loaded": true,
+      "final": "https://github.com/UofABioinformaticsHub/ngsReports",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "final": "https://github.com/UofABioinformaticsHub/shinyNgsreports",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/smped/ngsReports",
+      "final": "https://github.com/smped/ngsReports",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/UofABioinformaticsHub/ngsReports",
+      "final": "https://github.com/UofABioinformaticsHub/ngsReports",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 25586,
+    "output_tokens": 7219
+  }
+}

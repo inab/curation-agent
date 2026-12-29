@@ -1,0 +1,80 @@
+{
+  "pair_id": "freec/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (boevalab.com/FREEC, the Control-FREEC site of Valentina Boeva's lab) explicitly directs users to the GitHub repository BoevaLab/FREEC — record B's repository — for the latest Linux release, confirming both records describe the same Control-FREEC tool. Descriptions (control-free copy number alteration/LOH detection in deep-sequencing data) and authors (Valentina Boeva, Carino Gurjao) match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://boevalab.com/FREEC/",
+      "finding": "The Control-FREEC homepage, matching record A's description and authors (Valentina Boeva, Carino Gurjao), states the latest release is downloaded from the GitHub page BoevaLab/FREEC, which is record B's repository",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://boevalab.com/FREEC/",
+      "finding": "Page describes Control-FREEC: 'detection of copy-number changes and allelic imbalances (including LOH) using deep-sequencing data', identical in purpose to both records",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors and description",
+      "finding": "Record A lists Valentina Boeva and Carino Gurjao, both contributors to Control-FREEC, and describes control-free CNA/LOH detection, consistent with record B's GitHub/Bioconda Control-FREEC",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub README page could not be retrieved, but the homepage evidence is decisive."
+  ],
+  "criterion": 2,
+  "seconds": 17.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/BoevaLab/FREEC/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/BoevaLab/FREEC/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/BoevaLab/FREEC/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://boevalab.com/FREEC/",
+      "loaded": true,
+      "final": "https://boevalab.inf.ethz.ch/FREEC/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BoevaLab/FREEC/blob/main/README.md",
+      "final": "https://github.com/BoevaLab/FREEC/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://boevalab.com/FREEC/",
+      "final": "https://boevalab.inf.ethz.ch/FREEC/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8100,
+    "output_tokens": 781
+  }
+}

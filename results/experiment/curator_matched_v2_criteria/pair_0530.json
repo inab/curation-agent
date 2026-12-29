@@ -1,0 +1,100 @@
+{
+  "pair_id": "mdust/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the same tool: mdust, a symmetric DUST implementation for masking low-complexity DNA. The bioconda recipe packages the DFCI Gene Indices mdust source (mdust_2006.10.17) downloaded from Galaxy's own software depot (depot.galaxyproject.org/software/mdust/...), the same source underlying the Galaxy mdust wrapper (v1.0). Identical name, matching purpose and the shared Galaxy hosting/distribution of the same source tarball support a shared identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "Bioconda mdust packages the DFCI Gene Indices mdust, version 2006.10.17, with source tarball hosted at depot.galaxyproject.org/software/mdust/mdust_2006.10.17_src_all.tar.gz.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "Galaxy mdust v1.0 is described as a fast, symmetric DUST implementation to mask low-complexity DNA sequences.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mdust/README.html",
+      "finding": "Bioconda recipe page confirms the package name mdust, homepage https://compbio.dfci.harvard.edu/tgi, versions 2006.10.17-x, matching the DFCI Gene Indices tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A download URL",
+      "finding": "The mdust source tarball is distributed via the Galaxy Project's software depot, tying the bioconda package to the Galaxy ecosystem that distributes the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record (B) provides no homepage, repository or download link to directly tie it to the DFCI mdust source; the match rests on identical name, identical function description, and the shared depot.galaxyproject.org source hosting.",
+    "The DFCI homepage (https://compbio.dfci.harvard.edu/tgi) could not be retrieved to confirm the tool's original description."
+  ],
+  "criterion": 2,
+  "seconds": 60.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mdust/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mdust/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://compbio.dfci.harvard.edu/tgi",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://compbio.dfci.harvard.edu/tgi"
+    },
+    {
+      "requested": "https://compbio.dfci.harvard.edu/tgi",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/mdust",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/mdust",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mdust/README.html",
+      "final": "https://bioconda.github.io/recipes/mdust/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://compbio.dfci.harvard.edu/tgi",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://compbio.dfci.harvard.edu/tgi",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/mdust",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/mdust",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11948,
+    "output_tokens": 2484
+  }
+}

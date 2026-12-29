@@ -1,0 +1,79 @@
+{
+  "pair_id": "hydra/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes \"HyDRA\", a genomic data aggregation approach by Minji Kim (University of Illinois), while record B describes the Quinlan lab's Hydra (arq5x/Hydra, bioconda hydra-multi) for detecting structural variation breakpoints. They share only the name; authors, purposes and repositories are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and authors",
+      "finding": "A is 'HyDRA' by Minji Kim (mkim158@illinois.edu), described as combining score-based and combinatorial aggregation of genomic data.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors and repository",
+      "finding": "B is the Hydra SV-breakpoint tool by Aaron Quinlan (arq5x), hosted at github.com/arq5x/Hydra and packaged as bioconda 'hydra-multi'.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/hydra-multi/README.html",
+      "finding": "Bioconda recipe page confirms hydra-multi is the structural variation breakpoint detection tool from arq5x/Hydra, unrelated to a genomic data aggregation method.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage and documentation (web.engr.illinois.edu/~mkim158/) were inaccessible, so A's details rely on the bio.tools metadata alone."
+  ],
+  "criterion": 1,
+  "seconds": 15.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://mkim158.web.engr.illinois.edu/hydra.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mkim158.web.engr.illinois.edu/hydra.html"
+    },
+    {
+      "requested": "http://mkim158.web.engr.illinois.edu/hydra.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/hydra-multi/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/hydra-multi/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://mkim158.web.engr.illinois.edu/hydra.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mkim158.web.engr.illinois.edu/hydra.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/hydra-multi/README.html",
+      "final": "https://bioconda.github.io/recipes/hydra-multi/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6657,
+    "output_tokens": 689
+  }
+}

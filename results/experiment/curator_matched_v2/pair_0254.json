@@ -1,0 +1,77 @@
+{
+  "pair_id": "domino/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes DOMINO, an NGS-based informative marker discovery pipeline by Sánchez-Gracia and Rozas at the University of Barcelona (ub.edu/softevol/domino), while record B describes DOMINO from the Shamir Lab (Tel Aviv), a Python active-module-identification algorithm for gene networks. The two records share only the name \"domino\"; their authors, functionality, and project homes are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors/web",
+      "finding": "A's DOMINO is by A. Sánchez-Gracia and J. Rozas, hosted at the University of Barcelona (http://www.ub.edu/softevol/domino/), for marker development from NGS data.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Shamir-Lab/DOMINO (README)",
+      "finding": "B's repository README identifies DOMINO as 'Discovery of Modules In Networks using Omic', an active module identification (AMI) algorithm in Python from the Shamir Lab, published in Mol Syst Biol (10.15252/msb.20209593).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/domino/README.html",
+      "finding": "The Bioconda recipe confirms the domino package builds DOMINO from Shamir-Lab/DOMINO, an AMI algorithm with network analysis dependencies (networkx, python-louvain, pcst-fast).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/authors",
+      "finding": "B's contributors are Hagai Levi and dependabot under the Shamir Lab organization, with no connection to A's Barcelona authors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (http://www.ub.edu/softevol/domino/) was not opened directly, but A's authors, institution and function clearly do not match B's confirmed project."
+  ],
+  "seconds": 19.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/domino/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/domino/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Shamir-Lab/DOMINO",
+      "loaded": true,
+      "final": "https://github.com/Shamir-Lab/DOMINO",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/domino/README.html",
+      "final": "https://bioconda.github.io/recipes/domino/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Shamir-Lab/DOMINO",
+      "final": "https://github.com/Shamir-Lab/DOMINO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8631,
+    "output_tokens": 707
+  }
+}

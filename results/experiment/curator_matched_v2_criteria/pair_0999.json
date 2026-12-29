@@ -1,0 +1,64 @@
+{
+  "pair_id": "tabix/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A describes the tabix indexer whose documentation is hosted at htslib.org, the same site and repository (github.com/samtools/htslib) that record B points to; tabix is a tool distributed within HTSlib, so both records cover the same underlying software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Web: http://www.htslib.org/doc/tabix.html",
+      "finding": "Record A's web link is the tabix manual page on htslib.org, the official HTSlib documentation site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.htslib.org/doc/tabix.html",
+      "finding": "The tabix manual page states tabix was written by Heng Li and is part of the HTSlib documentation set (SEE ALSO bgzip, samtools), confirming it is distributed with HTSlib.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Repository: https://github.com/samtools/htslib",
+      "finding": "Record B's name is tabix but its repository, homepage and downloads all point to HTSlib (htslib.org, github.com/samtools/htslib), which contains the tabix tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Web: https://bioconda.github.io/recipes/tabix/README.html",
+      "finding": "Record B links to the bioconda tabix recipe, consistent with the tabix tool distributed from the HTSlib codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's description focuses on HTSlib rather than tabix itself, but the name, labels and links all identify the tabix tool from the HTSlib project."
+  ],
+  "criterion": 2,
+  "seconds": 13.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.htslib.org/doc/tabix.html",
+      "loaded": true,
+      "final": "http://www.htslib.org/doc/tabix.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.htslib.org/doc/tabix.html",
+      "final": "http://www.htslib.org/doc/tabix.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 12879,
+    "output_tokens": 808
+  }
+}

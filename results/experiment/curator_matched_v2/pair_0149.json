@@ -1,0 +1,69 @@
+{
+  "pair_id": "chipcluster/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the CHIP Spatial/Temporal Cluster Generator (Java, SourceForge, maintained by ccassa), which generates synthetic spatio-temporal cluster data for evaluating epidemic-detection software, while record B is a Galaxy toolshed \"chip-cluster\" that merges ChIP-seq experiments and clusters peaks around Multi Transcription Factor Loci. The two perform entirely different functions for different domains (epidemic simulation vs. ChIP-seq analysis), and no record B sources (Galaxy metadata/toolshed) connect to A's SourceForge project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://chipcluster.sourceforge.io/",
+      "finding": "Confirms record A identifies the CHIP Spatial/Temporal Cluster Generator: a Java project for generating spatio-temporal cluster data to evaluate epidemic detection software (categories Bio-Informatics, Information Analysis, GIS), last updated 2014, maintained by ccassa.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's description explicitly states its purpose is epidemic detection software evaluation via spatio-temporal cluster data, matching the SourceForge page.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "B describes merging multiple ChIP-seq experiments, aligning peaks clusters to MTLs (Multi Transcription Factor Loci), and creating heatmaps — a bioinformatics ChIP-seq workflow tool with no overlap with A's epidemic-detection simulation functionality.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B sources (galaxy_metadata, toolshed)",
+      "finding": "B is distributed through the Galaxy ToolShed as a ChIP-seq analysis tool, whereas A is a standalone Java application on SourceForge; the two records share no repository, author, or version linkage.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct documentation linking or distinguishing the two projects was found beyond the description differences; the conclusion rests on the clearly distinct, well-documented functionality of each record."
+  ],
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://chipcluster.sourceforge.io/",
+      "loaded": true,
+      "final": "https://chipcluster.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://chipcluster.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/chipcluster/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://chipcluster.sourceforge.io/",
+      "final": "https://chipcluster.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5390,
+    "output_tokens": 666
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "pair_id": "sparql/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A describes a hands-on tutorial for querying evolutionary relationships data via the OrthoDB SPARQL endpoint, while record B is a Galaxy toolshed wrapper for a generic SPARQL query runner based on Jena ARQ — they serve different purposes and are anchored to different projects (OrthoDB vs Jena ARQ runner).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is 'A hands-on introduction to querying evolutionary relationships across multiple data sources using SPARQL', linked to the OrthoDB SPARQL endpoint",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a Galaxy toolshed tool 'Runner (Jena ARQ)' version 0.1, a SPARQL query runner built on Apache Jena ARQ",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sparql.orthodb.org/sparql",
+      "finding": "The OrthoDB SPARQL endpoint (record A's web link) could not be opened to verify content",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The OrthoDB SPARQL endpoint link was inaccessible, so A's exact nature could not be verified directly.",
+    "Neither record lists authors, publications or repository links that could confirm the relationship."
+  ],
+  "criterion": 1,
+  "seconds": 26.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sparql.orthodb.org/sparql",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://sparql.orthodb.org/sparql"
+    },
+    {
+      "requested": "https://sparql.orthodb.org/sparql",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sparql.orthodb.org/sparql",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://sparql.orthodb.org/sparql",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3523,
+    "output_tokens": 962
+  }
+}

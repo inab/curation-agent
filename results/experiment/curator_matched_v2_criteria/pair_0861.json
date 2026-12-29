@@ -1,0 +1,72 @@
+{
+  "pair_id": "saspector/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SASpector, a tool for analysis of missing regions in bacterial draft genomes, developed by the same KU Leuven team (Alejandro Correa Rojo, Cédric Lood, Emma Verkinderen). Record A points to the LoGT-KULeuven/SASpector repository and record B to alejocrojo09/SASpector, but the two repositories carry virtually identical READMEs, the same tool name, purpose, dependencies, and MIT license; the LoGT-KULeuven repo appears to be the later home of the same project (release v0.0.5), with the same contributors as the original alejocrojo09 repository (a student project that was later adopted by the lab). This is the same software hosted in two places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/LoGT-KULeuven/SASpector",
+      "finding": "LoGT-KULeuven/SASpector describes 'SASpector: a tool for analysis of missing regions in (bacterial) draft genomes', with release v0.0.5 and contributors 0mician (Cedric Lood), alejocrojo09 (Alejandro Correa Rojo) and emmaver.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/alejocrojo09/SASpector",
+      "finding": "alejocrojo09/SASpector is the same tool, titled 'SASpector: a tool for analysis of missing regions in (bacterial) draft genomes', listing the same authors (Alejandro Correa Rojo, Deniz Sinar, Emma Verkinderen, advisor Cédric Lood, KU Leuven) and essentially the same README content and MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B authors/description",
+      "finding": "Both records list MIT license, SASpector name, and matching descriptions ('analysis of missing regions in (bacterial) draft genomes'), with overlapping author Alejandro Correa Rojo.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The exact relationship history between the two repositories (fork vs. moved repo) is not documented explicitly in either README; however both clearly represent the same tool."
+  ],
+  "criterion": 2,
+  "seconds": 16.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/LoGT-KULeuven/SASpector",
+      "loaded": true,
+      "final": "https://github.com/LoGT-KULeuven/SASpector",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/alejocrojo09/SASpector",
+      "loaded": true,
+      "final": "https://github.com/alejocrojo09/SASpector",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LoGT-KULeuven/SASpector",
+      "final": "https://github.com/LoGT-KULeuven/SASpector",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/alejocrojo09/SASpector",
+      "final": "https://github.com/alejocrojo09/SASpector",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15724,
+    "output_tokens": 773
+  }
+}

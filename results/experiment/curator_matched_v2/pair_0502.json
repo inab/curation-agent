@@ -1,0 +1,77 @@
+{
+  "pair_id": "ltrfinder/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe LTR_Finder: the NBISweden/LTR_Finder GitHub repository (B) is a fork of xzhub/LTR_Finder, cites the original LTR_FINDER publication (Xu & Zhao, NAR 2007), and shares the exact description and name in record A; the author emails in both records correspond to the same original author (Zhao/Xu Zhang). The connection is inferred from corroborating, distinctive details rather than a direct documented link, since A's Fudan website could not be reached.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/NBISweden/LTR_Finder",
+      "finding": "Repository README describes LTR_Finder ('an efficient program for finding full-length LTR retrotranspsons in genome sequences', identical to A's description) and cites the original paper 'LTR_FINDER: an efficient tool for the prediction of full-length LTR retrotransposons' (Xu, Zhao, and Hao Wang, NAR 35 suppl.2 2007).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NBISweden/LTR_Finder",
+      "finding": "The repo is forked from xzhub/LTR_Finder, i.e. a fork of the original author's upstream repository, so B's distribution channel is a mirror/fork of the same tool rather than a different entity.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ltr_finder/README.html",
+      "finding": "The Bioconda recipe's homepage is the same NBISweden/LTR_Finder repository and describes the same LTR_Finder program, confirming B's provenance.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "A lists the contact xuzh@fudan.edu.cn (Webmaster) and B lists 'Zhao Xu (xuzh.fdu@gmail.com)' and 'XZ (xz@pc)', consistent with the same original author (Zhao Xu) of LTR_Finder.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Fudan website (http://tlife.fudan.edu.cn/ltr_finder/) was not opened to directly confirm it hosts the same LTR_Finder project; identity is corroborated indirectly via identical description, name, version lineage, and shared author/paper."
+  ],
+  "seconds": 18.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/NBISweden/LTR_Finder",
+      "loaded": true,
+      "final": "https://github.com/NBISweden/LTR_Finder",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/ltr_finder/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ltr_finder/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/NBISweden/LTR_Finder",
+      "final": "https://github.com/NBISweden/LTR_Finder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ltr_finder/README.html",
+      "final": "https://bioconda.github.io/recipes/ltr_finder/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7290,
+    "output_tokens": 917
+  }
+}

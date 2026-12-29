@@ -1,0 +1,79 @@
+{
+  "pair_id": "vision/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes VISION (usevision.org), a project for systematic integration of GATA transcription factors and hematopoietic epigenomes, while record B is the YosefLab R package \"VISION\" for signature analysis and visualization of single-cell RNA-seq data. These are clearly distinct projects sharing only a coincidental name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "VISION is described as 'ValIdated Systematic IntegratiON of hematopoietic epigenomes', a project integrating GATA transcription factors and epigenomes of mouse hematopoietic cells.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and links",
+      "finding": "r-vision is an R package from YosefLab for 'Signature Analysis and Visualization for Single-Cell RNA-seq' hosted at github.com/YosefLab/VISION.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://yoseflab.github.io/VISION/",
+      "finding": "The YosefLab VISION project site confirms it is a scRNA-seq functional interpretation tool (signature scoring, KNN graphs, web-app reports), with no relation to hematopoietic epigenomes or GATA factors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage usevision.org could not be retrieved (page content unavailable), so A's identity rests on its bio.tools description alone; however, the purposes, communities, and publications involved are entirely disjoint."
+  ],
+  "criterion": 1,
+  "seconds": 25.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://usevision.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://usevision.org/"
+    },
+    {
+      "requested": "http://usevision.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://yoseflab.github.io/VISION/",
+      "loaded": true,
+      "final": "https://yoseflab.github.io/VISION/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://usevision.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://usevision.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://yoseflab.github.io/VISION/",
+      "final": "https://yoseflab.github.io/VISION/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8686,
+    "output_tokens": 552
+  }
+}

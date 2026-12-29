@@ -1,0 +1,101 @@
+{
+  "pair_id": "prinseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PRINSEQ, a GPLv3 Perl sequence-preprocessing tool by Robert Schmieder (rschmieder), and every distribution channel referenced in B (SourceForge project, Galaxy toolshed, bioconda recipe) points back to the same official homepage prinseq.sourceforge.net that A's documentation and web links use. The overlapping descriptions, license, author email (rschmieder@gmail.com matching the SourceForge maintainer), and shared official documentation tie the bio.tools record A directly to B's sourceforge/galaxy/bioconda records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://prinseq.sourceforge.net/faq.html",
+      "finding": "The official PRINSEQ FAQ (linked as documentation in both A and B) describes the same tool: filtering/reformatting/trimming sequences with summary statistics, standalone Perl 'prinseq-lite' and web versions, maintained by rschmieder; it cross-links to the SourceForge project page and edwards.sdsu.edu web interface.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/prinseq",
+      "finding": "The SourceForge project 'PRINSEQ' is brought by rschmieder, licensed GPLv3, written in Perl, with the exact description used in B ('A bioinformatics tool to PRe-process and show INInformation of SEQuence data...') and links to prinseq.sourceforge.net as its web site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/prinseq/README.html",
+      "finding": "The bioconda 'prinseq' recipe (referenced by B) packages version 0.20.4 of the same tool, with homepage http://prinseq.sourceforge.net/ and GPLv3 license, matching B's versioned download (prinseq-lite-0.20.4.tar.gz) and A's license field.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (License: GPL-3.0; Documentation: prinseq.sourceforge.net/faq.html)",
+      "finding": "A's GPL-3.0 license and documentation URL match B's GPLv3 license and sourceforge homepage, showing both records describe the PRINSEQ software with its standalone and web versions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 22.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://prinseq.sourceforge.net/faq.html",
+      "loaded": true,
+      "final": "http://prinseq.sourceforge.net/faq.html",
+      "status": 200
+    },
+    {
+      "requested": "http://prinseq.sourceforge.net/faq.html",
+      "method": "plain_http",
+      "final": "https://prinseq.sourceforge.net/faq.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/prinseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/prinseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/prinseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/prinseq/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/prinseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/prinseq/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://prinseq.sourceforge.net/faq.html",
+      "final": "http://prinseq.sourceforge.net/faq.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/prinseq",
+      "final": "https://sourceforge.net/projects/prinseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/prinseq/README.html",
+      "final": "https://bioconda.github.io/recipes/prinseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17848,
+    "output_tokens": 863
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "pair_id": "preseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation URL and record B's repository URL both point to github.com/smithlabcode/preseq, whose README describes exactly the software characterized in both records: predicting the yield of distinct reads from an initial sequencing experiment. The match is directly documented by the shared GitHub repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field",
+      "finding": "Record A's documentation URL is https://github.com/smithlabcode/preseq, the same repository given in Record B's Repository field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smithlabcode/preseq (README)",
+      "finding": "The repository README states preseq 'is aimed at predicting the yield of distinct reads from a genomic library from an initial sequencing experiment,' matching the descriptions in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smithlabcode/preseq",
+      "finding": "The repo lists authors Andrew D. Smith (andrewds@usc.edu) and Timothy Daley, matching Record B's author Andrew D Smith and clarifying Record A's unknown author field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/smithlabcode/preseq",
+      "finding": "The repo's release history (v2.0.x, v3.0.x, v3.1.x, v3.2.0 with 11 releases) matches the versions listed in Record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 9.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/smithlabcode/preseq",
+      "loaded": true,
+      "final": "https://github.com/smithlabcode/preseq",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/smithlabcode/preseq",
+      "final": "https://github.com/smithlabcode/preseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10057,
+    "output_tokens": 493
+  }
+}

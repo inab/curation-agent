@@ -1,0 +1,48 @@
+{
+  "pair_id": "octopus/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a membrane protein topology and signal peptide prediction tool, while record B (octopus from the Lunter group) is a Bayesian haplotype-based mutation caller; they have different authors, purposes, and codebases despite the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Prediction of membrane protein topology and signal peptides",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Bayesian haplotype-based mutation calling",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository",
+      "finding": "https://github.com/luntergroup/octopus, MIT licensed, C++ build via CMakeLists",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "Hosted at octopus.cbr.su.se, a web server of the Stockholm Bioinformatics Center",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The OCTOPUS prediction server (octopus.cbr.su.se) appears to be defunct; however, purpose, authors and hosting clearly differ, so no link checks were needed."
+  ],
+  "criterion": 1,
+  "seconds": 5.3,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2711,
+    "output_tokens": 344
+  }
+}

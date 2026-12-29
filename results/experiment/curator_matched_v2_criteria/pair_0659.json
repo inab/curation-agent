@@ -1,0 +1,42 @@
+{
+  "pair_id": "pals/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the CNIO PaLS tool (A. Alibés) for highlighting shared descriptors (PubMed, GO, KEGG, Reactome) among gene lists, while record B is PALS (Pathway Activity Level Scoring) from the Glasgow Computational Biology group, a metabolomics-oriented pathway activity scoring tool with entirely different authors, purpose, codebase and license. They only share a name; the underlying projects are unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and authors",
+      "finding": "PaLS highlights list members sharing descriptors from PubMed, GO, KEGG and Reactome; authored by A. Alibés at CNIO (pals.bioinfo.cnio.es)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and authors",
+      "finding": "PALS performs pathway database queries and activity-level decomposition via the PLAGE method for metabolomics data; authored by Daly, Wandy and McLuskey at Glasgow (pals.glasgowcompbio.org, github.com/glasgowcompbio/PALS)",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/glasgowcompbio/PALS",
+      "finding": "Record B's tool is hosted in the glasgowcompbio GitHub organization with MIT license and distinct authors from record A",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The PaLS homepage (pals.bioinfo.cnio.es) was not opened; however, the descriptive and author evidence is decisive without it."
+  ],
+  "criterion": 1,
+  "seconds": 7.7,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2073,
+    "output_tokens": 513
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "alignlib/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B (alignlib-lite) is the Python distribution of the alignlib library described in record A: both records point to the same repository (github.com/AndreasHeger/alignlib), the same author (Andreas Heger), and B's bioconda documentation points back to A's SourceForge project (https://sourceforge.net/projects/alignlib). The GitHub repo confirms it is the \"Sequence alignment library in C++ and python\" with a version bump to 0.3 matching alignlib-lite 0.3, indicating alignlib-lite is a distribution of A's codebase rather than a separate wrapper codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B repository",
+      "finding": "Record A states alignlib moved to github.com/AndreasHeger/alignlib, which is exactly record B's repository URL, connecting both records to the same codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/AndreasHeger/alignlib",
+      "finding": "The repo is described as 'Sequence alignment library in C++ and python' by Andreas Heger, containing the alignlib C++ sources, cython and python directories, with latest commit 'increase version to 0.3' matching alignlib-lite version 0.3.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "finding": "The alignlib-lite bioconda recipe lists the sourceforge alignlib project (record A's repository) as its documentation/homepage, documenting that alignlib-lite is a distribution of A's software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/AndreasHeger/alignlib README",
+      "finding": "README states the library 'was from the outset aimed to be interfaced by scripting languages, and in particular, python', so the python bindings distributed as alignlib-lite are part of the alignlib software itself.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct page on the PyPI alignlib-lite tarball contents was inspected to confirm it is built from the AndreasHeger/alignlib repo, though the bioconda recipe links and matching version 0.3 strongly imply it.",
+    "The exact boundary between the 'alignlib' C++ library and the 'alignlib-lite' python wrapper packaging is not formally documented, which is why confidence is not high."
+  ],
+  "seconds": 37.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/AndreasHeger/alignlib",
+      "loaded": true,
+      "final": "https://github.com/AndreasHeger/alignlib",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/AndreasHeger/alignlib",
+      "final": "https://github.com/AndreasHeger/alignlib",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "final": "https://bioconda.github.io/recipes/alignlib-lite/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8964,
+    "output_tokens": 2010
+  }
+}

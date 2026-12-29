@@ -1,0 +1,63 @@
+{
+  "pair_id": "copyrighter/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub repository (fangly/AmpliCopyrighter) documents a tool named \"CopyRighter\" (Perl script \"copyrighter\") whose README description (\"correct trait bias in microbial profiles\", 16S rRNA copy number correction) exactly matches both records' descriptions, and the repository contains a \"galaxy\" directory with a Galaxy wrapper — connecting A directly to B's galaxy_metadata/toolshed distribution of \"copyrighter\"/\"CopyRighter\" v0.45.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/fangly/AmpliCopyrighter",
+      "finding": "README states 'copyrighter - Correct trait bias in microbial profiles', matching A's description and B's description ('trait bias corrector for microbial profiles').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fangly/AmpliCopyrighter",
+      "finding": "Repository contains a 'galaxy' directory ('Implemented a Galaxy wrapper') and README references a public Galaxy webserver where users can run CopyRighter, tying A's tool to B's galaxy_metadata/toolshed record.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fangly/AmpliCopyrighter",
+      "finding": "README names the tool CopyRighter, matching B's label 'CopyRighter'; current release is 0.46, so B's version 0.45 is a plausible earlier release.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fangly/AmpliCopyrighter",
+      "finding": "Repository is GPL-licensed Perl code by Florent Angly, consistent with A's GPL-3.0 license and authors.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no URL or repository link, so the connection rests on the name, label, description and the Galaxy wrapper documented in A's repository rather than a direct cross-reference."
+  ],
+  "seconds": 19.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/fangly/AmpliCopyrighter",
+      "loaded": true,
+      "final": "https://github.com/fangly/AmpliCopyrighter",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fangly/AmpliCopyrighter",
+      "final": "https://github.com/fangly/AmpliCopyrighter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6653,
+    "output_tokens": 1031
+  }
+}

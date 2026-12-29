@@ -1,0 +1,78 @@
+{
+  "pair_id": "fast5/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is an abandoned 2009-era SourceForge project defining a probabilistic sequence file format (by nw3, rnstephens, zerojinx), while record B is Matei David's C++ header-only library for reading Oxford Nanopore fast5 files. They share only the name \"fast5\" and the HDF5 underpinning; authors, repositories, purpose and licences all differ.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/fast5",
+      "finding": "SourceForge fast5 is an abandoned project (last update 2014-06-26, registered 2009) by users nw3, rnstephens and zerojinx, described as a 'probabilistic file format for the storage of nucleotide and protein sequences based on hdf5' with BSD/LGPL licensing.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mateidavid/fast5",
+      "finding": "GitHub mateidavid/fast5 is a MIT-licensed lightweight C++ header-only library for accessing Oxford Nanopore sequencing data, developed by Matei David with contributors including Jared Simpson (jts) — a different codebase, authorship, licence and purpose (a library for ONT fast5 files rather than a new sequence file format).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B lists Matei David, Jared Simpson and others as authors with an MIT licence, whereas record on the SourceForge project show a completely disjoint set of maintainers (nw3, rnstephens, zerojinx) and BSD/LGPL licensing.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The fast5.sourceforge.io homepage was not opened, but the SourceForge project page already provides sufficient evidence of purpose, authors and abandonment status."
+  ],
+  "criterion": 1,
+  "seconds": 16.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/fast5",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/fast5",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/fast5",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/fast5/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mateidavid/fast5",
+      "loaded": true,
+      "final": "https://github.com/mateidavid/fast5",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/fast5",
+      "final": "https://sourceforge.net/projects/fast5",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mateidavid/fast5",
+      "final": "https://github.com/mateidavid/fast5",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9769,
+    "output_tokens": 685
+  }
+}

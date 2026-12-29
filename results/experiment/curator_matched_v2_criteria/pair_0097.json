@@ -1,0 +1,76 @@
+{
+  "pair_id": "biovizconnect/web",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe BioViz Connect, the same web application linking CyVerse science-gateway resources to the Integrated Genome Browser. Record B's Bitbucket repository (lorainelab/bioviz-connect) is the source code for the application documented on bioviz.org/connect.html (Record A's web link), and both list Ann Loraine (aloraine@uncc.edu) as author.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.description / B.description",
+      "finding": "Both records describe BioViz Connect, a middleware/web application linking CyVerse resources to genomic visualization in IGB.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.authors / B.authors",
+      "finding": "Both records list Ann E. Loraine with the same email aloraine@uncc.edu.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/lorainelab/bioviz-connect",
+      "finding": "The Bitbucket repository README describes 'BioViz Connect is a web application linking CyVerse science gateway resources to genomic visualization in the Integrated Genome Browser' and directs users to the BioViz Web site, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioviz.org/connect.html",
+      "finding": "The BioViz Connect page describes the same tool with the same functionality, referencing the same Frontiers publication and CyVerse/IGB workflow.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioviz.org/connect.html",
+      "loaded": true,
+      "final": "https://bioviz.org/connect.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/lorainelab/bioviz-connect",
+      "loaded": true,
+      "final": "https://bitbucket.org/lorainelab/bioviz-connect/src/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioviz.org/connect.html",
+      "final": "https://bioviz.org/connect.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/lorainelab/bioviz-connect",
+      "final": "https://bitbucket.org/lorainelab/bioviz-connect/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7174,
+    "output_tokens": 544
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "pair_id": "swarnseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SwarnSeq, an R package by Samarendra Das for differential expression and differential zero-inflation analysis of scRNA-seq data. Record A points to the early sam-uofl/SwarnSeq repository, while record B points to the continued nifmd-bbf/SwarnSeq/Bioconductor version; the two GitHub repositories have nearly identical README prose and package structure, and both are authored by the same person (Samarendra Das), establishing them as the same software at different development stages.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/sam-uofl/SwarnSeq",
+      "finding": "Repository 'SwarnSeq' by sam-uofl (displayed name 'Samarendra Das'), an R package for Differential Expression and Differential Zero Inflation analysis of scRNA-seq data; contributor Samarendra Das is the sole author.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nifmd-bbf/SwarnSeq",
+      "finding": "Repository 'SwarnSeq' by nifmd-bbf (displayed name 'Samarendra Das') with README prose nearly identical to the sam-uofl README (both discuss DEsingle, cell-level auxiliary information, DE/differential zero-inflation analysis, gene subtypes), developed for Bioconductor submission.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nifmd-bbf/SwarnSeq/blob/devel/DESCRIPTION",
+      "finding": "DESCRIPTION lists Samarendra Das (ORCID 0000-0002-0263-7027) as author/creator and Satyajit Chhatoi as author — matching record B's author list — with the same functionality description as record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records describe the same functionality (differential expression and differential zero inflation analysis of scRNA-seq data) and share the lead author Samarendra Das, with A using his University of Louisville affiliation and B his ICAR affiliation, consistent with a relocated/continued project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct cross-reference (e.g., a link or acknowledgment) between the sam-uofl and nifmd-bbf repositories was found; the connection is inferred from identical package name, author identity, and near-identical documentation text."
+  ],
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sam-uofl/SwarnSeq",
+      "loaded": true,
+      "final": "https://github.com/sam-uofl/SwarnSeq",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nifmd-bbf/SwarnSeq",
+      "loaded": true,
+      "final": "https://github.com/nifmd-bbf/SwarnSeq",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nifmd-bbf/SwarnSeq/blob/devel/DESCRIPTION",
+      "loaded": true,
+      "final": "https://github.com/nifmd-bbf/SwarnSeq/blob/devel/DESCRIPTION",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sam-uofl/SwarnSeq",
+      "final": "https://github.com/sam-uofl/SwarnSeq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nifmd-bbf/SwarnSeq",
+      "final": "https://github.com/nifmd-bbf/SwarnSeq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nifmd-bbf/SwarnSeq/blob/devel/DESCRIPTION",
+      "final": "https://github.com/nifmd-bbf/SwarnSeq/blob/devel/DESCRIPTION",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16816,
+    "output_tokens": 957
+  }
+}

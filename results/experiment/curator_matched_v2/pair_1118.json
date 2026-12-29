@@ -1,0 +1,99 @@
+{
+  "pair_id": "xenogi/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a bioconda distribution of the dr-joe-wirth/xenoGI repository, which the README explicitly identifies as a fork of ecbush/xenoGI (\"xenoGI v3.1.0 with the addition of one function\") — i.e., the same xenoGI software described in record A (Bush lab's genomic island reconstruction tool), just re-packaged for the PHANTASM pipeline. Forks and repackaged distributions of the same codebase are not distinct entities per the task's rules (different versions/channels alone are insufficient for \"different\").",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B points to github.com/dr-joe-wirth/xenoGI, a repo whose README states 'This fork was created to provide a stable version of xenoGI for PHANTASM. It is xenoGI v3.1.0 with the addition of the function xenoGI.trees.createAlignments'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dr-joe-wirth/xenoGI (README)",
+      "finding": "Repo is a fork of ecbush/xenoGI, the original xenoGI tool by Eliot Bush's lab; the description 'reconstructing the history of genomic island insertions in clades of closely related bacteria' matches record A's biotools description exactly",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes 'reconstructing the history of genomic island insertions in clades of closely related bacteria' — the original xenoGI tool by the Bush lab",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B contributors",
+      "finding": "Record B lists ecbush/Eliot Bush as a contributor (bush@hmc.edu), matching record A's author Eliot C. Bush (bush@hmc.edu)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "siva.cs.hmc.edu/xgicgi/wxgi.py/form is inaccessible, so the historical web form linked in record A cannot be directly verified",
+    "The bioconda package phantasm-xenogi is built from a fork (dr-joe-wirth/xenoGI) rather than the original ecbush/xenoGI; the fork differs by one added function and versioning for PHANTASM, but remains the same underlying software"
+  ],
+  "seconds": 193.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/dr-joe-wirth/xenoGI",
+      "loaded": true,
+      "final": "https://github.com/dr-joe-wirth/xenoGI",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://siva.cs.hmc.edu/xgicgi/wxgi.py/form",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://siva.cs.hmc.edu/xgicgi/wxgi.py/form"
+    },
+    {
+      "requested": "http://siva.cs.hmc.edu/xgicgi/wxgi.py/form",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dr-joe-wirth/xenoGI",
+      "final": "https://github.com/dr-joe-wirth/xenoGI",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "final": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://siva.cs.hmc.edu/xgicgi/wxgi.py/form",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://siva.cs.hmc.edu/xgicgi/wxgi.py/form",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 23845,
+    "output_tokens": 2536
+  }
+}

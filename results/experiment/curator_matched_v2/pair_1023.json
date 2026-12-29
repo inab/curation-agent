@@ -1,0 +1,57 @@
+{
+  "pair_id": "tiara/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A describes the TIARA personal genomics database (tiara.gmi.ac.kr, D. Hong), while B describes the deep-learning metagenomic sequence classifier \"tiara\" from github.com/ibe-uw/tiara by Karnkowska/Antonowicz/Karlicki. These are distinct entities types (database vs. classification tool) with different websites domains and authors, and B's name-matching record A is the TIARA database. The shared name \"tiara\" is coincidental; all identifying attributes differences (function, authors, website, license) indicate separate software entities. The independent TIARA record were both created in this study: () and its download portal () at www.tiara.ucsd.edu.\"",
+  "evidence": [],
+  "limitations": [],
+  "seconds": 70.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://tiara.gmi.ac.kr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://tiara.gmi.ac.kr/"
+    },
+    {
+      "requested": "http://tiara.gmi.ac.kr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ibe-uw/tiara",
+      "loaded": true,
+      "final": "https://github.com/ibe-uw/tiara",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://tiara.gmi.ac.kr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://tiara.gmi.ac.kr/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ibe-uw/tiara",
+      "final": "https://github.com/ibe-uw/tiara",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8249,
+    "output_tokens": 421
+  }
+}

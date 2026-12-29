@@ -1,0 +1,78 @@
+{
+  "pair_id": "haploview/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Broad Institute Java tool Haploview for haplotype analysis: record A's SourceForge project links to the old broad.mit.edu homepage, while record B's bioconda recipe and bio.tools entry point to the current broadinstitute.org site — the broad.mit.edu/broadinstitute.org domains are the same institute, and the tool name, purpose, MIT license and description match exactly.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/haploview",
+      "finding": "The SourceForge HaploView project is a Java-based MIT-licensed haplotype analysis tool whose external homepage is http://www.broad.mit.edu/mpg/haploview/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/haploview/README.html",
+      "finding": "The Bioconda haploview recipe (v4.2) has homepage https://www.broadinstitute.org/haploview/haploview and the same description of haplotype analysis; broad.mit.edu is the former domain of the Broad Institute, now broadinstitute.org.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A / record B description fields",
+      "finding": "Both descriptions match closely: a Java tool for biologists providing a quick interface for common tasks in genetic haplotype analysis.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The old broad.mit.edu homepage could not be directly inspected (dead/redirected domain), but the SourceForge link and matching descriptions on both records make the identity clear."
+  ],
+  "criterion": 2,
+  "seconds": 19.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/haploview",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/haploview",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/haploview",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/haploview/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/haploview/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/haploview/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/haploview",
+      "final": "https://sourceforge.net/projects/haploview",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/haploview/README.html",
+      "final": "https://bioconda.github.io/recipes/haploview/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 13925,
+    "output_tokens": 753
+  }
+}

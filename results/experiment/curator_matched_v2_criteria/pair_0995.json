@@ -1,0 +1,104 @@
+{
+  "pair_id": "swift/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the identical SWIFT fast local alignment tool for finding epsilon-matches: the SourceForge project is maintained by \"krasmuss\" (Kim R. Rasmussen, author of the SourceForge-hosted homepage swift.sourceforge.net), and the bio.tools record is the BiBiServ web-service wrapper by the same Kim R. Rasmussen at Bielefeld/CeBiTec. It is the same tool hosted and distributed in two places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/swift",
+      "finding": "SourceForge project SWIFT maintained by user 'krasmuss', with near-identical description of fast local alignment finding epsilon-matches, linked from swift.sourceforge.net",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://swift.sourceforge.net/",
+      "finding": "Project homepage hosted by K. R. Rasmussen with links to cebitec.uni-bielefeld.de materials, tying the SourceForge tool to Bielefeld/CeBiTec",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "biotools record authors",
+      "finding": "Authors are Kim R. Rasmussen, CeBiTec, Bielefeld University, BiBiServ — matching the SourceForge maintainer and homepage author",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "biotools record description",
+      "finding": "Description matches the SourceForge record's description almost verbatim (epsilon-matches, local alignment, given length, error rate epsilon)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The BiBiServ swift page redirected to the generic BiBiServ welcome page, so a direct cross-reference from BiBiServ to SourceForge could not be verified"
+  ],
+  "criterion": 2,
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bibiserv.cebitec.uni-bielefeld.de/swift",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/swift",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/swift",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/swift",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/swift/",
+      "status": 200
+    },
+    {
+      "requested": "http://swift.sourceforge.net/",
+      "loaded": true,
+      "final": "http://swift.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://swift.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://swift.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bibiserv.cebitec.uni-bielefeld.de/swift",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/swift",
+      "final": "https://sourceforge.net/projects/swift",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://swift.sourceforge.net/",
+      "final": "http://swift.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12910,
+    "output_tokens": 900
+  }
+}

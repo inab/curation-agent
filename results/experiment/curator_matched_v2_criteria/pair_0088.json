@@ -1,0 +1,70 @@
+{
+  "pair_id": "biolib/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A refers to BioLib at biolib.com, an enterprise platform for turning Python notebooks/Docker tools into production web applications (matching A's \"tool for building webservers\"), while record B is the PyPI/Bioconda \"biolib\" 0.1.9, a Python package by Donovan Parks (github.com/dparks1134/biolib) for common bioinformatics tasks — unrelated codebases, authors and purposes despite the same name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://biolib.com/",
+      "finding": "BioLib at biolib.com is a deployment/runtime platform that turns Python scripts, notebooks and Docker tools into production web applications, targeted at scientific organizations.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/biolib/",
+      "finding": "PyPI biolib 0.1.9 is a Python package 'for common tasks in bioinformatics' by Donovan Parks (2015, GPL3), citing github.com/dparks1134/biolib as its repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://biolib.com/ vs https://pypi.org/project/biolib/",
+      "finding": "No cross-references between the two: the biolib.com platform does not point to Donovan Parks' library and vice versa; different purposes (web app platform vs bioinformatics utility library).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://biolib.com/",
+      "loaded": true,
+      "final": "https://biolib.com/",
+      "status": 200
+    },
+    {
+      "requested": "http://pypi.python.org/pypi/biolib/",
+      "loaded": true,
+      "final": "https://pypi.org/project/biolib/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://biolib.com/",
+      "final": "https://biolib.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://pypi.python.org/pypi/biolib/",
+      "final": "https://pypi.org/project/biolib/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6748,
+    "output_tokens": 697
+  }
+}

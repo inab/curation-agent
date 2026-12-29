@@ -1,0 +1,83 @@
+{
+  "pair_id": "merlinsysbio/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe merlin-sysbio, the Java tool for genome-scale metabolic model reconstruction: record A's SourceForge project explicitly lists merlin-sysbio.org (both www and non-www forms of the URL in record B) as its project web site, and the descriptions of functionality (SBML model export, model reconstruction, transport protein annotation) and license (GPL-3.0/GPLv3) coincide.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/merlin-sysbio",
+      "finding": "SourceForge project 'merlin-sysbio' lists 'merlin-sysbio Web Site' pointing to www.merlin-sysbio.org (record A's web URL), is maintained by odias (Oscar Dias, listed as an author in record B), and uses GPLv3, matching record B's GPL-3.0 license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/merlin-sysbio",
+      "finding": "SourceForge summary describes a user-friendly Java application for reconstruction of genome-scale metabolic models, SBML export, transport protein identification — matching record A's description and consistent with record B's broader description of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://merlin-sysbio.org/",
+      "finding": "The merlin-sysbio.org website (record B's web URL) carries the exact description from record B ('simple, graphical and user-oriented solution for the reconstruction of genome-scale metabolic models') and shows the project is the merlin tool, confirming record B identifies this project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name fields",
+      "finding": "Both records use the identical project name 'merlin-sysbio'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page (record A) shows last update in 2016 while record B refers to version 4.0.0-beta; the sourceforge.net Git repository may be superseded by a newer upstream repository, but this version/distribution difference alone does not distinguish the entities."
+  ],
+  "seconds": 15.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/merlin-sysbio",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/merlin-sysbio",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/merlin-sysbio",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/merlin-sysbio/",
+      "status": 200
+    },
+    {
+      "requested": "https://merlin-sysbio.org/",
+      "loaded": true,
+      "final": "https://merlin-sysbio.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/merlin-sysbio",
+      "final": "https://sourceforge.net/projects/merlin-sysbio",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://merlin-sysbio.org/",
+      "final": "https://merlin-sysbio.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7027,
+    "output_tokens": 680
+  }
+}

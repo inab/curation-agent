@@ -1,0 +1,72 @@
+{
+  "pair_id": "metapath/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes Pathomx (a workflow-based data analysis/visualization tool, historically named \"metapath\" on SourceForge), while record B describes MetaPath, an R package for meta-analysis pathway enrichment by Kui Shen and George Tseng (github.com/metaOmics/MetaPath). The two records point to distinct repositories, authors and purposes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A is described as Pathomx, a workflow-based tool for analysis/visualisation of experimental data, with web link github.com/pathomx/pathomx.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B is MetaPath, a tool for meta analysis pathway enrichment, authored by Kui Shen and George C. Tseng (Pitt), with repository github.com/metaOmics/MetaPath.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/metaOmics/MetaPath",
+      "finding": "The MetaPath repository is an R package ('Meta analysis pathway enrichment') in the metaOmics organisation, distinct from Pathomx's Python workflow tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The pathomx GitHub repo has no description, so its nature is inferred from record A's metadata; however, both records' own descriptions, repositories and authors clearly differ."
+  ],
+  "criterion": 1,
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/pathomx/pathomx",
+      "loaded": true,
+      "final": "https://github.com/pathomx/pathomx",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/metaOmics/MetaPath",
+      "loaded": true,
+      "final": "https://github.com/metaOmics/MetaPath",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/pathomx/pathomx",
+      "final": "https://github.com/pathomx/pathomx",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/metaOmics/MetaPath",
+      "final": "https://github.com/metaOmics/MetaPath",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6873,
+    "output_tokens": 597
+  }
+}

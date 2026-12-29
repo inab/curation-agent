@@ -1,0 +1,78 @@
+{
+  "pair_id": "lipidsigr/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same LipidSigR R package: record A's web page (lipidsig.bioinfomics.org/lipidsigr) is the pkgdown documentation site for the exact GitHub repository listed in record B (BioinfOMICS/LipidSigR), and both share the lead author Wei-Chung Cheng and the same description of an R package based on the LipidSig web tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://lipidsig.bioinfomics.org/lipidsigr/index.html",
+      "finding": "Record A's linked web page is the LipidSigR pkgdown site and explicitly points to https://github.com/BioinfOMICS/LipidSigR as the package's source repository",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BioinfOMICS/LipidSigR",
+      "finding": "GitHub repo BioinfOMICS/LipidSigR is the R package repository listed in record B; its README matches the description of LipidSigR in both records (R package based on the LipidSig web tool)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list Wei-Chung Cheng as author, matching the maintainer on the pkgdown site and GitHub contributor (BioinfOMICS = Wei-Chung Cheng)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions fields",
+      "finding": "Both describe LipidSigR as an R package developed from the LipidSig web tool for lipidomics data analysis",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B references the older LipidSig site (chenglab.cmu.edu.tw) while the current site is lipidsig.bioinfomics.org, but both point to the same underlying project lineage",
+    "Record A has no version specified, but shared identity does not require matching versions"
+  ],
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://lipidsig.bioinfomics.org/lipidsigr/index.html",
+      "loaded": true,
+      "final": "https://lipidsig.bioinfomics.org/lipidsigr/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BioinfOMICS/LipidSigR",
+      "loaded": true,
+      "final": "https://github.com/BioinfOMICS/LipidSigR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://lipidsig.bioinfomics.org/lipidsigr/index.html",
+      "final": "https://lipidsig.bioinfomics.org/lipidsigr/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BioinfOMICS/LipidSigR",
+      "final": "https://github.com/BioinfOMICS/LipidSigR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10716,
+    "output_tokens": 650
+  }
+}

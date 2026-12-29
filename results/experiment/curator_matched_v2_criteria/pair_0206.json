@@ -1,0 +1,85 @@
+{
+  "pair_id": "ctd/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the Comparative Toxicogenomics Database (CTD): the SourceForge project \"Comparative Toxicogenomics Database\" is the early development codebase for the same curated toxicogenomics database that the bio.tools record registers (hosted at MDIBL, where CTD was developed). The shared name, identical purpose (web-based database of toxicologically significant genes/chemicals), and matching project identity indicate the same software distributed via different hosts.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ctd",
+      "finding": "SourceForge project is titled 'Comparative Toxicogenomics Database', registered 2003, described as a web-based database of genes and proteins of human toxicological significance.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "bio.tools record describes 'The Comparative Toxicogenomics Database', a curated database of environmental chemicals, genes and diseases with analytical tools, hosted at ctd.mdibl.org.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the same name 'ctd' and describe the same domain (toxicogenomics database of chemical-gene interactions of human toxicological significance).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit cross-reference (e.g., a link from the SourceForge project to ctd.mdibl.org or vice versa) was found confirming that the SourceForge codebase is the origin of the current CTD release.",
+    "The SourceForge project appears dormant (last update 2015), so the exact relationship between the archived code and the live database could not be fully verified."
+  ],
+  "criterion": 2,
+  "seconds": 19.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ctd.sourceforge.io/",
+      "loaded": true,
+      "final": "https://ctd.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://ctd.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ctd/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ctd",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ctd",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ctd",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ctd/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ctd.sourceforge.io/",
+      "final": "https://ctd.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/ctd",
+      "final": "https://sourceforge.net/projects/ctd",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8883,
+    "output_tokens": 800
+  }
+}

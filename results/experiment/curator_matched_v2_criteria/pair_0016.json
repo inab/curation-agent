@@ -1,0 +1,78 @@
+{
+  "pair_id": "age/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Alexej Abyzov's AGE aligner for sequences alignment with structural variants. The Bioconda package age-metasv is a packaging of a fork (marghoob/AGE, derived from abyzovlab/AGE) of the same tool, only \"modified for MetaSV integration\", i.e., the same codebase with minor adaptations for parseable output.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/marghoob/AGE",
+      "finding": "marghoob/AGE is a fork of abyzovlab/AGE by the same original author (abyzov), implementing the AGE algorithm for optimal alignment of sequences with SVs, matching record A's description and author (Abyzov Alexej, Gerstein lab).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/age-metasv/README.html",
+      "finding": "Bioconda recipe describes age-metasv as 'Optimal alignment of sequences with structural variants (SVs), modified for MetaSV integration', i.e., the same AGE tool with adaptations for use within MetaSV.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Description fields of records A and B",
+      "finding": "Both descriptions state 'implements an algorithm for optimal alignment of sequences with SVs', identical wording apart from formatting.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Author fields",
+      "finding": "Record A lists Abyzov Alexej (Abyzov.Alexej@mayo.edu) and record B lists abyzovlab (abyzov.alexej@mayo.edu), the same developer.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconda age-metasv fork (branch simple-parseable-output / master) adds MetaSV-oriented modifications, but these are packaging/parseability adaptations rather than a divergent project; no evidence of independent development goals was found."
+  ],
+  "criterion": 2,
+  "seconds": 20.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marghoob/AGE",
+      "loaded": true,
+      "final": "https://github.com/marghoob/AGE",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/age-metasv/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/age-metasv/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marghoob/AGE",
+      "final": "https://github.com/marghoob/AGE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/age-metasv/README.html",
+      "final": "https://bioconda.github.io/recipes/age-metasv/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11213,
+    "output_tokens": 746
+  }
+}

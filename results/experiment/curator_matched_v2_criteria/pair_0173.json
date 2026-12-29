@@ -1,0 +1,100 @@
+{
+  "pair_id": "cogtriangles/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the SourceForge COGsoft/cogtriangles project (Kristensen et al., Bioinformatics 2010, doi 10.1093/bioinformatics/btq229), whose official FTP site is ftp.ncbi.nih.gov/pub/wolf/COGs/COGsoft. The Bioconda 'cogtriangles' recipe in record B packages exactly this software — same NCBI COGsoft homepage, same description (\"low-polynomial algorithm for assembling clusters of orthologous groups\"), same publication/DOI, Public Domain license — obtained from the get_homologues GitHub release mirror (COGsoft.tgz). The get_homologues content mixed into record B is a separate project that redistributes this code, which explains the merged record.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cogtriangles.sourceforge.io/",
+      "finding": "SourceForge project by davidkristensen, described as 'Software for making Clusters of Orthologous Groups' citing Kristensen et al. Bioinformatics 2010 (btq229); its official FTP site is ftp.ncbi.nih.gov/pub/wolf/COGs/COGsoft, indicating the same distribution as the NCBI FTP site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "finding": "The Bioconda cogtriangles package (versions 2012.04-x) has homepage https://ftp.ncbi.nih.gov/pub/wolf/COGs/COGsoft, description matching the btq229 paper title, license Public Domain, and links to bio.tools:cogtriangles and doi 10.1093/bioinformatics/btq229 — the same publication cited by record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "https://github.com/eead-csic-compbio/get_homologues/releases/download/v3.4.6/COGsoft.tgz",
+      "finding": "The get_homologues repository bundles COGsoft.tgz, the same COGsoft/cogtriangles codebase, which is how the bioconda cogtriangles recipe obtain their source.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/authors",
+      "finding": "Record B mixes the GET_HOMOLOGUES tool (Contreras Moreira & Vinuesa, pan-genome analysis) with the cogtriangles bioconda recipe, reflecting an aggregation of two related but distinct projects in one record.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B conflates GET_HOMOLOGUES (a different tool by different authors) with the cogtriangles/COGsoft package, which complicates the identity assessment.",
+    "The bio.tools entry for cogtriangles (https://bio.tools/cogtriangles) was not found, so that source could not be directly verified.",
+    "No direct statement in either source explicitly linking the SourceForge cogtriangles project to the bioconda cogtriangles recipe beyond the shared COGsoft FTP homepage and shared publication."
+  ],
+  "criterion": 2,
+  "seconds": 62.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://cogtriangles.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cogtriangles.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cogtriangles.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cogtriangles/",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/cogtriangles",
+      "loaded": true,
+      "final": "https://bio.tools/cogtriangles",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "final": "https://bioconda.github.io/recipes/cogtriangles/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cogtriangles.sourceforge.io/",
+      "final": "https://cogtriangles.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/cogtriangles",
+      "final": "https://bio.tools/cogtriangles",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 24639,
+    "output_tokens": 3365
+  }
+}

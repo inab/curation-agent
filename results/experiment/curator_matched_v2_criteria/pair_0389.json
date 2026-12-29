@@ -1,0 +1,64 @@
+{
+  "pair_id": "gtdb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is \"GTdb - Genotype Database\", a modular genotype/marker variation database in Java/Perl/PL-SQL on SourceForge (by jmuilu, last updated 2013), while record B is the GTDB (Genome Taxonomy Database) species-cluster toolkit by Ecogenomics/Donovan Parks on GitHub. They are unrelated projects sharing only a name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gtdb",
+      "finding": "A is a 'GTdb - Genotype Database', a modular genotype database for all markers, written in Java, Perl and PL/SQL, maintained by user jmuilu, last updated 2013-04-03, categorized as bio-informatics/medical.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B is a toolkit for establishing, updating and validating GTDB (Genome Taxonomy Database) species clusters for bacterial and archaeal taxonomy, hosted at github.com/Ecogenomics/gtdb-species-clusters by dparks1134 (Donovan Parks).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository links",
+      "finding": "A's only links point to gtdb.sourceforge.net and the SourceForge project; no connection to gtdb.ecogenomic.org or the Ecogenomics GitHub repository.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (http://gtdb.sourceforge.net/) was not opened directly, but the SourceForge project page fully describes its purpose, scope and authors, which suffice for the verdict."
+  ],
+  "criterion": 1,
+  "seconds": 11.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gtdb",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gtdb",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gtdb",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gtdb/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gtdb",
+      "final": "https://sourceforge.net/projects/gtdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6710,
+    "output_tokens": 546
+  }
+}

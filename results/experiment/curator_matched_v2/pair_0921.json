@@ -1,0 +1,84 @@
+{
+  "pair_id": "smalt/*__pair_3",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A identifies SMALT, the Sanger Institute's DNA read aligner hosted on SourceForge (http://www.sanger.ac.uk/resources/software/smalt/). Record B is a Galaxy toolshed package named \"smalt\" that maps FASTA/FASTQ reads onto reference sequences, with version 0.7.6+galaxy1 — matching SMALT's final release version 0.7.6. B is a Galaxy packaging of the same SMALT software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/smalt",
+      "finding": "SourceForge project 'smalt' describes SMALT, a mapper for DNA sequencing reads aligning reads to genomic reference sequences, with external site linking to http://www.sanger.ac.uk/resources/software/smalt/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/smalt",
+      "finding": "The SourceForge project is written in C, hosted by 'hanp', matching the Sanger SMALT distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Record B's version '0.7.6+galaxy1' uses the '+galaxy' convention for Galaxy toolshed wrappers and 0.7.6 matches SMALT's version numbering (SMALT's final release was 0.7.6), consistent with a Galaxy packaging of the SMALT tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records describe read-mapping functionality: A ('SMALT aligns DNA sequencing reads with genomic reference sequences') and B ('Map query reads (FASTA/FASTQ) format onto the reference sequences').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no explicit URL or author linking it to the Sanger/SourceForge SMALT project; the identification rests on the shared name 'smalt', matching function, and the version string 0.7.6+galaxy1 consistent with SMALT's version history.",
+    "The Sanger tools directory page loaded only as a general tools listing and did not show a SMALT entry directly."
+  ],
+  "seconds": 73.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.sanger.ac.uk/resources/software/smalt/",
+      "loaded": true,
+      "final": "https://www.sanger.ac.uk/science/tools/#",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/smalt",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/smalt",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/smalt",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/smalt/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.sanger.ac.uk/resources/software/smalt/",
+      "final": "https://www.sanger.ac.uk/science/tools/#",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/smalt",
+      "final": "https://sourceforge.net/projects/smalt",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11195,
+    "output_tokens": 1116
+  }
+}

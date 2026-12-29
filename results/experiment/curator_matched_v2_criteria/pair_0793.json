@@ -1,0 +1,58 @@
+{
+  "pair_id": "racon/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Racon, the consensus module for raw de novo DNA assembly of long uncorrected reads, and the repository listed in record A (isovic/racon) is the original location whose README explicitly directs users to the new official repository, github.com/lbcb-sci/racon, which is the repository listed in record B. This is the same tool with a relocated repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/isovic/racon (README 'About' section)",
+      "finding": "The original isovic/racon repository states: 'This was the original repository which will no longer be officially maintained. Please use the new official repository here: github.com/lbcb-sci/racon'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/isovic/racon README",
+      "finding": "Both repositories describe the identical tool: 'Consensus module for raw de novo DNA assembly of long uncorrected reads', with matching description text used in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share name 'racon', MIT license, and the same description/purpose (standalone consensus module for polishing assemblies with PacBio and Oxford Nanopore data); record B additionally links bioconda and Galaxy wrappers of the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists different authors (Chon-Sik Kang, Changsoo Kim) than those credited in the repositories (Robert Vaser, Ivan Sovic et al.), possibly a metadata curation artifact; this does not change the verdict given the direct repository-linkage evidence."
+  ],
+  "criterion": 2,
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/isovic/racon",
+      "loaded": true,
+      "final": "https://github.com/isovic/racon",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/isovic/racon",
+      "final": "https://github.com/isovic/racon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11115,
+    "output_tokens": 622
+  }
+}

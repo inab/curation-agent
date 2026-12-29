@@ -1,0 +1,43 @@
+{
+  "pair_id": "ucscnetfilter/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records refer to the UCSC Genome Browser command-line utility netFilter (the \"netFilter\" tool from the kent source tree): A is the bioconda package of UCSC's netFilter, and B is a Galaxy wrapper (version 482+galaxy0) of the same UCSC tool distribution. The Galaxy convention of \"482+galaxy0\" indicates a Galaxy wrapper around UCSC userApps version 482, i.e. the same underlying tool with a Galaxy-revision suffix.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description",
+      "finding": "Record A is the bioconda package 'ucsc-netfilter', described as 'Filter out parts of net. What passes.', sourced from the UCSC userApps archive (v377).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web URL http://hgdownload.cse.ucsc.edu/admin/exe/",
+      "finding": "The download URL points to the UCSC genome.ucsc.edu userApps v377 source, identifying the tool as the UCSC netFilter binary from the kent source tree.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name 'ucsc_netfilter' and label 'netFilter'",
+      "finding": "Record B is a Galaxy tool named ucsc_netfilter, version 482+galaxy0, matching the UCSC netFilter utility; the '+galaxy0' suffix and the UCSC version numbering indicate a Galaxy wrapper around UCSC userApps v482.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no repository or homepage URL to confirm the exact source of the Galaxy wrapper, so it cannot be directly verified whether it wraps the same UCSC netFilter binary.",
+    "Version numbers differ (v377 vs 482+galaxy0), but per criterion 3 version differences alone do not distinguish software."
+  ],
+  "criterion": 2,
+  "seconds": 11.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1858,
+    "output_tokens": 670
+  }
+}

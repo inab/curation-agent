@@ -1,0 +1,58 @@
+{
+  "pair_id": "gemi/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (SourceForge \"gemi\") is a PCR primer/probe design tool published in 2012, while record B (GitHub \"GeMI\") is a web tool for Genomic Metadata Integration that extracts structured tables from Gene Expression Omnibus metadata. The names are similar but the purposes, authors and repositories are entirely unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is a PCR primer and probe design tool for PCR/qPCR/Sanger sequencing, published in 2012 (Comparative and functional genomics).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/armando2603/GeMI",
+      "finding": "B's GitHub repository is a web tool to extract structured tables from GEO experiment metadata, built by armando2603 in JavaScript/Python/Vue.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors",
+      "finding": "B's authors (Anna Bernasconi, Mark J Carman, etc., Politecnico di Milano group) show no overlap with A's SourceForge-hosted project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct evidence in either record linking the two projects; conclusion rests on divergent purpose, authorship and hosting."
+  ],
+  "criterion": 1,
+  "seconds": 10.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/armando2603/GeMI",
+      "loaded": true,
+      "final": "https://github.com/armando2603/GeMI",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/armando2603/GeMI",
+      "final": "https://github.com/armando2603/GeMI",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6651,
+    "output_tokens": 437
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "pair_id": "hichipper/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe hichipper, the HiChIP data processing/QC pipeline maintained by Caleb Lareau in the Aryee Lab. The GitHub repository (record B's source) confirms the same tool as record A: the README describes the HiChIP quality-control pipeline, references to readthedocs documentation (hichipper.readthedocs.io), Aryee Lab homepage, and PyPI package — matching record A's web link, documentation, author (Caleb Lareau), and description.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aryeelab/hichipper",
+      "finding": "Repository README states the package is maintained by Caleb Lareau in the Aryee Lab, implements the HiChIP data processing and quality control pipeline, and links to the same readthedocs documentation and Aryee Lab homepage referenced in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/hichipper/README.html",
+      "finding": "The Bioconda recipe for hichipper lists versions 0.7.7, 0.7.0 and links to the aryeelab/hichipper GitHub repository, connecting record B's versions and repository to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field; Record B repository field",
+      "finding": "Record A's web URL (aryee.mgh.harvard.edu/hichipper) matches the Aryee Lab affiliation shown on the GitHub repo Aryee Lab link, and both records list Caleb Lareau (caleblareau@g.harvard.edu) as an author.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version; it cannot be tied to a specific release, but this does not affect the pair-level identity."
+  ],
+  "seconds": 16.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aryeelab/hichipper",
+      "loaded": true,
+      "final": "https://github.com/aryeelab/hichipper",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/hichipper/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/hichipper/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aryeelab/hichipper",
+      "final": "https://github.com/aryeelab/hichipper",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/hichipper/README.html",
+      "final": "https://bioconda.github.io/recipes/hichipper/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10493,
+    "output_tokens": 601
+  }
+}

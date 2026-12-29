@@ -1,0 +1,118 @@
+{
+  "pair_id": "genocad/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify GenoCAD, the web-based synthetic biology CAD tool for designing plasmids, artificial gene networks, and other genetic constructs from standard parts with customizable user workspaces. The SourceForge page for record A confirms this description verbatim and lists the project as GenoCAD by maintainers mandywil/peccoud, and record A's note that the project \"morphed into a SaaS model\" is consistent with record B describing the hosted web application with personal accounts and customizable workspaces.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/genocad",
+      "finding": "The SourceForge project GenoCAD is described exactly as in record A: a web-based CAD tool for designing plasmids, artificial gene networks, and synthetic genetic systems, with a parts management system, rule-based design tool, and simulation engine, and a note that it morphed into a SaaS model.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/genocad",
+      "finding": "SourceForge features for GenoCAD include 'Web-based application, no installation required', 'Point-and-click user interface', and 'Customization of user workspace with personal designs, parts, and parts library', matching record A's and B's descriptions of workspace customization and web app with accounts.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B describes GenoCAD as a web-based application for designing protein expression vectors, artificial gene networks and other genetic constructs composed of functional blocks, with downloadable designed sequences and customizable personal workspaces — matching the same functionality and user-facing characteristics as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B name fields",
+      "finding": "Both records use the name 'GenoCAD' / label 'genocad'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The genocad.com and genocad.org websites were inaccessible ('Page content unavailable'), so the two web links could not be directly cross-verified as pointing to the same service.",
+    "Record B has no repository or version information, and its contact is a generic contact form, so a direct documented link between the biotools record and the SourceForge codebase could not be retrieved; the match rests on the distinctive, corroborated functional overlap."
+  ],
+  "seconds": 26.8,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.genocad.com/",
+      "loaded": true,
+      "final": "https://forsale.godaddy.com/forsale/www.genocad.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genocad.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/genocad",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/genocad",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/genocad",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/genocad/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genocad.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genocad.org/"
+    },
+    {
+      "requested": "http://www.genocad.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.genocad.com/",
+      "final": "https://forsale.godaddy.com/forsale/www.genocad.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "blocked_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/genocad",
+      "final": "https://sourceforge.net/projects/genocad",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.genocad.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genocad.org/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://genocad.com/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 11536,
+    "output_tokens": 1309
+  }
+}

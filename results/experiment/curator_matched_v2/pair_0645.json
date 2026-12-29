@@ -1,0 +1,166 @@
+{
+  "pair_id": "ontocat/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "A (Java OntoCAT project on SourceForge/ontocat.org) and B (Bioconductor R package ontoCAT) share the same distinctive name, near-identical functional descriptions (uniform interface to ontologies stored locally or online), and a common author: B's author Natalja Kurbatova is confirmed to be \"nata_courby\", a developer of A's SourceForge project. This corroborating evidence ties B to the same OntoCAT software project, with the Bioconductor package being its R distribution.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description; Record B name and description",
+      "finding": "Both records use the name ontoCAT/ontocat and describe a standardised, uniform interface for querying ontologies stored locally in files or accessible online.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/u/nata_courby/profile/",
+      "finding": "The SourceForge user nata_courby is Natalja Kurbatova, listed as a developer of the OntoCAT SourceForge project; Natalja Kurbatova is the author of the Bioconductor ontoCAT package in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ontocat",
+      "finding": "Record A's SourceForge project page confirms OntoCAT is a Java API for querying ontology resources in local OWL/OBO files and public repositories (BioPortal, OLS), matching the shared functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/about/removed-packages/",
+      "finding": "Bioconductor's removed-packages page lists ontoCAT as a software package removed with the Bioconductor 3.8 release, confirming the Bioconductor identity of record B.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "http://www.ontocat.org/ and the Bioconductor landing pages for ontoCAT were inaccessible, so an explicit statement linking the Bioconductor package to the OntoCAT SourceForge project could not be retrieved.",
+    "Records differ in language and license (A: Java, GPLv3/LGPLv3 on SourceForge; B: R package, Apache-2.0 on Bioconductor); the exact nature of B as a wrapper or port of the Java OntoCAT library is unconfirmed from retrieved sources."
+  ],
+  "seconds": 78.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "status": 404
+    },
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ontocat",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ontocat",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ontocat",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ontocat/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/ontoCAT",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ontocat.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ontocat.org/"
+    },
+    {
+      "requested": "http://www.ontocat.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/ontoCAT",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/ontoCAT",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/u/nata_courby/profile/",
+      "loaded": true,
+      "final": "https://sourceforge.net/u/nata_courby/profile/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/u/nata_courby/profile/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/u/nata_courby/profile/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/ontocat",
+      "final": "https://sourceforge.net/projects/ontocat",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/ontoCAT",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ontocat.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ontocat.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/ontoCAT",
+      "final": "https://git.bioconductor.org/packages/ontoCAT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/u/nata_courby/profile/",
+      "final": "https://sourceforge.net/u/nata_courby/profile/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bioconductor.org/packages/3.8/bioc/html/ontoCAT.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 7,
+    "input_tokens": 62884,
+    "output_tokens": 4348
+  }
+}

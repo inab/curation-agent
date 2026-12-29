@@ -1,0 +1,81 @@
+{
+  "pair_id": "exomedepth/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same software: the ExomeDepth R package by Vincent Plagnol. Record A points to the CRAN package ExomeDepth (v1.1.10, GPL-3, author Vincent Plagnol), and record B's web link is the same CRAN package page; its bioconda recipe homepage is also CRAN.R-project.org/packages=ExomeDepth, and its GitHub repository (vplagnol/ExomeDepth) is the upstream of the same project with matching name, description, license, and author. The version numbers (1.1.10 vs 1.1.0–1.1.18) are simply different releases within the same series.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A identifies the CRAN package ExomeDepth, version 1.1.10, GPL-3.0, authored by Vincent Plagnol.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "Record B's web link is https://cran.r-project.org/package=ExomeDepth, the same CRAN package page as record A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/r-exomedepth/README.html",
+      "finding": "The bioconda recipe r-exomedepth lists its homepage as https://CRAN.R-project.org/packages=ExomeDepth and carries the identical description text found in both records, linking the bioconda distribution to the CRAN package in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/vplagnol/ExomeDepth",
+      "finding": "The GitHub repository is the ExomeDepth R package for CNV detection from exome/panel sequencing, authored by vplagnol (Vincent Plagnol), confirming record B's repository is the upstream of the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "Record A and B share the same lead author, Vincent Plagnol, with overlapping email variants.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/vplagnol/ExomeDepth",
+      "loaded": true,
+      "final": "https://github.com/vplagnol/ExomeDepth",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/r-exomedepth/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/r-exomedepth/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/vplagnol/ExomeDepth",
+      "final": "https://github.com/vplagnol/ExomeDepth",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/r-exomedepth/README.html",
+      "final": "https://bioconda.github.io/recipes/r-exomedepth/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8994,
+    "output_tokens": 746
+  }
+}

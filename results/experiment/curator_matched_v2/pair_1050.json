@@ -1,0 +1,75 @@
+{
+  "pair_id": "ts/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records share only the short name \"ts\" but describe entirely different software: A is Xuexia Wang's C-based Truncated Statistic GWAS tool (tpc binary), while B is the TogoStanza project's Ruby/Go command-line tool for building TogoStanza stanzas. Verified GitHub repositories confirm these are distinct projects with different authors, languages, and functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository",
+      "finding": "A describes a truncated-statistic GWAS gene test tool by Xuexia Wang, hosted at github.com/Jianjun-CN/c-code-for-TS with the tpc Linux binary.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Jianjun-CN/c-code-for-TS",
+      "finding": "Repo confirms C code for TS, authored by Jianjun-CN/Xuexia Wang, with tpc binary and email contact xuexia.wang@unt.edu.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/togostanza/ts",
+      "finding": "Repo confirms ts is the deprecated TogoStanza stanza tool (Go/JS/Ruby ecosystem, authors darashi/ursm/etc.), unrelated to GWAS.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, labels, authors",
+      "finding": "B describes the deprecated Ruby/IFRAME and Go/JS versions of the TogoStanza stanza tool, with authors like Yoji Shidara and Keita Urashima, MIT license, and togostanza.org website.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 40.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Jianjun-CN/c-code-for-TS",
+      "loaded": true,
+      "final": "https://github.com/Jianjun-CN/c-code-for-TS",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/togostanza/ts",
+      "loaded": true,
+      "final": "https://github.com/togostanza/ts",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Jianjun-CN/c-code-for-TS",
+      "final": "https://github.com/Jianjun-CN/c-code-for-TS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/togostanza/ts",
+      "final": "https://github.com/togostanza/ts",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9785,
+    "output_tokens": 559
+  }
+}

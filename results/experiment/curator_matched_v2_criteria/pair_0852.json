@@ -1,0 +1,113 @@
+{
+  "pair_id": "sadic/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records refer to SADIC (Simple Atom Depth Index Calculator), a tool computing atom depth/exposure in protein structures. The bio.tools record's Siena affiliation (author neri.niccolai@unisi.it, web at sbl.unisi.it) matches the SourceForge project's origin (developed at University of Siena, with Prof. Neri Niccolai credited for the original idea), and the descriptions describe the same function: calculating atom depth/exposure values in 3D molecular structures.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://sadic.sourceforge.net/",
+      "finding": "SADIC (Simple Atom Depth Index Calculator) by Daniele Varrazzo, University of Siena; credits Prof. Neri Niccolai for the original idea; program evaluates atom depth/exposure of molecule atoms from PDB files.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "Bio.tools record 'sadic' description: server calculates atom depth value for every atom of a protein structure; author contact neri.niccolai@unisi.it; web link at www.sbl.unisi.it.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "SourceForge project 'sadic': a tool to calculate atoms exposition to a probe in a three dimensional molecule structure.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/sadic",
+      "finding": "SourceForge project titled 'Simple Atom Depth Index Calculator', chemistry/bioinformatics categories, developed by dvarrazzo.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools web link http://www.sbl.unisi.it/prococoa/ is inaccessible, so it cannot directly confirm it hosts the SADIC web server built from the SourceForge codebase.",
+    "No publication or repository link in the bio.tools record connecting it to the SourceForge project."
+  ],
+  "criterion": 2,
+  "seconds": 32.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/sadic",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/sadic",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/sadic",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/sadic/",
+      "status": 200
+    },
+    {
+      "requested": "http://sadic.sourceforge.net/",
+      "loaded": true,
+      "final": "http://sadic.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://sadic.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sadic.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.sbl.unisi.it/prococoa/",
+      "loaded": true,
+      "final": "https://andreaberninilab.unisi.it/prococoa/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.sbl.unisi.it/prococoa/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/sadic",
+      "final": "https://sourceforge.net/projects/sadic",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://sadic.sourceforge.net/",
+      "final": "http://sadic.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.sbl.unisi.it/prococoa/",
+      "final": "https://andreaberninilab.unisi.it/prococoa/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13821,
+    "output_tokens": 1616
+  }
+}

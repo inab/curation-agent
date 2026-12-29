@@ -1,0 +1,88 @@
+{
+  "pair_id": "breseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify breseq, the Barrick Lab mutation-finding pipeline for microbial short-read resequencing: record A's web link resolves to the official Barrick Lab breseq page, which is the same software as record B's GitHub repository (github.com/barricklab/breseq, linked from that same twiki page). A's version 0.26 matches a release in B's version list (v0.26.0), and B even includes Galaxy toolshed versions, showing the same Galaxy-wrappers lineage A belongs to. The identity is inferred from corroborating details across the two records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A points to barricklab.org/twiki ToolsBacterialGenomeResequencing, the official breseq project page",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://barricklab.org/twiki/bin/view/Lab/ToolsBacterialGenomeResequencing",
+      "finding": "The page A links to describes breseq, a computational pipeline for finding mutations relative to a reference in short-read re-sequencing data, and links to the GitHub repo barricklab/breseq for the latest version",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/barricklab/breseq",
+      "finding": "The GitHub repository (record B's repository) describes breseq as 'a computational pipeline for finding mutations relative to a reference sequence using high-throughput DNA resequencing data', matching B's description and functionality, and links back to barricklab.org/breseq",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version field vs Record B version field",
+      "finding": "A's version 0.26 corresponds to v0.26.0/v0.26.1 in B's version list, and B additionally includes Galaxy toolshed-style versions (e.g. 0.35.5+galaxy1), showing B covers the Galaxy wrapper lineage that A represents",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A's description ('Runs Breseq software on a set of fastq files') and B's description ('finding mutations relative to a reference sequence in short-read DNA re-sequencing data') both concern the same breseq functionality",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A specifically describes a Galaxy toolshed wrapper maintained by the Pasteur Galaxy Support Team rather than the upstream command-line tool, but the wrapper targets the same underlying breseq software documented in B, and B includes Galaxy toolshed-sourced versions as well"
+  ],
+  "seconds": 42.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/barricklab/breseq",
+      "loaded": true,
+      "final": "https://github.com/barricklab/breseq",
+      "status": 200
+    },
+    {
+      "requested": "http://barricklab.org/twiki/bin/view/Lab/ToolsBacterialGenomeResequencing",
+      "loaded": true,
+      "final": "https://barricklab.org/twiki/bin/view/Lab/ToolsBacterialGenomeResequencing",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/barricklab/breseq",
+      "final": "https://github.com/barricklab/breseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://barricklab.org/twiki/bin/view/Lab/ToolsBacterialGenomeResequencing",
+      "final": "https://barricklab.org/twiki/bin/view/Lab/ToolsBacterialGenomeResequencing",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "http://barricklab.org/twiki/bin/view/Labs/ToolsBacterialGenomeResequencing",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 22901,
+    "output_tokens": 2206
+  }
+}

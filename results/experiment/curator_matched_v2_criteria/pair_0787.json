@@ -1,0 +1,86 @@
+{
+  "pair_id": "qseq2fastq/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Both records describe tools converting Illumina QSEQ output to FASTQ and have nearly identical names (qseq2fastq / qseq_to_fastq), but record B is a Galaxy Tool Shed entry with no author, repository or homepage link connecting it to the SourceForge qseq2fastq project, so it cannot be established whether B wraps the same underlying perl script or is an independent implementation.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "qseq2fastq is a Perl script on SourceForge converting Illumina qseq files to Phred fastq for Maq, written by Tyler Bachman, adapted by Eugene Goltsman",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "Galaxy Tool Shed tool qseq_to_fastq v0.2, 'Illumina HiSeq QSEQ output to FASTQ format', with no author, repository or homepage links",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/qseq2fastq",
+      "finding": "SourceForge project page confirms A's details (Perl, GPLv3, registered 2009) but provides no mention of a Galaxy wrapper or any Galaxy-related distribution",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B has no authors, repository, homepage or publication links that could tie it to the SourceForge project",
+    "No Galaxy Tool Shed link for record B was available among displayed links to inspect its wrapped script or authorship",
+    "The Galaxy tool could be a wrapper around the same qseq2fastq perl script or an independent implementation of the same conversion task; the records do not distinguish these cases"
+  ],
+  "criterion": null,
+  "seconds": 43.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://qseq2fastq.sourceforge.io/",
+      "loaded": true,
+      "final": "https://qseq2fastq.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://qseq2fastq.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/qseq2fastq/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/qseq2fastq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/qseq2fastq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/qseq2fastq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/qseq2fastq/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://qseq2fastq.sourceforge.io/",
+      "final": "https://qseq2fastq.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/qseq2fastq",
+      "final": "https://sourceforge.net/projects/qseq2fastq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8397,
+    "output_tokens": 2435
+  }
+}

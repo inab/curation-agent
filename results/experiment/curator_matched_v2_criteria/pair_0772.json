@@ -1,0 +1,102 @@
+{
+  "pair_id": "pybda/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe pybda, a command-line tool for analysis of big biological data sets for HPC clusters, with the same GPL-3.0 license and identical description. Record A's documentation URL (pybda.readthedocs.io/en/latest) matches the Bioconda recipe (record B) documentation link for the same package, whose homepage is cbg-ethz/pybda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.description / B.description",
+      "finding": "Both records use the same description: 'A commandline tool for analysis of big biological data sets for distributed HPC clusters'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.license / B.license",
+      "finding": "Both records list GPL-3.0 as the license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pybda/README.html",
+      "finding": "The Bioconda package page for pybda lists documentation at https://pybda.readthedocs.io/en/latest/, which is the same web/documentation URL given in record A, and homepage cbg-ethz/pybda which is record B's repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The readthedocs pages for pybda (https://pybda.readthedocs.io/en/latest/) could not be opened directly, but the Bioconda package page independently confirms the shared documentation URL and GitHub repository."
+  ],
+  "criterion": 2,
+  "seconds": 15.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://pybda.readthedocs.io/en/latest/#",
+      "loaded": true,
+      "final": "https://pybda.readthedocs.io/en/latest/#",
+      "status": 404
+    },
+    {
+      "requested": "https://pybda.readthedocs.io/en/latest/#",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://pybda.readthedocs.io/en/latest/faq.html",
+      "loaded": true,
+      "final": "https://pybda.readthedocs.io/en/latest/faq.html",
+      "status": 404
+    },
+    {
+      "requested": "https://pybda.readthedocs.io/en/latest/faq.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pybda/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pybda/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pybda.readthedocs.io/en/latest/#",
+      "final": "https://pybda.readthedocs.io/en/latest/#",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://pybda.readthedocs.io/en/latest/faq.html",
+      "final": "https://pybda.readthedocs.io/en/latest/faq.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pybda/README.html",
+      "final": "https://bioconda.github.io/recipes/pybda/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9750,
+    "output_tokens": 578
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pair_id": "metabolabpy/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MetaboLabPy, Christian Ludwig's NMR metabolomics processing package. Record B's GitHub repository (github.com/ludwigc/metabolabpy) documents the tool and points to https://ludwigc.github.io/metabolabpy as its documentation, which is exactly the web link listed in record A; A and B describe the same tool distributed via PyPI, GitHub and Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "Record A's web link is https://ludwigc.github.io/metabolabpy, the MetaboLabPy documentation site, which also lists the PyPI packages metabolabpy, qtmetabolabpy and metabolabpytools named in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ludwigc/metabolabpy",
+      "finding": "The GitHub repository README describes MetaboLabPy as the Python package for processing 1D and 2D NMR metabolomics/tracer data and lists its documentation at https://ludwigc.github.io/metabolabpy, matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ludwigc.github.io/metabolabpy/",
+      "finding": "The documentation site states MetaboLabPy is developed at the University of Birmingham, packaged as metabolabpy, qtmetabolabpy and metabolabpytools on PyPI, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository and authors",
+      "finding": "Record B is hosted at github.com/ludwigc/metabolabpy with author Christian Ludwig, the same developer (ludwigc) behind the documentation site in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ludwigc/metabolabpy",
+      "loaded": true,
+      "final": "https://github.com/ludwigc/metabolabpy",
+      "status": 200
+    },
+    {
+      "requested": "https://ludwigc.github.io/metabolabpy",
+      "loaded": true,
+      "final": "https://ludwigc.github.io/metabolabpy/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ludwigc/metabolabpy",
+      "final": "https://github.com/ludwigc/metabolabpy",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://ludwigc.github.io/metabolabpy",
+      "final": "https://ludwigc.github.io/metabolabpy/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9774,
+    "output_tokens": 559
+  }
+}

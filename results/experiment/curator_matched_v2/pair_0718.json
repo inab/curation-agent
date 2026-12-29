@@ -1,0 +1,63 @@
+{
+  "pair_id": "planttribesassemblypostprocessor/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the PlantTribes \"AssemblyPostProcessor\" module/pipeline: A is the Bioconda distribution of plant_tribes_assembly_post_processor v1.0.4 from the dePamphilis/PlantTribes repository, and B is the Galaxy toolshed wrapper for the same tool at version 1.0.4.0 (Galaxy appends a wrapper revision digit), with the label \"AssemblyPostProcessor\" matching the pipeline name and the description matching the repository's documented function.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "The PlantTribes repository documents an 'AssemblyPostProcessor' pipeline that 'post-processes de novo assembly transcripts into putative coding sequences', and lists plant_tribes_assembly_post_processor as an installable module (Bioconda, Docker, Singularity).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A is the Bioconda recipe for plant_tribes_assembly_post_processor v1.0.4, GPL v3, from https://github.com/dePamphilis/PlantTribes, described as a transcriptome assembly post-processing pipeline.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B is a Galaxy toolshed wrapper named plant_tribes_assembly_post_processor, version 1.0.4.0, labeled 'AssemblyPostProcessor', described as post-processing de novo transcriptome assemblies.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes (contributors)",
+      "finding": "Contributor Greg Von Kuster (gregvonkuster) is a Galaxy/Bio-Tools team member, consistent with the repository also hosting Galaxy wrappers for the PlantTribes pipelines.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The specific Galaxy toolshed repository for record B was not inspected, so the wrapper's exact provenance was inferred from matching name, version, labels, and functionality rather than a direct link."
+  ],
+  "seconds": 20.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8664,
+    "output_tokens": 1136
+  }
+}

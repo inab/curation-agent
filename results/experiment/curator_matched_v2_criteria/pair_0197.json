@@ -1,0 +1,103 @@
+{
+  "pair_id": "crisprcas/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A describes CRISPRCasFinder, a specific program for detecting CRISPRs and Cas genes in user-submitted sequence data, whereas record B describes CRISPRCas, a suite of web applications for CRISPR analysis hosted at the portal root. B's \"suite of web applications\" is the umbrella portal, while A's tool is a single component of that portal, so they describe distinct software entities rather than the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.description",
+      "finding": "A is CRISPRCasFinder, a program detecting CRISPRs and Cas genes in user-submitted sequence data.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.description",
+      "finding": "B is described as a suite of web applications for analysing CRISPRs, i.e. the portal rather than a single tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.web / B.web",
+      "finding": "A points to the CrisprCasFinder subpage of the crisprcas.i2bc.paris-saclay.fr site while B points to the site root, consistent with A being one application within B's suite.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both websites (https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index and https://crisprcas.i2bc.paris-saclay.fr/) were inaccessible, so the composition of the suite and the exact relationship between the portal and the tool could not be verified on the live pages.",
+    "It is possible that the CRISPRCas portal's main or sole application is CRISPRCasFinder, which would make the records closer than the descriptions suggest; the portal's current tool list could not be consulted."
+  ],
+  "criterion": 1,
+  "seconds": 88.8,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index"
+    },
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/"
+    },
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://crisprcas.i2bc.paris-saclay.fr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://crisprcas.i2bc.paris-saclay.fr/CrisprCasFinder/Index",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8008,
+    "output_tokens": 2815
+  }
+}

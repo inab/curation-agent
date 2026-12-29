@@ -1,0 +1,58 @@
+{
+  "pair_id": "jvarkitwgscoverageplotter/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same underlying tool: the jvarkit WgsCoveragePlotter. A is the Bioconda package (jvarkit-wgscoverageplotter, version 20201223, from the lindenb/jvarkit repository), and B is a Galaxy Tool Shed wrapper (jvarkit_wgscoverageplotter, version 20201223+galaxy0) with a matching description and purpose — the \"+galaxy\" suffix and identical base version indicate a Galaxy packaging of the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name and version fields",
+      "finding": "Both records use the same package name (modulo hyphen/underscore) and the same base version 20201223; B's version appends the Galaxy packaging suffix '+galaxy0'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B description fields",
+      "finding": "Both descriptions describe plotting read coverage across the genome/contig from a BAM file, matching jvarkit's WGSCoveragePlotter.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/jvarkit-wgscoverageplotter/README.html",
+      "finding": "Bioconda recipe page confirms the package is the jvarkit WgsCoveragePlotter with homepage http://lindenb.github.io/jvarkit/WGSCoveragePlotter.html and repository lindenb/jvarkit, the same tool B wraps for Galaxy.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no direct repository or homepage link, so the Galaxy wrapper relationship is inferred from matching name, version and purpose."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/jvarkit-wgscoverageplotter/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/jvarkit-wgscoverageplotter/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/jvarkit-wgscoverageplotter/README.html",
+      "final": "https://bioconda.github.io/recipes/jvarkit-wgscoverageplotter/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5813,
+    "output_tokens": 672
+  }
+}

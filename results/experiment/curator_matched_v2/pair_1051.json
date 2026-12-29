@@ -1,0 +1,71 @@
+{
+  "pair_id": "tsne/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the t-sne.cancermaps script from the Mehtonen & Pölönen et al. group (systemsgenomics), a domain-specific collection for cancer-map generation and sample remapping. Record B is the IUC-maintained Galaxy toolshed wrapper \"tsne/rtsne\" (0.0.2), a generic t-SNE tool for tabular data depending on r-rtsne, with no connection to the systemsgenomics repository or its authors. These are distinct software projects maintained by different groups with different functionality.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/systemsgenomics/t-sne.cancermaps",
+      "finding": "Record A resolves to the t-sne.cancermaps repository (systemsgenomics), containing Cancermap.R, infoMeasures.R, run_remapping.R, etc., scripts for t-SNE cancer maps tied to Mehtonen & Pölönen et al. (NAR, doi:10.1093/nar/gkz281).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftsne%2Ftsne%2F0.0.2",
+      "finding": "Record B is the Galaxy tool tool IUC wrapper 'tsne' (display as 'rtsne', version 0.0.2), a generic t-SNE tool for tabular data requiring r-rtsne 0.13 and r-ggplot2 2.2.1, referencing Van der Maaten's bhtsne.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftsne%2Ftsne%2F0.0.2",
+      "finding": "The Galaxy wrapper is maintained under tool iuc (toolshed.g2.bx.psu.edu/repos/iuc/tsne), not by systemsgenomics or the Nykter/Heinäniemi group, and does not include the cancermaps scripts (Cancermap.R, remapping, infoMeasures) or reference the NAR paper.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct inspection of the tool iuc/tsne repository source was possible beyond the Galaxy tool page, but the Galaxy page already provides the defining metadata (IUC repository, generic tabular-input t-SNE)."
+  ],
+  "seconds": 170.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/systemsgenomics/t-sne.cancermaps",
+      "loaded": true,
+      "final": "https://github.com/systemsgenomics/t-sne.cancermaps",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftsne%2Ftsne%2F0.0.2",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftsne%2Ftsne%2F0.0.2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/systemsgenomics/t-sne.cancermaps",
+      "final": "https://github.com/systemsgenomics/t-sne.cancermaps",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftsne%2Ftsne%2F0.0.2",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftsne%2Ftsne%2F0.0.2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9124,
+    "output_tokens": 1251
+  }
+}

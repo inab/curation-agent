@@ -1,0 +1,118 @@
+{
+  "pair_id": "tlex/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same T-lex TE-detection pipeline: record A's SourceForge project is maintained by \"afiston\" (Anna-Sophie Fiston-Lavier, the author named in record B) and links out to petrov.stanford.edu, the same site hosting record B's manual, plus matching functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A: repository/sourceforge https://sourceforge.net/projects/tlex",
+      "finding": "SourceForge project 'tlex' is named 'T-lex', described as 'Transposable Element annotation using Next-Generation Sequencing data', brought to you by 'afiston', with external site http://petrov.stanford.edu/cgi-bin/Tlex.html",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/tlex",
+      "finding": "The SourceForge project page lists the maintainer/admin of the project as 'afiston' and the external project site as petrov.stanford.edu/cgi-bin/Tlex.html",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B: authors",
+      "finding": "Record B lists Anna-Sophie Fiston-Lavier (asfiston@univ-montp2.fr) as author",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B: web link",
+      "finding": "Record B's web link points to petrov.stanford.edu/cgi-bin/Tlex_manual.html, the same site record A's SourceForge project links to",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and Record B description",
+      "finding": "Both descriptions describe a pipeline detecting presence/absence of transposable element insertions from next-generation sequencing data, including genotyping and re-annotation",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The petrov.stanford.edu pages (Tlex.html and Tlex_manual.html) were inaccessible, so direct confirmation of the pipeline identity from the project website was not possible.",
+    "The SourceForge project has had no updates since 2015, so the petrov.stanford.edu documentation may describe a later version; however, both records identify the same software lineage."
+  ],
+  "seconds": 94.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/tlex",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/tlex",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tlex",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tlex/",
+      "status": 200
+    },
+    {
+      "requested": "http://petrov.stanford.edu/cgi-bin/Tlex_manual.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://petrov.stanford.edu/cgi-bin/Tlex_manual.html"
+    },
+    {
+      "requested": "http://petrov.stanford.edu/cgi-bin/Tlex_manual.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://petrov.stanford.edu/cgi-bin/Tlex.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://petrov.stanford.edu/cgi-bin/Tlex.html"
+    },
+    {
+      "requested": "http://petrov.stanford.edu/cgi-bin/Tlex.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/tlex",
+      "final": "https://sourceforge.net/projects/tlex",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://petrov.stanford.edu/cgi-bin/Tlex_manual.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://petrov.stanford.edu/cgi-bin/Tlex_manual.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://petrov.stanford.edu/cgi-bin/Tlex.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://petrov.stanford.edu/cgi-bin/Tlex.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10351,
+    "output_tokens": 833
+  }
+}

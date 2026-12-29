@@ -1,0 +1,89 @@
+{
+  "pair_id": "uropa/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe UROPA, the Universal RObust Peak Annotator. Record A's documentation URL (uropa-manual.readthedocs.io) are the official docs for the GitHub repository loosolab/UROPA listed in record B; the manual page itself links back to that repository (\"Edit on GitHub\"), and the bioconda recipe confirms uropa 4.0.3 as the packaging of the same project. The connection is directly documented via the manual and repository, corroborated by matching descriptions and authors (Mario Looso, contact for the project).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://uropa-manual.readthedocs.io/introduction.html",
+      "finding": "The UROPA manual (record A's documentation link) is titled 'UROPA (Universal RObust Peak Annotator)' and contains the same description text as record A; its 'Edit on GitHub' link points to github.com/loosolab/UROPA/blob/master/docs_rst/introduction.rst, tying record A's documentation directly to record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/loosolab/UROPA",
+      "finding": "The repository (record B's main source) describes 'Universal RObust Peak Annotator (UROPA)... intended for genomic region annotation', cites Kondili/Fust/Preussner/Kuenne/Braun/Looso (Scientific Reports 2017, includes Mario Looso from record A), and lists msbentsen, jenzopr, afust, ckuenne, mlooso as contributors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/uropa/README.html",
+      "finding": "The bioconda recipe page for uropa lists versions up to 4.0.3, homepage github.com/loosolab/UROPA and documentation http://uropa-manual.readthedocs.io, confirming that the bioconda package and the readthedocs manual describe the same project as in records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B descriptions fields",
+      "finding": "Record A and B share the name 'uropa'/'UROPA' and the peak annotation functionality, including near-verbatim description ('intended for universal genomic range (e.g. peaks) annotation... prioritized with multiple integrated queries').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 85.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://uropa-manual.readthedocs.io/introduction.html",
+      "loaded": true,
+      "final": "https://uropa-manual.readthedocs.io/introduction.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/loosolab/UROPA",
+      "loaded": true,
+      "final": "https://github.com/loosolab/UROPA",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/uropa/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/uropa/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://uropa-manual.readthedocs.io/introduction.html",
+      "final": "https://uropa-manual.readthedocs.io/introduction.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/loosolab/UROPA",
+      "final": "https://github.com/loosolab/UROPA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/uropa/README.html",
+      "final": "https://bioconda.github.io/recipes/uropa/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18309,
+    "output_tokens": 1039
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "pair_id": "amber/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is the AMBER molecular mechanics force field and biomolecular simulation package (ambermd.org), while B is the CAMI AMBER tool for assessing metagenome binners (github.com/CAMI-challenge/AMBER). They only share the name/acronym \"AMBER\" but are entirely different software with different websites, repositories, authors, and functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/description field",
+      "finding": "A identifies AMBER, the biomolecular simulation force fields and program package hosted at ambermd.org",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/repository fields",
+      "finding": "B identifies cami-amber, the AMBER (Assessment of Metagenome BinnERs) tool from the CAMI challenge, hosted at cami-challenge.github.io/AMBER and github.com/CAMI-challenge/AMBER",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B descriptions",
+      "finding": "A describes molecular mechanical force fields for biomolecular simulation; B describes a benchmarking/assessment tool for metagenome binners — completely different functionality",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A lists amber-admin@biomaps.rutgers.edu as contact; B lists Fernando Meyer and dependabot[bot], indicating different maintainership",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's author information is listed as 'Unknown', but its website (ambermd.org) and description unambiguously identify it as the biomolecular simulation package"
+  ],
+  "seconds": 6.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2235,
+    "output_tokens": 410
+  }
+}

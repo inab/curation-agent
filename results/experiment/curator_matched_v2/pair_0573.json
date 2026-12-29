@@ -1,0 +1,63 @@
+{
+  "pair_id": "mitohifi/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MitoHiFi, the mitogenome assembly pipeline for PacBio HiFi reads. Record A's GitHub repo (marcelauliano/MitoHiFi, version v2.2 biotools record) is the same upstream project as record B's Galaxy Tool Shed wrapper, whose version \"3.2.3+galaxy0\" tracks the upstream release v3.2.3 of the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A points to https://github.com/marcelauliano/MitoHiFi, which the retrieved README confirms is MitoHiFi, a python pipeline to assemble mitogenomes from PacBio HiFi reads.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marcelauliano/MitoHiFi",
+      "finding": "Repository README and releases show MitoHiFi with latest release v3.2.3 and MIT license, matching the project identity; functionality (find, circularise, annotate mitogenomes from PacBio data) matches both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Galaxy Tool Shed versions '3.2.3+galaxy0' and '3+galaxy0' correspond to Galaxy wrappers of upstream MitoHiFi releases (v3.2.3 is the current upstream release), indicating the same underlying software wrapped for Galaxy.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/marcelauliano/MitoHiFi",
+      "finding": "The contributor list includes bgruening (a Galaxy/bioconda packaging contributor), consistent with the Galaxy wrapper being part of the same project distribution ecosystem.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists no explicit homepage or repository URL, so the link to upstream MitoHiFi is inferred from the identical name, matching description, and the '+galaxy0' version scheme that tracks upstream releases."
+  ],
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/marcelauliano/MitoHiFi",
+      "loaded": true,
+      "final": "https://github.com/marcelauliano/MitoHiFi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/marcelauliano/MitoHiFi",
+      "final": "https://github.com/marcelauliano/MitoHiFi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9747,
+    "output_tokens": 741
+  }
+}

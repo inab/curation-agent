@@ -1,0 +1,98 @@
+{
+  "pair_id": "pass/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is CRIBI Padova's short-read alignment program by Davide Campagna (pass.cribi.unipd.it), while B is the Proteome Assembler with Short peptide Sequences (PASS) by René L. Warren at BCGSC/BirolLab, confirmed by its GitHub README and Bioconda recipe. Different authors, functionality, and distribution channels show these are distinct software despite the shared name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/BirolLab/PASS (README)",
+      "finding": "B's repository is a Perl proteome-assembly tool 'Protein Assembler with Short Sequences (PASS)' authored and copyrighted by Rene L. Warren, versions 0.x, derived from SSAKE.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pass/README.html",
+      "finding": "Bioconda recipe 'pass' corresponds to BirolLab/PASS, 'Proteome Assembler with Short Sequence peptides', GPL-3.0-only, confirming B's identity.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "A identifies 'PASS: a program to align short sequences' hosted at pass.cribi.unipd.it with author Davide Campagna (CRIBI Padova, Italy), version 2.25 — no overlap in authorship, host, or versioning with B.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://pass.cribi.unipd.it/cgi-bin/pass.pl",
+      "finding": "A's original website is inaccessible (page content unavailable), so A cannot be independently verified online, but its metadata is internally consistent and unconnected to B.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "A's website (pass.cribi.unipd.it) and manual PDF are inaccessible, so A could not be independently corroborated beyond its record metadata."
+  ],
+  "seconds": 21.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/bcgsc/PASS",
+      "loaded": true,
+      "final": "https://github.com/BirolLab/PASS",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pass/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pass/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://pass.cribi.unipd.it/cgi-bin/pass.pl",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://pass.cribi.unipd.it/cgi-bin/pass.pl"
+    },
+    {
+      "requested": "http://pass.cribi.unipd.it/cgi-bin/pass.pl",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bcgsc/PASS",
+      "final": "https://github.com/BirolLab/PASS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pass/README.html",
+      "final": "https://bioconda.github.io/recipes/pass/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://pass.cribi.unipd.it/cgi-bin/pass.pl",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://pass.cribi.unipd.it/cgi-bin/pass.pl",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 19894,
+    "output_tokens": 944
+  }
+}

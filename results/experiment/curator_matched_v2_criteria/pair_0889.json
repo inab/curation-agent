@@ -1,0 +1,48 @@
+{
+  "pair_id": "sem/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a web-based tool from IISc for generating symmetrically equivalent 3D molecules, while record B is the YenLab SEM \"Size-based Expectation Maximum\" algorithm distributed via Bioconda/GitHub. They share only the acronym \"sem\" but differ in purpose, authors, and repositories, indicating distinct projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "SEM = Symmetry Equivalent Molecules, a web-based tool for generating symmetrically equivalent 3D molecules using RASMOL graphics",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors",
+      "finding": "Author is K. Sekar (IISc, sekar@cds.iisc.ac.in)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "SEM = Size-based Expectation Maximum Algorithm",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors/repository",
+      "finding": "B's authors are Jianyu Yang/yztxwd of YenLab, hosted at github.com/YenLab/SEM with MIT license and Bioconda distribution",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (dicsoft2.physics.iisc.ernet.in) is likely inaccessible, but the metadata descriptions are sufficient to distinguish the tools"
+  ],
+  "criterion": 1,
+  "seconds": 5.5,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2294,
+    "output_tokens": 387
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "seqstats/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to drostlab/seqstats, an R package by Hajk-Georg Drost for biological sequence statistics, while record B points to clwgg/seqstats, a C tool by Clemens Weiss for summary statistics on fasta/fastq files — two distinct repositories with different authors, languages, licenses (GPL-3 vs MIT), and functionality.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/drostlab/seqstats",
+      "finding": "drostlab/seqstats is an R package 'Biological Sequence Statistics in R', 100% R, sole contributor Hajk-Georg Drost",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/clwgg/seqstats",
+      "finding": "clwgg/seqstats is a small C tool built on klib by Clemens Weiss providing summary statistics of fasta/fastq files, MIT licensed",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's GitHub URL is drostlab/seqstats; B's repository is clwgg/seqstats with download at vinisalazar/seqstats — different repos and owners",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B authors and license fields",
+      "finding": "A lists Hajk-Georg Drost with GPL-3; B lists clwgg with MIT — no shared author, and incompatible licenses",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 63.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/drostlab/seqstats",
+      "loaded": true,
+      "final": "https://github.com/drostlab/seqstats",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/clwgg/seqstats",
+      "loaded": true,
+      "final": "https://github.com/clwgg/seqstats",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/drostlab/seqstats",
+      "final": "https://github.com/drostlab/seqstats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/clwgg/seqstats",
+      "final": "https://github.com/clwgg/seqstats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7955,
+    "output_tokens": 541
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "pair_id": "genedb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GeneDB, the curated pathogen genome database: the SourceForge project (\"curated database resource for multiple pathogen organisms\") hosts the software behind the same database described in the bio.tools record (\"sequence data and annotation/curations for organisms sequenced by the Sanger Institute PSU\"), with matching names and purpose. The SourceForge maintainers (mberriman, parkhill) are Sanger Institute pathogen genomics staff, consistent with the bio.tools Sanger Institute attribution.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "SourceForge project GeneDB aims to develop and maintain a curated database resource for multiple pathogen organisms.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "bio.tools GeneDB provides sequence data and annotation/curation for organisms sequenced by the Sanger Institute Pathogen Sequencing Unit.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/genedb",
+      "finding": "The SourceForge GeneDB project is maintained by aslett, ativey, mara7, mberriman and parkhill (Sanger Institute pathogen genomics researchers), consistent with the Sanger Institute GeneDB database in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Both records",
+      "finding": "Both records share the name 'genedb' and the same purpose (curated pathogen organism database).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The genedb.org website is no longer accessible, so a direct confirmation linking the bio.tools record to the SourceForge project could not be retrieved.",
+    "No publication or explicit cross-reference between the SourceForge project and the genedb.org site was available."
+  ],
+  "criterion": 2,
+  "seconds": 19.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/genedb",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/genedb",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/genedb",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/genedb/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genedb.org/",
+      "loaded": true,
+      "final": "https://www.genedb.org/",
+      "status": 410
+    },
+    {
+      "requested": "http://www.genedb.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/genedb",
+      "final": "https://sourceforge.net/projects/genedb",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.genedb.org/",
+      "final": "https://www.genedb.org/",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10905,
+    "output_tokens": 836
+  }
+}

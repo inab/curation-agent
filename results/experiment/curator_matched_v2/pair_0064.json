@@ -1,0 +1,85 @@
+{
+  "pair_id": "baldr/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is an immunoglobulin/BCR sequence reconstruction pipeline for single-cell RNA-Seq from BosingerLab, while record B is a diabetes biomarker comparison and prioritization tool from Lundgaard/Brunak at Copenhagen; they share only the name \"BALDR\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (https://www.bosingerlab.com/baldr/)",
+      "finding": "A describes a pipeline for reconstructing human/rhesus immunoglobulin and BCR sequences from single-cell RNA-Seq (Illumina), associated with the BosingerLab website and repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository (https://github.com/agnetelundgaard/BALDR)",
+      "finding": "B describes a biomarker comparison and prioritization pipeline for diabetes, developed by Agnete Troen Lundgaard and University of Copenhagen.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository https://github.com/BosingerLab/BALDR vs record B repository https://github.com/agnetelundgaard/BALDR",
+      "finding": "The two records point to different GitHub organizations/repositories and different authors (BosingerLab vs. Lundgaard/Brunak), indicating distinct projects.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The websites https://www.bosingerlab.com/baldr/ and https://baldr.cpr.ku.dk/ could not be retrieved, but the descriptions, repositories, and authors are sufficient to distinguish the two entities."
+  ],
+  "seconds": 39.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://www.bosingerlab.com/baldr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.bosingerlab.com/baldr/"
+    },
+    {
+      "requested": "https://www.bosingerlab.com/baldr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://baldr.cpr.ku.dk/",
+      "loaded": false,
+      "error": "Page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "requested": "https://baldr.cpr.ku.dk/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.bosingerlab.com/baldr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.bosingerlab.com/baldr/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://baldr.cpr.ku.dk/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Timeout 30000ms exceeded.",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3847,
+    "output_tokens": 550
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "pair_id": "canopy/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is a Java-based pharmacometric data-analysis platform on SourceForge (merging PsN, Census, Xpose, PopED), while B (hildebra/canopy2 on GitHub, packaged in Bioconda) is a C/C++-based metagenomic \"canopy clustering\" tool by Falk Hildebrand and Andrea Telatin — completely different functionality, authors, repositories, and eras. The only overlap is the shared name \"canopy\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://canopy.sourceforge.io/",
+      "finding": "Record A's project is a pharmacometrics platform merging PsN, Census, Xpose and PopED, registered 2006 on SourceForge, Java Swing UI, programming languages C#, Delphi/Kylix, Fortran, Java, Perl, S/R, maintained by SourceForge users (andrew456, jony5525, kestrel_999, lasse_l, pontus_pih).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/canopy/README.html",
+      "finding": "Record B corresponds to Bioconda package 'canopy' titled 'Metagenomics Canopy Clustering Implementation', homepage hildebra/canopy2, GPL-2.0-or-later, depending on C/C++ runtime libraries (libgcc, libstdcxx, openmp).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "Record B is authored by Falk Hildebrand and Andrea Telatin (metagenomics researchers), with no connection to the pharmacometrics tools or SourceForge maintainers in Record A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A merges Perl-speaks-NONMEM, Census, Xpose and PopED for pharmacometric analysis; B performs canopy clustering of gene catalogues (metagenomics) — distinct domains and functions.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Neither record's repository was directly inspected beyond the project pages above; however, the divergence in function, authors, hosting, and history is decisive on its own."
+  ],
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://canopy.sourceforge.io/",
+      "loaded": true,
+      "final": "https://canopy.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://canopy.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/canopy/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/canopy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/canopy/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://canopy.sourceforge.io/",
+      "final": "https://canopy.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/canopy/README.html",
+      "final": "https://bioconda.github.io/recipes/canopy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7893,
+    "output_tokens": 695
+  }
+}

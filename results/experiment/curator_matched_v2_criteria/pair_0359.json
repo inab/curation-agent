@@ -1,0 +1,107 @@
+{
+  "pair_id": "genocad/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GenoCAD, the same web-based synthetic-biology design tool for plasmids/artificial gene networks, with essentially matching descriptions (A's SourceForge summary and B's bio.tools description overlap in purpose and functionality), and both projects were abandoned around the same time in the Genocad SaaS era. The domains genocad.org and genocad.com point to the same discontinued project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "GenoCAD is a CAD software for synthetic biology providing a web-based tool to design plasmids, artificial gene networks and other synthetic genetic systems; project morphed into SaaS, open source no longer maintained.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "Web-based application for designing protein expression vectors, artificial gene networks and other genetic constructs, with customizable user workspaces — matches the same GenoCAD web application.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/genocad",
+      "finding": "SourceForge project GenoCAD, brought by mandywil and peccoud, abandoned, last update 2015, describes the same web-based design tool with parts management and rule-based design.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Both websites (genocad.com and genocad.org) are unavailable, so domain linkage could not be verified directly."
+  ],
+  "criterion": 2,
+  "seconds": 16.3,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.genocad.com/",
+      "loaded": true,
+      "final": "https://forsale.godaddy.com/forsale/www.genocad.com?utm_source=TDFS_DASLNC&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-daslnc_base&traffic_type=TDFS_DASLNC&traffic_id=daslnc&",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genocad.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/genocad",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/genocad",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/genocad",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/genocad/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genocad.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genocad.org/"
+    },
+    {
+      "requested": "http://www.genocad.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.genocad.com/",
+      "final": "https://forsale.godaddy.com/forsale/www.genocad.com?utm_source=TDFS_DASLNC&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-daslnc_base&traffic_type=TDFS_DASLNC&traffic_id=daslnc&",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "blocked_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/genocad",
+      "final": "https://sourceforge.net/projects/genocad",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.genocad.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.genocad.org/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11320,
+    "output_tokens": 658
+  }
+}

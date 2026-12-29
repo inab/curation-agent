@@ -1,0 +1,71 @@
+{
+  "pair_id": "gxformat2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the gxformat2 project hosted at galaxyproject/gxformat2, and record B is the bioconda recipe for the same gxformat2 Python package, whose bioconda page lists galaxyproject/gxformat2 as homepage; the jmchilton/gxformat2 URL in B is a fork of the same project, and the shared version 0.18.0 and identical description further confirm it.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gxformat2/README.html",
+      "finding": "The bioconda package page for gxformat2 lists its homepage as galaxyproject/gxformat2, matching record A's repository, and describes the same functionality (Galaxy Workflow Format 2).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jmchilton/gxformat2",
+      "finding": "The jmchilton/gxformat2 repository is a fork of galaxyproject/gxformat2, so both repository URLs in records A and B point to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A versions / Record B version",
+      "finding": "Version 0.18.0 appears in both records, and the bioconda page lists the package installable from PyPI (gxformat2), the same distribution.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's license metadata states AFL-3.0-only while record A and the upstream repository state MIT; this appears to be a metadata error and does not affect the identity decision."
+  ],
+  "seconds": 16.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/gxformat2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gxformat2/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jmchilton/gxformat2",
+      "loaded": true,
+      "final": "https://github.com/jmchilton/gxformat2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/gxformat2/README.html",
+      "final": "https://bioconda.github.io/recipes/gxformat2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jmchilton/gxformat2",
+      "final": "https://github.com/jmchilton/gxformat2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10866,
+    "output_tokens": 657
+  }
+}

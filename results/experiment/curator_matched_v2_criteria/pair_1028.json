@@ -1,0 +1,127 @@
+{
+  "pair_id": "tmpred/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"TMPred\", the transmembrane-region prediction program based on the TMbase database, with a verbatim identical description. Record A is a SourceForge hosting of the program and record B is the bio.tools entry for the same tool as served at the SIB/EMBnet vital-it.ch web form, so this is the same software distributed through different channels (criterion 2).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Both descriptions read identically: 'The TMpred program makes a prediction of membrane-spanning regions and their orientation. The algorithm is based on the statistical analysis of TMbase, a database of naturally occurring transmembrane proteins.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/tmpred",
+      "finding": "The SourceForge project TMpred hosts the same prediction program (summary text identical to record A and B), maintained by user 'c4chris', registered 2006, written in Pascal, public domain.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Name / B.Name",
+      "finding": "Both records use the name tmpred/TMPred.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SIB web form (embnet.vital-it.ch/software/TMPRED_form.html) and TMbase documentation links are dead, so the live web interface for record B could not be inspected.",
+    "No explicit cross-reference (publication, author, or homepage links) directly connect the SourceForge project and the bio.tools entry beyond the identical name and description."
+  ],
+  "criterion": 2,
+  "seconds": 21.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://tmpred.sourceforge.io/",
+      "loaded": true,
+      "final": "https://tmpred.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://tmpred.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tmpred/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tmpred",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/tmpred",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tmpred",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tmpred/",
+      "status": 200
+    },
+    {
+      "requested": "http://embnet.vital-it.ch/software/TMPRED_form.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://embnet.vital-it.ch/software/TMPRED_form.html"
+    },
+    {
+      "requested": "http://embnet.vital-it.ch/software/TMPRED_form.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/tmbase/TMBASE_doc.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/tmbase/TMBASE_doc.html"
+    },
+    {
+      "requested": "https://embnet.vital-it.ch/software/tmbase/TMBASE_doc.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://tmpred.sourceforge.io/",
+      "final": "https://tmpred.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/tmpred",
+      "final": "https://sourceforge.net/projects/tmpred",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://embnet.vital-it.ch/software/TMPRED_form.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://embnet.vital-it.ch/software/TMPRED_form.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://embnet.vital-it.ch/software/tmbase/TMBASE_doc.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://embnet.vital-it.ch/software/tmbase/TMBASE_doc.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 17839,
+    "output_tokens": 941
+  }
+}

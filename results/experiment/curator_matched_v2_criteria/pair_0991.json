@@ -1,0 +1,62 @@
+{
+  "pair_id": "svist4get/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub README explicitly states the project moved from Bitbucket (\"It was moved from bitbucket: artegorov/svist4get\"), and the first commit is labelled \"moving from bitbucket\". Both records share the same name, description, license (WTFPL) and author (Artyom Egorov).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/art-egorov/svist4get/blob/main/README.md",
+      "finding": "README notes 'It was moved from bitbucket: artegorov/svist4get' and that new releases are published only on GitHub and PyPI.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/art-egorov/svist4get/commit/815a7756402735cbe9c8f0e92deda961740878bf",
+      "finding": "Initial commit message: 'First commit (moving from bitbucket)'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records describe svist4get, a simple visualization tool for genomic tracks from sequencing experiments, under the WTFPL license, by Artyom Egorov (art-egorov).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field / GitHub repo link",
+      "finding": "Record A points to bitbucket.org/artegorov/svist4get, while record B points to github.com/art-egorov/svist4get, which the README confirms is the project's new home.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/art-egorov/svist4get",
+      "loaded": true,
+      "final": "https://github.com/art-egorov/svist4get",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/art-egorov/svist4get",
+      "final": "https://github.com/art-egorov/svist4get",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8951,
+    "output_tokens": 577
+  }
+}

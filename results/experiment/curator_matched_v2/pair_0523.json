@@ -1,0 +1,63 @@
+{
+  "pair_id": "masspix/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records share the exact name \"massPix\" and a verbatim identical description (\"Processes high resolution mass spectrometry imaging data, performs multivariate statistics (PCA, clustering) and lipid identification\"), which matches the README of the massPix repository at https://github.com/hallz/massPix. Record B (Galaxy/Tool Shed distribution, v0.1.0) is a distribution channel of the same massPix software as record A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "A is 'masspix' with description about MSI data processing, PCA, clustering, lipid identification.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description/labels",
+      "finding": "B is 'masspix' with identical description text and label 'massPix'; sourced from galaxies_metadata and toolshed, indicating a Galaxy-wrapped distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hallz/massPix",
+      "finding": "GitHub repository massPix by hallz is an R package processing high-resolution MSI data with PCA, clustering, and lipid identification, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hallz/massPix (README)",
+      "finding": "Repository contains massPix_1.2.tar.gz; B's version 0.1.0 is a Galaxy Tool Shed packaging of the same software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no explicit link to the GitHub repository, so the connection relies on the identical name and verbatim description; the Tool Shed page for B was not directly inspected."
+  ],
+  "seconds": 19.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hallz/massPix",
+      "loaded": true,
+      "final": "https://github.com/hallz/massPix",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hallz/massPix",
+      "final": "https://github.com/hallz/massPix",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10647,
+    "output_tokens": 919
+  }
+}

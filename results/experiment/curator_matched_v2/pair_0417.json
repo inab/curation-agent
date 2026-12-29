@@ -1,0 +1,81 @@
+{
+  "pair_id": "homer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe HOMER from homer.ucsd.edu: record A's website (http://homer.ucsd.edu/homer/motif/) is a subpage of record B's homepage (http://homer.ucsd.edu/homer/index.html), and the retrieved bioconda recipe page links to bio.tools 'homer' and the same ucsd.edu site; the differing version numbers (4.9.1 vs 4.11) are just versions of the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field: http://homer.ucsd.edu/homer/motif/",
+      "finding": "Record A's web link is the motif-analysis subpage of the HOMER site at homer.ucsd.edu.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web field: http://homer.ucsd.edu/homer/index.html",
+      "finding": "Record A's homepage URL is the same domain and site (homer.ucsd.edu) referenced by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://homer.ucsd.edu/homer/motif/",
+      "finding": "The page describes HOMER, software for motif discovery and next-gen sequencing analysis, with contact cbenner@ucsd.edu and links to http://homer.ucsd.edu/homer/index.html.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/homer/README.html",
+      "finding": "The bioconda homer recipe lists homepage http://homer.ucsd.edu/homer/index.html and links to biotools:homer, matching record A's source (biotools); versions include 4.11 and later.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. retrieved motif page text",
+      "finding": "Record A's description matches nearly verbatim the text on http://homer.ucsd.edu/homer/motif/, confirming both records point to the same HOMER project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://homer.ucsd.edu/homer/motif/",
+      "loaded": true,
+      "final": "http://homer.ucsd.edu/homer/motif/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/homer/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/homer/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://homer.ucsd.edu/homer/motif/",
+      "final": "http://homer.ucsd.edu/homer/motif/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/homer/README.html",
+      "final": "https://bioconda.github.io/recipes/homer/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5787,
+    "output_tokens": 635
+  }
+}

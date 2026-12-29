@@ -1,0 +1,53 @@
+{
+  "pair_id": "predictor/*",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A is identifiable as the NCATS Predictor web service (per its site, a QSAR prediction service tied to the ACS publication), while record B is a Galaxy Tool Shed command-line tool named \"predictor\" that also does QSAR activity prediction. B provides no author, website, or repository links connecting it to NCATS, so the overlap is limited to a generic name and broad QSAR functionality, which is insufficient to establish shared identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://predictor.ncats.io/",
+      "finding": "Record A's website resolves to the NCATS Predictor service, which predicts biological activities and properties of compounds using QSAR models with applicability domain estimation, tied to publication 10.1021/acs.jcim.9b00526.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, description, versions)",
+      "finding": "Record B is a Galaxy/toolshed tool named 'predictor' described only as 'Predict activities with QSAR model', with versions 1.1.0, 1.6 and 0.9.6, and no links to NCATS, the NCATS publication, or any website/repository.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B lacks any website, repository, author, or publication links that could tie it to or distinguish it from NCATS Predictor.",
+    "No permitted lookup or search tool was available to locate the Galaxy Tool Shed 'predictor' repository page and check its provenance.",
+    "Record A's website mentions a self-contained instance but does not name a Galaxy wrapper, so a wrapper relationship is possible but unverified."
+  ],
+  "seconds": 23.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://predictor.ncats.io/",
+      "loaded": true,
+      "final": "https://predictor.ncats.io/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://predictor.ncats.io/",
+      "final": "https://predictor.ncats.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3538,
+    "output_tokens": 1050
+  }
+}

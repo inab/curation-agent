@@ -1,0 +1,53 @@
+{
+  "pair_id": "bioc/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes Bio C#, a C# bioinformatics library (BioSharp) for FASTA IO, alignments, BLAST search, etc., whereas record B describes \"bioc\", a Python package for reading/writing BioC XML and JSON. They differ in language, functionality, authors, and distribution channels, sharing only a similar short name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Bio C# provides C# classes for fasta IO, alignments, BLAST-search, SNP-identification, gene expression statistics — a broad bioinformatics toolkit written in C#.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "A's project page is http://www.kofler.or.at/bioinformatics/biosharp.html (the BioSharp project), unrelated to B's GitHub/PyPI/Bioconda resources.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B is a Python package hosted at github.com/bionlplab/bioc that reads/writes BioC XML and Json, a narrow data-format task unlike A's toolkit scope.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B's authors (Yifan Peng, Jake Lever, Robert Martin) are researchers in biomedical NLP; A's author is unknown but its project page is attributed to Kofler — no author overlap.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name 'bio_c' vs Record B name 'bioc'",
+      "finding": "The records share only a similar short name; no alias, website, or publication links them.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's project website (kofler.or.at) may be inaccessible/outdated, but the descriptive differences alone are decisive."
+  ],
+  "seconds": 7.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1986,
+    "output_tokens": 531
+  }
+}

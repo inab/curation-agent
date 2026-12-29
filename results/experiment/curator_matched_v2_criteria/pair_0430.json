@@ -1,0 +1,79 @@
+{
+  "pair_id": "iadhore/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a Galaxy wrapper named i_adhore (label \"i-adhore\") whose description \"Detect genomic homology\" matches record A's i-ADHoRe, a PSB tool for detecting degenerated homology relations within and between genomes. The matching name, label and purpose indicate the Galaxy record wraps the same underlying tool, distributed via a different channel (cPSB-UGent homepage vs Galaxy ToolShed).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A: name/labels 'i-adhore'; B: name 'i_adhore', labels 'i-adhore'",
+      "finding": "Both records use the same tool name (modulo case and underscore), and both carry the label 'i-adhore'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description; B description",
+      "finding": "A: 'detect degenerated homology relations within and between different genomes'; B: 'Detect genomic homology' — consistent purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "A's homepage is the PSB-UGent software page, the canonical distribution point for i-ADHoRe; a Galaxy wrapper of the same tool is a separate distribution channel (criterion 2).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "finding": "The PSB software page was unavailable (dead link), which is not evidence of difference.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "A's PSB homepage is dead and could not be inspected to confirm the tool identity.",
+    "B has no homepage or repository link, so the link between the Galaxy wrapper and the PSB tool rests on name, label and description alone.",
+    "B's version 0.1 likely reflects the Galaxy wrapper version rather than the underlying tool version, but this cannot be verified."
+  ],
+  "criterion": 2,
+  "seconds": 20.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "loaded": true,
+      "final": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "status": 404
+    },
+    {
+      "requested": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "final": "http://bioinformatics.psb.ugent.be/software/details/i--ADHoRe",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://edamontology.org/data_0868",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 6620,
+    "output_tokens": 1260
+  }
+}

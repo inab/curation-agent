@@ -1,0 +1,77 @@
+{
+  "pair_id": "guideseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies GNT Guide-Seq (gcorre/GNT_GuideSeq, by Guillaume Corre and Mario Amendola), a Snakemake pipeline now renamed GENETH'OFF, while record B identifies the Bioconductor R package GUIDEseq by Lihua Julie Zhu et al. — distinct codebases, repositories, and author groups that merely share the GUIDE-Seq application domain.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/gcorre/GNT_GuideSeq (redirects to gcorre/GENETHOFF)",
+      "finding": "A's linked repository is a Snakemake workflow for GUIDE-Seq off-target detection by Guillaume Corre, renamed GENETH'OFF, with its own DOI and bioRxiv publication; no connection to Bioconductor GUIDEseq.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/GUIDEseq.html",
+      "finding": "B identifies the Bioconductor R package GUIDEseq (v1.32.0), authored/maintained by Lihua Julie Zhu, with source at git.bioconductor.org/packages/GUIDEseq and its own BMC Genomics citation.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field vs Record B authors field",
+      "finding": "A lists Guillaume Corre and Mario Amendola; B lists Lihua Julie Zhu — entirely different author/maintainer sets.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field vs Record B repository field",
+      "finding": "A points to github.com/gcorre/GNT_GuideSeq while B's repository is git.bioconductor.org/packages/GUIDEseq — different distribution channels and codebases.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's GitHub URL now redirects to the renamed GENETHOFF repository, but the underlying software is still the GNT Guide-Seq pipeline, distinct from Bioconductor GUIDEseq; the only overlap is similar function (GUIDE-seq off-target analysis), which alone is insufficient to merge identities."
+  ],
+  "seconds": 18.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/gcorre/GNT_GuideSeq",
+      "loaded": true,
+      "final": "https://github.com/gcorre/GENETHOFF",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/GUIDEseq.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GUIDEseq.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gcorre/GNT_GuideSeq",
+      "final": "https://github.com/gcorre/GENETHOFF",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/GUIDEseq.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GUIDEseq.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11125,
+    "output_tokens": 805
+  }
+}

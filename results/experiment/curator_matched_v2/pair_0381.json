@@ -1,0 +1,78 @@
+{
+  "pair_id": "grape/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes GRAPE, a web server for exploring abstracted protein (structural features of proteins), while record B is GRAPE 2.0, a Python RNA-Seq analysis pipeline from CRG — entirely different software sharing only the name. The GitHub repository linked in B confirms it is the RNA-Seq pipeline, with no connection to the protein-structure web server in A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is 'Graphical Abstracted Protein Explorer' (GRAPE), a web server at grape.uwbacter.org for exploring abstracted protein representations",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B is GRAPE 2.0, an RNA-Seq analysis pipeline by Emilio Palumbo / R. Guigó Group (CRG)",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/grape-pipeline/grape",
+      "finding": "The grape-pipeline/grape repository README describes GRAPE 2.0 as an RNA-Seq analysis pipeline in Python, matching record B and bearing no relationship to protein structure visualization",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The grape.uwbacter.org website (record A) was inaccessible, so A could not be independently verified beyond its supplied metadata"
+  ],
+  "seconds": 10.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://grape.uwbacter.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://grape.uwbacter.org/"
+    },
+    {
+      "requested": "http://grape.uwbacter.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/grape-pipeline/grape",
+      "loaded": true,
+      "final": "https://github.com/grape-pipeline/grape",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://grape.uwbacter.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://grape.uwbacter.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/grape-pipeline/grape",
+      "final": "https://github.com/grape-pipeline/grape",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6574,
+    "output_tokens": 496
+  }
+}

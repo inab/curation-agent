@@ -1,0 +1,84 @@
+{
+  "pair_id": "scvis/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe scvis, Jiarui Ding's Python package for dimension reduction of high-dimensional single-cell data. The Bitbucket repo referenced by record A and the GitHub repo shahcompbio/scvis referenced by record B carry the same commit (af73849) and identical descriptions, showing the same codebase hosted in two places (with scvis_galaxy being the Galaxy-oriented bioconda packaging of the same tool).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records describe the same software purpose: a Python package for dimension reduction of high-dimensional biological data, especially scRNA-seq.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A download URL",
+      "finding": "Record A's download URL points to bitbucket jerry00/scvis-dev at commit af73849 (af73849.tar.gz).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shahcompbio/scvis",
+      "finding": "The GitHub repository shahcompbio/scvis (record B's repository) has its latest commit at af73849 with author Jiarui Ding (Jerry001), the same commit hash referenced in record A's Bitbucket download.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors",
+      "finding": "Record B lists Jiarui Ding / Jerry001 as author, matching the contributor of both repositories.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "finding": "The scvis_galaxy bioconda recipe points to the same GitHub repository and describes the same tool, indicating it is the Galaxy-targeted packaging of scvis.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository jerry00/scvis-dev is no longer accessible, so the identity link relies on the shared commit hash af73849 and matching descriptions/authors rather than direct inspection of the Bitbucket repo."
+  ],
+  "criterion": 2,
+  "seconds": 18.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/shahcompbio/scvis",
+      "loaded": true,
+      "final": "https://github.com/shahcompbio/scvis",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shahcompbio/scvis",
+      "final": "https://github.com/shahcompbio/scvis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "final": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8961,
+    "output_tokens": 875
+  }
+}

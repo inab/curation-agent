@@ -1,0 +1,85 @@
+{
+  "pair_id": "sbgn/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SBGN specification project itself (the Systems Biology Graphical Notation standard, its development and documents hosted on SourceForge), whereas record B describes a concrete software tool — a yFiles-based editor for SBGN diagrams written in Kotlin with associated repositories such as krayon4sbgn, ySBGN and libsbgn. One is the standard/specification, the other is an editor implementation, so they are distinct software entities despite the shared SBGN name and domain.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/sbgn",
+      "finding": "The SourceForge project is the SBGN notation specification project, last updated 2016, aiming to standardize graphical expression of network diagrams in biology; it hosts no editor code.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sbgn/ySBGN",
+      "finding": "ySBGN is a bidirectional translator between GraphML (yEd) and SBGN-ML, a separate tool with its own codebase, authors (Irina Balaur, Alexander Mazein) and GPL-2.0 license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes a standardization effort ('aims to bring consistency and uniformity to the graphical expression of network diagrams in biology'), not an executable editor or translator.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes 'A yFiles-based editor for SBGN diagrams written in Kotlin' (krayon4sbgn) plus related translation libraries, i.e. concrete software implementing/using the SBGN standard.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B's bio.tools entry aggregates multiple SBGN-related repositories (ySBGN, libsbgn, krayon4sbgn), so it does not cleanly map to a single tool; none of these correspond to the SBGN specification project of record A, however.",
+    "The SourceForge page for record A is largely inactive (last update 2016) and no longer hosts specification downloads, but this does not change the specification-vs-tool distinction."
+  ],
+  "criterion": 1,
+  "seconds": 20.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/sbgn",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/sbgn",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/sbgn",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/sbgn/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sbgn/ySBGN",
+      "loaded": true,
+      "final": "https://github.com/sbgn/ySBGN",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/sbgn",
+      "final": "https://sourceforge.net/projects/sbgn",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sbgn/ySBGN",
+      "final": "https://github.com/sbgn/ySBGN",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12164,
+    "output_tokens": 910
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pair_id": "mikado/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to github.com/lucventurini/mikado, which GitHub explicitly marks as \"forked from EI-CoreBioinformatics/mikado\" — the repository linked in record B. The fork relationship, the shared author Luca Venturini, identical project descriptions (\"lightweight Python3 pipeline... identification of expressed loci from RNA-Seq data... select the best models in each locus\"), LGPL licensing, and the shared readthedocs documentation directly connect both records to the same Mikado software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/lucventurini/mikado",
+      "finding": "The repository listed in record A is marked by GitHub as 'forked from EI-CoreBioinformatics/mikado', the repository listed in record B, with commit/PR histories referencing EI-CoreBioinformatics issues.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EI-CoreBioinformatics/mikado",
+      "finding": "Both repositories carry the same project 'Mikado - pick your transcript', same README text, LGPL-3.0 license, mikado.readthedocs.io documentation, and citation of Venturini et al. 2018 GigaScience.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Description' and 'Web' fields vs. Record B 'Description' and 'Repository' fields",
+      "finding": "A's description and B's description both describe the RNA-Seq locus identification/model selection pipeline; A's web link lucventurini/mikado is the fork of B's repository, and Luca Venturini is an author in both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/lucventurini/mikado",
+      "loaded": true,
+      "final": "https://github.com/lucventurini/mikado",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/EI-CoreBioinformatics/mikado",
+      "loaded": true,
+      "final": "https://github.com/EI-CoreBioinformatics/mikado",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/lucventurini/mikado",
+      "final": "https://github.com/lucventurini/mikado",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/EI-CoreBioinformatics/mikado",
+      "final": "https://github.com/EI-CoreBioinformatics/mikado",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 21519,
+    "output_tokens": 678
+  }
+}

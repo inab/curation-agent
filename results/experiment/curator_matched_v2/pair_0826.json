@@ -1,0 +1,63 @@
+{
+  "pair_id": "rmap/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the Smith Lab \"Rmap,\" a short-read mapper for next-generation sequencing data distributed via bioconda from smithlabresearch.org, while record B describes \"rMAP,\" a distinct Rapid Microbial Analysis Pipeline for ESKAPE pathogen whole-genome sequencing by Sserwadda & Mboowa on GitHub. They are different software entities that happen to share a similar name (and GPL-3 license); only B's GitHub page was needed to confirm its identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web",
+      "finding": "A is 'rmap', a short reads mapper for NGS data, v2.1, downloaded from http://smithlabresearch.org/downloads/rmap-2.1.tar.bz2 with documentation at bioconda recipes.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GunzIvan28/rMAP",
+      "finding": "B's repository README states rMAP is the 'Rapid Microbial Analysis Pipeline' for ESKAPE pathogens using Illumina WGS paired-end reads, written by Ivan Sserwadda and Gerald Mboowa, with a Microbial Genomics publication (doi:10.1099/mgen.0.000583).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GunzIvan28/rMAP",
+      "finding": "rMAP wraps third-party tools (ABRicate, shovill, prokka, etc.) for bacterial genome analysis — functionality entirely distinct from a short-read mapper.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B repositories/authors",
+      "finding": "A points to smithlabresearch.org and a bioconda recipe; B points to github.com/GunzIvan28/rMAP with distinct authors (GunzIvan28, Gerald Mboowa) — no shared repository, author, or publication.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's smithlabresearch.org links could not be independently opened, but record A's metadata sufficiently identifies the Smith Lab rmap mapper, which is unambiguously distinct from rMAP."
+  ],
+  "seconds": 13.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/GunzIvan28/rMAP",
+      "loaded": true,
+      "final": "https://github.com/GunzIvan28/rMAP",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GunzIvan28/rMAP",
+      "final": "https://github.com/GunzIvan28/rMAP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11334,
+    "output_tokens": 623
+  }
+}

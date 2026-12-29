@@ -1,0 +1,100 @@
+{
+  "pair_id": "snostrip/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "The bioconda recipe for snoStrip (record B's source) lists http://snostrip.bioinf.uni-leipzig.de/help.py as its homepage — the same Leipzig web server that record A documents (http://snostrip.bioinf.uni-leipzig.de/documentation.py) — and B's author email (jane@bioinf.uni-leipzig.de) matches the Leipzig affiliation of A's contact. Both describe snoRNA annotation software for fungi (and plants), so the pipeline distribution in B is the same software as the web server in A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "finding": "The Bioconda recipe for snostrip lists its homepage as http://snostrip.bioinf.uni-leipzig.de/help.py, directly tying the conda-distributed pipeline to the Leipzig snostrip web server documented in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A documentation URL vs. Bioconda homepage",
+      "finding": "Both records reference the same host snostrip.bioinf.uni-leipzig.de (A's documentation page and the Bioconda recipe's homepage).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Author Jan Engelhardt has email jane@bioinf.uni-leipzig.de, and A's contact address is snostrip@bioinf.uni-leipzig.de — same institutional domain (bioinf.uni-leipzig.de).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description; GitHub README",
+      "finding": "A describes a snoRNA analysis tool for fungal genomes; the snoStrip GitHub README describes an automatic snoRNA annotation pipeline with plant and fungi data, matching functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Leipzig web server (A) is an older interface while B is a standalone pipeline distribution (v2.0.2); no explicit version correspondence between the web server and the GitHub code was confirmed.",
+    "The GitHub README.md link in record B was inaccessible (page content unavailable); repository details were confirmed via the repository's main page."
+  ],
+  "seconds": 25.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/Bierinformatik/snoStrip",
+      "loaded": true,
+      "final": "https://github.com/Bierinformatik/snoStrip",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "final": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "final": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/Bierinformatik/snoStrip",
+      "final": "https://github.com/Bierinformatik/snoStrip",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11483,
+    "output_tokens": 1074
+  }
+}

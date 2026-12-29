@@ -1,0 +1,84 @@
+{
+  "pair_id": "nanor/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge NanoR project page (maintained by davidebolo1993) states \"As of 2018-11-18, this project can be found here\" pointing to the GitHub repository davidebolo1993/NanoR, which is record B's web link — a clear move of the same tool between hosting sites.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/nanor",
+      "finding": "The SourceForge NanoR project, brought by user davidebolo1993, redirects to the GitHub repository davidebolo1993/NanoR with the note 'As of 2018-11-18, this project can be found here'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://nanor.sourceforge.io/",
+      "finding": "The project homepage (nanor.sourceforge.io) is part of the same SourceForge project and shows the same maintainer davidebolo1993 and identical description (user-friendly analysis of MinION/GridION X5 nanopore sequencing data in R).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/davidebolo1993/NanoR",
+      "finding": "The GitHub repository is the current home of NanoR, an R package to analyze/visualize and compare ONT nanopore data by Davide Bolognini, matching the description and purpose in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records describe the same purpose: an R package for user-friendly analysis and comparison of MinION/GridION X5 nanopore sequencing data.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project's last update was 2019-02-09 and no longer hosts active downloads, but this does not affect the identity determination."
+  ],
+  "criterion": 2,
+  "seconds": 15.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/davidebolo1993/NanoR",
+      "loaded": true,
+      "final": "https://github.com/davidebolo1993/NanoR",
+      "status": 200
+    },
+    {
+      "requested": "https://nanor.sourceforge.io/",
+      "loaded": true,
+      "final": "https://nanor.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://nanor.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/nanor/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/davidebolo1993/NanoR",
+      "final": "https://github.com/davidebolo1993/NanoR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://nanor.sourceforge.io/",
+      "final": "https://nanor.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9268,
+    "output_tokens": 618
+  }
+}

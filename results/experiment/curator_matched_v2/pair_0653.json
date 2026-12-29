@@ -1,0 +1,108 @@
+{
+  "pair_id": "orfer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same \"orfer\" software package: the live SourceForge project page (sourced by record A) contains the verbatim ORFer description also given in record B, and record B's documentation link points to the ORFprimer manual of the same package, confirming that A's ORFprimer/ORFer SourceForge project and B's ORFer bio.tools entry describe the same entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/orfer",
+      "finding": "The SourceForge project 'orfer' (titled 'ORFprimer - primer design for ORFs', maintained by buessow) has a summary that matches record A's description word-for-word and states that 'ORFer reads the NCBI GenBank XML sequence format and extracts open reading frames for proteins', the same opening sentence as record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B field: Documentation",
+      "finding": "Record B's documentation link points to the ORFprimer manual (proteinstrukturfabrik.de/ORFprimer/manual.html), tying the bio.tools ORFer entry to the same ORFprimer/ORFer package hosted on the SourceForge project 'orfer' that record A identifies.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name field",
+      "finding": "Both records use the name 'orfer' and describe identical ORFer functionality (GenBank XML parsing, retrieval by GI or accession number).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The proteinstrukturfabrik.de website and its ORFprimer manual are no longer accessible, so the project website could not be used as independent corroboration.",
+    "Record B lists its author as 'Unknown', so author-level corroboration between the two records is not possible."
+  ],
+  "seconds": 19.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/orfer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/orfer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/orfer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/orfer/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.proteinstrukturfabrik.de/orfer/",
+      "loaded": true,
+      "final": "https://proteinstrukturfabrik.de/orfer/",
+      "status": 403
+    },
+    {
+      "requested": "http://www.proteinstrukturfabrik.de/orfer/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.proteinstrukturfabrik.de/ORFprimer/manual.html",
+      "loaded": true,
+      "final": "https://proteinstrukturfabrik.de/ORFprimer/manual.html",
+      "status": 404
+    },
+    {
+      "requested": "http://www.proteinstrukturfabrik.de/ORFprimer/manual.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/orfer",
+      "final": "https://sourceforge.net/projects/orfer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.proteinstrukturfabrik.de/orfer/",
+      "final": "https://proteinstrukturfabrik.de/orfer/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.proteinstrukturfabrik.de/ORFprimer/manual.html",
+      "final": "https://proteinstrukturfabrik.de/ORFprimer/manual.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10247,
+    "output_tokens": 1002
+  }
+}

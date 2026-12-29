@@ -1,0 +1,62 @@
+{
+  "pair_id": "deconstructsigs/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) points to the CRAN package deconstructSigs, while record B (bioconda recipe) points to the GitHub repository raerose01/deconstructSigs, which is the development repository for the same R package. Both records share the identical description, GPL license, and lead author Rachel Rosenthal, and the GitHub README describes the same package functionality (whichSignatures, mut.to.sigs.input, 96 trinucleotide contexts) that CRAN distributes. This is one tool distributed through multiple channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B descriptions",
+      "finding": "Both records have the identical description: 'Takes sample information in the form of the fraction of mutations in each of 96 trinucleotide contexts and identifies the weighted combination of published signatures...'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B authors",
+      "finding": "Both records list Rachel Rosenthal as an author, and B's contributor list (raerose01, rbonneville, csardas, Emm13, jherrero) matches the GitHub contributors of the repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/raerose01/deconstructSigs",
+      "finding": "The GitHub repository contains the R package source (DESCRIPTION, NAMESPACE, cran-comments.md, deconstructSigs_1.9.0.tar.gz) with README describing the same functions (whichSignatures, mut.to.sigs.input, plotSignatures) and version tags matching B's version list.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B versions and license",
+      "finding": "A's version 1.8.0 and GPL-2.0 license correspond to the 1.9.0/Bioconda-packaged release history in B (v1.7.0, v1.8.0, v1.9.0, GPL >= 2) — a difference in version alone is not evidence of distinct software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/raerose01/deconstructSigs",
+      "loaded": true,
+      "final": "https://github.com/raerose01/deconstructSigs",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/raerose01/deconstructSigs",
+      "final": "https://github.com/raerose01/deconstructSigs",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9564,
+    "output_tokens": 689
+  }
+}

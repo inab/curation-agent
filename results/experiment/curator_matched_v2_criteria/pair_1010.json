@@ -1,0 +1,72 @@
+{
+  "pair_id": "taverna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (SourceForge) explicitly states Taverna moved to the Apache Software Foundation (taverna.apache.org), and record B (bio.tools) points to taverna.incubator.apache.org, the same Apache Taverna project — both describing the same domain-independent Workflow Management System (bio.tools' version 3.1.0 matches Apache Taverna's 3.1.0-incubating releases line).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "SourceForge record states Taverna 'has moved to the Apache Software Foundation' and directs users to https://taverna.apache.org for latest releases.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "bio.tools record describes Taverna as an open source, domain-independent Workflow Management System, version 3.1.0, with web link https://taverna.incubator.apache.org/",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://incubator.apache.org/projects/taverna.html",
+      "finding": "Apache Incubator page describes Taverna as 'a domain-independent suite of tools used to design and execute data-driven workflows' and lists taverna-server-3.1.0-incubating (2018) and project entering incubation in 2014, confirming bio.tools' URL points to the same Apache Taverna project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Both Taverna URLs currently redirect to the Apache Incubator status page, so the original project pages could not be viewed directly; however, both records' links and descriptions align with the same Apache Taverna project."
+  ],
+  "criterion": 2,
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://taverna.apache.org/",
+      "loaded": true,
+      "final": "https://incubator.apache.org/projects/taverna.html",
+      "status": 200
+    },
+    {
+      "requested": "https://taverna.incubator.apache.org/",
+      "loaded": true,
+      "final": "https://incubator.apache.org/projects/taverna.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://taverna.apache.org/",
+      "final": "https://incubator.apache.org/projects/taverna.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://taverna.incubator.apache.org/",
+      "final": "https://incubator.apache.org/projects/taverna.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10977,
+    "output_tokens": 721
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "pair_id": "saspector/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SASpector, the same tool for analysis of missing regions in bacterial draft genomes. The two GitHub repositories (alejocrojo09/SASpector as the original student project and LoGT-KULeuven/SASpector as the continued/forked version) share nearly identical READMEs, overlapping authors (Alejandro Correa Rojo, emmaver, Cédric Lood/0mician), and the LoGT-KULeuven repo carries release v0.0.5, matching record B's version. This is an inferred match based on corroborating, distinctive details rather than a direct documented link.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/LoGT-KULeuven/SASpector",
+      "finding": "Repo linked by record A describes 'SASpector: a tool for analysis of missing regions in (bacterial) draft genomes', has release 'SASpector v0.0.5', and lists contributors 0mician (Cedric L.), alejocrojo09 (Alejandro Correa Rojo), and emmaver.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/alejocrojo09/SASpector",
+      "finding": "Repo linked by record B describes the same tool with the same name and nearly identical README ('SASpector: a tool for analysis of missing regions in (bacterial) draft genomes'), authored by Alejandro Correa Rojo, Deniz Sinar, and Emma Verkinderen with advisor Cédric Lood at KU Leuven — matching record A's author list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/saspector/README.html",
+      "finding": "The bioconda recipe 'saspector' (the source of record B) lists homepage alejocrojo09/SASpector and versions 0.0.5, 0.0.3, 0.0.1, confirming the package distributed under the name saspector corresponds to these repositories.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B 'Authors' and 'Name' fields",
+      "finding": "Both records use the name SASpector, are MIT licensed, describe analysis of missing regions in (bacterial) draft genomes, and share author Alejandro Correa Rojo.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The exact relationship between the two GitHub repositories (fork vs. independent continuation) is inferred from overlapping content, authors, and versions rather than an explicit fork/transfer link."
+  ],
+  "seconds": 29.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/LoGT-KULeuven/SASpector",
+      "loaded": true,
+      "final": "https://github.com/LoGT-KULeuven/SASpector",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/alejocrojo09/SASpector",
+      "loaded": true,
+      "final": "https://github.com/alejocrojo09/SASpector",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/saspector/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/saspector/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LoGT-KULeuven/SASpector",
+      "final": "https://github.com/LoGT-KULeuven/SASpector",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/alejocrojo09/SASpector",
+      "final": "https://github.com/alejocrojo09/SASpector",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/saspector/README.html",
+      "final": "https://bioconda.github.io/recipes/saspector/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 29879,
+    "output_tokens": 1329
+  }
+}

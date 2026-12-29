@@ -1,0 +1,78 @@
+{
+  "pair_id": "prompt/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a MATLAB toolbox by Gaik Tamazian for protein conformational motion simulation (confirmed by its GitHub repository), while record B describes a platform-independent GUI application for retrieval, mapping, and comparison of protein sets hosted at geneinfo.eu — a distinct tool with different functionality, authors, and distribution channels that merely shares the name \"PROMPT\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/gtamazian/PROMPT",
+      "finding": "The GitHub repository confirms A's PROMPT is a MATLAB toolbox for proteins conformational motion simulation by Gaik Tamazian, available also on MATLAB Central Files Exchange, distributed as source code with BSD-2-Clause license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web URL (http://www.geneinfo.eu/prompt/)",
+      "finding": "B is a platform-independent GUI application for retrieval, analysis, mapping and comparison of protein sets with version 0.9.7 and case-study documentation at geneinfo.eu — a different platform, functionality, and distribution site from A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs. Record B authors (Unknown)",
+      "finding": "A's sole author is Gaik Tamazian; B's authors are unknown, and B's project is associated with geneinfo.eu rather than Tamazian or the Dobzhansky Center.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The B website http://www.geneinfo.eu/prompt/ was inaccessible, so B's authorship could not be verified directly; the distinction rests on the supplied record descriptions and A's confirmed repository."
+  ],
+  "seconds": 27.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/gtamazian/PROMPT",
+      "loaded": true,
+      "final": "https://github.com/gtamazian/PROMPT",
+      "status": 200
+    },
+    {
+      "requested": "http://www.geneinfo.eu/prompt/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.geneinfo.eu/prompt/"
+    },
+    {
+      "requested": "http://www.geneinfo.eu/prompt/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gtamazian/PROMPT",
+      "final": "https://github.com/gtamazian/PROMPT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.geneinfo.eu/prompt/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.geneinfo.eu/prompt/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8811,
+    "output_tokens": 731
+  }
+}

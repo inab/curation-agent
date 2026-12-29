@@ -1,0 +1,63 @@
+{
+  "pair_id": "parsec/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's PARSEC is a MATLAB-based framework for rationalized experiment design and parameter estimation (repo hcharsh/PARSEC_ABC_FAR, Rahul Roy), while record B's galaxy-parsec is a Python package providing BioBlend wrappers for accessing Galaxy (repo galaxy-iuc/parsec, different authors, distributions on PyPI/bioconda). The names collide, but the functionality, ecosystems, and repositories are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and Web field",
+      "finding": "A points to https://github.com/hcharsh/PARSEC_ABC_FAR and describes a parameter estimation/experiment design framework with Approximate Bayesian Computation, authored by Rahul Roy.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hcharsh/PARSEC_ABC_FAR",
+      "finding": "The PARSEC_ABC_FAR repository contains MATLAB code for sensitivity-clustering-based experiment design for parameter estimation, unrelated to Galaxy.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, Web/Repository fields",
+      "finding": "B is galaxy-parsec, a Python package (MIT/Apache-2.0) hosted at galaxy-iuc/parsec that provides 'BioBlend wrappers' for accessing Galaxy, distributed via PyPI and bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author lists",
+      "finding": "A's author is Rahul Roy (IISc); B's authors include Helena Rasche, Matthias Bernt, and others from the Galaxy/IUC community — no overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No shared repository, author, distribution channel, or publication links the two records; only the name 'parsec' is shared."
+  ],
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hcharsh/PARSEC_ABC_FAR",
+      "loaded": true,
+      "final": "https://github.com/hcharsh/PARSEC_ABC_FAR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hcharsh/PARSEC_ABC_FAR",
+      "final": "https://github.com/hcharsh/PARSEC_ABC_FAR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6389,
+    "output_tokens": 556
+  }
+}

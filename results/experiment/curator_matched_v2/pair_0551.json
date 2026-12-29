@@ -1,0 +1,77 @@
+{
+  "pair_id": "metavar/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's SourceForge project 'metavar' is actually the tool named MaryGold (C++/Python, maintained by jfnijkamp at TU Delft) for detecting sequence variation in metagenomic samples, while record B identifies the R package metaVaR by Amin Madoui for reference-free metagenomic population genomics — distinct projects with different authors, languages, and functionality despite the near-identical names.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/metavar",
+      "finding": "Record A's SourceForge project displays the name MaryGold, summary 'Variation analysis of metagenomic samples', C++/Python implementation, maintained by user jfnijkamp, registered 2012, BSD license — confirming A identifies the MaryGold tool, not the Madoui R package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/madoui/MetaVaR",
+      "finding": "Record B's GitHub repository metaVaR is an R package (91.8% R, 8.2% Perl) by Amin Madoui for reference-free metagenomic-based population genomic analysis using DiscoSnp++ output, with no link to the SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/repo vs Record B authors/repo",
+      "finding": "Record A's maintainer is jfnijkamp (TU Delft web bioinformatics.tudelft.nl); Record B's author is Mohammed-Amin Madoui (Genoscope). No shared authors, repositories, or cross-references.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The external web link http://bioinformatics.tudelft.nl/ was not directly inspectable, but the SourceForge page content was sufficient to distinguish the projects."
+  ],
+  "seconds": 19.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/metavar",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/metavar",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/metavar",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/metavar/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/madoui/MetaVaR",
+      "loaded": true,
+      "final": "https://github.com/madoui/MetaVaR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/metavar",
+      "final": "https://sourceforge.net/projects/metavar",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/madoui/MetaVaR",
+      "final": "https://github.com/madoui/MetaVaR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9310,
+    "output_tokens": 917
+  }
+}

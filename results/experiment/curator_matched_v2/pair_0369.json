@@ -1,0 +1,78 @@
+{
+  "pair_id": "gift/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a C++ package from Tsinghua for inferring chemogenomic features from drug-target interactions, while record B is an R package for accessing the Global Inventory of Floras and Traits (GIFT) database, confirmed by the BioGeoMacro GitHub repository. The two records share only the name/label \"GIFT\" and are otherwise distinct software with different languages, functions, authors, and websites.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a C++ package for chemogenomic features from drug-target interactions, hosted at bioinfo.au.tsinghua.edu.cn (Tsinghua University).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository, and authors",
+      "finding": "B is an R package (with CRAN and GitHub presence) for extracting data from the Global Inventory of Floras and Traits, authored by Patrick Weigelt and Pierre Denelle.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BioGeoMacro/GIFT",
+      "finding": "The GitHub repository for B confirms it is an R package to extract data from the GIFT plant database, with contributors pierredenelle, patrickweigelt, and Rekyt — no relation to chemogenomics or Tsinghua.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (http://bioinfo.au.tsinghua.edu.cn/software/GIFT/) was inaccessible, but its metadata description clearly distinguishes it from B."
+  ],
+  "seconds": 11.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bioinfo.au.tsinghua.edu.cn/software/GIFT/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.au.tsinghua.edu.cn/software/GIFT/"
+    },
+    {
+      "requested": "http://bioinfo.au.tsinghua.edu.cn/software/GIFT/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/BioGeoMacro/GIFT",
+      "loaded": true,
+      "final": "https://github.com/BioGeoMacro/GIFT",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioinfo.au.tsinghua.edu.cn/software/GIFT/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.au.tsinghua.edu.cn/software/GIFT/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/BioGeoMacro/GIFT",
+      "final": "https://github.com/BioGeoMacro/GIFT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7812,
+    "output_tokens": 551
+  }
+}

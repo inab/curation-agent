@@ -125,7 +125,7 @@ def made_up(n=60, seed=1):
         pairs.append({"pair_uid": u, "conflict_id": f"c{i // 2}", "tuning": i < 4, "final_label": final,
                       "resolution": "round1_confident" if final else "unresolved_soft",
                       "label_before_round3": final, "ignore_bucket": "x" if i == 10 else "",
-                      "missing_link": i % 5 == 0, "galaxy": i % 3 == 0, "flagged": i % 7 == 0,
+                      "missing_link": i % 5 == 0, "galaxy": i % 3 == 0, "flagged": i % 7 == 0, "reviewed": i == 12,
                       "shared_url_baseline": S if i % 2 else D})
         for a in rng.choice(6, 3, replace=False):
             r3.append({"pair_uid": u, "annotator": f"A{a}", "label": rng.choice([truth, D, U], p=[.8, .1, .1]),

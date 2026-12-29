@@ -1,0 +1,98 @@
+{
+  "pair_id": "remurna/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same remuRNA software from the Przytycka lab (NCBI): the Galaxy tool's help text, description, and citation (Salari et al. 2012, doi:10.1093/nar/gks1009) match the NCBI project page and the bioconda package, which both records reference. Record A is the bioconda packaging of remuRNA and record B is a Galaxy Tool Shed wrapper that explicitly requires \"remurna (Version 1.0)\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html",
+      "finding": "Official remuRNA page describing 'Measurement of Single-Nucleotide Polymorphism-induced Changes of RNA Conformation' with remuRNA.zip download; confirms record A identifies the remuRNA software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fremurna%2Fremurna%2F1.0.0",
+      "finding": "Galaxy tool 'remuRNA' (toolshed rnateam/remurna, version 1.0.0) has identical description and help text ('remuRNA commutes the relative entropy between the Boltzmann ensembles...'), lists the same publication as the NCBI page, and states Requirements 'remurna (Version 1.0)', showing it wraps the same underlying software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/remurna/README.html",
+      "finding": "Bioconda package 'remurna' with identical description, homepage pointing to the NCBI remuRNA page, license LicenseRef-HHS-Public-Domain, and doi 10.1093/nar/gks1009, matching record A and linking both distribution channels to the same upstream software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No upstream source code repository was inspected; identity is established via matching names, descriptions, publication (doi 10.1093/nar/gks1009), and version 1.0 rather than a direct cross-reference between the bioconda recipe and the Galaxy wrapper."
+  ],
+  "seconds": 26.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html",
+      "loaded": true,
+      "final": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/index.cgi#remurna",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/remurna/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/remurna/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fremurna%2Fremurna%2F1.0.0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fremurna%2Fremurna%2F1.0.0",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/remurna.html",
+      "final": "https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/index.cgi#remurna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/remurna/README.html",
+      "final": "https://bioconda.github.io/recipes/remurna/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fremurna%2Fremurna%2F1.0.0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fremurna%2Fremurna%2F1.0.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolsshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fremurna%2Fremurna%2F1.0.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fremurna%2Fremurna%2F1.0.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tools_id%3Dtoolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fremurna%2Fremurna%2F1.0.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 6,
+    "input_tokens": 22872,
+    "output_tokens": 1052
+  }
+}

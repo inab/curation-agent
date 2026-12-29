@@ -1,0 +1,80 @@
+{
+  "pair_id": "fseq/cmd__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify F-Seq, Alan Boyle's feature density estimator for high-throughput sequence tags. Record B's tagline matches the GitHub repo description verbatim, and its version \"F-Seq: 1.85\" matches the version reported by the aboyle/F-seq repository (Record A's web link).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aboyle/F-seq",
+      "finding": "Repo is named F-seq, described as 'A Feature Density Estimator for High-Throughput Sequence Tags', GPL-3.0, by Alan Boyle, homepage fureylab.web.unc.edu/software/fseq/ — matching Record A's name, license, web and documentation fields.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aboyle/F-seq (README)",
+      "finding": "README states 'F-Seq Version 1.85' when running fseq, exactly matching Record B's version field 'F-Seq: 1.85'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B's description 'A Feature Density Estimator for High-Throughput Sequence Tags' is identical to the GitHub repo's description, connecting the Galaxy toolshed record to the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Furey lab documentation page (http://fureylab.web.unc.edu/software/fseq/) was inaccessible, so the link between the records could not be confirmed through that page.",
+    "Record B is a Galaxy toolshed metadata record, i.e., a wrapper around the underlying F-seq tool; the version string confirms it wraps the same v1.85 tool rather than a distinct entity."
+  ],
+  "seconds": 13.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/aboyle/F-seq",
+      "loaded": true,
+      "final": "https://github.com/aboyle/F-seq",
+      "status": 200
+    },
+    {
+      "requested": "http://fureylab.web.unc.edu/software/fseq/",
+      "loaded": true,
+      "final": "https://fureylab.web.unc.edu/software/fseq/",
+      "status": 403
+    },
+    {
+      "requested": "http://fureylab.web.unc.edu/software/fseq/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aboyle/F-seq",
+      "final": "https://github.com/aboyle/F-seq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://fureylab.web.unc.edu/software/fseq/",
+      "final": "https://fureylab.web.unc.edu/software/fseq/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5824,
+    "output_tokens": 692
+  }
+}

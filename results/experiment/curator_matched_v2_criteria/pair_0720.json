@@ -1,0 +1,64 @@
+{
+  "pair_id": "planttribesgenefamilyclassifier/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B (Galaxy Tool Shed wrapper plant_tribes_gene_family_classifier, label GeneFamilyClassifier) matches the PlantTribes GeneFamilyClassifier pipeline that record A packages via Bioconda: B's description \"classifies gene sequences into pre-computed orthologous gene families clusters\" is essentially identical to the PlantTribes repo's description of the GeneFamilyClassifier pipeline, the version numbers (1.0.2/1.0.4) align with PlantTribes release tags, and the Galaxy contributor Greg Von Kuster is a contributor to the PlantTribes repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "records A and B: name",
+      "finding": "Both records use the name plant_tribes_gene_family_classifier",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "PlantTribes README lists the GeneFamilyClassifier pipeline, whose function ('classifies gene sequences into pre-computed orthologous plant gene family clusters') matches B's description",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "Greg Von Kuster is a contributor to the PlantTribes repository, indicating Galaxy-side integration of the same codebase",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "Repository has release tags including v1.0.4 and earlier versions consistent with B's version 1.0.2",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy Tool Shed record (B) contains no explicit repository/homepage URL, so the link to the PlantTribes codebase is inferred from name, description and contributor overlap rather than a direct pointer"
+  ],
+  "criterion": 2,
+  "seconds": 21.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9535,
+    "output_tokens": 1256
+  }
+}

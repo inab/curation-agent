@@ -1,0 +1,79 @@
+{
+  "pair_id": "cascade/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (\"cascade\") is a gene regulatory network perturbation tool from the Université de Strasbourg genpred project (predicting gene expression changes after perturbations and monitoring signal spread), while record B (\"cascade-reg\"/CASCADE) is a distinct deep learning tool by Zhi-Jie Cao of gao-lab for causal discovery of gene regulatory programs from single-cell genomics. They have different authors, hosts, codebases and purposes — only the short name overlaps.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (genpred, u-strasbg.fr)",
+      "finding": "A is hosted on the Strasbourg mathematics/genpred site and describes predicting gene expression changes after biological perturbations and monitoring signal spread through networks.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B is CASCADE by Zhi-Jie Cao (gao-lab), 'Causality-Aware Single-Cell Adaptive Discover/Deduction/Design Engine', a deep learning causal gene regulatory network discovery tool distributed as cascade-reg.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gao-lab/CASCADE",
+      "finding": "The gao-lab/CASCADE repository is a Python/R deep learning project for causal discovery from single-cell perturbation screens, with no relation to the Strasbourg cascade tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (u-strasbg.fr genpred) is unavailable, so A's identity rests on its bio.tools metadata alone."
+  ],
+  "criterion": 1,
+  "seconds": 14.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/gao-lab/CASCADE",
+      "loaded": true,
+      "final": "https://github.com/gao-lab/CASCADE",
+      "status": 200
+    },
+    {
+      "requested": "http://www-math.u-strasbg.fr/genpred/spip.php?article3",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www-math.u-strasbg.fr/genpred/spip.php?article3"
+    },
+    {
+      "requested": "http://www-math.u-strasbg.fr/genpred/spip.php?article3",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gao-lab/CASCADE",
+      "final": "https://github.com/gao-lab/CASCADE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www-math.u-strasbg.fr/genpred/spip.php?article3",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www-math.u-strasbg.fr/genpred/spip.php?article3",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8528,
+    "output_tokens": 641
+  }
+}

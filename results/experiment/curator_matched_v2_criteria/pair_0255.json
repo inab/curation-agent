@@ -1,0 +1,58 @@
+{
+  "pair_id": "dorado/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the bio.tools entry for Oxford Nanopore's Dorado basecaller (github.com/nanoporetech/dorado), confirmed by the README's description of a basecaller/analysis engine for Oxford Nanopore reads. Record B is a Galaxy package whose version string 0.9.5+bd7fb217+galaxy1 follows the naming convention of Galaxy builds of the dorado basecaller releases (dorado 0.9.5 is a real release of the same tool), i.e. a Galaxy packaging of the same underlying software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A links to https://github.com/nanoporetech/dorado, the Dorado basecaller for Oxford Nanopore reads",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nanoporetech/dorado README",
+      "finding": "Repository confirms Dorado is the open source basecaller/analysis engine for Oxford Nanopore reads, matching A's description",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Version 0.9.5+bd7fb217+galaxy1 uses the '+galaxy' build suffix typical of Galaxy ToolShed packages wrapping the underlying tool, and 0.9.5 is a dorado release version line",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no description, homepage or repository link in its metadata, so the match rests on the name, the version convention, and the shared domain (ONT basecalling); a Galaxy record page was not available to open."
+  ],
+  "criterion": 2,
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/nanoporetech/dorado",
+      "loaded": true,
+      "final": "https://github.com/nanoporetech/dorado",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/nanoporetech/dorado",
+      "final": "https://github.com/nanoporetech/dorado",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10680,
+    "output_tokens": 766
+  }
+}

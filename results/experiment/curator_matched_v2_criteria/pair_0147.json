@@ -1,0 +1,79 @@
+{
+  "pair_id": "chemsearch/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"Chemical search in SQL\" (2008–2014, by susdali, GPLv2, an Oracle/PostgreSQL SQL-based chemical search tool), while record B is the Yale gem-net Python/Flask/RDKit web application \"Chemsearch\" by Stephen Gaffney et al. (GPL-3.0). They share the name and broad purpose (chemical substructure/similarity search) but have different authors, licenses, technology stacks, and hosting, with no cross-links between them.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/chemsearch",
+      "finding": "Project titled 'Chemical search in SQL', maintained by user 'susdali', registered 2008, last updated 2014-07-02, GPLv2, targets Oracle/PostgreSQL databases.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gem-net/chemsearch",
+      "finding": "Python/Flask web application using RDKit with Google Drive integration, sole contributor sggaffney (Stephen Gaffney), GPL-3.0; no reference to the SourceForge chemsearch project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web field https://chemsearch.sourceforge.io/ vs B web field https://github.com/gem-net/chemsearch",
+      "finding": "The two records point to entirely different websites/repositories with no shared links, authors, or version history.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No publication or author information from the SourceForge project to make a stronger comparison; the chemsearch.sourceforge.io site itself could not be directly inspected.",
+    "The similar functionality (SMILES/SMARTS substructure and similarity search) is coincidental to the shared name and does not link the projects."
+  ],
+  "criterion": 1,
+  "seconds": 17.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/gem-net/chemsearch",
+      "loaded": true,
+      "final": "https://github.com/gem-net/chemsearch",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/chemsearch",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/chemsearch",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/chemsearch",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/chemsearch/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gem-net/chemsearch",
+      "final": "https://github.com/gem-net/chemsearch",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/chemsearch",
+      "final": "https://sourceforge.net/projects/chemsearch",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12944,
+    "output_tokens": 705
+  }
+}

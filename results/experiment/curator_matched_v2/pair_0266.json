@@ -1,0 +1,81 @@
+{
+  "pair_id": "echidna/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records point to two distinct GitHub repositories implementing unrelated software that merely share the \"echidna\" name: A links to alexyermanos/Echidna, an R toolkit for simulating single-cell immune receptor repertoire sequencing data, while B links to azizilab/echidna, a Python Bayesian framework for joint modeling of single-cell gene expression and chromosomal copy number variation. The repositories have different authors (Alex Yermanos vs. Will O'Brien, Mingxuan Zhang, Elham Azizi), different languages (R vs. Python), and different functionality and distribution channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "Record A identifies software at https://github.com/alexyermanos/Echidna, described as simulations of single-cell immune receptor repertoires and transcriptomes.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/alexyermanos/Echidna README",
+      "finding": "Echidna is an R toolkit designed to simulate single-cell immune repertoire sequencing data, maintained by alexyermanos and hjm5545 (Alex Yermanos, Jiami Han).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/azizilab/echidna README",
+      "finding": "Echidna is a Bayesian framework for quantifying gene dosage effect through integrating scRNA-seq and bulk whole-genome sequencing, written in Python, distributed on PyPI as sc-echidna and bioconda as echidna.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Repository fields",
+      "finding": "Record B identifies the software at https://github.com/azizilab/echidna, with authors Will O'Brien, Mingxuan Zhang, and Elham Azizi (azizilab).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/azizilab/echidna languages",
+      "finding": "The azizilab/echidna repository is 100% Python, whereas alexyermanos/Echidna is 100% R.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/alexyermanos/Echidna",
+      "loaded": true,
+      "final": "https://github.com/alexyermanos/Echidna",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/azizilab/echidna",
+      "loaded": true,
+      "final": "https://github.com/azizilab/echidna",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/alexyermanos/Echidna",
+      "final": "https://github.com/alexyermanos/Echidna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/azizilab/echidna",
+      "final": "https://github.com/azizilab/echidna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10387,
+    "output_tokens": 688
+  }
+}

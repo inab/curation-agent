@@ -1,0 +1,98 @@
+{
+  "pair_id": "wgd/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "B's repository heche-psb/wgd is a GitHub fork of arzwa/wgd, and the upstream README explicitly states that \"a substantially expanded and improved version of wgd\" is maintained by Hengchi Chen at heche-psb/wgd and that wgd v1 is no longer updated — a documented maintainer/version transition of the same PyPI package \"wgd\" (v1 → v2), not two different software entities. Both share the name, license (GPL-3.0), purpose (WGD/polyploidy analysis), and originating group (VIB/UGent Bioinformatics & Evolutionary Genomics).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/heche-psb/wgd",
+      "finding": "The repository header states 'forked from arzwa/wgd'; its README describes 'wgd v2 : a suite tool of WGD inference and timing' by Hengchi Chen, Arthur Zwaenepoel, Yves Van de Peer, VIB-UGent.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arzwa/wgd",
+      "finding": "The arzwa/wgd README states the repo 'is deprecated in favor of https://github.com/heche-psb/wgd' and that 'a substantially expanded and improved version of wgd is now mainly maintained by Hengchi Chen at https://github.com/heche-psb/wgd', and that wgd v1 will no longer be updated as of 2023.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/arzwa/wgd",
+      "finding": "Both repositories describe the same tool 'wgd' for whole-genome duplication analysis under GPL-3.0, with overlapping authors/contributors (arzwa = Arthur Zwaenepoel, heche-psb = Hengchi Chen appears as contributor in both).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download URLs",
+      "finding": "B's PyPI tarballs (wgd-2.0.26, wgd-2.0.38) use the same package name 'wgd' as A's installable package, indicating a continued release lineage rather than a separate project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://wgdv2.readthedocs.io/en/latest/",
+      "finding": "The wgd v2 documentation describes the same software functionality (KS distributions, mixture modeling, synteny, WGD dating) as an upgrade of the original wgd package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists 'Yves Van de Peer' as author while record B lists 'heche-psb (Hengchi Chen)', reflecting the maintainer transition rather than a distinct project.",
+    "A describes v1.1.1 of wgd while B describes v2.x — a version and repository transition, but the upstream README explicitly links them as the same lineage."
+  ],
+  "seconds": 228.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/heche-psb/wgd",
+      "loaded": true,
+      "final": "https://github.com/heche-psb/wgd",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/arzwa/wgd",
+      "loaded": true,
+      "final": "https://github.com/arzwa/wgd",
+      "status": 200
+    },
+    {
+      "requested": "https://wgdv2.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://wgdv2.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/heche-psb/wgd",
+      "final": "https://github.com/heche-psb/wgd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/arzwa/wgd",
+      "final": "https://github.com/arzwa/wgd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wgdv2.readthedocs.io/en/latest/",
+      "final": "https://wgdv2.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 31699,
+    "output_tokens": 2179
+  }
+}

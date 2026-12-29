@@ -1,0 +1,81 @@
+{
+  "pair_id": "metaerg/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MetaErg, the metagenomic/metaproteomic annotation pipeline by Xiaoli Dong: record A (SourceForge) and record B (bioTools) both link to the same GitHub repository (github.com/xiaoli-dong/metaerg) and cite the same Frontiers in Genetics 2019 paper (Dong & Strous), with matching functional descriptions. The connection is directly documented — both records' linked resources converge on the identical repository and publication.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Repository/Description field",
+      "finding": "Record A's SourceForge page points to GitHub repository xiaoli-dong/metaerg and cites the Frontiers 2019 paper (Dong & Strous, 10:999).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Description field",
+      "finding": "Record B (bioTools) links to github.com/xiaoli-dong/metaerg, lists author Xiaoli Dong, and its description matches the GitHub README text for MetaErg.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/xiaoli-dong/metaerg",
+      "finding": "The GitHub README describes MetaErg as a stand-alone, fully automated metagenomic and metaproteomic annotation pipeline and cites the same Frontiers paper, confirming both records reference the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://metaerg.sourceforge.io/",
+      "finding": "The SourceForge page (record A's web link) explicitly states instructions for running MetaErg are at the GitHub repository xiaoli-dong/metaerg, tying record A's SourceForge project to record B's GitHub resource.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/xiaoli-dong/metaerg",
+      "loaded": true,
+      "final": "https://github.com/xiaoli-dong/metaerg",
+      "status": 200
+    },
+    {
+      "requested": "https://metaerg.sourceforge.io/",
+      "loaded": true,
+      "final": "https://metaerg.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://metaerg.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/metaerg/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/xiaoli-dong/metaerg",
+      "final": "https://github.com/xiaoli-dong/metaerg",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://metaerg.sourceforge.io/",
+      "final": "https://metaerg.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12957,
+    "output_tokens": 676
+  }
+}

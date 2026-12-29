@@ -1,0 +1,128 @@
+{
+  "pair_id": "methylscaper/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"methylscaper\", an R/Shiny app for joint visualization of DNA methylation and nucleosome occupancy, with the same author and maintainer (Rhonda Bacher, rbacher@ufl.edu). Record A's description matches the Bioconductor citation title and record B's description exactly, and record B's GitHub/Bioconductor links point to the same project, so the two records are the same software distributed via different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Describes methylscaper as an R/Shiny app for joint visualization of DNA methylation and nucleosome occupancy in single-molecule and single-cell data.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "finding": "Bioconductor citation titles the tool 'Methylscaper: an R/Shiny app for joint visualization of DNA methylation and nucleosome occupancy in single-molecule and single-cell data', matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors fields of records A and B",
+      "finding": "Both records list Rhonda Bacher (rbacher@ufl.edu) as author/maintainer.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rhondabacher/methylscaper",
+      "finding": "GitHub repository rhondabacher/methylscaper is the same R/Shiny package for jointly profiling endogenous methylation and chromatin accessibility, maintained by Rhonda Bacher.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's web URL github.com/rhondabacher/acmethylscaper likely reflects the original/renamed repository of the same project (GitHub redirects renamed repos), consistent with same software hosted under a different name.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The link https://github.com/rhondabacher/acmethylscaper could not be retrieved, so a redirect from the old repo name to the current repo could not be directly confirmed."
+  ],
+  "criterion": 2,
+  "seconds": 28.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/rhondabacher/acmethylscaper",
+      "loaded": true,
+      "final": "https://github.com/rhondabacher/acmethylscaper",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/rhondabacher/acmethylscaper",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/rhondabacher/methylscaper",
+      "loaded": true,
+      "final": "https://github.com/rhondabacher/methylscaper",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rhondabacher/acmethylscaper",
+      "final": "https://github.com/rhondabacher/acmethylscaper",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "final": "https://github.com/rhondabacher/methylscaper/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/rhondabacher/methylscaper",
+      "final": "https://github.com/rhondabacher/methylscaper",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/methylscaper.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 15321,
+    "output_tokens": 1241
+  }
+}

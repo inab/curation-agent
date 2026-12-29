@@ -1,0 +1,72 @@
+{
+  "pair_id": "metamobilepicker/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "A's homepage (metamobilepicker.nl) redirects to MetaMobilePicker readthedocs documentation that cites https://gitlab.com/jkerkvliet/metamobilepicker as the source code repository — exactly B's repository — and the project descriptions in both records match (identifying MGEs/plasmids, IS, phages and AMR genes in metagenomic samples).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://metamobilepicker.readthedocs.io/en/latest/",
+      "finding": "The documentation hosted at A's homepage (metamobilepicker.nl) states 'For the source code, go to https://gitlab.com/jkerkvliet/metamobilepicker', which is B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metamobilepicker/README.html",
+      "finding": "The Bioconda recipe lists https://metamobilepicker.nl as documentation/homepage, linking B record back to A's homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description vs B.description",
+      "finding": "Both descriptions concern identifying MGEs (plasmids, insertion sequences, phages) and ARG/AMR genes in metagenomic samples.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B's explicit repository link (gitlab.com/jkerkvliet/metamobilepicker) could not be opened directly, but the readthedocs documentation and Bioconda metadata provide consistent cross-links."
+  ],
+  "criterion": 2,
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://metamobilepicker.nl/",
+      "loaded": true,
+      "final": "https://metamobilepicker.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/metamobilepicker/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/metamobilepicker/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://metamobilepicker.nl/",
+      "final": "https://metamobilepicker.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metamobilepicker/README.html",
+      "final": "https://bioconda.github.io/recipes/metamobilepicker/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6747,
+    "output_tokens": 533
+  }
+}

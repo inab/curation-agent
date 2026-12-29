@@ -1,0 +1,64 @@
+{
+  "pair_id": "siriuscsifingerid/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records point to the same upstream software, SIRIUS/CSI:FingerID from the Böcker lab (record A via the Bioconda package, record B via a Galaxy ToolShed wrapper named sirius_csifingerid / \"SIRIUS-CSI:FingerID\" whose version 4.9.8+galaxy4 is a Galaxy-packaged release of SIRIUS 4.9.x). The name, label, and function (metabolite identified by single/tandem MS) match the CSI:FingerID functionality described in record A and confirmed by the Bioconda recipe page.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "A is the Bioconda package 'sirius-csifingerid' for SIRIUS, integrating CSI:FingerID, a tool for LC-MS/MS metabolite analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/labels/description",
+      "finding": "B is a Galaxy ToolShed tool named 'sirius_csifingerid' labeled 'SIRIUS-CSI:FingerID' used to identify metabolites using single and tandem mass spectrometry, matching CSI:FingerID's function.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version",
+      "finding": "Version 4.9.8+galaxy4 follows the Galaxy wrapper convention of packaging an upstream SIRIUS 4.9.8 release, tying B to the same upstream software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/sirius-csifingerid/README.html",
+      "finding": "Bioconda recipe confirms the package is SIRIUS (CLI+GUI) including CSI:FingerID, with a 4.9.x/5.8.x version history and upstream repo boecker-lab (sirius-ms)/sirius.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no explicit upstream URL or repository linking the Galaxy tool to the SIRIUS project, so the connection is inferred from the matching name, function, and versioning convention rather than a documented relationship.",
+    "B's version (4.9.8+galaxy4) is older than A's (5.8.6), but this is a wrapper/version difference, not a distinct-software difference."
+  ],
+  "seconds": 111.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/sirius-csifingerid/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/sirius-csifingerid/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/sirius-csifingerid/README.html",
+      "final": "https://bioconda.github.io/recipes/sirius-csifingerid/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5791,
+    "output_tokens": 1609
+  }
+}

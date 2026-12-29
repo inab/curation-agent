@@ -1,0 +1,58 @@
+{
+  "pair_id": "recetoxmsfinder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools recetox-msfinder) points to the GitHub repository RECETOX/recetox-msfinder, whose README describes the modified MS-FINDER made accessible in Galaxy; the same README links to the Galaxy toolshed entry \"recetox/recetox_msfinder\" with version 3.5.2+galaxy0, matching record B's versioning scheme (v3.5.2+galaxy4/5). Thus both records describe the same underlying RECETOX MsFinder tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web URL and description",
+      "finding": "Record A points to https://github.com/RECETOX/recetox-msfinder and describes it as a modified copy of MS-FINDER made accessible in Galaxy.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/RECETOX/recetox-msfinder README",
+      "finding": "README states 'This is a modified copy of MS-FINDER with source code modifications to make the tools accessible in Galaxy' and links to a Galaxy toolshed entry tools_id=.../recetox/recetox_msfinder/recetox_msfinder/3.5.2+galaxy0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and versions",
+      "finding": "Record B is the Galaxy toolshed tool 'recetox_msfinder' with versions v3.5.2+galaxy4 and v3.5.2+galaxy5, matching the recetox-msfinder Galaxy distribution described in record A's GitHub README.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks an explicit repository URL, so the link between the Galaxy toolshed entry and the GitHub repository rests on the README's Galaxy toolshed reference and matching version scheme."
+  ],
+  "criterion": 2,
+  "seconds": 13.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/RECETOX/recetox-msfinder",
+      "loaded": true,
+      "final": "https://github.com/RECETOX/recetox-msfinder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/RECETOX/recetox-msfinder",
+      "final": "https://github.com/RECETOX/recetox-msfinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8869,
+    "output_tokens": 717
+  }
+}

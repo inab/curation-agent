@@ -1,0 +1,81 @@
+{
+  "pair_id": "pegs/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (https://pegs.readthedocs.io/en/latest/) is the official documentation for the exact project in record B (github.com/fls-bioinformatics-core/pegs), as the GitHub repo's README and the docs themselves cross-link both. Both records identify PEGS with the same full name, near-identical description, and overlapping author lists.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pegs.readthedocs.io/en/latest/",
+      "finding": "PEGS documentation describes 'Peak-set Enrichment of Gene-Sets', matching record A's name and description; version history runs to 0.6.6, matching record B's version list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fls-bioinformatics-core/pegs",
+      "finding": "The GitHub repository (record B) lists https://pegs.readthedocs.io/en/latest/ as its documentation, has contributor accounts pjbriggs (Peter Briggs) and mudassariqbal, and releases up to pegs-0.6.6 matching record B's version list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fls-bioinformatics-core/pegs",
+      "finding": "README credits 'Thanks to Louise Hunter for providing the glucocorticoid example', consistent with record A/B author list including A. Louise Hunter.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records list the same set of five authors (Iqbal, Hunter, Yang, Sharrocks, Briggs) and the same description 'Peak-set Enrichment of Gene-Sets'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "A lacks version and license info while B lists BSD-3-Clause and versions 0.5.1–0.6.6; this is complementary metadata, not a contradiction.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pegs.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://pegs.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/fls-bioinformatics-core/pegs",
+      "loaded": true,
+      "final": "https://github.com/fls-bioinformatics-core/pegs",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pegs.readthedocs.io/en/latest/",
+      "final": "https://pegs.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/fls-bioinformatics-core/pegs",
+      "final": "https://github.com/fls-bioinformatics-core/pegs",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11537,
+    "output_tokens": 656
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "pair_id": "dcats/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to the GitHub R package holab-hku/DCATS, whose README explicitly presents the same DCATS package as installable from Bioconductor (\"BiocManager::install(\\\"DCATS\\\")\"), matching the Bioconductor DCATS package in record B (same name, same single-cell differential-composition functionality, same dependency set, and overlapping authors Huang/Ho).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/holab-hku/DCATS (README)",
+      "finding": "The GitHub repo identified by record A is an R package named DCATS for detecting differential composition abundances between conditions in single-cell experiments, and its README gives Bioconductor installation instructions for DCATS, connecting it to the Bioconductor distribution in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/DCATS.html",
+      "finding": "The Bioconductor DCATS package has the same functionality (differential composition abundances in single-cell RNA-seq), the same dependency set (MCMCpack, matrixStats, robustbase, aod, e1071) as listed in the GitHub README, MIT license, and authors including Yuanhua Huang and Joshua W.K. Ho.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records share authors Yuanhua Huang and Joshua W.K. Ho (HKU), and both describe differential composition analysis for single-cell experiments under the MIT license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package page does not list the GitHub holab-hku/DCATS URL directly; the connection is established via the GitHub README's Bioconductor installation instructions and matching functionality/authors/dependencies rather than an explicit upstream URL on the Bioconductor page."
+  ],
+  "seconds": 22.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/DCATS.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/DCATS.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/holab-hku/DCATS",
+      "loaded": true,
+      "final": "https://github.com/holab-hku/DCATS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/DCATS.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/DCATS.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/holab-hku/DCATS",
+      "final": "https://github.com/holab-hku/DCATS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 15878,
+    "output_tokens": 1033
+  }
+}

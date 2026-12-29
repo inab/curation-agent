@@ -1,0 +1,58 @@
+{
+  "pair_id": "phageterm/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is the Galaxy toolshed wrapper for phageterm, and the SourceForge page for PhageTerm (record A's linked project) explicitly states that a Galaxy wrapper version of the tool exists, with a matching description (\"Determining Bacteriophage Termini and Packaging... using NGS data\") and same name and label.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/phageterm/",
+      "finding": "The PhageTerm SourceForge project page states 'A direct graphical interface is still available as a Galaxy wrapper version', confirming that the Galaxy wrapper and the SourceForge tool are the same underlying software distributed in different places.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B records",
+      "finding": "Both records are named 'phageterm', share the label 'PhageTerm', and describe the same purpose: determining bacteriophage termini and packaging using NGS data.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed record lacks a direct link back to the SourceForge project, so the link is inferred from the shared name, label, and description plus the SourceForge page's mention of a Galaxy wrapper."
+  ],
+  "criterion": 2,
+  "seconds": 10.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/phageterm/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/phageterm/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/phageterm/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/phageterm/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/phageterm/",
+      "final": "https://sourceforge.net/projects/phageterm/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5486,
+    "output_tokens": 434
+  }
+}

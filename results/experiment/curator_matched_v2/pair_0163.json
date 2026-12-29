@@ -1,0 +1,105 @@
+{
+  "pair_id": "cleaver/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's Cleaver (cleaver.sourceforge.net) is a Python/Qt desktop tool by Simon Jarman for comparing restriction endonuclease digests of orthologous DNA sequences, while record B is the Bioconductor R package \"cleaver\" by Sebastian Gibb for in-silico cleavage of polypeptide (protein) sequences — different authors, languages, repositories, ecosystems, and functionality despite the shared name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://cleaver.sourceforge.net/",
+      "finding": "A's Cleaver is a Python 2.3/Qt 3.3 GUI application (author contact simon.jarman@aad.gov.au) for comparing restriction endonuclease digests of orthologous DNA sequences across taxa.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioconductor.org/packages/release/bioc/html/cleaver.html",
+      "finding": "B's cleaver is an R/Bioconductor package by Sebastian Gibb performing in-silico cleavage of polypeptide sequences, with repositories at git.bioconductor.org, codeberg.org/sgibb/cleaver and github.com/sgibb/cleaver.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Repository field",
+      "finding": "A's only repository/source is the SourceForge project cleaver.sourceforge.net; no overlap with B's Bioconductor/GitHub/Codeberg repositories.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B descriptions",
+      "finding": "A describes restriction endonuclease digests of DNA; B describes cleavage of polypeptide sequences — distinct biological functionality.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page for record A (https://sourceforge.net/projects/cleaver) was not directly retrieved, but its official project website was sufficient to characterize the software."
+  ],
+  "seconds": 20.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/cleaver.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/cleaver.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sgibb/cleaver/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/sgibb/cleaver/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/sgibb/cleaver/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://cleaver.sourceforge.net/",
+      "loaded": true,
+      "final": "http://cleaver.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://cleaver.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://cleaver.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/cleaver.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/cleaver.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sgibb/cleaver/blob/main/README.md",
+      "final": "https://github.com/sgibb/cleaver/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://cleaver.sourceforge.net/",
+      "final": "http://cleaver.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16492,
+    "output_tokens": 853
+  }
+}

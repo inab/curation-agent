@@ -1,0 +1,83 @@
+{
+  "pair_id": "dockq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (wallnerlab.org/DockQ) resolves to the wallnerlab/DockQ GitHub repository, which is the same DockQ project (Wallner lab, Mirabello/Wallner, pure-Python quality measure for protein, nucleic acid, and small-molecule docking models) described by record B via the same GitHub repos, bioconda recipe, and PyPI package. The distinctive details (name, description, function, author Björn Wallner/Claudio Mirabello) align across both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://wallnerlab.org/DockQ (record A web link)",
+      "finding": "Resolves to the GitHub repository wallnerlab/DockQ, whose README describes DockQ as 'A Quality Measure for Protein, Nucleic Acids and Small Molecule Docking Models', implemented in Python — matching A's description of the reimplemented pure-Python tool for proteins, nucleic acids, and small molecules.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://wallnerlab.org/DockQ -> github.com/wallnerlab/DockQ",
+      "finding": "The README instructs cloning https://github.com/bjornwallner/DockQ/, and cites 'DockQ v2' (Mirabello and Wallner), confirming wallnerlab/DockQ and bjornwallner/DockQ are the same project — the two repos listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://wallnerlab.org/DockQ README",
+      "finding": "Contributors include clami66 (Claudio Mirabello) and bjornwallner (Björn Wallner), matching record B's author list and record A's Wallner Lab affiliation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/version fields",
+      "finding": "Record B lists repositories github.com/wallnerlab/DockQ and github.com/bjornwallner/DockQ with versions up to v2.1.3 and a PyPI dock package, consistent with the reimplemented DockQ v2 described in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://wallnerlab.org/DockQ",
+      "loaded": true,
+      "final": "https://github.com/wallnerlab/DockQ",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bjornwallner/DockQ/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/wallnerlab/DockQ/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/bjornwallner/DockQ/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://wallnerlab.org/DockQ",
+      "final": "https://github.com/wallnerlab/DockQ",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bjornwallner/DockQ/blob/main/README.md",
+      "final": "https://github.com/wallnerlab/DockQ/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9649,
+    "output_tokens": 770
+  }
+}

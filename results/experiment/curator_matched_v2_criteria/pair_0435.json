@@ -1,0 +1,81 @@
+{
+  "pair_id": "idconvert/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy idconvert tool is a wrapper for the ProteoWizard idconvert tool described in record A: its usegalaxy.eu page lists proteowizard as the required dependency, cites the ProteoWizard publication (Kessner et al., 2008), and links directly to bio.tools idconvert.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fidconvert%2Fidconvert%2F3.0.0",
+      "finding": "Requirements section lists 'proteowizard (Version 3.0.9016)', and references cite Kessner et al. 2008 'ProteoWizard: open source software for rapid proteomics tools development'; external links point to bio.tools idconvert.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes idconvert as 'A converter between pepXML and mzIdentML formats ... Developed by the ProteoWizard team'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "finding": "Repository B is the GalaxyP community's Galaxy tool wrappers repository; the idconvert tool it hosts wraps ProteoWizard's idconvert command.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy wrapper is a separate distribution of the same underlying tool; the wrapper code itself is maintained by the GalaxyP community rather than the ProteoWizard team."
+  ],
+  "criterion": 2,
+  "seconds": 23.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "loaded": true,
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fidconvert%2Fidconvert%2F3.0.0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fidconvert%2Fidconvert%2F3.0.0",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "final": "https://github.com/galaxyproteomics/tools-galaxyp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fidconvert%2Fidconvert%2F3.0.0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fidconvert%2Fidconvert%2F3.0.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolhevolve_pwiz_idconvert_3_0_0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tool_id",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 4,
+    "input_tokens": 31021,
+    "output_tokens": 1106
+  }
+}

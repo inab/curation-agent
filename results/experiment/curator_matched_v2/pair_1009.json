@@ -1,0 +1,81 @@
+{
+  "pair_id": "tardis/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes TARDIS, an R package for targeted LC-MS metabolomics integration (UGent-LIMET), while record B describes T-ARDIS, a Python/Shell pipeline for computing drug target–adverse reaction associations (cristian931, bioinsilico.org); the names, functionality, languages, repositories, and author teams are entirely distinct, with no shared identity beyond superficial name similarity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A 'Web' field: https://github.com/UGent-LIMET/TARDIS",
+      "finding": "A points to the UGent-LIMET/TARDIS repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'Repository' field: https://github.com/cristian931/T-ARDIS",
+      "finding": "B points to a different repository (cristian931/T-ARDIS) with different owners and hosting.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UGent-LIMET/TARDIS",
+      "finding": "A's repository is an R package ('TArgeted Raw Data Integration In Spectrometry') for targeted LC-MS metabolomics, GPLv3 licensed, contributors include Pablo Vangeenderhuysen, Eewon Tai, mvynck, Johannes Rainer — none of B's listed authors.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cristian931/T-ARDIS",
+      "finding": "B's repository is 'Target - Adverse Reaction Database Integrated Search (T-ARDIS)', written in Shell/Python under Apache-2.0, associated with the publication 10.1093/database/baab068 and authors Cristiano Galletti, Patricia Mirela Bota, Baldo Oliva, Narcis Fernandez-Fuentes.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cristian931/T-ARDIS README",
+      "finding": "B's web service and documentation (http://www.bioinsilico.org/T-ARDIS) match record B's fields, confirming the record identifies this drug target–side effect pipeline.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 82.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cristian931/T-ARDIS",
+      "loaded": true,
+      "final": "https://github.com/cristian931/T-ARDIS",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/UGent-LIMET/TARDIS",
+      "loaded": true,
+      "final": "https://github.com/UGent-LIMET/TARDIS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cristian931/T-ARDIS",
+      "final": "https://github.com/cristian931/T-ARDIS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/UGent-LIMET/TARDIS",
+      "final": "https://github.com/UGent-LIMET/TARDIS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11244,
+    "output_tokens": 647
+  }
+}

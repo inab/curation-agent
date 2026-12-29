@@ -1,0 +1,83 @@
+{
+  "pair_id": "enrichdo/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Bioconductor R package \"EnrichDO\": identical double-weighted Disease Ontology enrichment functionality, MIT license, and authors/maintainers (Cheng, Yang, Fu) confirmed on the Bioconductor pages that each record points to, with A's version 1.1.1 contained in B's version list and both linking to the Bioconductor package EnrichDO.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description; B description",
+      "finding": "Both records describe EnrichDO, a double-weighted Disease Ontology enrichment analysis package based on human genome DO annotations.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A documentation field; B repository field",
+      "finding": "A's documentation link and B's repository/download links both point to Bioconductor package pages for EnrichDO (bioconductor.org/packages/...), tying both records to the same Bioconductor package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "finding": "Bioconductor page confirms authors Liang Cheng, Haixiu Yang, Hongyu Fu, MIT license, and version 1.0.0, matching B's authors and download links.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.bioconductor.org/packages/devel/bioc/html/EnrichDO.html",
+      "finding": "The devel page (linked from A) shows the same package with matching description and DOI 10.18129/B9.bioc.EnrichDO, connecting A's Bioconductor documentation link to B's Bioconductor sources.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version field; B version 1.5.0, 1.1.1, 1.0.0",
+      "finding": "A's version 1.1.1 falls within B's version list, consistent with the same package at different points in its history.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's GitHub repository (github.com/liangcheng-hrbmu/EnrichDO) was not inspected to directly confirm it corresponds to the Bioconductor package, but the shared Bioconductor links, description, authors, license, and version already establish the match."
+  ],
+  "seconds": 19.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.bioconductor.org/packages/devel/bioc/html/EnrichDO.html",
+      "loaded": true,
+      "final": "https://www.bioconductor.org/packages/devel/bioc/html/EnrichDO.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.bioconductor.org/packages/devel/bioc/html/EnrichDO.html",
+      "final": "https://www.bioconductor.org/packages/devel/bioc/html/EnrichDO.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/EnrichDO.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10571,
+    "output_tokens": 786
+  }
+}

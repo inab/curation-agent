@@ -1,0 +1,58 @@
+{
+  "pair_id": "gblocks/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Gblocks (Castresana's tool for selecting conserved blocks from multiple alignments) with the identical description and matching version 0.91b; the Galaxy record's version string \"0.91b+galaxy0\" shows it is a Galaxy wrapper of the same underlying tool packaged in Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records use the name gblocks, share the identical description 'Selection of conserved blocks from multiple alignments for their use in phylogenetic analysis', and list version 0.91b.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "finding": "The Bioconda recipe for gblocks points to the Gblocks homepage (molevol/Gblocks.html) and offers versions 0.91b and 1.0, confirming the underlying tool's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B version list",
+      "finding": "Galaxy record lists version '0.91b+galaxy0', the conventional Galaxy wrapper versioning of the same 0.91b tool release.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists a version 1.0.0 while the bioconda page shows 1.0-0; this is a trivial formatting difference and does not affect the verdict."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "final": "https://bioconda.github.io/recipes/gblocks/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5236,
+    "output_tokens": 658
+  }
+}

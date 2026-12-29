@@ -1,0 +1,75 @@
+{
+  "pair_id": "panorama/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the Panorama web application (panoramaweb.org) for storing targeted proteomics/Skyline assays, while record B describes PANORAMA, a Python pangenome-analysis suite from labgem (GitHub) distributed on bioconda — entirely different software sharing only the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a web application at panoramaweb.org for storing, sharing, analyzing targeted proteomics assays built with Skyline; authored by Brendan MacLean (UW).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/labgem/panorama",
+      "finding": "The B repository README describes PANORAMA as a Python software suite for analyzing and comparing partitioned pangenomes built on PPanGGOLiN (Arnoux et al., PLoS Comput Biol, doi:10.1371/journal.pcbi.1013856), with no connection to proteomics, Skyline, or panoramaweb.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/panorama/README.html",
+      "finding": "The bioconda package 'panorama' corresponds to the labgem/PANORAMA pangenome-analysis tool, matching record B's repositories, documentation links, and versions (1.0.0, 0.5.0 listed as bioconda versions).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors and repository fields",
+      "finding": "B is authored by Jérôme Arnoux and hosted at github.com/labgem/panorama, with no overlap in authors, websites, or functionality with A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/labgem/panorama",
+      "loaded": true,
+      "final": "https://github.com/labgem/panorama",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/panorama/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/panorama/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/labgem/panorama",
+      "final": "https://github.com/labgem/panorama",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/panorama/README.html",
+      "final": "https://bioconda.github.io/recipes/panorama/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9731,
+    "output_tokens": 619
+  }
+}

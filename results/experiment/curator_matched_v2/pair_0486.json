@@ -1,0 +1,78 @@
+{
+  "pair_id": "lca1/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub URL points to the tools-devteam lca_wrapper directory, whose lca.xml defines a Galaxy tool with id \"lca1\", name \"Find lowest diagnostic rank\", and version 1.0.1 — exactly matching record B's toolshed/galaxy metadata (tool id devteam/lca_wrapper/lca1, version 1.0.1, label \"Find lowest diagnostic rank\") and record A's own description. Both records describe the same Galaxy tool wrapper.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "finding": "Tool config declares id=\"lca1\", name=\"Find lowest diagnostic rank\", version=\"1.0.1\", and a help text matching record A's description (identifies lowest diagnostic taxonomic rank, takes Fetch Taxonomic Ranks output).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field: https://usegalaxy.eu/root?tools_id=toolsshed.g2.bx.psu.edu/repos/devteam/lca_wrapper/lca1/1.0.1",
+      "finding": "Record B's ToolShed id (devteam/lca_wrapper/lca1, v1.0.1) matches the GitHub tools-devteam repository path and the lca.xml tool id/version, tying both records to the same wrapper.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "finding": "The directory referenced by record A contains lca.py, lca.xml, .shed.yml and test-data — the wrapper installed from the devteam/lca_wrapper ToolShed repository, i.e., the software record B registers on usegalaxy.eu.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/lca_wrapper",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/galaxyproject/tools-devteam/main/tool_collections/taxonomy/lca_wrapper/lca.xml",
+      "offset": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/galaxyproject/tools-devteam/main/tool_collections/taxonomy/lca_wrapper/.shed.yml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 13431,
+    "output_tokens": 894
+  }
+}

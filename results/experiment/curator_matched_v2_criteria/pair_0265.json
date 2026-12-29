@@ -1,0 +1,58 @@
+{
+  "pair_id": "ebisearch/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the EBI Search service itself — the text search infrastructure provided by EMBL-EBI — while record B is a third-party Python client library by Bérénice Batut for interacting with that service's API. They are related but distinct software projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "Record A describes the EMBL-EBI Search web service: full-featured text searches across EMBL-EBI databases, hosted at ebi.ac.uk/ebisearch, with no repository or authors listed.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bebatut/ebisearch",
+      "finding": "Record B's GitHub repository is a Python library for interacting with EBI Search's API, written in Python and maintained solely by Bérénice Batut, with its own MIT license and PyPI/Bioconda releases.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bebatut/ebisearch (README)",
+      "finding": "The README explicitly describes the tool as a client: 'EBISearch is a Python library for interacting with EBI Search's API', and links to the EBI Search service as an external resource.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No explicit statement from either EMBL-EBI or the library author about an official relationship (or lack thereof) between the two projects."
+  ],
+  "criterion": 1,
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bebatut/ebisearch",
+      "loaded": true,
+      "final": "https://github.com/bebatut/ebisearch",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bebatut/ebisearch",
+      "final": "https://github.com/bebatut/ebisearch",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7791,
+    "output_tokens": 601
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "pair_id": "crass/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's SourceForge project \"crass\" is described there as \"crAss: comparative metagenomics by cross-assembly,\" maintained by dutilh and rschmieder (the Edwards-lab crAss tool, written in Perl), whereas record B is ctSkennerton/crass, \"The CRISPR assembler\" (CRisprASSembler, C++, by Skennerton et al.). The two are distinct tools that share only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/crass",
+      "finding": "The SourceForge project linked by record A is titled 'crAss: comparative metagenomics by cross-assembly', brought by dutilh and rschmieder, written in Perl — a cross-assembly metagenomics comparison tool, not a CRISPR assembler.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ctSkennerton/crass",
+      "finding": "Record B's GitHub repository is 'crass -- CRisprASSembler -- version 1 subversion 0 revision 0 (1.0.1)', described as 'The CRISPR assembler', citing Skennerton, Imelfort & Tyson (2013), primarily C++ code.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ctSkennerton/crass (contributors)",
+      "finding": "Authors of B's tool are Connor T. Skennerton and colleagues, with no connection to dutilh/rschmieder or the Edwards lab crAss cross-assembly project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The record A website http://edwards.sdsu.edu/crass/ is no longer accessible, so A's tool was characterized via its linked SourceForge project page, which is the same project ('crAss') by name and maintainers."
+  ],
+  "seconds": 44.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://edwards.sdsu.edu/crass/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://edwards.sdsu.edu/crass/"
+    },
+    {
+      "requested": "http://edwards.sdsu.edu/crass/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/crass",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/crass",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/crass",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/crass/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ctSkennerton/crass",
+      "loaded": true,
+      "final": "https://github.com/ctSkennerton/crass",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ctSkennerton/crass/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ctSkennerton/crass/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ctSkennerton/crass/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://edwards.sdsu.edu/crass/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://edwards.sdsu.edu/crass/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/crass",
+      "final": "https://sourceforge.net/projects/crass",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ctSkennerton/crass",
+      "final": "https://github.com/ctSkennerton/crass",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ctSkennerton/crass/blob/main/README.md",
+      "final": "https://github.com/ctSkennerton/crass/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 15191,
+    "output_tokens": 1725
+  }
+}

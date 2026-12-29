@@ -1,0 +1,58 @@
+{
+  "pair_id": "nextalign/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"nextalign,\" a viral genome sequence alignment tool; record B's version \"1.9.0+galaxy0\" follows the Galaxy-wrapping convention around the underlying nextalign 1.9.0 tool distributed by the bioconda package in record A, and the matching name, function, and version history connect the Galaxy wrapper to the same nextalign software. This is an inferred connection via corroborating details rather than a directly documented link, since record B supplies no repository or homepage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda recipe 'nextalign')",
+      "finding": "A identifies the bioconda package nextalign, described as viral genome alignment, MIT license, homepage nextstrain/nextclade, version 2.14.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/nextalign/README.html",
+      "finding": "The bioconda recipe confirms nextalign is a 'Viral genome alignment' package from nextstrain/nextclade with version history 2.14.0 down to 2.9.1 (and earlier), matching A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, tool Shed)",
+      "finding": "B names the tool nextalign with description 'Viral genome sequence alignment' and version 1.9.0+galaxy0; the '+galaxy0' suffix indicates a Galaxy wrapper around underlying nextalign 1.9.0, consistent with the same tool's earlier bioconda versions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no URL, repository, or documentation links, so the Galaxy Tool Shed record could not be inspected directly to confirm it wraps the bioconda/nextstrain nextalign.",
+    "No directly documented cross-reference (e.g., a Tool Shed link to the bioconda package or nextclade repo) was available, so the connection rests on matching name, function, and versioning convention."
+  ],
+  "seconds": 23.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/nextalign/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/nextalign/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/nextalign/README.html",
+      "final": "https://bioconda.github.io/recipes/nextalign/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4586,
+    "output_tokens": 1260
+  }
+}

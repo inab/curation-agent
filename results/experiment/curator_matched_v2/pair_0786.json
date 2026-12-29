@@ -1,0 +1,66 @@
+{
+  "pair_id": "qseq2fastq/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "low",
+  "why": "Both records share the name qseq2fastq and a similar function (converting Illumina QSEQ output to FASTQ), but record A's only distinguishing resource (the splashground.de README by \"andy\") is inaccessible, and record B (Galaxy toolhed, version 0.2, labeled qseq_to_fastq) provides no author, website, or repository that could be connected to or distinguished from record A. Shared name and generic function alone are insufficient to establish identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description/version",
+      "finding": "Record A identifies 'qseq2fastq' v3.0 converting Illumina QSEQ files to FASTQ, hosted at splashground.de/~andy with unknown author.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description/version/labels",
+      "finding": "Record B identifies 'qseq2fastq' v0.2 converting Illumina HiSeq QSEQ output to FASTQ, sourced from Galaxy metadata/toolshed, labeled 'qseq_to_fastq', with no documentation URL, author, or external reference.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+      "finding": "The only documentation link (record A's README) is inaccessible, so no author, repository, or version details could be verified.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's documentation website is inaccessible, preventing verification of its author, code repository, or version.",
+    "Record B contains no external links, author, or publication to tie it to or distinguish it from record A.",
+    "No search tool was available to discover the Galaxy toolshed wrapper's upstream source; the differing versions (3.0 vs 0.2) and B's 'qseq_to_fastq' label suggest they may be distinct implementations or wrapper relationships, but this cannot be confirmed."
+  ],
+  "seconds": 13.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html"
+    },
+    {
+      "requested": "http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.splashground.de/~andy/programs/qseq2fastq-andy/README.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 2825,
+    "output_tokens": 812
+  }
+}

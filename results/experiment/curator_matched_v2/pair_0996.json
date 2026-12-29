@@ -1,0 +1,97 @@
+{
+  "pair_id": "swissmodel/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SWISS-MODEL Structure Assessment web service (model quality evaluation), while record B is the SWISS-MODEL homology-modelling server itself; the two sites confirm these are distinct services on the same platform, with different functions and different primary publications.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://swissmodel.expasy.org/assess",
+      "finding": "Record A's URL resolves to the 'Structure Assessment' service, described as a dashboard integrating stereochemistry and quality metrics (MolProbity, QMEANDisCo, Ramachandran) for evaluating structural models — matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://swissmodel.expasy.org/",
+      "finding": "Record B's URL resolves to the SWISS-MODEL 'fully automated protein structure homology-modelling server', matching record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://swissmodel.expasy.org/assess",
+      "finding": "Structure Assessment has its own publication (Waterhouse et al., 'The structure assessment web server', NAR 2024, doi:10.1093/nar/gkae270), distinct from the SWISS-MODEL modelling server publication.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://swissmodel.expasy.org/",
+      "finding": "The SWISS-MODEL homepage announces 'The Structure Assessment web server has been published in the 2024 Nucleic Acids Research Web Server issue' as a separate service, confirming they are distinct but related services on the same platform.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://swissmodel.expasy.org/assess/help",
+      "finding": "Structure Assessment documentation states it 'aims to provide more detailed structural information' beyond SWISS-MODEL's model results page and that SWISS-MODEL models can be sent to it — a complementary, integrated relationship rather than the same entity.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records lack version information, and both tools are hosted under the same swissmodel.expasy.org domain by the Schwede group, which could suggest a single entity; however, the differing functionality, URLs, and primary publications establish them as distinct software entities."
+  ],
+  "seconds": 21.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://swissmodel.expasy.org/assess",
+      "loaded": true,
+      "final": "https://swissmodel.expasy.org/assess",
+      "status": 200
+    },
+    {
+      "requested": "https://swissmodel.expasy.org/",
+      "loaded": true,
+      "final": "https://swissmodel.expasy.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://swissmodel.expasy.org/assess/help",
+      "loaded": true,
+      "final": "https://swissmodel.expasy.org/assess/help",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://swissmodel.expasy.org/assess",
+      "final": "https://swissmodel.expasy.org/assess",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://swissmodel.expasy.org/",
+      "final": "https://swissmodel.expasy.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://swissmodel.expasy.org/assess/help",
+      "final": "https://swissmodel.expasy.org/assess/help",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17079,
+    "output_tokens": 1079
+  }
+}

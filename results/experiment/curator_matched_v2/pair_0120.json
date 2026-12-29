@@ -1,0 +1,105 @@
+{
+  "pair_id": "canopy/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A points to the original MGS canopy algorithm (bitbucket.org/HeyHo/mgs-canopy-algorithm, the canopy clustering of Nielsen et al. 2014), while record B is canopy2 (github.com/hildebra/canopy2), whose own README explicitly describes it as a separate, faster and more memory-efficient *reimplementation* of that original canopy clustering code by Piotr Dworzynski, maintained by Falk Hildebrand. The two records therefore identify distinct (though lineage-related) software projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's only web link is the Bitbucket wiki of the original mgs-canopy-algorithm; A has no version, author, or license information.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/canopy2/ (README)",
+      "finding": "canopy2's README states it 'is a faster and more memory-efficient implementation of the canopy clustering approach described by Nielsen et al. in Nature Biotechnology (2014)' and that 'the reimplementation is based on the original code by Piotr Dworzynski and has since been improved and maintained by Falk Hildebrand', i.e., canopy2 is a distinct reimplementation of the original canopy code.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/canopy/README.html",
+      "finding": "The Bioconda 'canopy' package is built from hildebra/canopy2 and carries versions 0.25/0.26, matching record B's version set and repository; nothing ties the Bioconda package to the original Bitbucket code.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm/wiki/Home",
+      "finding": "The Bitbucket wiki page referenced by record A is inaccessible, so the original repository's authorship could not be directly confirmed.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's Bitbucket wiki link is unavailable, so the identity and authorship of the original mgs-canopy-algorithm repository could not be inspected directly; the connection relies on canopy2's README attribution to 'original code by Piotr Dworzynski' and the Nielsen et al. 2014 citation.",
+    "Record A lacks version, author, and license fields, which limits corroboration beyond the web link and description."
+  ],
+  "seconds": 84.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm/wiki/Home",
+      "loaded": true,
+      "final": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm/wiki/Home",
+      "status": 410
+    },
+    {
+      "requested": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm/wiki/Home",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/hildebra/canopy2/",
+      "loaded": true,
+      "final": "https://github.com/hildebra/canopy2/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/canopy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/canopy/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm/wiki/Home",
+      "final": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm/wiki/Home",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/hildebra/canopy2/",
+      "final": "https://github.com/hildebra/canopy2/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/canopy/README.html",
+      "final": "https://bioconda.github.io/recipes/canopy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bitbucket.org/HeyHo/mgs-canopy-algorithm",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 31708,
+    "output_tokens": 4608
+  }
+}

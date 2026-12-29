@@ -1,0 +1,77 @@
+{
+  "pair_id": "posa/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a SourceForge Perl library \"Perl Objects for Sequence Analysis\" (maintained by jandot since 2004) for handling ABI DNA sequence trace files, while record B identifies the Godzik Lab web server \"POSA (Partial Order Structure Alignment)\" for flexible multiple protein structure alignment. Both the fetched project pages confirm these are distinct software that merely share the name/acronym \"POSA\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/posa",
+      "finding": "The SourceForge project 'Perl Objects for Sequence Analysis' (web site posa.sourceforge.net, maintainer jandot, registered 2004, written in Perl) provides a perl interface to handling raw ABI sequence trace files, building contigs, and generating SNPs/SBE primers.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://posa.godziklab.org/",
+      "finding": "POSA (Partial Order Structure Alignment) is a flexible multiple protein structure alignment web server by the Godzik Lab, citing Ye & Godzik 2005 and Li et al. NAR 2014, hosted at UCR with support contact.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A's function (Perl library for DNA trace files/SNP primer generation) is entirely unrelated to B's function (protein structure alignment server), and the two share only the name 'POSA'; their websites, authors, and references show no overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The record B documentation link (posa.sanfordburnham.org/help.php) was not accessed, but the godziklab.org homepage already confirms its distinct identity."
+  ],
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/posa",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/posa",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/posa",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/posa/",
+      "status": 200
+    },
+    {
+      "requested": "http://posa.godziklab.org/",
+      "loaded": true,
+      "final": "https://posa.godziklab.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/posa",
+      "final": "https://sourceforge.net/projects/posa",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://posa.godziklab.org/",
+      "final": "https://posa.godziklab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6335,
+    "output_tokens": 593
+  }
+}

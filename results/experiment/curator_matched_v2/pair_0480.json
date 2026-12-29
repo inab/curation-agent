@@ -1,0 +1,68 @@
+{
+  "pair_id": "krakentaxonomyreport/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A (bio.tools, pointing to blankenberg/Kraken-Taxonomy-Report) and record B (the Galaxy ToolShed wrapper kraken_taxonomy_report) identify the same software: the names differ only in punctuation, both use the identical description \"View reports of classification for multiple samples,\" and both list version 0.0.3 (B's 0.0.3+galaxy1/0.0.2 reflect Galaxy wrapper revisions of the same tool). The Galaxy entry is the same tool distributed as a Galaxy wrapper.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "finding": "GitHub repo by Daniel Blankenberg contains kraken_taxonomy_report.py, which 'Turns Kraken classified reads into a tabular taxonomy abundance table' — confirming record A's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B description fields",
+      "finding": "Both records carry the verbatim description 'View reports of classification for multiple samples,' tying them to the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B version fields",
+      "finding": "A lists version 0.0.3; B lists 0.0.3, 0.0.3+galaxy1 and 0.0.2, showing shared version lineage where '+galaxy' suffixes indicate wrapper revisions of the same release.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B name fields",
+      "finding": "Names 'kraken-taxonomy-report' vs 'kraken_taxonomy_report' differ only in punctuation convention (bio.tools vs Galaxy ToolShed IDs).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The usegalaxy.eu link could not be opened to directly inspect the wrapper's tool XML, so the link between the Galaxy wrapper and the blankenberg GitHub repository is inferred from matching name, description and version rather than a documented repository URL in the wrapper metadata."
+  ],
+  "seconds": 20.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "loaded": true,
+      "final": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "final": "https://github.com/blankenberg/Kraken-Taxonomy-Report",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fkraken_taxonomy_reports%2Fkraken_taxonomy_report%2F0.0.2",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5039,
+    "output_tokens": 1122
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "srf/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Sequence Read Format, a C++ data format project for storing DNA sequence data by SourceForge user asimsiddiqui, while record B is Spectral Repeat Finder, a repeat-finding program by Dr Gajendra P.S. Raghava at IIIT Delhi that analyzes power spectra of DNA sequences. They are unrelated tools sharing the \"srf\" name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/srf",
+      "finding": "SourceForge project 'Sequence Read Format' - a data format for storing DNA sequence data, maintained by asimsiddiqui, written in C++, last updated 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes 'SRF (Sequence Read Format) is used to store DNA sequence data' - a storage format, not an analysis program.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and authors",
+      "finding": "B describes 'Spectral Repeat Finder (SRF)... find repeats through an analysis of the power spectrum of a given DNA sequence', authored by Dr Gajendra P.S. Raghava, hosted at IIIT Delhi.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The B homepage (https://webs.iiitd.edu.in/raghava/srf/) was inaccessible, so details were confirmed from the bio.tools metadata only."
+  ],
+  "criterion": 1,
+  "seconds": 12.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/srf",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/srf",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/srf",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/srf/",
+      "status": 200
+    },
+    {
+      "requested": "https://webs.iiitd.edu.in/raghava/srf/",
+      "loaded": true,
+      "final": "https://webs.iiitd.edu.in/raghava/srf/",
+      "status": 200
+    },
+    {
+      "requested": "https://webs.iiitd.edu.in/raghava/srf/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/srf",
+      "final": "https://sourceforge.net/projects/srf",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://webs.iiitd.edu.in/raghava/srf/",
+      "final": "https://webs.iiitd.edu.in/raghava/srf/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6127,
+    "output_tokens": 488
+  }
+}

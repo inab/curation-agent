@@ -1,0 +1,63 @@
+{
+  "pair_id": "ebisearch/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the EBI Search web service itself (EMBL-EBI's text search infrastructure at ebi.ac.uk), while record B identifies a third-party Python client library for that service's API (bebatut/ebisearch), not the service.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web links",
+      "finding": "A describes the EBI Search service providing full-text searches across EMBL-EBI databases, hosted at ebi.ac.uk/ebisearch with its own API docs.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bebatut/ebisearch (README)",
+      "finding": "B's repository README states 'EBISearch is a Python library for interacting with EBI Search's API', with topics tagged 'api-client', confirming it is a wrapper for the service rather than the service itself.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bebatut/ebisearch (footer/links)",
+      "finding": "The repository explicitly links to 'EBI Search' at http://www.ebi.ac.uk/ebisearch/overview.ebi as the underlying service, showing B's software relates to but is distinct from A's service.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and authors",
+      "finding": "B is a personal project by Bérénice Batut distributed via PyPI/bioconda, unlike A which is an EMBL-EBI-maintained production service.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's authors are unknown, so no direct author overlap can be checked; however the service-vs-client relationship is decisive."
+  ],
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bebatut/ebisearch",
+      "loaded": true,
+      "final": "https://github.com/bebatut/ebisearch",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bebatut/ebisearch",
+      "final": "https://github.com/bebatut/ebisearch",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6936,
+    "output_tokens": 670
+  }
+}

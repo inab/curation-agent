@@ -1,0 +1,43 @@
+{
+  "pair_id": "ucscpslpostarget/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the UCSC pslPosTarget utility with the identical description \"Flip psl strands so target is positive and implicit\"; the Galaxy toolshed record is a wrapper for the same UCSC tool distributed via Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Description",
+      "finding": "Description 'Flip psl strands so target is positive and implicit' identical to B's description",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Labels",
+      "finding": "Label 'UCSC pslPosTarget' matches the UCSC tool packaged in the Bioconda recipe ucsc-pslpostarget",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web/Download",
+      "finding": "Bioconda recipe points to UCSC genome source (userApps.v377.src.tgz), the same underlying UCSC tool the Galaxy wrapper exposes",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Version numbers differ (377 vs 1.1), but per criterion 3 this alone is not evidence of difference.",
+    "The Galaxy toolshed metadata does not include an explicit link to the UCSC source, but name and description match exactly."
+  ],
+  "criterion": 2,
+  "seconds": 6.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1900,
+    "output_tokens": 444
+  }
+}

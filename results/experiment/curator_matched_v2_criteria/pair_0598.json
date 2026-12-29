@@ -1,0 +1,79 @@
+{
+  "pair_id": "msigdb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A points to the Broad Institute's Molecular Signatures Database web resource (its description is actually a copy of the GSVA tool description, with unrelated authors), while record B is the independent R/Bioconductor \"msigdb\" data package from the Davis Laboratory that packages MSigDB data into ExperimentHub objects. These are distinct projects: a database/web resource versus a separate R package with different authors, repository and purpose.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.gsea-msigdb.org/gsea/msigdb",
+      "finding": "Record A's only web link resolves to the Broad/UCSD MSigDB gene-set database web resource, not to any R package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/DavisLaboratory/msigdb/blob/main/README.md",
+      "finding": "Record B is an R/Bioconductor ExperimentHub package providing programmatic access to MSigDB gene sets, maintained by DavisLaboratory (Dharmesh Bhuva et al.).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A metadata",
+      "finding": "Record A's description describes the GSVA method for gene set enrichment analysis, which matches neither the MSigDB database nor the Bioconductor msigdb package; its authors (Yuqin Pan, Shukui Wang) match neither record.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B metadata",
+      "finding": "Record B explicitly states its data was obtained from the Broad Institute's MSigDB, i.e. it consumes/derives from the database rather than being the same entity.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's metadata is internally inconsistent (GSVA description, MSigDB name, unrelated authors), so its true referent is uncertain; however no evidence ties it to the Bioconductor package of record B.",
+    "The bio.tools record for A could not be directly inspected beyond the provided metadata."
+  ],
+  "criterion": 1,
+  "seconds": 32.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.gsea-msigdb.org/gsea/msigdb",
+      "loaded": true,
+      "final": "https://www.gsea-msigdb.org/gsea/msigdb",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/DavisLaboratory/msigdb/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/DavisLaboratory/msigdb/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.gsea-msigdb.org/gsea/msigdb",
+      "final": "https://www.gsea-msigdb.org/gsea/msigdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/DavisLaboratory/msigdb/blob/main/README.md",
+      "final": "https://github.com/DavisLaboratory/msigdb/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11069,
+    "output_tokens": 1663
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "pair_id": "realphy/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the REALPHY project at realphy.unibas.ch: record A's web URL (https://realphy.unibas.ch/realphy) serves the online pipeline whose \"About\" text matches record B's description verbatim, and A's downloadable executable (REALPHY_v113_exec.zip) comes from the same project domain. A is the local command-line distribution of the same software that B describes as the online pipeline.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://realphy.unibas.ch/realphy",
+      "finding": "The REALPHY portal at this URL (record A's web link) describes the online pipeline with text identical to record B's description, confirming B identifies this same web portal.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A download URL",
+      "finding": "A's download is REALPHY_v113_exec.zip hosted on realphy.unibas.ch, the same project domain as B's web and documentation links.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B documentation link",
+      "finding": "B's manual (https://realphy.unibas.ch/docs/Realphy_manual.pdf) is the manual also linked from the REALPHY portal's 'Manual' link, tying B to the same project site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/realphy/README.html",
+      "finding": "The Bioconda recipe page (source of record A) lists homepage https://realphy.unibas.ch/realphy, the same portal, with description 'The Reference sequence Alignment based Phylogeny'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B describes the web-based pipeline while record A describes the downloadable/bioconda-packaged executable; they are interfaces of the same project but not identical distribution channels."
+  ],
+  "seconds": 20.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/realphy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/realphy/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://realphy.unibas.ch/fcgi/realphy",
+      "loaded": true,
+      "final": "https://realphy.unibas.ch/fcgi/realphy",
+      "status": 404
+    },
+    {
+      "requested": "https://realphy.unibas.ch/fcgi/realphy",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://realphy.unibas.ch/realphy",
+      "loaded": true,
+      "final": "https://realphy.unibas.ch/realphy/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/realphy/README.html",
+      "final": "https://bioconda.github.io/recipes/realphy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://realphy.unibas.ch/fcgi/realphy",
+      "final": "https://realphy.unibas.ch/fcgi/realphy",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://realphy.unibas.ch/realphy",
+      "final": "https://realphy.unibas.ch/realphy/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9722,
+    "output_tokens": 907
+  }
+}

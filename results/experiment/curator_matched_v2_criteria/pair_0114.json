@@ -1,0 +1,112 @@
+{
+  "pair_id": "bumbershoot/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "The ProteoWizard project's own website lists ProteoWizard, Bumbershoot and Skyline as three separate projects; Bumbershoot is a distinct tool suite (\"analyzing shotgun proteomic data\") with its own name, description and package recipes, not the ProteoWizard software itself.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.proteowizard.org/projects.html",
+      "finding": "The ProteoWizard site presents ProteoWizard, Bumbershoot and Skyline as separate projects (three project tabs), i.e., Bumbershoot is a sibling project rather than ProteoWizard itself.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "ProteoWizard is described as libraries and tools for rapid development of proteomics software; Bumbershoot is described as a tool suite for analyzing shotgun proteomic data - related but distinct purpose and scope.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bumbershoot/README.html and https://bioconda.github.io/recipes/proteowizard/README.html",
+      "finding": "Bioconda maintains bumbershoot and proteowizard as separate recipes/packages with distinct descriptions, though both are built from pwiz source tarballs and share the proteowizard.sourceforge.net homepage.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The exact contents/scope of the Bumbershoot tab on the projects page were not retrievable (tabbed content not rendered); the relationship is inferred from the project listing and package metadata.",
+    "No publication or author list was available in the B record to compare directly."
+  ],
+  "criterion": 1,
+  "seconds": 82.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://proteowizard.sourceforge.net/",
+      "loaded": true,
+      "final": "https://www.proteowizard.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://proteowizard.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://proteowizard.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.proteowizard.org/projects.html",
+      "loaded": true,
+      "final": "https://www.proteowizard.org/projects.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "final": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "final": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://proteowizard.sourceforge.net/",
+      "final": "https://www.proteowizard.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://www.proteowizard.org/projects.html",
+      "final": "https://www.proteowizard.org/projects.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://proteowizard.sourceforge.net/projects.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 35690,
+    "output_tokens": 4195
+  }
+}

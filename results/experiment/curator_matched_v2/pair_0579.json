@@ -1,0 +1,77 @@
+{
+  "pair_id": "mofa/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is \"MOFA\" = Multi-Objective Flux Analysis, a metabolic-modeling method for the COBRA Toolbox developed by Ali Navid at Lawrence Livermore National Laboratory, while B (\"mofapy\") is the Python package component of MOFA (Multi-Omics Factor Analysis), a statistical multi-omics data-integration framework from the bioFAM group. Both abbreviate to \"MOFA\" but describe entirely different software with different purposes, authors, and licenses.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's MOFA stands for Multi-Objective Flux Analysis, a method built for the COBRA Toolbox (constraint-based metabolic modeling), authored by Ali Navid at LLNL under GPL-2.0.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B's mofapy is the Python package of MOFA 'Multi-Omics Factor Analysis' (bioFAM/MOFA repository, PyPI mofapy), maintained by Ricard Argelaguet and Britta Velten under LGPL-3.0.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioFAM/MOFA",
+      "finding": "The GitHub repository for B confirms MOFA is a factor analysis model for unsupervised integration of multi-omics data (R + Python), with publication in Molecular Systems Biology (20178124), maintained by Ricard Argelaguet and Britta Velten at EBI/EMBL — no relation to flux analysis or the COBRA Toolbox.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bbs.llnl.gov/",
+      "finding": "The LLNL Biochemical and Biophysical Systems Group site (A's web link) shows Ali Navid is a group member working on metabolic modeling, consistent with A being an LLNL flux-analysis tool rather than the bioFAM multi-omics software.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's biotools record has no direct project link (its web URL is a generic lab homepage), but the differing acronym expansions, functionality, authors, and licenses alone decisively distinguish the two records."
+  ],
+  "seconds": 20.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bioFAM/MOFA",
+      "loaded": true,
+      "final": "https://github.com/bioFAM/MOFA",
+      "status": 200
+    },
+    {
+      "requested": "https://bbs.llnl.gov/",
+      "loaded": true,
+      "final": "https://bbs.llnl.gov/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bioFAM/MOFA",
+      "final": "https://github.com/bioFAM/MOFA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bbs.llnl.gov/",
+      "final": "https://bbs.llnl.gov/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16491,
+    "output_tokens": 787
+  }
+}

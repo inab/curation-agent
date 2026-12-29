@@ -1,0 +1,97 @@
+{
+  "pair_id": "bioface/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's website (y-s.wikidot.com/bioface) is a project page for BioFace with an identical description to the SourceForge project in record A, and it explicitly links its downloads back to that same SourceForge project (group_id 221542). Both pages are associated with the same author/maintainer, \"y-s\". The connection is directly documented by the B-side website pointing to A's repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://y-s.wikidot.com/bioface",
+      "finding": "The page describes BioFace with the exact same description text as record A ('simple software for editing and analyzing DNA, RNA, and protein sequences... Java using SWT and JFace'), and its download link points to sourceforge.net/project/showfiles.php?group_id=221542, tying record B's website to the SourceForge project in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioface",
+      "finding": "The SourceForge project BioFace is 'Brought to you by: y-s', matching the y-s.wikidot.com site name ('YS-lab') and maintainer identity behind record B's web page.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description field and Record B description field",
+      "finding": "Both records carry verbatim identical descriptions of the BioFace software, including the same distinctive phrasing about GenBank/FASTA/EMBL file support.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The sourceforge.net project page has zero recent downloads and the project is largely dormant; the wikidot page itself is dated 2008, but this does not affect identity."
+  ],
+  "seconds": 16.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/bioface",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/bioface",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioface",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioface/",
+      "status": 200
+    },
+    {
+      "requested": "http://y-s.wikidot.com/bioface",
+      "loaded": true,
+      "final": "https://y-s.wikidot.com/bioface",
+      "status": 200
+    },
+    {
+      "requested": "https://bioface.sourceforge.io/",
+      "loaded": true,
+      "final": "https://bioface.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioface.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioface/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/bioface",
+      "final": "https://sourceforge.net/projects/bioface",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://y-s.wikidot.com/bioface",
+      "final": "https://y-s.wikidot.com/bioface",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioface.sourceforge.io/",
+      "final": "https://bioface.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 8870,
+    "output_tokens": 563
+  }
+}

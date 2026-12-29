@@ -1,0 +1,58 @@
+{
+  "pair_id": "lookseq/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (SourceForge) explicitly states the project moved to GitHub (https://github.com/magnusmanske/lookseq), which is the same repository record B cites as its documentation. The GitHub repository confirms it is LookSeq by Magnus Manske under GPL, an AJAX-based browser for deep sequencing data, matching both records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "SourceForge record states 'THIS PROJECT HAS MOVED TO GITHUB' with the URL https://github.com/magnusmanske/lookseq",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B documentation field",
+      "finding": "bio.tools record cites the same repository https://github.com/magnusmanske/lookseq and lists author Dr Magnus Manske with an AJAX-based browser for deep sequencing data",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/magnusmanske/lookseq README",
+      "finding": "Repository README states 'LookSeq is (c) 2008 by Magnus Manske and released under the GPL', and the repo contains gpl-3.0.txt; sole contributor is Magnus Manske",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Sanger Institute tool page URL in record B was not opened, but the shared GitHub repository already confirms the identity."
+  ],
+  "criterion": 2,
+  "seconds": 9.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/magnusmanske/lookseq",
+      "loaded": true,
+      "final": "https://github.com/magnusmanske/lookseq",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/magnusmanske/lookseq",
+      "final": "https://github.com/magnusmanske/lookseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7636,
+    "output_tokens": 476
+  }
+}

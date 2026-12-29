@@ -1,0 +1,42 @@
+{
+  "pair_id": "acid/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a searchable database of cDNA clone information (human, mouse, rat), while record B is a drug-repurposing web server using consensus inverse docking of small molecules to proteins. They are entirely different tools that happen to share the ACID acronym.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "ACID = Arrays Clone Information Database, a searchable resource for cDNA clone information (UniGene clusters, gene ontology, genome positions).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "ACID = Auto in silico Consensus Inverse Docking, a web server for drug repurposing evaluating binding affinities between proteins and small molecules.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository https://github.com/fwangccnu/ACID and homepage http://chemyang.ccnu.edu.cn/ccb/server/ACID",
+      "finding": "Record B's authors, homepage and repository point to a CCU chemistry lab docking server, unrelated to the cDNA clone database at Lund (bioinfo.thep.lu.se).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's web page was not opened; the descriptions alone are decisive enough for distinct purposes and distinct namesakes."
+  ],
+  "criterion": 1,
+  "seconds": 5.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1967,
+    "output_tokens": 356
+  }
+}

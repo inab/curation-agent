@@ -1,0 +1,85 @@
+{
+  "pair_id": "pybda/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's web/documentation URL (pybda.readthedocs.io) is the same documentation site that the cbg-ethz/pybda GitHub repository (record B's repository) links to, and both records share the identical name, description (\"A commandline tool for analysis of big biological data sets for distributed HPC clusters\"), and GPL-3.0 license. The GitHub page confirms this is the PyBDA tool by Simon Dirmeier distributed via Bioconda and PyPI, exactly as record B describes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cbg-ethz/pybda",
+      "finding": "The GitHub repo README describes PyBDA as 'A commandline tool for analysis of big biological data sets for distributed HPC clusters' with GPL-3.0 license, matching both records' name, description, and license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbg-ethz/pybda",
+      "finding": "The repo README links its documentation to pybda.readthedocs.io and pybda.rtfd.io (aliases of the same site), which is the URL record A lists as its web/documentation link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbg-ethz/pybda",
+      "finding": "The repo is authored by Simon Dirmeier (dirmeier), matching record B's listed authors, and states installation via Bioconda and PyPI, consistent with record B's bioconda_recipes source and PyPI download URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbg-ethz/pybda",
+      "finding": "The repo's releases include v0.1.0, v0.0.4–v0.0.6, matching the version list in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The readthedocs.io page itself was unavailable for direct inspection, but the GitHub repository's own documentation links confirm the connection."
+  ],
+  "seconds": 14.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/cbg-ethz/pybda",
+      "loaded": true,
+      "final": "https://github.com/cbg-ethz/pybda",
+      "status": 200
+    },
+    {
+      "requested": "https://pybda.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://pybda.readthedocs.io/en/latest/",
+      "status": 404
+    },
+    {
+      "requested": "https://pybda.readthedocs.io/en/latest/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cbg-ethz/pybda",
+      "final": "https://github.com/cbg-ethz/pybda",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pybda.readthedocs.io/en/latest/",
+      "final": "https://pybda.readthedocs.io/en/latest/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8778,
+    "output_tokens": 717
+  }
+}

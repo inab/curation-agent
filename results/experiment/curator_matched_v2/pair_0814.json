@@ -1,0 +1,84 @@
+{
+  "pair_id": "remus/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a bioinformatics tool for identifying unique peptide segments from protein family sequences (Taiwan, NTOU team), while record B is a web application for prioritizing regulatory regions in monogenic diseases (Sztromwasser and Skrzypczak, Poland). The live website of B confirms it is a regulatory-region prioritization tool created by Damian Skrzypczak and Paweł Sztromwasser — entirely different functionality, authors, and domains from A's ReMus.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A identifies ReMus, a tool for identification of unique peptide segments from protein family sequences, hosted at biotools.cs.ntou.edu.tw (NTOU, Taiwan).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web field",
+      "finding": "B identifies Remus, a web application for prioritization of regulatory regions and variants in monogenic diseases, hosted at remus.btm.umed.pl.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://remus.btm.umed.pl/ (redirected to https://remus.umed.pl/)",
+      "finding": "The live B website describes 'Remus', a tool for identification of regulatory regions associated with monogenic disease phenotypes, created by Damian Skrzypczak and Paweł Sztromwasser — matching record B and sharing nothing with A's peptide-segment tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and authors",
+      "finding": "B's repository and author list (seru71/Paweł Sztromwasser, Damian Skrzypczak) have no overlap with A's ReMus team (twp@mail.ntou.edu.tw, Taiwan).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (biotools.cs.ntou.edu.tw/Remus.asp) was inaccessible, so A could not be confirmed from a live source; the distinction rests on the records' descriptions, authors, and hosts."
+  ],
+  "seconds": 23.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://biotools.cs.ntou.edu.tw/Remus.asp",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://biotools.cs.ntou.edu.tw/Remus.asp"
+    },
+    {
+      "requested": "http://biotools.cs.ntou.edu.tw/Remus.asp",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://remus.btm.umed.pl/",
+      "loaded": true,
+      "final": "https://remus.umed.pl/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://biotools.cs.ntou.edu.tw/Remus.asp",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://biotools.cs.ntou.edu.tw/Remus.asp",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://remus.btm.umed.pl/",
+      "final": "https://remus.umed.pl/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4214,
+    "output_tokens": 681
+  }
+}

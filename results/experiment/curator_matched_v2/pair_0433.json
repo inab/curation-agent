@@ -1,0 +1,120 @@
+{
+  "pair_id": "ica/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A clearly identifies BIODICA (the sysbio-curie computational environment, whose website links to the LabBandSB/BIODICA repo). Record B is a conflated aggregate of at least three distinct entities — DeconICA (a separate R package whose website, GPL-2.0 license and docs dominate B's identifying fields), the ICA-in-Cancer-research-review-materials notebooks, and BIODICA itself. Because B mixes these distinct tools rather than describing a single coherent software, its identity relative to A cannot be resolved: it contains A's software but is not identifiable with it.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sysbio-curie.github.io/biodica-environment/",
+      "finding": "A's website describes BIODICA, an integrated ICA environment, and links to the LabBandSB/BIODICA repository, confirming A identifies BIODICA.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://urszulaczerwinska.github.io/DeconICA/",
+      "finding": "B's primary web/documentation fields point to DeconICA, an R package for immune-related signal identification, maintained by Urszula Czerwinska — a different software from the Python-based BIODICA environment.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sysbio-curie/ICA-in-Cancer-research-review-materials",
+      "finding": "B also aggregates the ICA-in-Cancer-research-review-materials repository, a set of Jupyter notebooks by Nicolas Sompairac accompanying an IJMS review — a third distinct resource.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repositories (https://github.com/LabBandSB/BIODICA)",
+      "finding": "B includes the LabBandSB/BIODICA repository, which A's website links to, so B does contain A's software among the aggregated entities.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license (MIT) vs Record B license (GPL-2.0)",
+      "finding": "A's MIT license matches the BIODICA environment, while B's GPL-2.0 matches DeconICA, illustrating that B's identifying attributes come from a different tool than A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The LabBandSB/BIODICA README could not be retrieved to confirm the exact relationship and current maintainers of the BIODICA repository.",
+    "Record B appears to be a biotools record merging several distinct ICA tools; there is no definitive indication of which single entity, if any, B is meant to identify."
+  ],
+  "seconds": 69.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sysbio-curie.github.io/biodica-environment/",
+      "loaded": true,
+      "final": "https://sysbio-curie.github.io/biodica-environment/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://urszulaczerwinska.github.io/DeconICA/",
+      "loaded": true,
+      "final": "https://urszulaczerwinska.github.io/DeconICA/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sysbio-curie/ICA-in-Cancer-research-review-materials",
+      "loaded": true,
+      "final": "https://github.com/sysbio-curie/ICA-in-Cancer-research-review-materials",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sysbio-curie.github.io/biodica-environment/",
+      "final": "https://sysbio-curie.github.io/biodica-environment/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "final": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://urszulaczerwinska.github.io/DeconICA/",
+      "final": "https://urszulaczerwinska.github.io/DeconICA/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sysbio-curie/ICA-in-Cancer-research-review-materials",
+      "final": "https://github.com/sysbio-curie/ICA-in-Cancer-research-review-materials",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 14933,
+    "output_tokens": 3749
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "pair_id": "manorm/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A points to the original MAnorm (Shao et al. 2012) distributed via the gcyuan Harvard page, while record B is the Python reimplementation by ShaoLab (Hongduo Sun) released as a separate tool in its own repository (shao-lab/MAnorm, PyPI, bioconda). Under criterion 6, a reimplementation of the same method in another language — even with the same name, authors' lab and citation — is a distinct software entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://manorm.readthedocs.io/",
+      "finding": "The documentation states \"The Python version of MAnorm is developed by ShaoLab\", indicating the shao-lab/GitHub/bioconda project is a Python implementation distinct from the original MAnorm.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A links to http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm, the original MAnorm distribution page of the 2012 paper (dead link).",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description is the abstract of Shao et al. 2012 (the original MAnorm paper), tying it to the original R-based distribution at Harvard rather than the Python rewrite.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shao-lab/MAnorm",
+      "finding": "The GitHub repository is 100% Python with no relation to the original Harvard-hosted codebase, cites the same 2012 paper, and distributes via PyPI/bioconda/Galaxy as its own project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The original Harvard page (record A's web link) is unavailable, so the original implementation language could not be directly confirmed from permitted sources.",
+    "There is no explicit statement from the developers on whether the Python version replaces or continues the original MAnorm, which would distinguish a continuation (criterion 4) from a reimplementation (criterion 6)."
+  ],
+  "criterion": 6,
+  "seconds": 93.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/shao-lab/MAnorm",
+      "loaded": true,
+      "final": "https://github.com/shao-lab/MAnorm",
+      "status": 200
+    },
+    {
+      "requested": "http://manorm.readthedocs.io/",
+      "loaded": true,
+      "final": "https://manorm.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm",
+      "loaded": true,
+      "final": "https://ds.dfci.harvard.edu/404-page-not-found/?avia_forced_reroute=1",
+      "status": 404
+    },
+    {
+      "requested": "http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shao-lab/MAnorm",
+      "final": "https://github.com/shao-lab/MAnorm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://manorm.readthedocs.io/",
+      "final": "https://manorm.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm",
+      "final": "https://ds.dfci.harvard.edu/404-page-not-found/?avia_forced_reroute=1",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 25463,
+    "output_tokens": 5153
+  }
+}

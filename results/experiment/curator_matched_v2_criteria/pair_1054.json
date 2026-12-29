@@ -1,0 +1,64 @@
+{
+  "pair_id": "twobitinfo/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the same UCSC twoBitInfo utility: record A is the bio.tools entry for the UCSC kent source tree's twoBitInfo tool (\"Get information about sequences in .2bit file\"), and record B is a Galaxy Tool Shed wrapper (\"Get sequence information from a twoBit file\") of that same tool, which is the typical pattern for Galaxy wrappers of external command-line utilities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository field",
+      "finding": "Record A points to the UCSC kent sources' twoBitInfo utility (twoBitInfo.c in src/utils/twoBitInfo), confirming the underlying tool is UCSC twoBitInfo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "finding": "The directory contains twoBitInfo.c, the source of the UCSC twoBitInfo program, matching record A's described tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Descriptions are equivalent ('Get information about sequences in .2bit file' vs 'Get sequence information from a twoBit file'), and the near-identical names (twobitinfo / twobit_info) match the naming pattern of the UCSC tool and its Galaxy wrapper.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B sources",
+      "finding": "Record B's sources (Galaxy toolshed / galaxy_metadata) indicate it is a Galaxy wrapper, which wraps rather than reimplements the underlying command-line tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no repository, homepage or documentation link, so the exact toolshed wrapper page could not be inspected to confirm it wraps the UCSC twoBitInfo executable rather than an independent tool with the same name."
+  ],
+  "criterion": 2,
+  "seconds": 17.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "loaded": true,
+      "final": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "final": "https://github.com/ucscGenomeBrowser/kent/tree/master/src/utils/twoBitInfo",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4957,
+    "output_tokens": 878
+  }
+}

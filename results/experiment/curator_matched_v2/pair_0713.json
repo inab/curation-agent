@@ -1,0 +1,57 @@
+{
+  "pair_id": "piranha/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (PiRaNhA, from bioinformatics.susx.ac.uk) is an SVM-based predictor of RNA-binding residues in protein sequences, while record B is a poliovirus nanopore sequencing/haplotype analysis pipeline (piranha-polio) from the Rambaut group at Edinburgh. They share only the \"piranha\" name and are unrelated software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A predicts RNA binding residues in protein sequences using an SVM (PiRaNhA, Sussex bioinformatics web resource).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/polio-nanopore/piranha",
+      "finding": "B's repository README describes piranha as 'Poliovirus Investigation Resource Automating Nanopore Haplotype Analysis', developed by the Rambaut group at the University of Edinburgh, with GPL-3.0 license, bioconda package piranha-polio, and poliovirus VP1 nanopore functionality.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "A's website is a University of Sussex bioinformatics page, with no relation to poliovirus, nanopore sequencing, or the polio-nanopore GitHub organization.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's Sussex website was not directly retrievable, but its distinct SVM protein-function description versus B's nanopore poliovirus pipeline is decisive on its own."
+  ],
+  "seconds": 11.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/polio-nanopore/piranha",
+      "loaded": true,
+      "final": "https://github.com/polio-nanopore/piranha",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/polio-nanopore/piranha",
+      "final": "https://github.com/polio-nanopore/piranha",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10530,
+    "output_tokens": 499
+  }
+}

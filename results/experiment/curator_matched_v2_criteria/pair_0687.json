@@ -1,0 +1,108 @@
+{
+  "pair_id": "pepr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools \"pepr\", pointing to the Sartor lab page) and record B (GitHub/PyPI/bioconda \"PePr\") describe the same ChIP-Seq peak-calling tool for replicated data. The Sartor lab connection matches: Maureen A. Sartor is the senior author of the PePr publication cited in the GitHub README (Zhang Y, Lin YH, Johnson TD, Rozek LS, Sartor MA, Bioinformatics 2014), and the descriptions (ChIP-Seq analysis pipeline with biological replicates, python scripts) are consistent.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/shawnzhangyx/PePr",
+      "finding": "GitHub README describes PePr as a ChIP-Seq Peak-calling and Prioritization pipeline for replicated data, written in Python",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shawnzhangyx/PePr",
+      "finding": "Citation 'Zhang Y, Lin YH, Johnson TD, Rozek LS, Sartor MA. PePr: A peak-calling prioritization pipeline... Bioinformatics 2014' lists Maureen A. Sartor as senior author, matching the author of record A",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "Record A: 'Analysis pipeline for ChIP-Seq experiments with biological replicates, written and available as python scripts'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B labels/description",
+      "finding": "Record B: 'Peak-calling and Prioritization pipeline for replicated ChIP-Seq data', distributed via GitHub, PyPI and bioconda",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools homepage link (sartorlab.ccmb.med.umich.edu/node/6) is dead and could not be inspected directly; identity is inferred from the matching name, description, and shared senior author Maureen A. Sartor."
+  ],
+  "criterion": 2,
+  "seconds": 23.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://sartorlab.ccmb.med.umich.edu/node/6",
+      "loaded": true,
+      "final": "https://sartorlab.ccmb.med.umich.edu/node/6",
+      "status": 404
+    },
+    {
+      "requested": "http://sartorlab.ccmb.med.umich.edu/node/6",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/shawnzhangyx/PePr",
+      "loaded": true,
+      "final": "https://github.com/shawnzhangyx/PePr",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "final": "https://github.com/shawnzhangyx/PePr/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://sartorlab.ccmb.med.umich.edu/node/6",
+      "final": "https://sartorlab.ccmb.med.umich.edu/node/6",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/shawnzhangyx/PePr",
+      "final": "https://github.com/shawnzhangyx/PePr",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12290,
+    "output_tokens": 1077
+  }
+}

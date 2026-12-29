@@ -1,0 +1,75 @@
+{
+  "pair_id": "rvtests/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (http://zhanxw.github.io/rvtests/) is the documentation site for the exact GitHub repository in record B (https://github.com/zhanxw/rvtests) — the site itself links to \"View project on GitHub\" and its content, name, description, and citation (Zhan et al., RVTESTS, Bioinformatics 2016) are identical to the repository's README. Both records describe the same rvtests rare variant association analysis software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://zhanxw.github.io/rvtests/",
+      "finding": "Record A's website is the project site for rvtests on GitHub; its README content, title 'Rvtests', and description match record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zhanxw/rvtests",
+      "finding": "The GitHub repository referenced by record B (repo owner zhanxw, README describes Rvtests, rare variant tests for genetic association analysis, citation Zhan/Hu/Li/Abecasis/Liu Bioinformatics 2016).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://zhanxw.github.io/rvtests/#introduction",
+      "finding": "Identical introduction text ('flexible software package for genetic association analysis... unrelated individual and related (family-based) individuals, quantitative and binary outcomes') between A's documentation site and B's repo README, matching A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zhanxw/rvtests README",
+      "finding": "Citation authors (Xiaowei Zhan, Goncalo R. Abecasis, Dajiang J. Liu) overlap with the author emails listed in record A (zhanxw@umich.edu, goncalo@umich.edu, dajiang.liu@outlook.com), and repo owner align with record B's author 'zhanxw'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://zhanxw.github.io/rvtests/",
+      "loaded": true,
+      "final": "http://zhanxw.github.io/rvtests/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/zhanxw/rvtests",
+      "loaded": true,
+      "final": "https://github.com/zhanxw/rvtests",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://zhanxw.github.io/rvtests/",
+      "final": "http://zhanxw.github.io/rvtests/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/zhanxw/rvtests",
+      "final": "https://github.com/zhanxw/rvtests",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17692,
+    "output_tokens": 687
+  }
+}

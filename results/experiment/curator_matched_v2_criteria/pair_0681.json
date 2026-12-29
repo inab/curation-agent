@@ -1,0 +1,78 @@
+{
+  "pair_id": "pecora/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PeCorA (Peptide Correlation Analysis), an R package for detecting discordant peptide quantities in shotgun proteomics, developed by the same team (Maria Dermit and Jesse Meyer) and referencing the same publication. The demar01/PeCorA repository is a Bioconductor-adapted copy of the same codebase shared with jessegmeyerlab/PeCorA, where both authors appear as contributors.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and Web field",
+      "finding": "Record A points to https://github.com/jessegmeyerlab/PeCorA, whose README describes PeCorA as an R package for detecting discordant peptide quantities in shotgun proteomics data, contacts Maria Dermit and Jesse Meyer, and cites preprint 10.1101/2020.08.21.261818.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web and Repository fields",
+      "finding": "Record B points to https://github.com/demar01/PeCorA, whose README describes the same package with the same functions (main function PeCorA fitting linear models), same contacts (Maria Dermit and Jesse Meyer), and the same underlying paper (ACS J. Proteome Res. 10.1021/acs.jproteome.0c00602, the published version of the preprint in record A).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jessegmeyerlab/PeCorA (contributors)",
+      "finding": "Maria Dermit (demar01) is a contributor of the jessegmeyerlab/PeCorA repository, with many 'Maria changes' commits, showing a shared codebase across both repositories.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/demar01/PeCorA",
+      "finding": "The demar01 repository has Bioconductor-style structure (vignettes, .github/workflows r.yml, DESCRIPTION with version), indicating it is the Bioconductor packaging of the same PeCorA code rather than an independent project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The licenses differ between the two records (Apache-2.0 in bio.tools vs GPL-2 in the Bioconductor record), but the Bioconductor version was prepared under Bioconductor's licensing conventions and does not indicate a distinct project."
+  ],
+  "criterion": 2,
+  "seconds": 16.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jessegmeyerlab/PeCorA",
+      "loaded": true,
+      "final": "https://github.com/jessegmeyerlab/PeCorA",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/demar01/PeCorA",
+      "loaded": true,
+      "final": "https://github.com/demar01/PeCorA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jessegmeyerlab/PeCorA",
+      "final": "https://github.com/jessegmeyerlab/PeCorA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/demar01/PeCorA",
+      "final": "https://github.com/demar01/PeCorA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10965,
+    "output_tokens": 783
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "pair_id": "phemd/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub repository (wschen/phemd, redirecting to KrishnaswamyLab/phemd) is a mirror of the Bioconductor phemd package described in record B: its commits merge with git.bioconductor.org:packages/phemd, and its README recommends installing via BiocManager::install(\"phemd\"). Both records also carry matching descriptions (\"Phenotypic Earth Mover's Distance,\" EMD-based comparison of single-cell samples producing a low-dimensional embedding).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web: https://github.com/wschen/phemd",
+      "finding": "The GitHub repo wschen/phemd hosts 'PhEMD - Phenotypic Earth Mover's Distances', with README text identical to record A's description, and recommends BiocManager::install(\"phemd\") for installation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/KrishnaswamyLab/phemd (redirect of wschen/phemd)",
+      "finding": "Commit history includes 'Merge branch 'master' of git.bioconductor.org:packages/phemd', showing the GitHub repo is synchronized with the Bioconductor package phemd named in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/phemd.html",
+      "finding": "Bioconductor package phemd (v1.18.0), authored/created by William S Chen (wschen, matching the GitHub handle wschen), is 'Phenotypic EMD for comparison of single-cell samples' with description matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions describe the same functionality: comparing multiple single-cell samples via EMD and generating a low-dimensional embedding (Phenotypic Earth Mover's Distance).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "A lists lab PIs Bodenmiller and Krishnaswamy (the Krishnaswamy Lab repo), while B lists William S Chen (wschen, the repo owner); these overlap rather than conflict, as the GitHub repo wschen/phemd is the developer-maintained mirror of the Bioconductor package authored by William S Chen in the Krishnaswamy Lab.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists lab PIs (Bodenmiller, Krishnaswamy) as authors while the Bioconductor package credits William S Chen as sole author/creator; the GitHub organization (KrishnaswamyLab) and the wschen handle connect these, but the exact authorship relationship was inferred from the repo provenance rather than an explicit statement."
+  ],
+  "seconds": 26.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/phemd",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/wschen/phemd",
+      "loaded": true,
+      "final": "https://github.com/KrishnaswamyLab/phemd",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/phemd.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/phemd.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/phemd",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/wschen/phemd",
+      "final": "https://github.com/KrishnaswamyLab/phemd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/phemd.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/phemd.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 30373,
+    "output_tokens": 1140
+  }
+}

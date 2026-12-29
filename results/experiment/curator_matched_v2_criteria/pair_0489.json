@@ -1,0 +1,78 @@
+{
+  "pair_id": "libgenome/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe libGenome, a C++ library for DNA/protein sequence manipulation, with identical descriptions. The SourceForge project is administered by \"koadman\" (Aaron Darling, University of Wisconsin-Madison lineage), and the bioconda package's homepage is Darling's mauve page — the same library distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records use the identical description text for libGenome: 'A C++ development library designed to make common operations on DNA and protein sequences easy...'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/libgenome",
+      "finding": "The SourceForge libGenome project is administered by user 'koadman' (Aaron Darling) and is a C++ bioinformatics library licensed GPLv2.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://darlinglab.org/mauve/mauve.html",
+      "finding": "The Darling lab site (Aaron Darling, 'koadman') hosts the mauve project and its associated tools, which is the bioconda libgenome recipe's homepage; libGenome is part of the mauve toolchain's supporting libraries.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit cross-reference (e.g. SourceForge pointing to bioconda or vice versa) was found; the link between them is inferred from the shared author (koadman/Aaron Darling), identical description and library purpose."
+  ],
+  "criterion": 2,
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://libgenome.sourceforge.io/",
+      "loaded": true,
+      "final": "https://libgenome.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://libgenome.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/libgenome/",
+      "status": 200
+    },
+    {
+      "requested": "https://darlinglab.org/mauve/mauve.html",
+      "loaded": true,
+      "final": "https://darlinglab.org/mauve/mauve.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://libgenome.sourceforge.io/",
+      "final": "https://libgenome.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://darlinglab.org/mauve/mauve.html",
+      "final": "https://darlinglab.org/mauve/mauve.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7506,
+    "output_tokens": 670
+  }
+}

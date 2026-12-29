@@ -1,0 +1,77 @@
+{
+  "pair_id": "corna/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records describe entirely different software packages that merely share the name \"corna\": A is an R package for testing gene lists for microRNA regulation, while B is a Python package performing natural abundance correction on mass spectrometry metabolite intensities. Both descriptions are confirmed by their respective websites (corna.sourceforge.net and github.com/raaisakuk/NA_Correction), which show no overlap in functionality, language, authors, or hosting.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://corna.sourceforge.net/",
+      "finding": "CORNA is an R package by Xikun Wu and Michael Watson (Institute for Animal Health) for testing gene lists for regulation by microRNAs, distributed via SourceForge. Confirms record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/raaisakuk/NA_Correction",
+      "finding": "The NA_Correction repository is a Python 2.7 package that performs Natural Abundance Correction on mass spectrometry metabolite intensities, with a 'corna' source directory, maintained by raaisa. Confirms record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description fields",
+      "finding": "A's description (R, microarray/miRNA target analysis) and B's description (Python, mass spectrometry natural abundance correction) describe disjoint functionality and different programming languages, with different hosts (SourceForge vs GitHub) and no shared authors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Only the name 'corna' is shared between the two records; no relationship between the two projects exists beyond that."
+  ],
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/raaisakuk/NA_Correction",
+      "loaded": true,
+      "final": "https://github.com/raaisakuk/NA_Correction",
+      "status": 200
+    },
+    {
+      "requested": "http://corna.sourceforge.net/",
+      "loaded": true,
+      "final": "http://corna.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://corna.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://corna.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/raaisakuk/NA_Correction",
+      "final": "https://github.com/raaisakuk/NA_Correction",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://corna.sourceforge.net/",
+      "final": "http://corna.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6059,
+    "output_tokens": 563
+  }
+}

@@ -32,7 +32,7 @@ def load(folder):
     def read(name):
         return pd.read_csv(folder / name, keep_default_na=False)
     pairs = read("pairs.csv")
-    for col in ("tuning", "missing_link", "galaxy", "flagged"):
+    for col in ("tuning", "missing_link", "galaxy", "flagged", "reviewed"):
         pairs[col] = pairs[col].astype(str) == "True"
     return pairs, read("round3_labels.csv"), read("agent_verdicts.csv")
 
@@ -151,8 +151,10 @@ def subgroups(d, info):
         for value in sorted(key.unique()):
             g = key == value
             diff, same = g & (d["final_label"] == "Different"), g & (d["final_label"] == "Same")
-            out[name][value] = {
-                "correct": st.share(right[g].sum(), g.sum()),
+            out[name][value] = {"correct": st.share(right[g].sum(), g.sum())}
+            if name == "criterion":   # the criterion fixes the verdict, so error rates by label say nothing
+                continue
+            out[name][value] |= {
                 "false_same": st.share((d["verdict"][diff] == "Same").sum(), diff.sum()),
                 "false_different": st.share((d["verdict"][same] == "Different").sum(), same.sum())}
     return out
@@ -161,6 +163,13 @@ def subgroups(d, info):
 def distribution(d, verdict):
     v = d["pair_uid"].map(verdict)
     return {"n": len(d), **{k: st.share((v == k).sum(), len(d)) for k in st.VERDICTS}}
+
+
+def confidence_by_label(pairs, info):
+    """Exploratory, added after scoring: how sure the main run is where people were not."""
+    d = pairs.merge(info[info["run"] == MAIN], on="pair_uid")
+    key = d["final_label"].replace("", "Unresolved")
+    return {k: st.share((g["confidence"] == "High").sum(), len(g)) for k, g in d.groupby(key)}
 
 
 def analyse(pairs, r3, info, n_boot):
@@ -187,7 +196,14 @@ def analyse(pairs, r3, info, n_boot):
         "unclear_pairs": {run: distribution(labelled[labelled["final_label"] == "Unclear"], verdicts[run])
                           for run in RUNS},
         "unresolved_pairs": {run: distribution(unresolved, verdicts[run]) for run in RUNS},
+        "high_confidence_by_label": confidence_by_label(pairs, info),
         "sensitivity": {
+            # Added after scoring: see the change log in ANALYSIS_PLAN.md.
+            "without_reviewed_pairs": {
+                "n_removed": int(pairs["reviewed"].sum()),
+                "accuracy": accuracy(labelled[~labelled["reviewed"]].reset_index(drop=True), main, n_boot),
+                "round3": round3(pairs, r3[~r3["pair_uid"].isin(pairs.loc[pairs["reviewed"], "pair_uid"])],
+                                 main, n_boot)["three_label"]},
             "without_ignore_bucket": accuracy(unflagged, main, n_boot),
             "labels_before_round3": accuracy(earlier, main, n_boot, "label_before_round3")},
         "bootstrap": {"n": n_boot, "seed": st.SEED},
@@ -209,10 +225,10 @@ def dec(e):
 
 
 def frac(s):
-    return "" if not s["n"] else f"{100 * s['share']:.1f} ({100 * s['ci95'][0]:.1f}, {100 * s['ci95'][1]:.1f})"
+    return "" if not s or not s["n"] else f"{100 * s['share']:.1f} ({100 * s['ci95'][0]:.1f}, {100 * s['ci95'][1]:.1f})"
 
 
-NAMES = {"criteria": "Agent, criteria prompt", "original": "Agent, original prompt",
+NAMES = {"criteria": "Agent, with guide", "original": "Agent, without guide",
          "always_same": "Always Same", "shared_url": "Shared URL"}
 
 
@@ -244,7 +260,8 @@ def tables(r):
         ("No verdict", lambda k: p["cost"][k]["verdicts"]["No verdict"]))]
     yield "prompts", "The two prompts on the same labelled pairs.", pd.DataFrame(rows)
     rows = [{"Group": g, "Value": v, "Pairs": x["correct"]["n"], "Correct (%)": frac(x["correct"]),
-             "False Same (%)": frac(x["false_same"]), "False Different (%)": frac(x["false_different"])}
+             "False Same (%)": frac(x.get("false_same")),
+             "False Different (%)": frac(x.get("false_different"))}
             for g, values in r["subgroups"].items() for v, x in values.items()]
     yield "subgroups", "Main run by group, with Wilson intervals.", pd.DataFrame(rows)
 

@@ -1,0 +1,53 @@
+{
+  "pair_id": "seuratintegrate/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "unclear",
+  "confidence": "low",
+  "why": "Record A is clearly the cbib/Seurat-Integrate R package, but record B (a Galaxy metadata entry \"seurat_integrate\") contains no description, repository link or other field connecting it to the cbib project; the name similarity alone is not enough to establish identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cbib/Seurat-Integrate/",
+      "finding": "A's linked repository is SeuratIntegrate, an R package extending Seurat integration methods with benchmarking toolkit, MIT licensed, published by CBiB (Specque et al. 2025).",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B name/labels",
+      "finding": "Record B only provides the name seurat_integrate, a version string 5.0+galaxy0 and the label 'Seurat Integrate', with no URL, author or description.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B has no repository, homepage, author or publication fields that would allow connecting it to the cbib/Seurat-Integrate project.",
+    "No permitted links were available for record B to inspect the Galaxy tool wrapper's provenance."
+  ],
+  "criterion": null,
+  "seconds": 22.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cbib/Seurat-Integrate/",
+      "loaded": true,
+      "final": "https://github.com/cbib/Seurat-Integrate/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cbib/Seurat-Integrate/",
+      "final": "https://github.com/cbib/Seurat-Integrate/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9521,
+    "output_tokens": 1129
+  }
+}

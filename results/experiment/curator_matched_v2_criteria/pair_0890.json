@@ -1,0 +1,86 @@
+{
+  "pair_id": "seq2hla/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe seq2HLA, Sebastian Boegel's HLA-typing-from-RNA-seq tool (TRON / University Medical Center Mainz). The GitHub repo's README names Sebastian Boegel (boegels@uni-mainz.de) as author with the identical description and citation of Boegel et al. 2013, matching record A, so the tool is simply hosted in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/TRON-Bioinformatics/seq2HLA",
+      "finding": "README states: seq2HLA - HLA typing from RNA-Seq sequence reads, author Sebastian Boegel 2012-2014, TRON / University Medical Center Mainz, contact boegels@uni-mainz.de — matching record A's author and contact.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/TRON-Bioinformatics/seq2HLA",
+      "finding": "The GitHub description ('takes standard RNA-Seq sequence reads in fastq format as input, uses a bowtie index comprising all HLA alleles and outputs the most likely HLA class I and class II genotypes, a p-value for each call, and the expression of each class') is nearly verbatim the description in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A author field",
+      "finding": "Record A lists Sebastian Boegel (boegels@uni-mainz.de), the same author credited in the GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/TRON-Bioinformatics/seq2HLA",
+      "finding": "README cites Boegel et al. 2013 'HLA typing from RNA-Seq sequence reads' (Genome Med), the Seq2HLA publication.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository (record A's web link) is no longer accessible, so the connection between the two records relies on author, contact, description and publication matching rather than a direct repository redirect."
+  ],
+  "criterion": 2,
+  "seconds": 15.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/sebastian_boegel/seq2hla",
+      "loaded": true,
+      "final": "https://bitbucket.org/sebastian_boegel/seq2hla",
+      "status": 404
+    },
+    {
+      "requested": "https://bitbucket.org/sebastian_boegel/seq2hla",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/TRON-Bioinformatics/seq2HLA",
+      "loaded": true,
+      "final": "https://github.com/TRON-Bioinformatics/seq2HLA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/sebastian_boegel/seq2hla",
+      "final": "https://bitbucket.org/sebastian_boegel/seq2hla",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/TRON-Bioinformatics/seq2HLA",
+      "final": "https://github.com/TRON-Bioinformatics/seq2HLA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8658,
+    "output_tokens": 756
+  }
+}

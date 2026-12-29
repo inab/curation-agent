@@ -1,0 +1,48 @@
+{
+  "pair_id": "proteomiqonlabeledproteinquantification/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy wrapper for the same ProteomIQon LabeledProteinQuantification tool distributed via Bioconda in record A: the name matches (modulo hyphen/underscore), the description matches the peptide-to-protein aggregation purpose, and B links to the same GitHub repository (CSBiology/ProteomIQon) and NuGet package that A references.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name fields",
+      "finding": "Both records use the name proteomiqon labeledproteinquantification, differing only in separator (hyphen vs underscore).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B links",
+      "finding": "Both records point to https://github.com/CSBiology/ProteomIQon and the ProteomIQon documentation site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description vs B description",
+      "finding": "A's detailed description (aggregation of differently labeled peptides to protein-level quantification) matches B's summary 'Estimates protein abundances using quantified peptide ions'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B version fields",
+      "finding": "Versions differ (0.0.1 vs 0.0.3), but version differences alone do not indicate different software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy tool record B contains minimal metadata; the identification rests on the shared name, matching description, and common repository links."
+  ],
+  "criterion": 2,
+  "seconds": 10.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2313,
+    "output_tokens": 598
+  }
+}

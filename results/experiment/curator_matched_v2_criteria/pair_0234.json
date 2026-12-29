@@ -1,0 +1,62 @@
+{
+  "pair_id": "degannotate/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"deg_annotate\", the same Galaxy tool that appends annotation from GTF/GFF to DESeq2/DEXSeq differential expression outputs, and record A's repository URL points to the tools-iuc Galaxy tool directory that record B's toolshed metadata describes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.web",
+      "finding": "Record A lists https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate as its repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description / B.description",
+      "finding": "Both descriptions state the tool appends DESeq2/DEXSeq output tables with annotation (gene symbols, biotypes, positions) from a GTF/GFF file.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "finding": "The GitHub directory contains deg_annotate.py and deg_annotate.xml, the Galaxy tool wrapper files matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.name",
+      "finding": "Record B (galaxy_metadata, toolshed) uses the identical tool name deg_annotate.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "final": "https://github.com/galaxyproject/tools-iuc/tree/main/tools/deg_annotate",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5297,
+    "output_tokens": 480
+  }
+}

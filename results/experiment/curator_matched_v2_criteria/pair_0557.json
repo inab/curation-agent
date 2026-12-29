@@ -1,0 +1,71 @@
+{
+  "pair_id": "metilene/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe metilene, the differential DNA methylation / DMR detection tool from the University of Leipzig (bioinformatics group), packaged for Bioconda and wrapped for Galaxy by the rnateam Tool Shed; the version difference (0.2.6.1 vs 0.2.8) is just a version of the same codebase, and the Bioconda version history includes 0.2.6.x.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and homepage",
+      "finding": "metilene: fast and sensitive detection of differential DNA methylation, hosted at bioinf.uni-leipzig.de/Software/metilene",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Galaxy wrapper for metilene: calling differentially methylated regions from bisulfite sequencing data, toolshed repo rnateam/metilene, version 0.2.6.1",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metilene/README.html",
+      "finding": "Bioconda metilene package include versions 0.2.6-2 through 0.2.9-0, showing the same version lineage as the Galaxy wrapper's 0.2.6.1",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy Tool Shed page for the rnateam/metilene wrapper could not be opened directly, so its exact upstream link was not independently verified"
+  ],
+  "criterion": 2,
+  "seconds": 19.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/metilene/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/metilene/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/metilene/README.html",
+      "final": "https://bioconda.github.io/recipes/metilene/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools%2Ftoolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fmetilene%2Fmetilene%2F0.2.6.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools/toolshed.g2.bx.psu.edu/repos/rnateam/metilene/metilene/0.2.6.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools/toolshed.g2.bx.psu.edu/repos/rnateam/metilene/metilene/0.2.6.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 4,
+    "input_tokens": 14966,
+    "output_tokens": 997
+  }
+}

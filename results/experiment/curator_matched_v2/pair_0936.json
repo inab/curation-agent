@@ -1,0 +1,75 @@
+{
+  "pair_id": "soapdenovo2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify SOAPdenovo2 by Ruibang Luo (aquaskyline). The bioconda recipe for soapdenovo2 (record A) lists aquaskyline/SOAPdenovo2 as homepage and documentation, and its versions 2.40/2.42 correspond to B's r240/r242 release tags, so the same software connects the two records directly.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "finding": "Bioconda soapdenovo2 recipe lists its homepage and documentation as aquaskyline/SOAPdenovo2, linking record A's bioconda package to B's GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "finding": "Bioconda package versions 2.42-0, 2.40-2, 2.40-1, 2.40-0 match record B's version list r242, r241, r240 from the same GitHub project's releases.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aquaskyline/SOAPdenovo2",
+      "finding": "The GitHub repository describes SOAPdenovo2, a short-read de novo assembler, matching both records' descriptions ('novel short-read assembly method' / 'next generation sequencing reads de novo assembler').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "finding": "The bioconda recipe links to biotools: soapdenovo2 and doi 10.1093/bioinformatics/btv033, matching record B's biotools/GitHub provenance.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/aquaskyline/SOAPdenovo2",
+      "loaded": true,
+      "final": "https://github.com/aquaskyline/SOAPdenovo2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "final": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/aquaskyline/SOAPdenovo2",
+      "final": "https://github.com/aquaskyline/SOAPdenovo2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13573,
+    "output_tokens": 828
+  }
+}

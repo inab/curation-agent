@@ -1,0 +1,75 @@
+{
+  "pair_id": "wasabi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies Wasabi (wasabiapp.org), a browser-based environment for evolutionary sequence analysis and MSA visualization tied to the Loytynoja/PAGAN ecosystem, while record B (r-wasabi) is a distinct R package from COMBINE-lab that converts Sailfish/Salmon RNA-seq quantification output for sleuth. They share only the name \"wasabi\" and have different authors, functionality, and communities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://wasabiapp.org/about/",
+      "finding": "Wasabi (record A's project website) is a browser-based environment for evolutionary sequence analysis combining external analysis programs (PAGAN, PRANK) and visualization, per its Mol. Biol. Evol. article — a completely different purpose from record B.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/COMBINE-lab/wasabi",
+      "finding": "The COMBINE-lab wasabi repository (record B) is an R package that prepares Sailfish/Salmon output for downstream analysis (sleuth), with authors Rob Patro, Rory Kirchner, and contributors from the COMBINE-lab RNA-seq tool community — no overlap with the wasabiapp.org project or its authors.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is described as a tool for visualization and manipulation of rich MSAs and a graphical interface to command-line programs, whereas B's description is 'Prepare Sailfish and Salmon output for downstream analysis' — incompatible functionality.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A's contact is ari.loytynoja@helsinki.fi while B's authors are Rob Patro, Rory Kirchner, Richard Smith-Unna, etc. — disjoint author sets.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 32.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://wasabiapp.org/about/",
+      "loaded": true,
+      "final": "http://wasabiapp.org/about/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/COMBINE-lab/wasabi",
+      "loaded": true,
+      "final": "https://github.com/COMBINE-lab/wasabi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://wasabiapp.org/about/",
+      "final": "http://wasabiapp.org/about/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/COMBINE-lab/wasabi",
+      "final": "https://github.com/COMBINE-lab/wasabi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7382,
+    "output_tokens": 696
+  }
+}

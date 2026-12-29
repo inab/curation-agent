@@ -1,0 +1,98 @@
+{
+  "pair_id": "conifer/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is CoNIFER, a Python tool for detecting copy number variants (CNVs) from exome sequencing data (SourceForge, GPL, last updated 2012), while record B is Conifer by Ivarz, a C tool that calculates confidence scores from Kraken2 metagenomic classifier output (GitHub, BSD-2-Clause, distributed via Bioconda). These are entirely different tools that merely share the name \"conifer\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/conifer",
+      "finding": "CoNIFER is a Python CNV-calling tool for exome sequencing data, GPL license, last updated 2012, maintained by nkrumm99.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Ivarz/Conifer",
+      "finding": "Conifer (Ivarz) is a C program that calculates confidence scores from Kraken2 output, BSD-2-Clause license, author Ivars Silamiķelis.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A vs record B",
+      "finding": "The two records differ in purpose (CNV genotyping vs metagenomic read confidence scoring), implementation language, licenses, and authors, with no shared repository, homepage, or publication links.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 16.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/Ivarz/Conifer",
+      "loaded": true,
+      "final": "https://github.com/Ivarz/Conifer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/conifer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/conifer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/conifer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/conifer/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "final": "https://github.com/Ivarz/Conifer/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/Ivarz/Conifer",
+      "final": "https://github.com/Ivarz/Conifer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/conifer",
+      "final": "https://sourceforge.net/projects/conifer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12905,
+    "output_tokens": 597
+  }
+}

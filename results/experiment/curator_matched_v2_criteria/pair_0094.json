@@ -1,0 +1,84 @@
+{
+  "pair_id": "bioschemas/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe distinct projects: record A is the ELIXIR/Schema.org Bioschemas community effort (started November 2015) for web markup of life-science resources, while record B is an early SourceForge project (registered 2006, last updated 2013) developing XML schemas for biological data exchange via SOAP services by a different set of developers. They share only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioschemas.org/",
+      "finding": "Bioschemas is a community initiative started November 2015 that promotes Schema.org markup for life-science resources; it is an ELIXIR flagship policy with GitHub org Bioschemas.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioschemas",
+      "finding": "SourceForge project 'BioSchemas' registered 2006-04-10, last updated 2013-04-26, develops XML schemas for biological data exchange via SOAP web services; maintained by hampti, jankrueger, kai_loewenthal, pseibel.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "Record A describes Schema.org markup to improve findability of life sciences resources; no mention of XML/SOAP schemas.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description",
+      "finding": "Record B describes XML schemas for exchange of biological data through SOAP-based web services, a different technical approach and purpose.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The old http://www.bioschemas.org/ link could not be independently examined, but the descriptions, dates and developers already clearly distinguish the projects."
+  ],
+  "criterion": 1,
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioschemas.org/",
+      "loaded": true,
+      "final": "https://bioschemas.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioschemas",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/bioschemas",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioschemas",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioschemas/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioschemas.org/",
+      "final": "https://bioschemas.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/bioschemas",
+      "final": "https://sourceforge.net/projects/bioschemas",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8661,
+    "output_tokens": 599
+  }
+}

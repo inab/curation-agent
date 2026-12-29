@@ -1,0 +1,135 @@
+{
+  "pair_id": "strelka/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Illumina's Strelka small-variant caller: A is the bio.tools record for the somatic caller by Christopher T. Saunders, and B is the Strelka2 bioconda/GitHub distribution of the same project (the README states its somatic model \"improves on the original Strelka method\", i.e., v2 of the same software). The bioconda recipe itself cross-links to bio.tools:strelka, directly connecting the two records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/strelka/README.html",
+      "finding": "The bioconda recipe page for 'strelka' lists 'biotools: strelka' (https://bio.tools/strelka) as a link, cross-referencing record A's source and describing the same somatic/germline small-variant caller.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Illumina/strelka",
+      "finding": "The Illumina/strelka repository hosts 'Strelka2 Small Variant Caller' and states 'The somatic calling model improves on the original Strelka method', establishing Strelka2 as the version-2 successor of the Strelka software that record A describes.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Authors' vs Record B 'Authors'",
+      "finding": "Both records list Christopher T. Saunders (csaunders@illumina.com) as an author; ctsa is also a contributor to the Illumina/strelka repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Illumina/strelka/blob/v2.9.x/CHANGELOG.md",
+      "finding": "The changelog documents a continuous version 2.x history for the Strelka project within the Illumina/strelka repository, matching record B's version list and record A's somatic SNV/indel calling description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sites.google.com/site/strelkasomaticvariantcaller/",
+      "finding": "Record A's homepage (Strelka somatic variant caller by Chris Saunders) is the original Strelka project site; it could not be read (Google sign-in wall), so the site content itself could not be verified.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Strelka 1 homepage in record A (Google Sites) is behind a sign-in wall and could not be inspected.",
+    "Record A's documentation link points to CRISP (bansal-lab.github.io/software/crisp.html), which is an unrelated tool and appears to be erroneous metadata in record A.",
+    "Record A has no version, so whether it refers to Strelka v1 specifically or the project as a whole (which now ships as Strelka2) relies on the project-lineage inference."
+  ],
+  "seconds": 60.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sites.google.com/site/strelkasomaticvariantcaller/",
+      "loaded": true,
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/strelkasomaticvariantcaller/&followup=https://sites.google.com/site/strelkasomaticvariantcaller/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1560274630:1797920103058537",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Illumina/strelka",
+      "loaded": true,
+      "final": "https://github.com/Illumina/strelka",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Illumina/strelka/blob/main/CHANGELOG.md",
+      "loaded": true,
+      "final": "https://github.com/Illumina/strelka/blob/main/CHANGELOG.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Illumina/strelka/blob/main/CHANGELOG.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/Illumina/strelka/blob/v2.9.x/CHANGELOG.md",
+      "loaded": true,
+      "final": "https://github.com/Illumina/strelka/blob/v2.9.x/CHANGELOG.md",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/strelka/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/strelka/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sites.google.com/site/strelkasomaticvariantcaller/",
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/strelkasomaticvariantcaller/&followup=https://sites.google.com/site/strelkasomaticvariantcaller/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1560274630:1797920103058537",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Illumina/strelka",
+      "final": "https://github.com/Illumina/strelka",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Illumina/strelka/blob/main/CHANGELOG.md",
+      "final": "https://github.com/Illumina/strelka/blob/main/CHANGELOG.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/Illumina/strelka/blob/v2.9.x/CHANGELOG.md",
+      "final": "https://github.com/Illumina/strelka/blob/v2.9.x/CHANGELOG.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/strelka/README.html",
+      "final": "https://bioconda.github.io/recipes/strelka/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 51240,
+    "output_tokens": 3230
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "jvenn/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records concern a tool named jvenn for drawing/comparing Venn diagrams; the Galaxy toolshed record is a wrapper of the same jvenn web tool described in the bio.tools record. The A-record links are dead, so the match rests on the name and shared purpose.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "jvenn is a jQuery plug-in for comparing lists with Venn diagrams.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B labels and description",
+      "finding": "Galaxy tool named jvenn, described as '[JVenn]' with labels 'Venn diagram plotter' and 'Venn diagram'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioinfo.genotoul.fr/jvenn/",
+      "finding": "Link no longer resolves; no additional evidence available.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Both jvenn web links from record A are unavailable, so no direct confirmation of the tool's identity or its Galaxy wrapper was possible."
+  ],
+  "criterion": 2,
+  "seconds": 31.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://bioinfo.genotoul.fr/jvenn/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.genotoul.fr/jvenn/"
+    },
+    {
+      "requested": "http://bioinfo.genotoul.fr/jvenn/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://jvenn.toulouse.inra.fr/app/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://jvenn.toulouse.inra.fr/app/index.html"
+    },
+    {
+      "requested": "http://jvenn.toulouse.inra.fr/app/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioinfo.genotoul.fr/jvenn/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.genotoul.fr/jvenn/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://jvenn.toulouse.inra.fr/app/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://jvenn.toulouse.inra.fr/app/index.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3747,
+    "output_tokens": 447
+  }
+}

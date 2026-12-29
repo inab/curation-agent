@@ -1,0 +1,78 @@
+{
+  "pair_id": "hippo/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes HiPPO (High-throughput Population Profiler), a mass cytometry/CyTOF analysis tool hosted at hippopanda.org, while record B describes the Bioconductor HIPPO package (Heterogeneity-Induced Pre-Processing tOol) for scRNA-seq feature selection and clustering — different software sharing only a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and Web field",
+      "finding": "A is 'High-throughput Population Profiler' for reducing complexity of CyTOF mass cytometry data and mapping subpopulations to the PANDA database, hosted at hippopanda.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/HIPPO.html",
+      "finding": "Bioconductor HIPPO is titled 'Heterogeneity-Induced Pre-Processing tOol' for single-cell UMI scRNA-seq data, authored by Tae Kim and Mengjie Chen, with repository tk382/HIPPO — matching record B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/authors",
+      "finding": "B's authors (Tae Kim, Mengjie Chen, University of Chicago) and repositories (git.bioconductor.org, github.com/tk382/HIPPO) have no counterpart or link to record A's hippopanda.org tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (hippopanda.org/hippo.php) was inaccessible, so A's functionality could only be assessed from its biotools description; the descriptions are nonetheless clearly distinct (CyTOF mass cytometry vs scRNA-seq)."
+  ],
+  "seconds": 25.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/HIPPO.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/HIPPO.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.hippopanda.org/hippo.php",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.hippopanda.org/hippo.php"
+    },
+    {
+      "requested": "http://www.hippopanda.org/hippo.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/HIPPO.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/HIPPO.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.hippopanda.org/hippo.php",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.hippopanda.org/hippo.php",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7344,
+    "output_tokens": 680
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "pore/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is poRe, an R package by Mick Watson for visualizing and analyzing MinION nanopore sequencing data, hosted on SourceForge. Record B is porE by Kai Trepte and a tool for deterministic and systematic analysis of porosities hosted on GitHub. Despite the similar names, these are clearly unrelated projects with different purposes, authors, and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A is an R package for manipulating, organizing, summarising and visualizing MinION nanopore sequencing data, hosted on SourceForge (R_poRe project) with documentation at github.com/mw55309/poRe_docs",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "finding": "SourceForge page R_poRe, maintained by mw55309 (Mick Watson), described as 'An R package to enable visualisation of nanopore sequencing data'",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B is 'A Code for Deterministic and Systematic Analyses of Porosities' (porosity analysis), hosted at github.com/kaitrepte/porE by Kai Trepte et al.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B's GitHub README could not be opened, but the description and domain difference are decisive"
+  ],
+  "criterion": 1,
+  "seconds": 11.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "loaded": true,
+      "final": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/rpore/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/kaitrepte/porE/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/kaitrepte/porE/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/kaitrepte/porE/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "final": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/kaitrepte/porE/blob/main/README.md",
+      "final": "https://github.com/kaitrepte/porE/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5646,
+    "output_tokens": 542
+  }
+}

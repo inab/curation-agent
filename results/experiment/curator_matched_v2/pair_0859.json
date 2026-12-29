@@ -1,0 +1,90 @@
+{
+  "pair_id": "samscope/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"samscope,\" a lightweight SAM/BAM viewer; record A's SourceForge project page carries the exact same description text (\"A lightweight OpenGL based interactive SAM/BAM viewer... coverage, polarity, and minor allele frequencies... multiple windows\"), and record B's documentation link points to the same SourceForge project's wiki (https://sourceforge.net/projects/samscope/wiki/). The shared domain samscope.dna.bio.keio.ac.jp (A's web with /wiki/, B's web without) and matching AGPL license further corroborate.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/samscope",
+      "finding": "The live SourceForge page for samscope is 'A lightweight OpenGL SAM/BAM viewer' with summary text identical to record A's description, licensed under Affero GNU Public License (matching B's AGPL-3.0), and links to http://samscope.dna.bio.keio.ac.jp/wiki/ as its website — the same URL as record A's Web field.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Documentation field",
+      "finding": "Record B's documentation points to https://sourceforge.net/projects/samscope/wiki/, tying the bio.tools record to the same SourceForge project confirmed by record A's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions describe the same functionality: a lightweight SAM/BAM viewer with layered viewing of coverage, polarity, and allele frequency features, with synchronized/multiple-window comparison across files.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://samscope.dna.bio.keio.ac.jp/",
+      "finding": "The Keio project homepage is no longer accessible, so the project's own site cannot further confirm details.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The project website http://samscope.dna.bio.keio.ac.jp/ (and its /wiki/) is offline, so the primary homepage could not be inspected directly."
+  ],
+  "seconds": 25.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/samscope",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/samscope",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/samscope",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/samscope/",
+      "status": 200
+    },
+    {
+      "requested": "http://samscope.dna.bio.keio.ac.jp/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://samscope.dna.bio.keio.ac.jp/"
+    },
+    {
+      "requested": "http://samscope.dna.bio.keio.ac.jp/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/samscope",
+      "final": "https://sourceforge.net/projects/samscope",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://samscope.dna.bio.keio.ac.jp/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://samscope.dna.bio.keio.ac.jp/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6165,
+    "output_tokens": 732
+  }
+}

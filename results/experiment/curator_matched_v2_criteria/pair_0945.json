@@ -1,0 +1,42 @@
+{
+  "pair_id": "spark/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Apache Spark, the general-purpose big data analytics engine hosted at spark.apache.org, while record B is SPARK-X, a bioinformatics plug-in for spatial transcriptomics analysis from the xzhoulab/SPARK GitHub repository. Despite the shared \"spark\" name, their purposes, domains, web presences and authors are entirely different.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web",
+      "finding": "A is Apache Spark, a unified analytics engine for big data processing, hosted at http://spark.apache.org/",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/web",
+      "finding": "B is SPARK-X, a plug-in for SPARK for scalable spatial expression pattern detection in spatial transcriptomics, hosted at https://github.com/xzhoulab/SPARK",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B license/authors",
+      "finding": "B is GPL-3.0 licensed software by Shiquan Sun, Jiaqiang Zhu and Xiang Zhou, with no connection to Apache or the Spark project",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The description in record A contains an unrelated sentence about melanoma expression analysis with Big Data technologies, which appears to be a metadata artifact from the biotools record; this does not affect the verdict."
+  ],
+  "criterion": 1,
+  "seconds": 5.3,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2567,
+    "output_tokens": 368
+  }
+}

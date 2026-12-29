@@ -1,0 +1,78 @@
+{
+  "pair_id": "knot/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a tool for detecting knots in protein folds hosted at mathbio.nimr.mrc.ac.uk under GPL, while record B (natir/knot, knot-asm-analysis) is a Knowledge Network Overlap exTraction tool for long-read assemblies under MIT. They share only the name \"knot\" and are entirely unrelated tools with different purposes, authors, licenses, and homes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/homepage",
+      "finding": "knot: detection of knots in protein folds, hosted at mathbio.nimr.mrc.ac.uk, GPL license",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/repository",
+      "finding": "KNOT: Knowledge Network Overlap exTraction for fragmented long read assemblies, GitHub natir/knot, MIT license",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/knot/README.html",
+      "finding": "Bioconda recipe 'knot' confirms homepage mathbio.nimr.mrc.ac.uk and GPL, version 1.0.0",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/knot-asm-analysis/README.html",
+      "finding": "Bioconda recipe 'knot-asm-analysis' confirms homepage github.com/natir/knot and MIT license, with assembly-related dependencies (minimap2, yacrd, snakemake)",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The original homepage for record A (mathbio.nimr.mrc.ac.uk) could not be consulted, but the Bioconda recipe metadata already establishes the distinct identity of the two tools."
+  ],
+  "criterion": 1,
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/knot/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/knot/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/knot-asm-analysis/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/knot-asm-analysis/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/knot/README.html",
+      "final": "https://bioconda.github.io/recipes/knot/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/knot-asm-analysis/README.html",
+      "final": "https://bioconda.github.io/recipes/knot-asm-analysis/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7719,
+    "output_tokens": 672
+  }
+}

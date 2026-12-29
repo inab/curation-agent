@@ -1,0 +1,81 @@
+{
+  "pair_id": "atlasdb/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records describe entirely distinct software that happen to share similar names: A is the ATLAS molecular dynamics simulations database hosted at dsimb.inserm.fr by Gelly and Galochkina, while B is the \"Atlas Biological Database,\" a biological data warehouse on SourceForge associated with UBC (bioinformatics.ubc.ca/atlas) and last updated in 2013. No overlap in functionality, authors, hosting, or domain.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.dsimb.inserm.fr/ATLAS",
+      "finding": "ATLAS is a web database of standardized molecular dynamics simulations of protein structures, cited as Vander Meersche et al. 2024 (NAR), hosted at dsimb.inserm.fr (INSERM/Université Paris).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://atlasdb.sourceforge.io/",
+      "finding": "Atlas Biological Database is a beta-status biological data warehouse storing sequences, interactions, homology and annotations, maintained by SourceForge user 'jling', GPL v2, last updated 2013-04-18, with website bioinformatics.ubc.ca/atlas.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "Record A lists Jean-Christophe Gelly and Tatiana Galochkina (Université Paris/INSERM), which matches the ATLAS MD-simulations database authors, not the UBC/SourceForge atlasdb project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web",
+      "finding": "Record B explicitly describes a local biological data warehouse tied to bioinformatics.ubc.ca/atlas, with no connection to molecular dynamics simulations or the ATLAS website in record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.dsimb.inserm.fr/ATLAS",
+      "loaded": true,
+      "final": "https://www.dsimb.inserm.fr/ATLAS",
+      "status": 200
+    },
+    {
+      "requested": "https://atlasdb.sourceforge.io/",
+      "loaded": true,
+      "final": "https://atlasdb.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://atlasdb.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/atlasdb/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.dsimb.inserm.fr/ATLAS",
+      "final": "https://www.dsimb.inserm.fr/ATLAS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://atlasdb.sourceforge.io/",
+      "final": "https://atlasdb.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6160,
+    "output_tokens": 610
+  }
+}

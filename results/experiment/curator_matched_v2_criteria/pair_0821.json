@@ -1,0 +1,64 @@
+{
+  "pair_id": "riblast/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation points directly to the GitHub repository https://github.com/fukunagatsu/RIblast, which is exactly the repository referenced by record B. Both describe the same ultrafast RNA–RNA interaction prediction tool (RIblast) based on a seed-and-extension approach, with matching MIT license and shared author Tsukasa Fukunaga.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "A's documentation links (https://github.com/fukunagatsu/RIblast) is the same repository that B lists as its GitHub source.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fukunagatsu/RIblast",
+      "finding": "The repository README describes RIblast as 'ulfast RNA-RNA interaction prediction software based on seed-and-extension algorithm', matching both records' descriptions, with MIT license and author Tsukasa Fukunaga.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list Tsukasa Fukunaga as author; B also lists Iñaki Amatria Barral, who appears as a contributor in the repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B license fields",
+      "finding": "Both records state an MIT license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web link (https://funpopgen.github.io/veqtl-mapper/) appears unrelated to RIblast and may be a metadata error, but it does not affect the identity resolution."
+  ],
+  "criterion": 2,
+  "seconds": 10.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/fukunagatsu/RIblast",
+      "loaded": true,
+      "final": "https://github.com/fukunagatsu/RIblast",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fukunagatsu/RIblast",
+      "final": "https://github.com/fukunagatsu/RIblast",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10144,
+    "output_tokens": 554
+  }
+}

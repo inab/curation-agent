@@ -1,0 +1,91 @@
+{
+  "pair_id": "commet/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify Commet, Pierre Peterlongo's metagenomic read-set comparison tool (COmpare Multiple METagenomes): record A's website (colibread.inria.fr/software/commet) points to the GitHub repository pierrepeterlongo/commet, which is record B's repository, and the bioconda recipe for that package confirms the same tool, authors, and AGPL license. Record B's \"differentially methylated regions\" description appears to be erroneous scraped metadata, but the shared repository, authors, and matching version 24.7.14 (= \"Commet version 24/07/2014\" in the repo) decisively connect the two records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://colibread.inria.fr/software/commet/",
+      "finding": "The Commet page linked in record A (colibread) describes comparing and combining multiple metagenomic datasets and links directly to github.com/pierrepeterlongo/commet, which is record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pierrepeterlongo/commet",
+      "finding": "The repository listed in record B describes Commet for de novo comparisons of raw read sets, lists contributors Pierre Peterlongo, Nicolas Maillet, and Guillaume Collet (matching both records' authors lists), and contains commits labeled 'Commet version 24/07/2014', matching B's version 24.7.14.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/commet/README.html",
+      "finding": "The bioconda recipe for the 'commet' package in record B describes it as 'Comparing and combining multiple metagenomic datasets', links to colibread.inria.fr/software/commet and bio.tools:commet, and lists the AGPL license — all consistent with record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description field",
+      "finding": "B's description ('Detection of differentially methylated regions from bisulfite-seq mapping data') contradicts both records' other metadata, which identifies this as a metagenomic comparison tool; this appears to be erroneous scraped metadata rather than a genuine different-software signal.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B's methylation-related description could not be traced to its originating source (galaxy_metadata/toolshed), but every verifiable identifier (repository, authors, versions, bioconda recipe) points to the same Commet tool."
+  ],
+  "seconds": 37.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/commet/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/commet/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/pierrepeterlongo/commet",
+      "loaded": true,
+      "final": "https://github.com/pierrepeterlongo/commet",
+      "status": 200
+    },
+    {
+      "requested": "https://colibread.inria.fr/software/commet/",
+      "loaded": true,
+      "final": "https://colibread.inria.fr/software/commet/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/commet/README.html",
+      "final": "https://bioconda.github.io/recipes/commet/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/pierrepeterlongo/commet",
+      "final": "https://github.com/pierrepeterlongo/commet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://colibread.inria.fr/software/commet/",
+      "final": "https://colibread.inria.fr/software/commet/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 20039,
+    "output_tokens": 1654
+  }
+}

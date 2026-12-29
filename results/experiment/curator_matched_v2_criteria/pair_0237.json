@@ -1,0 +1,72 @@
+{
+  "pair_id": "denovogear/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (denovogear.weebly.com) describes \"DeNovoGear\" with exactly the same description text as the DeNovoGear project distributed via Bioconda and GitHub (denovogear/denovogear), and both point to the same Nature Methods publication (nmeth.2611) and the same tool for detecting de novo mutations in trios. The weebly page links to the project's download and the GitHub README cites the same publication, confirming they are the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://denovogear.weebly.com/",
+      "finding": "Weebly homepage describes DeNovoGear, a tool to detect denovo mutations in trios, phase them, and compare paired samples — matching record A's description and linking to the project's download page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/denovogear/denovogear",
+      "finding": "The DeNovoGear GitHub repository's README (cited by record B) describes the same tool: 'DeNovoGear - Estimating de novo mutations from related individuals and cells', citing Ramu et al. (2013) Nature Methods doi:10.1038/nmeth.2611, the same publication listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.description vs B.description",
+      "finding": "Both records carry essentially identical purpose descriptions ('a tool/program to detect denovo mutations/variants using sequencing data of related individuals').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The weebly homepage points to a SourceForge download rather than the GitHub repository, so the exact packaging lineage between the older Weebly/SourceForge distribution and the current GitHub releases could not be directly verified; however both describe the same DeNovoGear software."
+  ],
+  "criterion": 2,
+  "seconds": 17.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://denovogear.weebly.com/",
+      "loaded": true,
+      "final": "https://denovogear.weebly.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/denovogear/denovogear",
+      "loaded": true,
+      "final": "https://github.com/ultimatesource/denovogear",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://denovogear.weebly.com/",
+      "final": "https://denovogear.weebly.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/denovogear/denovogear",
+      "final": "https://github.com/ultimatesource/denovogear",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12810,
+    "output_tokens": 711
+  }
+}

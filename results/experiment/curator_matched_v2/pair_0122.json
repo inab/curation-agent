@@ -1,0 +1,47 @@
+{
+  "pair_id": "canvas/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes CanVaS, a Greek cancer patient genetic variation resource/database hosted at Demokritos, while record B describes Illumina's Canvas CNV calling software on GitHub/bioconda. Despite the shared name, functionality, authors, and hosting are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web URL",
+      "finding": "A is a Greek cancer patient genetic variation resource at ithaka.rrp.demokritos.gr",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and description",
+      "finding": "B is Illumina's Canvas CNV caller, hosted at github.com/Illumina/canvas and distributed via bioconda",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A's author is Despoina Kalfakakou (Demokritos); B's authors are Illumina staff (Roller, Saunders, Bean, etc.), with no overlap",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version list",
+      "finding": "B has many bioconda/GitHub release versions typical of a distributed software package, unlike A's resource with no version",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (ithaka.rrp.demokritos.gr) was not verified directly, but the record's own description is sufficient to distinguish the entities."
+  ],
+  "seconds": 6.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2268,
+    "output_tokens": 482
+  }
+}

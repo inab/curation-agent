@@ -1,0 +1,57 @@
+{
+  "pair_id": "sem/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records share only the acronym \"sem\". Record A identifies \"Symmetry Equivalent of Molecules\" (SEM), a web tool by K. Sekar at IISc for generating symmetrical 3D molecular structures; record B identifies \"Size-based Expectation Maximum\" (SEM), a Java nucleosome-calling package by Jianyu Yang. Their authors, functionality, distribution channels, and publications are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, description field",
+      "finding": "A is 'Symmetry Equivalent Molecules (SEM)', a web-based tool using RASMOL graphics to generate symmetrically equivalent 3D molecules, authored by K. Sekar (IISc), hosted at dicsoft2.physics.iisc.ernet.in/sem/",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, repository field",
+      "finding": "B points to github.com/YenLab/SEM, a Size-based Expectation Maximum (SEM) algorithm package with versions v1.0.0–v1.3.0, MIT license",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/YenLab/SEM",
+      "finding": "The GitHub repository confirms B is a Java nucleosome-calling package for characterizing nucleosome positions and subtypes from MNase-seq data, authored by Jianyu Yang, with an associated paper (doi:10.1101/gr.279138.124). This functionality, domain (genomics), and authorship do not overlap with A's molecular symmetry visualization tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A record's website (dicsoft2.physics.iisc.ernet.in/sem/) was not opened, but its distinct authors, functionality, and hosting are already sufficient to distinguish the records."
+  ],
+  "seconds": 108.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/YenLab/SEM",
+      "loaded": true,
+      "final": "https://github.com/YenLab/SEM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/YenLab/SEM",
+      "final": "https://github.com/YenLab/SEM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7524,
+    "output_tokens": 622
+  }
+}

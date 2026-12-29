@@ -1,0 +1,58 @@
+{
+  "pair_id": "biox/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes BioX, a workflow/component management system for local and remote services (RMI, CORBA, SOAP, BLAST workflows) hosted on SourceForge, while record B is a biological sequence compressor/analysis tool by TianMayCry9 on GitHub/Bioconda. They share only the name but have entirely different purposes, platforms, authors and codebases.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "BioX is a system for managing local/remote components (RMI, CORBA, SOAP) and composing workflows, hosted on SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "BioX is a 'universal biological sequence compressor' distributed via Bioconda and GitHub.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/TianMayCry9/BioX",
+      "finding": "The GitHub repository is a Python tool for FASTA/FASTQ compression and sequence analysis (KNN, phylogenetic trees), with a single author TianMayCry9/Tianxiang Xiao — no connection to workflow/service management.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page for the older BioX could not be opened directly here, but the record descriptions alone are decisive."
+  ],
+  "criterion": 1,
+  "seconds": 8.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/TianMayCry9/BioX",
+      "loaded": true,
+      "final": "https://github.com/TianMayCry9/BioX",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/TianMayCry9/BioX",
+      "final": "https://github.com/TianMayCry9/BioX",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8793,
+    "output_tokens": 409
+  }
+}

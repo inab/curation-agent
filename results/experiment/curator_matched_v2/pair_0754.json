@@ -1,0 +1,142 @@
+{
+  "pair_id": "proteomiqonlabeledproteinquantification/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify ProteomIQon's LabeledProteinQuantification tool: A is the bioconda distribution of the ProteomIQon.LabeledProteinQuantification .NET tool, and B is a Galaxy/toolshed entry whose normalized name (proteomiqon_labeledproteinquantification), label \"Proteomiqon LabeledProteinQuantification\", version 0.0.1 (matching a published bioconda/NuGet version), and description (\"Estimates protein abundances using quantified peptide ions\") all correspond to the same underlying tool. Different distribution channels and versions do not distinguish them.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/version",
+      "finding": "A is the bioconda package proteomiqon-labeledproteinquantification v0.0.3, which packages the ProteomIQon LabeledProteinQuantification .NET tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/labels",
+      "finding": "B is a Galaxy/toolshed entry named proteomiqon_labeledproteinquantification with label 'Proteomiqon LabeledProteinQuantification' and version 0.0.1.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html",
+      "finding": "Bioconda lists versions 0.0.1-0 through 0.0.5 of proteomiqon-labeledproteinquantification, so B's version 0.0.1 falls within the same tool's version history.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://csbiology.github.io/ProteomIQon/tools/labeled-protein-quantification/",
+      "finding": "The ProteomIQon documentation describes LabeledProteinQuantification as combining light/heavy peptide intensities to calculate per-protein-group ratios, matching B's description of estimating protein abundances from quantified peptide.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B provides no repository, website, or documentation URL, so the Galaxy toolshed wrapper itself could not be inspected to confirm it targets the ProteomIQon LabeledProteinQuantification tool.",
+    "No direct cross-reference (e.g., a toolshed page or Galaxy wrapper repository linking the ProteomIQon project) was retrievable with the permitted tools."
+  ],
+  "seconds": 43.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/tools/LabeledProteinQuantification.html",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/tools/LabeledProteinQuantification.html",
+      "status": 404
+    },
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/tools/LabeledProteinQuantification.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/tools/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/tools/",
+      "status": 200
+    },
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/tools/labeled-protein-quantification/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/tools/labeled-protein-quantification/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/CSBiology/ProteomIQon",
+      "loaded": true,
+      "final": "https://github.com/CSBiology/ProteomIQon",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/",
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html",
+      "final": "https://bioconda.github.io/recipes/proteomiqon-labeledproteinquantification/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/tools/LabeledProteinQuantification.html",
+      "final": "https://csbiology.github.io/ProteomIQon/tools/LabeledProteinQuantification.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/tools/",
+      "final": "https://csbiology.github.io/ProteomIQon/tools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/tools/labeled-protein-quantification/",
+      "final": "https://csbiology.github.io/ProteomIQon/tools/labeled-protein-quantification/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/CSBiology/ProteomIQon",
+      "final": "https://github.com/CSBiology/ProteomIQon",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 36314,
+    "output_tokens": 2077
+  }
+}

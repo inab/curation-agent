@@ -1,0 +1,126 @@
+{
+  "pair_id": "mlst/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the DTU CBS \"Center for Genomic Epidemiology\" MLST web service (cge.cbs.dtu.dk), authored by CBS/Mette Voldby Larsen, while record B identifies Torsten Seemann's mlst command-line tool (github.com/tseemann/mlst, bioconda), authored by Seemann et al. under GPL-2.0. The two records name different software products, authors, licenses, and distribution, and the retrieved GitHub page for B shows no link to the CGE service.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/authors fields",
+      "finding": "A identifies a web service at cge.cbs.dtu.dk/services/MLST/ with authors CBS and Mette Voldby Larsen (DTU), version 1.7.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/authors fields",
+      "finding": "B identifies github.com/tseemann/mlst with authors Tor Seemann et al., GPL-2.0 license, versions 1.0 through v2.32.x, distributed via bioconda/toolshed.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tseemann/mlst (README)",
+      "finding": "The retrieved README describes 'mlst - Scan contig files against PubMLST typing schemes' by Torsten Seemann, citing itself (not the CGE service) and containing no reference to cge.cbs.dtu.dk or the DTU service.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The CGE MLST service page (http://cge.cbs.dtu.dk/services/MLST/) and its instructions page were inaccessible, so A's project could only be characterized from its record metadata."
+  ],
+  "seconds": 33.0,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "http://cge.cbs.dtu.dk/services/MLST/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cge.cbs.dtu.dk/services/MLST/"
+    },
+    {
+      "requested": "http://cge.cbs.dtu.dk/services/MLST/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/tseemann/mlst",
+      "loaded": true,
+      "final": "https://github.com/tseemann/mlst",
+      "status": 200
+    },
+    {
+      "requested": "https://cge.cbs.dtu.dk//services/MLST/instructions.php",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://cge.cbs.dtu.dk//services/MLST/instructions.php"
+    },
+    {
+      "requested": "https://cge.cbs.dtu.dk//services/MLST/instructions.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cge.cbs.dtu.dk/services/MLST/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cge.cbs.dtu.dk/services/MLST/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "final": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/tseemann/mlst",
+      "final": "https://github.com/tseemann/mlst",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cge.cbs.dtu.dk//services/MLST/instructions.php",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://cge.cbs.dtu.dk//services/MLST/instructions.php",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://cge.cbs.dtu.dk/services/MLST/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 27121,
+    "output_tokens": 1379
+  }
+}

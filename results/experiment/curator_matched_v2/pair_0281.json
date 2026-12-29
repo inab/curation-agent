@@ -1,0 +1,69 @@
+{
+  "pair_id": "escher/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Escher web application for visualizing metabolic pathways (escher.github.io, opencobra/escher, PyPI Python package), while record B is the Bioconductor R package escheR by Boyi Guo et al. for visualizing single-cell and spatially-resolved genomics data — entirely distinct projects that share only a similar name and MIT license.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://escher.github.io/",
+      "finding": "A's project website describes Escher as a web-based tool for building and sharing visualizations of biological (metabolic) pathways, hosted at github.com/opencobra/escher, with a Python interface, cited publication doi:10.1371/journal.pcbi.1004321.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/escheR.html",
+      "finding": "B's Bioconductor page describes escheR as an R package (Depends: R/ggplot2) for multi-dimensional visualization of spatially-resolved transcriptomics and single-cell data, authored by Boyi Guo, Stephanie C. Hicks, and Erik D. Nelson, repository github.com/boyiguo1/escheR, citation doi:10.1093/bioadv/vbad179.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/download fields",
+      "finding": "A points to escher.github.io and a PyPI tarball of the Python 'escher' package, whereas B points to Bioconductor and boyiguo1/escheR — no repository, author, or distribution overlap between the two records.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://escher.github.io/",
+      "loaded": true,
+      "final": "https://escher.github.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/escheR.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/escheR.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://escher.github.io/",
+      "final": "https://escher.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/escheR.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/escheR.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10255,
+    "output_tokens": 671
+  }
+}

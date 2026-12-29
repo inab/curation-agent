@@ -1,0 +1,84 @@
+{
+  "pair_id": "sailfish/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy tool is an explicit wrapper of the Sailfish RNA-seq transcript quantification tool: its help page links directly to the bio.tools sailfish record, cites the Patro/Mount/Kingsford 2014 Sailfish paper, and declares a sailfish 0.10.1 dependency — the same alignment-free isoform/transcript quantification tool described in record A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "finding": "The Galaxy Sailfish tool's 'External Links' section links to bio.tools: sailfish (https://bio.tools/sailfish) and OpenEBench, and cites Patro, Mount & Kingsford 2014 (doi:10.1038/nbt.2862)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "finding": "Tool help describes Sailfish as a transcript quantification tool for RNA-seq using a k-mer index, matching record A's description; requirements list sailfish version 0.10.1",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records describe Sailfish for RNA-seq isoform/transcript quantification with the same name and matching purpose",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage link (www.cs.cmu.edu/~ckingsf/software/sailfish/) returned no content and could not be inspected"
+  ],
+  "criterion": 2,
+  "seconds": 16.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at http://www.cs.cmu.edu/~ckingsf/software/sailfish/"
+    },
+    {
+      "requested": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_EMPTY_RESPONSE at http://www.cs.cmu.edu/~ckingsf/software/sailfish/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Fsailfish%2Fsailfish%2F0.10.1.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11140,
+    "output_tokens": 798
+  }
+}

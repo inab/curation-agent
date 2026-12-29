@@ -1,0 +1,59 @@
+{
+  "pair_id": "fseq/cmd__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe F-Seq, the feature density estimator for high-throughput sequence tags from the Furey Lab (UNC), with versions numbers differing only trivially (1.84 bioconda vs 1.85 galaxy), which indicates the same tool distributed via different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "fseq packaged in Bioconda, described as 'F-Seq: A feature density estimator for high-throughput sequence tags', version 1.84, with the Furey Lab homepage as its web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Galaxy toolshed record named fseq, described as 'A Feature Density Estimator for High-Throughput Sequence Tags', F-Seq version 1.85.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fseq/README.html",
+      "finding": "The Bioconda fseq recipe page confirms the package is F-Seq with homepage http://fureylab.web.unc.edu/software/fseq/ and GPL >=3, matching record A's metadata.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record provides no explicit repository or homepage link, so identity rests on matching name, description and adjacent version numbers.",
+    "The Furey Lab homepage is likely dead and was not independently verified."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/fseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fseq/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/fseq/README.html",
+      "final": "https://bioconda.github.io/recipes/fseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5310,
+    "output_tokens": 616
+  }
+}

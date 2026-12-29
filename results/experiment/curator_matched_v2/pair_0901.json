@@ -1,0 +1,93 @@
+{
+  "pair_id": "sfscode/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SFS_CODE by Ryan Hernandez: A's website http://sfscode.sourceforge.net/ resolves to the same SourceForge project (sfscode) and homepage as B's web/download links, and both descriptions match the verified project description (\"forward population genetic simulations under a general Wright-Fisher model with arbitrary demographic, selective, and mutational effects\").",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web/Repository fields",
+      "finding": "A lists http://sfscode.sourceforge.net/ and https://sourceforge.net/projects/sfscode, the same SourceForge project linked by B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Download/Documentation fields",
+      "finding": "B links to http://sfscode.sourceforge.net/SFS_CODE/index/index.html and sourceforge.net/projects/sfscode downloads, i.e., the same project site as A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/sfscode",
+      "finding": "The SourceForge project summary matches both records' descriptions verbatim ('SFS_CODE (Selection on Finite Sites under COmplex Demographic Events) performs forward population genetic simulations...'), maintained by ryan_hernandez.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sfscode.sourceforge.net/",
+      "finding": "The project homepage confirms development by Ryan Hernandez (ryan.hernandez@ucsf.edu), matching B's author field, and describes the same functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 52.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sfscode.sourceforge.net/",
+      "loaded": true,
+      "final": "https://sfscode.sourceforge.net/SFS_CODE/index/index.html",
+      "status": 200
+    },
+    {
+      "requested": "http://sfscode.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sfscode.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sfscode.sourceforge.net/SFS_CODE/index/index.html",
+      "method": "plain_http",
+      "final": "https://sfscode.sourceforge.net/SFS_CODE/index/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/sfscode",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/sfscode",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/sfscode",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/sfscode/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sfscode.sourceforge.net/",
+      "final": "https://sfscode.sourceforge.net/SFS_CODE/index/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/sfscode",
+      "final": "https://sourceforge.net/projects/sfscode",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7499,
+    "output_tokens": 507
+  }
+}

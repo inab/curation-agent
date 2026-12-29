@@ -1,0 +1,103 @@
+{
+  "pair_id": "gentle/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"gentle-m\" (GENtle) by magnus_manske, and record B is the same GENtle software distributed via Bioconda from the GitHub repository GENtle-persons/gentle-m. The GitHub repository shares the \"gentle-m\" project name, is co-developed by the same author Magnus Manske, links to the original GENtle home page (gentle.magnusmanske.de), and carries the same description, GPLv2 license, and CVS-era history of the SourceForge project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gentle-m",
+      "finding": "SourceForge project 'gentle-m' is titled GENtle, authored by magnus_manske, described as 'a free multipurpose tool for genetics and biochemistry... DNA and amino acid sequences, PCR, restriction, ligation, sequence annotation', GPLv2, C++.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GENtle-persons/gentle-m",
+      "finding": "GitHub repository gentle-m contains GENtle source with contributor magnusmanske (Magnus Manske) and smoe (Steffen Möller); README describes GENtle's identical feature set (DNA/amino acid editing, plasmid maps, restriction/ligation, alignments, PCR) and links to GENtle home page http://gentle.magnusmanske.de/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/repo fields",
+      "finding": "Record B's web/repo fields point to gentle.magnusmanske.de and github.com/GENtle-persons/gentle-m, with labels GENtle/gentle-m/gentle and matching description to the SourceForge summary.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gentle/README.html",
+      "finding": "Bioconda recipe 'gentle' (versions 1.9.4, 1.9.5.alpha1 per record B) has homepage github.com/GENtle-persons/gentle-m and links to bio.tools/gentle, confirming record B identifies that repository's software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GENtle-persons/gentle-m (commit history)",
+      "finding": "Repository history includes CVS-era artifacts (.cvsignore) and commits such as 'Importing version 1.9.4 as found in Debian', indicating the repository continues the original GENtle code lineage rather than a new project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page does not explicitly link to the GitHub repository, and http://gentle-m.sourceforge.net/ was not retrieved directly; the connection rests on shared name (gentle-m), author (Magnus Manske), identical descriptions, license, and project history."
+  ],
+  "seconds": 34.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gentle-m",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gentle-m",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gentle-m",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gentle-m/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/GENtle-persons/gentle-m",
+      "loaded": true,
+      "final": "https://github.com/GENtle-persons/gentle-m",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/gentle/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gentle/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gentle-m",
+      "final": "https://sourceforge.net/projects/gentle-m",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/GENtle-persons/gentle-m",
+      "final": "https://github.com/GENtle-persons/gentle-m",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/gentle/README.html",
+      "final": "https://bioconda.github.io/recipes/gentle/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 26613,
+    "output_tokens": 1305
+  }
+}

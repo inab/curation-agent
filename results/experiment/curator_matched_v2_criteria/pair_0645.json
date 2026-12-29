@@ -1,0 +1,170 @@
+{
+  "pair_id": "ontocat/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"ontoCAT\", an API for uniform access to ontologies in local OWL/OBO files and online repositories, and share a developer (Natalja Kurbatova / \"nata_courby\" appears among the SourceForge project admins). The Bioconductor R distribution and the SourceForge Java distribution are the same OntoCAT project delivered through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "SourceForge record describes a common API to query ontology resources in local OWL/OBO files and public repositories (BioPortal, OLS) with a uniform interface.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Bioconductor record describes a simple interface to ontologies in standard formats stored locally or online — same purpose as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ontocat",
+      "finding": "SourceForge project 'Ontology Common API Tasks (OntoCAT)' is a Java project whose admins include nata_courby, matching record B's author Natalja Kurbatova (EBI).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/ontoCAT",
+      "finding": "Bioconductor removed-packages archive lists ontoCAT as removed in Bioconductor 3.8, confirming the package existed but its landing page no longer resolves.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link http://www.ontocat.org/",
+      "finding": "The OntoCAT project website is listed in both records' context and is the shared homepage of the project distributed via SourceForge and Bioconductor.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor landing page for ontoCAT and the ontocat.org website are unavailable, so the documentation linking the R package to the SourceForge Java project could not be inspected directly.",
+    "The git.bioconductor.org repository URL returns an error, so the package source could not be examined."
+  ],
+  "criterion": 2,
+  "seconds": 60.8,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "status": 404
+    },
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ontocat",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ontocat",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ontocat",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ontocat/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/ontoCAT",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/ontoCAT",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/ontoCAT",
+      "status": 200
+    },
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "status": 404
+    },
+    {
+      "requested": "http://www.ontocat.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ontocat.org/"
+    },
+    {
+      "requested": "http://www.ontocat.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/ontocat",
+      "final": "https://sourceforge.net/projects/ontocat",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/ontoCAT",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/ontoCAT",
+      "final": "https://git.bioconductor.org/packages/ontoCAT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/ontoCAT.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.ontocat.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ontocat.org/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bioconductor.org/packages/3.7/bioc/html/ontoCAT.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 7,
+    "tool_calls": 7,
+    "input_tokens": 76308,
+    "output_tokens": 2666
+  }
+}

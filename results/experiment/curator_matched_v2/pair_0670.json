@@ -1,0 +1,99 @@
+{
+  "pair_id": "pasha/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (SourceForge project \"PASHA: Parallelized Short Read Assembly\") and Record B (bio.tools \"pasha\") describe the same software: both use identical description text, both point to the same SourceForge-hosted project site, and B's version 1.0.10 matches the latest release documented on the project homepage. The identity is directly documented through the shared website links and verbatim description.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and Record B description",
+      "finding": "The two descriptions match nearly verbatim: both describe a parallel short read assembler for large genomes using de Bruijn graphs exploiting shared-memory multi-core CPUs and distributed-memory compute clusters.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pasha.sourceforge.net/homepage.htm",
+      "finding": "The PASHA project homepage lists 'Latest source code (v1.0.10)', matching Record B's version 1.0.10, and links to the SourceForge project page (sourceforge.net/projects/pasha), which is Record A's repository/download link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pasha",
+      "finding": "The SourceForge project 'PASHA: Parallelized Short Read Assembly' has pasha.sourceforge.io as its official web site, the same URL cited by Record A's Web field; Record B's web link (pasha.sourceforge.net) is the same project's homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pasha.sourceforge.net/homepage.htm#citation",
+      "finding": "The homepage identifies the software as PASHA by Yongchao Liu et al. (BMC Bioinformatics 2011, 12:354), consistent with both records' descriptions of the published assembler.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/pasha",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/pasha",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pasha",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pasha/",
+      "status": 200
+    },
+    {
+      "requested": "https://pasha.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pasha.sourceforge.net/homepage.htm#latest",
+      "status": 200
+    },
+    {
+      "requested": "https://pasha.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://pasha.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://pasha.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://pasha.sourceforge.net/homepage.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://pasha.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://pasha.sourceforge.net/homepage.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/pasha",
+      "final": "https://sourceforge.net/projects/pasha",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://pasha.sourceforge.io/",
+      "final": "https://pasha.sourceforge.net/homepage.htm#latest",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8363,
+    "output_tokens": 592
+  }
+}

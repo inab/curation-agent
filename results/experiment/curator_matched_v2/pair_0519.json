@@ -1,0 +1,77 @@
+{
+  "pair_id": "mapsembler2/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify Mapsembler2, the targeted assembly software of version 2.2.4 by the Colib'read/INRIA project (Pierre Peterlongo). Record A is the Bioconda packaging of it, and record B is the Galaxy toolshed wrapper of the same upstream tool at base version 2.2.4 (+galaxy revision suffixes), with matching name, description, and base version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/version/description",
+      "finding": "mapsembler2, targeted assembly software, version 2.2.4, from Bioconda recipes with homepage https://colibread.inria.fr/software/mapsembler2/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/version/description",
+      "finding": "mapsembler2, described as targeted assembly software, versions 2.2.4+galaxy, i.e., Galaxy-packaged builds of the same 2.2.4 upstream release",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://colibread.inria.fr/software/mapsembler2/",
+      "finding": "Official project page confirms mapsembler2 is targeted assembly software and the last version is mapsembler2_2.2.4, matching both records' name, function, and base version",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mapsembler2/README.html",
+      "finding": "Bioconda package 'mapsembler2' lists versions 2.2.4-0 through 2.2.4-3 of the same tool, confirming record A's packaging channel corresponds to the upstream project",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no explicit upstream homepage or URL, so the link to the same upstream tool is inferred from matching name, description, and base version 2.2.4 rather than a documented cross-reference"
+  ],
+  "seconds": 16.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://colibread.inria.fr/software/mapsembler2/",
+      "loaded": true,
+      "final": "https://colibread.inria.fr/software/mapsembler2/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mapsembler2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mapsembler2/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://colibread.inria.fr/software/mapsembler2/",
+      "final": "https://colibread.inria.fr/software/mapsembler2/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mapsembler2/README.html",
+      "final": "https://bioconda.github.io/recipes/mapsembler2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6513,
+    "output_tokens": 739
+  }
+}

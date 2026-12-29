@@ -1,0 +1,112 @@
+{
+  "pair_id": "gmdr/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe GMDR, the generalized multifactor dimensionality reduction method for detecting gene-gene and gene-environment interactions. The SourceForge summary is the exact title of the GMDR method paper corresponding to bio.tools author Xiang-Yang Lou (UAB), both records list GPL-2.0, and the descriptions cover the same capabilities (covariate adjustment, dichotomous/continuous phenotypes).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Description",
+      "finding": "SourceForge project summary is 'A Generalized Combinatorial Approach for Detecting Gene-by-Gene and Gene-by-Environment Interactions', the GMDR method.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Description / B.Authors",
+      "finding": "bio.tools GMDR describes the same generalized MDR method (covariate adjustment, dichotomous and continuous phenotypes) authored by Xiang-Yang Lou at UAB.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gmdr",
+      "finding": "SourceForge GMDR is a GPL-2.0 Java/Perl bioinformatics project for the same generalized gene-gene/gene-environment interaction method.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.License (GPLv2) / B.License (GPL-2.0)",
+      "finding": "Both records list the GPL-2.0 license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools homepage (www.ssg.uab.edu/gmdr/) is dead and could not be checked for an explicit link to the SourceForge project.",
+    "The SourceForge page does not explicitly name Xiang-Yang Lou or UAB; the connection rests on the matching method description, license and tool name."
+  ],
+  "criterion": 2,
+  "seconds": 45.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gmdr",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gmdr",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gmdr",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gmdr/",
+      "status": 200
+    },
+    {
+      "requested": "https://gmdr.sourceforge.io/",
+      "loaded": true,
+      "final": "https://gmdr.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://gmdr.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gmdr/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ssg.uab.edu/gmdr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ssg.uab.edu/gmdr/"
+    },
+    {
+      "requested": "http://www.ssg.uab.edu/gmdr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gmdr",
+      "final": "https://sourceforge.net/projects/gmdr",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://gmdr.sourceforge.io/",
+      "final": "https://gmdr.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ssg.uab.edu/gmdr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ssg.uab.edu/gmdr/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17307,
+    "output_tokens": 1418
+  }
+}

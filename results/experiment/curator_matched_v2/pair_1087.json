@@ -1,0 +1,81 @@
+{
+  "pair_id": "vcell/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge \"vcell\" project (Virtual Cell), whose page states the project and all source code moved to GitHub at github.com/virtualcell; record B's repository is exactly github.com/virtualcell/vcell within that organization, and the SourceForge page links resolves to the same software (Virtual Cell, vcell.org). This is a directly documented connection: the former home (A) points to the new home (B's repository).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/vcell",
+      "finding": "The SourceForge vcell project page says 'Former home of the Virtual Cell platform (VCell)' and 'This project and all source code has moved to GitHub, see https://github.com/virtualcell', with maintainers gerardw, moraru, schaff and MIT license — matching record B's maintainers (Jim Schaff) and license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/virtualcell/vcell",
+      "finding": "The GitHub repository at virtualcell/vcell is the Virtual Cell modeling and simulation framework (vcell.org), i.e., the destination of the SourceForge project's move; this is the repository listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A, field 'Repository' and 'Description'",
+      "finding": "Record A identifies the SourceForge project 'vcell' (Virtual Cell), which is the former home of the software now at github.com/virtualcell.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, fields 'Repository' and 'Web'",
+      "finding": "Record B identifies the GitHub repository https://github.com/virtualcell/vcell and website http://vcell.org/ — the current home of Virtual Cell.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 56.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/vcell",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/vcell",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vcell",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/vcell/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/virtualcell/vcell",
+      "loaded": true,
+      "final": "https://github.com/virtualcell/vcell",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/vcell",
+      "final": "https://sourceforge.net/projects/vcell",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/virtualcell/vcell",
+      "final": "https://github.com/virtualcell/vcell",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17990,
+    "output_tokens": 667
+  }
+}

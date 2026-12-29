@@ -1,0 +1,111 @@
+{
+  "pair_id": "lca/*",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "B is clearly the standalone C++ program hildebra/LCA by Falk Hildebrand (GitHub + Bioconda), while A is a Galaxy tool entry \"lca\" v0.1 beta hosted at galaxy.pasteur.fr, attributed to the Pasteur Galaxy Support Team. No cross-reference, author overlap, or shared repository connects them, and the shared name plus generic \"LCA from BLAST tabular file\" function is insufficient to establish shared identity; the Pasteur Galaxy instance is currently offline for maintenance, so the tool's underlying implementation cannot be inspected to determine whether it wraps hildebra/LCA or a separate in-house script.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/LCA",
+      "finding": "B's repository confirms hildebra/LCA: a C++ command-line LCA taxonomy assignment program by Falk Hildebrand, used in the LotuS pipeline and distributed via Bioconda.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/lca/README.html",
+      "finding": "Bioconda recipe 'lca' points to hildebra/LCA as homepage, versions 0.37-0 down to 0.24; no 0.1_beta release exists.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools)",
+      "finding": "A identifies a Galaxy tool 'lca' version 0.1 beta in the afelten/microbiome_analyses toolshed, authored by the Galaxy Support Team at Pasteur.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://galaxy.pasteur.fr/tool_runner?tool_id=toolshed.pasteur.fr/repos/afelten/microbiome_analyses/LCA/0.1%20beta",
+      "finding": "The Galaxy@Pasteur site resolves only to a maintenance/shutdown notice, so the LCA tool's implementation cannot be inspected.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/LCA README",
+      "finding": "hildebra/LCA takes BLAST m8-style alignment plus a taxonomy file and reports LCA assignments, matching A's functional description only generically; no mention of Pasteur Galaxy or afelten/microbiome_analyses.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Galaxy@Pasteur instance and toolshed.pasteur.fr are inaccessible, so the Pasteur 'lca' tool's underlying software, authorship, and provenance cannot be verified.",
+    "No version, author, or citation overlap exists between the two records; the similarity is limited to the name and generic function (lowest common ancestor from BLAST tabular input)."
+  ],
+  "seconds": 58.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://galaxy.pasteur.fr/tool_runner?tool_id=toolshed.pasteur.fr/repos/afelten/microbiome_analyses/LCA/0.1%20beta",
+      "loaded": true,
+      "final": "https://webext.pasteur.fr/maintenance/galaxy.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/hildebra/LCA",
+      "loaded": true,
+      "final": "https://github.com/hildebra/LCA",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/lca/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/lca/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://galaxy.pasteur.fr/tool_runner?tool_id=toolshed.pasteur.fr/repos/afelten/microbiome_analyses/LCA/0.1%20beta",
+      "final": "https://webext.pasteur.fr/maintenance/galaxy.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/hildebra/LCA",
+      "final": "https://github.com/hildebra/LCA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/lca/README.html",
+      "final": "https://bioconda.github.io/recipes/lca/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://toolshed.pasteur.fr/repository?repository_id=afelten/microbiome_analyses",
+      "offset": 0
+    },
+    {
+      "url": "https://toolshed.pasteur.fr/view/afelten/microbiome_analyses",
+      "offset": 0
+    },
+    {
+      "url": "https://toolshed.pasteur.fr",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 6,
+    "input_tokens": 44281,
+    "output_tokens": 3155
+  }
+}

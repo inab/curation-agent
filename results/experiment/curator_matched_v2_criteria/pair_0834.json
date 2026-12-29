@@ -1,0 +1,78 @@
+{
+  "pair_id": "rnaseqc/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the original RNA-SeQC v1.1.8 (Java, Broad CGA page), while record B is RNA-SeQC 2, a C++ rewrite by the same Broad/Getz group released as a separate tool in its own repository with its own publication (\"RNA-SeQC 2\", Bioinformatics 2021) — an independent reimplementation rather than the same codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "RNA-SeQC v1.1.8 hosted at broadinstitute.org/cancer/cga/rna-seqc, the original Broad CGA release",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/getzlab/rnaseqc",
+      "finding": "The repository README describes 'RNA-SeQC 2', citing the 2021 Bioinformatics paper 'RNA-SeQC 2: efficient RNA-seq quality control and quantification for large cohorts' — a distinct tool/publication from the original RNA-SeQC",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/getzlab/rnaseqc",
+      "finding": "The code is written in C++/Python, whereas the original RNA-SeQC v1 was a Java tool; the --legacy flag provides compatibility with 'RNA-SeQC 1.1.9', showing it is a new codebase that emulates the old tool's behavior",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 6,
+  "seconds": 19.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/broadinstitute/rnaseqc/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/getzlab/rnaseqc/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/broadinstitute/rnaseqc/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/getzlab/rnaseqc",
+      "loaded": true,
+      "final": "https://github.com/getzlab/rnaseqc",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/broadinstitute/rnaseqc/blob/main/README.md",
+      "final": "https://github.com/getzlab/rnaseqc/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/getzlab/rnaseqc",
+      "final": "https://github.com/getzlab/rnaseqc",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10690,
+    "output_tokens": 882
+  }
+}

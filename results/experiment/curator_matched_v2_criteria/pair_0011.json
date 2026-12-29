@@ -1,0 +1,65 @@
+{
+  "pair_id": "adapterremoval/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the \"Adapter Removal\" helper tool of the UEA sRNA Workbench (author Vincent Moulton, srna-workbench.cmp.uea.ac.uk), whereas record B is Mikkel Schubert's standalone AdapterRemoval C++ tool hosted at github.com/MikkelSchubert/adapterremoval. Different authors, repositories and software lineages.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's homepage is http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal, part of the UEA sRNA Workbench helper tools",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A's listed author is Vincent Moulton (UEA), with no link to the AdapterRemoval project",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/authors fields",
+      "finding": "B is Mikkel Schubert's AdapterRemoval (github.com/MikkelSchubert/adapterremoval), a standalone adapter-removal tool for HTS data",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The UEA sRNA Workbench homepage link in record A is inaccessible, so its content could not be directly verified"
+  ],
+  "criterion": 1,
+  "seconds": 13.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal"
+    },
+    {
+      "requested": "http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://srna-workbench.cmp.uea.ac.uk/tools/helper-tools/adapter-removal",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5892,
+    "output_tokens": 789
+  }
+}

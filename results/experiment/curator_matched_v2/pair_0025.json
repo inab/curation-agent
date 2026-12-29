@@ -1,0 +1,105 @@
+{
+  "pair_id": "almost/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe a tool named \"almost\" with a near-verbatim description (molecular modeling environment with algorithms for molecular simulation, homology modeling, de novo design and ab-initio calculations). The SourceForge project page for A confirms this description belongs to the \"almost\" all-atom molecular simulation toolkit, matching B's bio.tools description.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Almost is described as an all-atom molecular simulation toolkit / molecular modeling environment with algorithms for molecular simulation, homology modeling, de novo design and ab-initio calculations.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's bio.tools description is nearly verbatim the same text: a modelling environment with powerful and efficient algorithms for molecular simulation, homology modeling, de novo design and ab-initio calculations.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/almost",
+      "finding": "The SourceForge project 'almost' (matching A's repository and website link open Site: http://www.open-almost.org/) carries the identical description referenced in record A, confirming the project's scope and name.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www-mvsoftware.ch.cam.ac.uk/",
+      "finding": "B's listed web address redirects to a different Cambridge Chemistry of Health software portal that no longer lists 'almost', so it provides no distinguishing evidence.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "A's website http://www.open-almost.org/ is no longer accessible, and B's website http://www-mvsoftware.ch.cam.ac.uk/ redirects to a page that does not mention 'almost', so no authoritative upstream page directly cross-linking the two records could be consulted.",
+    "B's authors field is 'Unknown', preventing author-based corroboration."
+  ],
+  "seconds": 25.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.open-almost.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.open-almost.org/"
+    },
+    {
+      "requested": "http://www.open-almost.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/almost",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/almost",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/almost",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/almost/",
+      "status": 200
+    },
+    {
+      "requested": "http://www-mvsoftware.ch.cam.ac.uk/",
+      "loaded": true,
+      "final": "https://www-cohsoftware.ch.cam.ac.uk//",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.open-almost.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.open-almost.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/almost",
+      "final": "https://sourceforge.net/projects/almost",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www-mvsoftware.ch.cam.ac.uk/",
+      "final": "https://www-cohsoftware.ch.cam.ac.uk//",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 6448,
+    "output_tokens": 1119
+  }
+}

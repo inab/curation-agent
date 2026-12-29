@@ -1,0 +1,113 @@
+{
+  "pair_id": "fastlmm/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's web URL (research.microsoft.com/.../mscompbio/fastlmm/) redirects to the very same Microsoft Research FaST-LMM project page that record A lists (microsoft.com/en-us/research/project/fastlmm/), so B's bioconda package of 'fastlmm' are distributions of the same FaST-LMM software A identifies. The match is corroborated by matching names (fastlmm / FaST-LMM), matching GWAS functionality, and B's dependency set (pysnptools, etc.) consistent with the Microsoft FaST-LMM python distribution.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://research.microsoft.com/en-us/um/redmond/projects/mscompbio/fastlmm/ (B's Web field)",
+      "finding": "This URL redirects to https://www.microsoft.com/en-us/research/project/fastlmm/, which is exactly A's Web field",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.microsoft.com/en-us/research/project/fastlmm/",
+      "finding": "The Microsoft Research project page describes FaST-LMM as 'Factored Spectrally Transformed Linear Mixed Models' for GWAS, prediction and heritability estimation on large datasets — matching both A's description and B's 'Fast GWAS'; it also states the most up-to-date version is Python and available on GitHub (MicrosoftGenomics/FaST-LMM), matching A's documentation link",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "finding": "B's bioconda recipe lists homepage http://research.microsoft.com/en-us/um/redmond/projects/mscompbio/fastlmm/ and distributes PyPI fastlmm sdist version 0.2.32, with dependencies (pysnptools, pandas, numpy, scikit-learn, statsmodels) consistent with the FaST-LMM python package",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name fields",
+      "finding": "Both records use the name 'fastlmm'/'fast-lmm' with label 'FaST-LMM'/'fastlmm' — the standardized project name",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks version and author metadata, and the GitHub page (MicrosoftGenomics/FaST-LMM) could not be rendered directly; identity is established via the project page redirect rather than inspecting the source repo."
+  ],
+  "seconds": 33.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "loaded": true,
+      "final": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://www.microsoft.com/en-us/research/project/fastlmm/",
+      "loaded": true,
+      "final": "https://www.microsoft.com/en-us/research/project/fastlmm/",
+      "status": 200
+    },
+    {
+      "requested": "http://research.microsoft.com/en-us/um/redmond/projects/mscompbio/fastlmm/",
+      "loaded": true,
+      "final": "https://www.microsoft.com/en-us/research/project/fastlmm/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "final": "https://bioconda.github.io/recipes/fastlmm/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "final": "https://github.com/MicrosoftGenomics/FaST-LMM",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/project/fastlmm/",
+      "final": "https://www.microsoft.com/en-us/research/project/fastlmm/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://research.microsoft.com/en-us/um/redmond/projects/mscompbio/fastlmm/",
+      "final": "https://www.microsoft.com/en-us/research/project/fastlmm/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 31327,
+    "output_tokens": 1370
+  }
+}

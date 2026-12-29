@@ -1,0 +1,69 @@
+{
+  "pair_id": "gsalign/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes GS-align, a glycan structure alignment tool from the Im Lab at Lehigh (glycanstructure.org), while record B describes GSAlign, an intra-species genome sequence alignment tool from Academia Sinica (github.com/hsinnan75/GSAlign). They share only a similar lowercase name; authors, functionality, and project resources are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.glycanstructure.org/gsalign",
+      "finding": "Record A's site confirms GS-align is a glycan structure alignment and similarity measurement method (GS-score) developed by the Im Lab at Lehigh University, unrelated to genome sequence alignment.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hsinnan75/GSAlign",
+      "finding": "Record B's repository confirms GSAlign is an ultra-fast genome sequence alignment algorithm by Hsin-Nan Lin and Wen-Lian Hsu at Academia Sinica — a different function, authors, and organization than record A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Authors' and 'Description'",
+      "finding": "A lists Vakser/Vajda and glycan-structure alignment; B lists Hsu/hsinnan75 and genome sequence alignment — no overlap in people, function, or links.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.glycanstructure.org/gsalign",
+      "loaded": true,
+      "final": "https://glycanstructure.org/gsalign",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/hsinnan75/GSAlign",
+      "loaded": true,
+      "final": "https://github.com/hsinnan75/GSAlign",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.glycanstructure.org/gsalign",
+      "final": "https://glycanstructure.org/gsalign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/hsinnan75/GSAlign",
+      "final": "https://github.com/hsinnan75/GSAlign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7894,
+    "output_tokens": 534
+  }
+}

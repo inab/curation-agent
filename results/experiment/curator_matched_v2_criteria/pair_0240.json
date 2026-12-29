@@ -1,0 +1,76 @@
+{
+  "pair_id": "dfinder/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Java HMM/pattern-matching tool (SourceForge, registered 2010, by twhisena) for finding D-sites in JNK-interacting proteins, while record B is a Python graph-embedding method by Jiajie Peng (23AIBox/DFinder on GitHub) for identifying drug-food interactions. They are entirely unrelated projects that happen to share the name \"dfinder/DFinder\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://dfinder.sourceforge.io/",
+      "finding": "D-finder is a Java bioinformatic algorithm combining pattern matching and an HMM to identify D-sites in JNK interacting proteins; maintained by user twhisena, registered 2010, GPLv2.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/23AIBox/23AIBox-DFinder",
+      "finding": "DFinder is a Python end-to-end graph embedding-based method for identifying drug-food interactions (DFIs) using DrugBank-DFI and PubMed-DFI datasets, authored by Jiajie Peng's group.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Repository and Web fields of records A and B",
+      "finding": "Record A points to SourceForge (dfinder.sourceforge.io), record B to GitHub (23AIBox-DFinder); no cross-references, shared authors, or shared publications between the two records.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 13.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/23AIBox/23AIBox-DFinder",
+      "loaded": true,
+      "final": "https://github.com/23AIBox/23AIBox-DFinder",
+      "status": 200
+    },
+    {
+      "requested": "https://dfinder.sourceforge.io/",
+      "loaded": true,
+      "final": "https://dfinder.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://dfinder.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/dfinder/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/23AIBox/23AIBox-DFinder",
+      "final": "https://github.com/23AIBox/23AIBox-DFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://dfinder.sourceforge.io/",
+      "final": "https://dfinder.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8527,
+    "output_tokens": 511
+  }
+}

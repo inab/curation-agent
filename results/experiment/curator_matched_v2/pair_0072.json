@@ -1,0 +1,85 @@
+{
+  "pair_id": "beacon/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a bacterial genome annotation comparison tool hosted at KAUST CBRC, while record B is a Bayesian framework for cancer genetic dependencies from the Huang lab; they describe entirely different software with distinct functionality, authors, and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is an 'Automated tool for Bacterial GEnome Annotation ComparisON' hosted at KAUST CBRC (www.cbrc.kaust.edu.sa/BEACON/).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a 'Bayesian framework for identifying expression-driven genetic dependencies' for precision oncology, written in R with JAGS MCMC.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Huang-lab/BEACON",
+      "finding": "The B repository confirms B's identity: a Bayesian analysis framework for expression/gene dependency data in cancer lineages, authored by Abdulkadir Elmas and Kuan-lin Huang, with a 2024 bioRxiv preprint on precision medicine; nothing relates to bacterial genome annotation.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "A's only website link (cbrc.kaust.edu.sa/BEACON/) is inaccessible and shares no personnel, repository, or documentation with B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website is unavailable, so A's identity rests on its biotools metadata (description and KAUST CBRC URL)."
+  ],
+  "seconds": 23.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/Huang-lab/BEACON",
+      "loaded": true,
+      "final": "https://github.com/Huang-lab/BEACON",
+      "status": 200
+    },
+    {
+      "requested": "http://www.cbrc.kaust.edu.sa/BEACON/",
+      "loaded": true,
+      "final": "https://www.cbrc.kaust.edu.sa/BEACON/",
+      "status": 503
+    },
+    {
+      "requested": "http://www.cbrc.kaust.edu.sa/BEACON/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Huang-lab/BEACON",
+      "final": "https://github.com/Huang-lab/BEACON",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.cbrc.kaust.edu.sa/BEACON/",
+      "final": "https://www.cbrc.kaust.edu.sa/BEACON/",
+      "status": 503,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_503",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7293,
+    "output_tokens": 535
+  }
+}

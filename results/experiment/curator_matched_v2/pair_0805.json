@@ -1,0 +1,89 @@
+{
+  "pair_id": "rdptools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for rdptools (record B) explicitly sources its package from the same repository as record A: git_url \"https://github.com/rdpstaff/RDPTools.git\". Both records also match on version (2.0.3/2.0.2), the \"Metaproject for RDP Tools\" description, the rdp.cme.msu.edu homepage, and matching tool components, confirming they describe the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/rdptools/meta.yaml",
+      "finding": "The rdptools Bioconda recipe's source is git_url: https://github.com/rdpstaff/RDPTools.git at a pinned revision, directly tying record B to record A's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rdpstaff/RDPTools",
+      "finding": "Record A's repository README begins 'Metaproject for RDP Tools', matching record B's description and the bioconda summary exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rdpstaff/RDPTools",
+      "finding": "The GitHub repository has releases/tags including 2.0.3 and 2.0.2, matching both records' versions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rdptools/README.html",
+      "finding": "The bioconda package homepage is http://rdp.cme.msu.edu/misc/resources.jsp, the same URL listed as homepage in the RDPTools GitHub README and as the web link in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 21.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/rdpstaff/RDPTools",
+      "loaded": true,
+      "final": "https://github.com/rdpstaff/RDPTools",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rdptools/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rdptools/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/rdptools/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/rdptools/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rdpstaff/RDPTools",
+      "final": "https://github.com/rdpstaff/RDPTools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rdptools/README.html",
+      "final": "https://bioconda.github.io/recipes/rdptools/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/rdptools/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/rdptools/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 17300,
+    "output_tokens": 879
+  }
+}

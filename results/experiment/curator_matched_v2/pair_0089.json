@@ -1,0 +1,75 @@
+{
+  "pair_id": "biomartr/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same R package \"biomartr\": record A is the CRAN/biotools entry for the package, and record B is its Bioconda recipe (r-biomartr) and GitHub (ropensci/biomartr) distribution. The Bioconda recipe page lists the identical description, homepage (ropensci/biomartr), GPL-2 license, same dependency set, and versions matching the CRAN package, and both share author Hajk-Georg Drost.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "finding": "CRAN page for biomartr (version 1.0.7, author Hajk-Georg Drost) points to the same URL, repo https://github.com/ropensci/biomartr and https://docs.ropensci.org/biomartr/, GPL-2 license; description matches A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/r-biomartr/README.html",
+      "finding": "Bioconda recipe r-biomartr has homepage 'https://docs.ropensci.org/biomartr, ropensci/biomartr', GPL-2.0-only license, and a description essentially identical to A's CRAN description, with the same dependency set (biomaRt, Biostrings, data.table, dplyr, etc.).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B's download URLs are the CRAN source tarballs for biomartr (e.g., biomartr_1.0.7.tar.gz), directly linking B's Bioconda recipe to the CRAN package named in A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list Hajk-Georg Drost as author/maintainer.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 21.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/r-biomartr/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/r-biomartr/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "final": "https://cran.r-project.org/web/packages/biomartr/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/r-biomartr/README.html",
+      "final": "https://bioconda.github.io/recipes/r-biomartr/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9243,
+    "output_tokens": 647
+  }
+}

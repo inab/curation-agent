@@ -1,0 +1,95 @@
+{
+  "pair_id": "minia/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (minia.genouest.org) is the same project as the GATB/minia GitHub repository in record B: the page states \"Minia 3 is here\" and links to https://github.com/GATB/minia as the current home, while labelling record A's v1.6906 as the \"legacy codebase\" of the same Minia assembler. Both records describe the same de Bruijn short-read assembler by the same authors (Rayan Chikhi / Guillaume Rizk), so this is one project hosted/distributed in multiple places across successive versions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://minia.genouest.org/",
+      "finding": "The Minia homepage (record A's web link) states 'Minia 3 is here' and links to https://github.com/GATB/minia as 'here', offers v2.0.7 binaries from the same GitHub repo, and labels the v1.6906 source (record A's version) as 'Legacy codebase' of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gatb.inria.fr/software/minia",
+      "finding": "The GATB/Minia project page gives the identical description and same authors (Chikhi & Rizk, WABI 2012/AMB 2013 paper) and links back to http://minia.genouest.org/ and its manual minia.pdf, which are record A's documentation links.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records describe the same tool 'Minia', a short-read de Bruijn graph assembler, and share author Rayan Chikhi; versions differ (1.6906 vs 2.x/3.x) but version difference alone is not grounds for 'different'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub README page could not be opened directly, but the genouest homepage and the GATB INRIA project page provide sufficient corroborating evidence.",
+    "Licences differ between records (CECILL-2.0 in A vs AGPL-3.0 in B), consistent with the legacy vs current codebases of the same project."
+  ],
+  "criterion": 2,
+  "seconds": 29.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/GATB/minia/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/GATB/minia/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/GATB/minia/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://minia.genouest.org/",
+      "loaded": true,
+      "final": "https://minia.genouest.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://gatb.inria.fr/software/minia",
+      "loaded": true,
+      "final": "https://gatb.inria.fr/software/minia/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GATB/minia/blob/main/README.md",
+      "final": "https://github.com/GATB/minia/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://minia.genouest.org/",
+      "final": "https://minia.genouest.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gatb.inria.fr/software/minia",
+      "final": "https://gatb.inria.fr/software/minia/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13099,
+    "output_tokens": 1429
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "pair_id": "imagene/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies Fumagalli's ImaGene (CNN for detecting natural selection from population-genomic haplotypes, GPL-3.0, github.com/mfumagalli/ImaGene, BMC Bioinformatics 2019 publication), while record B identifies a distinct radiogenomics multi-omic ML tool at github.com/skr1/Imagene (Shrey Sukhadia, MIT license, Bioinformatics Advances publication) — the two share only a similar name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mfumagalli/ImaGene",
+      "finding": "Repo described by record A: supervised ML/CNN to predict natural selection and estimate selection coefficients from population genomic data; GPL-3.0; contributor Matteo Fumagalli; cites Torada et al. 2019 BMC Bioinformatics.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "finding": "Repo described by record B: radiogenomics tool correlating imaging and omics features using scikit-learn models; MIT license, copyright 2021 Shrey Sukhadia; cites Bioinformatics Advances (vbac079) and web platform imagene.pgxguide.org.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (authors, license, web)",
+      "finding": "A: author Matteo Fumagalli, GPL-3.0, repository mfumagalli/ImaGene; B: authors Gevaert/Nagaraj/Sukhadia, MIT, repository skr1/Imagene and website imagene.pgxguide.org — no overlap in authors, repositories, licenses, or functionality beyond the similar name 'ImaGene'.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/mfumagalli/ImaGene",
+      "loaded": true,
+      "final": "https://github.com/mfumagalli/ImaGene",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mfumagalli/ImaGene",
+      "final": "https://github.com/mfumagalli/ImaGene",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "final": "https://github.com/skr1/Imagene/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/skr1/ImaGene",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16424,
+    "output_tokens": 833
+  }
+}

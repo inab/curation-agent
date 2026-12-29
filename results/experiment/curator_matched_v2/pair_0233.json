@@ -1,0 +1,77 @@
+{
+  "pair_id": "defuse/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the deFuse gene-fusion discovery software for RNA-Seq data (SourceForge/Bitbucket project of Andrew McPherson, dranew). Record B, a Galaxy toolheed/galaxy_metadata record named \"defuse\" with description \"Identify fusion transcripts,\" matches this distinctive name and exact function, so the Galaxy entry is a wrapper of the same deFuse software. The connection is inferred from the precise name/function match rather than a documented cross-reference in B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/defuse",
+      "finding": "SourceForge project 'deFuse' is described as 'a software package for gene fusion discovery using RNA-Seq data', maintained by amcpherson, with development on bitbucket.org/dranew/defuse. This confirms record A identifies this software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://bitbucket.org/dranew/defuse",
+      "finding": "The Bitbucket repository 'Gene fusion discovery using RNA-Seq data' confirms deFuse identifies fusion transcripts from paired RNA-Seq fastq, exactly matching record B's description 'Identify fusion transcripts'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description fields",
+      "finding": "Record B is named 'defuse' (label 'DeFuse') with description 'Identify fusion transcripts', a distinctive function matching deFuse's purpose and no plausible alternative tool of this name and function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no repository, author, or documentation link that directly ties the Galaxy toolshed entry to the deFuse source repository; version 1.5 in record B does not correspond to deFuse's own version numbers (0.x), so it is likely the Galaxy wrapper version. No cross-reference between the Galaxy wrapper and the deFuse upstream project was retrieved to make the link explicit."
+  ],
+  "seconds": 40.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/defuse",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/defuse",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/defuse",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/defuse/",
+      "status": 200
+    },
+    {
+      "requested": "http://bitbucket.org/dranew/defuse",
+      "loaded": true,
+      "final": "https://bitbucket.org/dranew/defuse/src/master/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/defuse",
+      "final": "https://sourceforge.net/projects/defuse",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://bitbucket.org/dranew/defuse",
+      "final": "https://bitbucket.org/dranew/defuse/src/master/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16753,
+    "output_tokens": 1865
+  }
+}

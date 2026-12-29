@@ -1,0 +1,113 @@
+{
+  "pair_id": "peparml/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe PepArML, a peptide identification tool for tandem mass spectra, with matching author Nathan J. Edwards (Georgetown, SourceForge maintainer nje01), and the bio.tools description (\"Meta-Search peptide identification platform\") matches PepArML's combining/meta-search purpose.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A repository/description",
+      "finding": "Record A is PepArML on SourceForge, an unsupervised combining peptide identification arbiter for tandem mass spectra via machine learning.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/peparml",
+      "finding": "SourceForge project is administered by maintainer 'nje01' and its project homepage is http://peparml.sourceforge.net/, confirming record A's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors/description",
+      "finding": "Record B lists author Nathan J. Edwards of Georgetown University (nje5@georgetown.edu) and describes a meta-search peptide identification platform for tandem mass spectra, matching the same tool, author, and domain.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web link",
+      "finding": "Record B's web link points to edwardslab.bmcb.georgetown.edu/pymsio/, Nathan Edwards' lab page, consistent with the same author's project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools web link (edwardslab.bmcb.georgetown.edu/pymsio/) could not be retrieved, so no direct cross-reference between the two records were verified.",
+    "No publication or explicit 'same as' cross-reference between the SourceForge project and the bio.tools record was found in the retrieved pages."
+  ],
+  "criterion": 2,
+  "seconds": 17.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://peparml.sourceforge.net/",
+      "loaded": true,
+      "final": "http://peparml.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://peparml.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://peparml.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/peparml",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/peparml",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/peparml",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/peparml/",
+      "status": 200
+    },
+    {
+      "requested": "https://edwardslab.bmcb.georgetown.edu/pymsio/",
+      "loaded": true,
+      "final": "https://edwardslab.bmcb.georgetown.edu/pymsio/",
+      "status": 404
+    },
+    {
+      "requested": "https://edwardslab.bmcb.georgetown.edu/pymsio/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://peparml.sourceforge.net/",
+      "final": "http://peparml.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/peparml",
+      "final": "https://sourceforge.net/projects/peparml",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://edwardslab.bmcb.georgetown.edu/pymsio/",
+      "final": "https://edwardslab.bmcb.georgetown.edu/pymsio/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 7125,
+    "output_tokens": 887
+  }
+}

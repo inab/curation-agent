@@ -1,0 +1,98 @@
+{
+  "pair_id": "sdm/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Site Directed Mutator web server for predicting mutation effects on protein stability, while record B (hildebra/sdm on GitHub/Bioconda) is a FASTQ demultiplexing and dereplication tool for DNA sequencing reads. They only share the acronym \"sdm\" but are unrelated projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "SDM is a web server for predicting effects of mutations on protein stability and function, hosted at www-cryst.bioc.cam.ac.uk.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/sdm",
+      "finding": "sdm — simple demultiplexer: sorts DNA sequencing reads into samples (demultiplexing), removes low-quality reads, merges paired reads and dereplicates sequences.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/sdm/README.html",
+      "finding": "Bioconda package 'sdm' is described as 'simple demultiplex tool for FASTQ demultiplexing and dereplication', linked to doi 10.1186/2049-2618-2-30.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors fields",
+      "finding": "Record A author is Arun Prasad Pandurangan (MRC-LMB); record B authors are Falk Hildebrand, Nicola Soranzo et al.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 15.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/sdm/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/sdm/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/hildebra/sdm",
+      "loaded": true,
+      "final": "https://github.com/hildebra/sdm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "final": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/sdm/README.html",
+      "final": "https://bioconda.github.io/recipes/sdm/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/hildebra/sdm",
+      "final": "https://github.com/hildebra/sdm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 16058,
+    "output_tokens": 518
+  }
+}

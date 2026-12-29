@@ -1,0 +1,58 @@
+{
+  "pair_id": "quicksnp/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a gene-centric tool for selecting tagSNPs in the human genome (hosted at a JHMI web server), while record B is a Python script by Kelsey Florek that builds Neighbor Joining phylogenetic trees from SNP distance matrices — completely different purposes, authors and codebases sharing only the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "QuickSNP is a resource for selecting tagSNPs in the human genome with a gene-centric selection module.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/k-florek/QuickSNP/blob/main/README.md",
+      "finding": "QuickSNP (B) is a Python script by k-florek that builds a Neighbor Joining tree from a SNP distance matrix using pandas/numpy/scikit-bio.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link vs Record B repository",
+      "finding": "A points to bioinformoodics.jhmi.edu/quickSNP.pl (a Perl web tool), B to github.com/k-florek/QuickSNP — no shared authors, hosting or publications.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's web page (bioinformoodics.jhmi.edu) was not independently verified, but its description is unambiguous about the tool's purpose."
+  ],
+  "criterion": 1,
+  "seconds": 11.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/k-florek/QuickSNP/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/k-florek/QuickSNP/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/k-florek/QuickSNP/blob/main/README.md",
+      "final": "https://github.com/k-florek/QuickSNP/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5361,
+    "output_tokens": 524
+  }
+}

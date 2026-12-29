@@ -1,0 +1,83 @@
+{
+  "pair_id": "a5/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same SourceForge project (ngopt), whose page explicitly states it includes \"the A5 pipelines, A5-miseq\"; record A packages a5-miseq from that project, and record B (biotools \"a5\") labels itself with both \"A5\" and \"A5-miseq\" and uses the same project homepage, tying the two names to the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "Record B lists https://sourceforge.net/projects/ngopt/ as its homepage, the same project hosting record A's download of a5_miseq_linux_20160825.tar.gz.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels field",
+      "finding": "Record B's labels include both 'A5' and 'A5-miseq', indicating the biotools entry covers the A5-miseq pipeline that record A packages.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ngopt/",
+      "finding": "The ngopt SourceForge project summary states it provides 'de novo assembly & analysis of Illumina sequence data, including the A5 pipelines, A5-miseq', confirming a5-miseq is one of the A5 pipelines in the project both records reference.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/a5-miseq/README.html",
+      "finding": "The Bioconda README for a5-miseq confirms the package's homepage is the ngopt project and describes it as an Illumina assembly pipeline, matching record B's description of A5 as an Illumina genome-assembly pipeline.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's listed web URL (sourceforge.net/projects/ngop) appears to be a truncation/typo of ngopt; the ngopt URL resolves to the project containing A5-miseq, so this does not affect the verdict."
+  ],
+  "seconds": 20.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/ngopt/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ngopt/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ngopt/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ngopt/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/a5-miseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/a5-miseq/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/ngopt/",
+      "final": "https://sourceforge.net/projects/ngopt/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/a5-miseq/README.html",
+      "final": "https://bioconda.github.io/recipes/a5-miseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6500,
+    "output_tokens": 933
+  }
+}

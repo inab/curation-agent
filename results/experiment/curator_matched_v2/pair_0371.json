@@ -1,0 +1,131 @@
+{
+  "pair_id": "gmdr/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe GMDR, a generalized MDR tool for detecting gene-by-gene and gene-by-environment interactions: record A's SourceForge project summary is titled \"A Generalized Combinatorial Approach for Detecting Gene-by-Gene and Gene-by-Environment Interactions\" and record B describes the same method (nonparametric alternative to regression for nonlinear interaction detection with covariate adjustment relative to MDR). Both share the GPL-2.0 license, and the SourceForge project is administered by leiyan2000 (Lei Yan), a collaborator consistent with the UAB authorship context in B (Xiang-Yang Lou's group at UAB). The name, distinctive method description, and license align; the match is inferred from corroborating details rather than a direct cross-link because the UAB site is unreachable.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gmdr",
+      "finding": "The SourceForge project is named GMDR with summary 'A Generalized Combinatorial Approach for Detecting Gene-by-Gene and Gene-by-Environment Interactions', licensed GPLv2, written in Java/Perl, registered 2007-11-14.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and license field",
+      "finding": "Record B describes GMDR as a nonparametric, regression-free method for detecting gene-gene/gene-environment interactions with covariate adjustment relative to MDR, authored by Xiang-Yang Lou at UAB, licensed GPL-2.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/u/leiyan2000/profile/",
+      "finding": "The SourceForge GMDR project is administered by leiyan2000 (Lei Yan), who is also associated with related genetic-interaction projects (GEAR, GeneNetwork), consistent with the UAB statistical-genetics research community behind GMDR.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.ssg.uab.edu/gmdr/",
+      "finding": "The UAB GMDR website cited by record B could not be accessed (page unavailable), so no direct cross-link between the UAB site and the SourceForge project could be verified.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The UAB website (www.ssg.uab.edu/gmdr/) and its user manual are inaccessible, so the direct connection between the UAB distribution and the SourceForge project could not be confirmed.",
+    "The SourceForge project metadata does not name Xiang-Yang Lou or UAB explicitly; the identity connection rests on the matching project name, method description, license, and the Lei Yan association."
+  ],
+  "seconds": 64.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gmdr",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gmdr",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gmdr",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gmdr/",
+      "status": 200
+    },
+    {
+      "requested": "https://gmdr.sourceforge.io/",
+      "loaded": true,
+      "final": "https://gmdr.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://gmdr.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gmdr/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ssg.uab.edu/gmdr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ssg.uab.edu/gmdr/"
+    },
+    {
+      "requested": "http://www.ssg.uab.edu/gmdr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/u/leiyan2000/profile/",
+      "loaded": true,
+      "final": "https://sourceforge.net/u/leiyan2000/profile/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/u/leiyan2000/profile/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/u/leiyan2000/profile/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gmdr",
+      "final": "https://sourceforge.net/projects/gmdr",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://gmdr.sourceforge.io/",
+      "final": "https://gmdr.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ssg.uab.edu/gmdr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ssg.uab.edu/gmdr/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/u/leiyan2000/profile/",
+      "final": "https://sourceforge.net/u/leiyan2000/profile/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 4,
+    "input_tokens": 29309,
+    "output_tokens": 2670
+  }
+}

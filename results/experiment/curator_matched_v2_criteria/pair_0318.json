@@ -1,0 +1,70 @@
+{
+  "pair_id": "flams/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The bio.tools record's web page (KU Leuven CSB FLAMS web service) runs FLAMS v1.1.7 and links to the GitHub repository hannelorelongin/FLAMS, PyPI and Bioconda — the exact tool documented in record B. Both records describe the same FLAMS tool for conservation analysis of PTMs against CPLM/dbPTM (SCOP3P), from the same KU Leuven group, under an MIT license.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "finding": "The KU Leuven FLAMS web page states it runs FLAMS v1.1.7 and links to the GitHub repo hannelorelongin/FLAMS, PyPI and the Bioconda package — the same tool described in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hannelorelongin/FLAMS",
+      "finding": "The GitHub README describes FLAMS as a tool for analyzing conservation of post-translational modifications via position-based search against CPLM, dbPTM and SCOP3P, and notes 'FLAMS is also available as a web service at https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/' — the web page in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B (name, description, license)",
+      "finding": "Both records share the name FLAMS, matching descriptions (PTM conservation against CPLM and dbPTM), MIT license, and KU Leuven affiliation (Vera van Noort / CSB KU Leuven, and Anna Kramarska / KU Leuven authors).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hannelorelongin/FLAMS",
+      "loaded": true,
+      "final": "https://github.com/hannelorelongin/FLAMS",
+      "status": 200
+    },
+    {
+      "requested": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "loaded": true,
+      "final": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hannelorelongin/FLAMS",
+      "final": "https://github.com/hannelorelongin/FLAMS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "final": "https://www.biw.kuleuven.be/m2s/cmpg/research/CSB/tools/flams/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15730,
+    "output_tokens": 664
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "chromhmm/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ChromHMM, software by Jason Ernst for learning and characterizing chromatin states; the GitHub repo (jernst98/ChromHMM) is maintained by Jason Ernst and contains the edu/mit/compbio/ChromHMM package, tying it to the compbio.mit.edu/ChromHMM site listed in record A. The only differences are distribution channels (bio.tools vs bioconda/GitHub) and versions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records list Jason Ernst (jason.ernst@ucla.edu) as the author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Descriptions match: software for learning and characterizing chromatin states.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jernst98/ChromHMM",
+      "finding": "GitHub repo is by jernst98 (Jason Ernst) and contains the Java package edu/mit/compbio/ChromHMM and ChromHMM_manual.pdf, linking it to the compbio.mit.edu ChromHMM project in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license / Record B license",
+      "finding": "Both records list GPL-3.0 licenses.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage http://compbio.mit.edu/ChromHMM was not directly accessed; the connection between the two records rests on matching author, description, and the edu/mit/compbio package namespace in the GitHub repo."
+  ],
+  "criterion": 2,
+  "seconds": 14.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/jernst98/ChromHMM/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/jernst98/ChromHMM/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/jernst98/ChromHMM/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/jernst98/ChromHMM",
+      "loaded": true,
+      "final": "https://github.com/jernst98/ChromHMM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jernst98/ChromHMM/blob/main/README.md",
+      "final": "https://github.com/jernst98/ChromHMM/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/jernst98/ChromHMM",
+      "final": "https://github.com/jernst98/ChromHMM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 9886,
+    "output_tokens": 632
+  }
+}

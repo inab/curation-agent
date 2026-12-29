@@ -1,0 +1,90 @@
+{
+  "pair_id": "bridger/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records name the tool \"bridger\" and describe de novo assembly of RNA-Seq data, which matches the distinctive function of the Bridger transcriptome assembler confirmed at A's SourceForge project (\"RNA-Seq Assembly\", maintained by zchang). B is a Galaxy ToolShed/metadata record, i.e. a Galaxy packaging of the same underlying assembler, connected by name and exact functional overlap; no other RNA-Seq tool named \"bridger\" is known.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes Bridger, a de novo transcriptome assembler for RNA-Seq data using minimum path cover on splicing graphs, hosted on sourceforge.net/projects/rnaseqassembly.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description",
+      "finding": "B is named 'bridger' with the description 'De novo assembly of RNA-Seq data', matching A's tool name and function.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnaseqassembly/",
+      "finding": "The SourceForge project confirms Bridger is an efficient de novo transcriptome assembler for RNA-Seq data, matching A's description; files include Bridger_r2014-12-01.tar.gz etc.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "finding": "All downloadable files are Bridger tarballs (Bridger_r2013-03-21 through Bridger_r2014-12-01), confirming the project distributes the Bridger assembler referenced in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no repository, homepage, or version URL, so the link between the Galaxy ToolShed 'bridger' record and the SourceForge Bridger project rests on the shared name and matching description rather than a documented relationship.",
+    "Unable to inspect the Galaxy ToolShed entry to confirm it wraps this Bridger assembler."
+  ],
+  "seconds": 25.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqassembly/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnaseqassembly/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqassembly/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnaseqassembly/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/rnaseqassembly/",
+      "final": "https://sourceforge.net/projects/rnaseqassembly/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "final": "https://sourceforge.net/projects/rnaseqassembly/files/?source=navbar",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6628,
+    "output_tokens": 1338
+  }
+}

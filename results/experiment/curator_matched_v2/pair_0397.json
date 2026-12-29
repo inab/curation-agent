@@ -1,0 +1,106 @@
+{
+  "pair_id": "haplogrep/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A (the biotools HaploGrep web application at haplogrep.uibk.ac.at) and record B (the haplogrep / haplogrep-cmd command-line distribution) identify the same HaploGrep project: A's URL now redirects to haplogrep.i-med.ac.at, the same domain B links to, and both are the mtDNA Phylotree-based haplogroup classifier from the same Innsbruck team, with the cmd repository explicitly pointing users to that web service. The differing interfaces (web app vs. CLI) are distribution channels of one project, not distinct entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://haplogrep.uibk.ac.at/",
+      "finding": "A's web link redirects to https://haplogrep.i-med.ac.at/, which is the web link listed in record B; the site presents 'HaploGrep 3, Free mtDNA Haplogroup Classification Service'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/seppinho/haplogrep-cmd (README)",
+      "finding": "The haplogrep-cmd repository README (B's repository) says 'If you want to use our web service, please click here' linking to haplogrep.i-med.ac.at, tying the CLI distribution to the web application described in A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/seppinho/haplogrep-cmd (README)",
+      "finding": "Both records describe the same functionality: classification of mtDNA profiles into haplogroups based on Phylotree, supporting rCRS/RSRS; the repo is maintained by the Institute of Genetic Epidemiology, Medical University of Innsbruck, consistent with A's and B's Innsbruck (i-med/UIBK) author affiliations.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name field",
+      "finding": "Both records use the name 'haplogrep' / 'HaploGrep' for the same mtDNA haplogroup classification tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://haplogrep.i-med.ac.at/",
+      "finding": "The current web service lists 'Haplogrep 2' as a menu item alongside Haplogrep 3, indicating the older web application in A persists as part of the same service lineage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A identifies the web application while record B identifies the command-line distribution (haplogrep-cmd); identity is inferred from shared project, team, domain, and cross-references rather than an explicit statement that the two distributions are the same entity.",
+    "The haplogrep-cmd README states the repository is no longer maintained and directs users to Haplogrep 3, so the current live site reflects a newer version than the one A originally described."
+  ],
+  "seconds": 38.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://haplogrep.uibk.ac.at/",
+      "loaded": true,
+      "final": "https://haplogrep.i-med.ac.at/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/seppinho/haplogrep-cmd",
+      "loaded": true,
+      "final": "https://github.com/seppinho/haplogrep-cmd",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://haplogrep.uibk.ac.at/",
+      "final": "https://haplogrep.i-med.ac.at/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "final": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/seppinho/haplogrep-cmd",
+      "final": "https://github.com/seppinho/haplogrep-cmd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14405,
+    "output_tokens": 2100
+  }
+}

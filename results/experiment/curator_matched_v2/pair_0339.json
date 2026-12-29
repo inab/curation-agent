@@ -1,0 +1,77 @@
+{
+  "pair_id": "gaas/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe distinct software projects that merely share the \"GAAS\" name: A is the SourceForge metagenome-composition tool \"Genome relative Abundance and Average size\" (GPLv2, maintained by \"floflooo\", last updated 2016), while B is the NBISweden GitHub project \"Genome Assembly and Annotation Service\" (GPL-3.0, actively maintained with releases v0.1–v1.2.0 by a different author team). No documentation, author overlap, or repository linkage connects the two.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://gaas.sourceforge.io/",
+      "finding": "Record A's project is GAAS (Genome relative Abundance and Average size), a metagenome community-composition and average-genome-size tool using BLAST, GPLv2, developer 'floflooo', last updated 2016-09-28.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NBISweden/GAAS",
+      "finding": "Record B's project is NBISweden/GAAS, the Genome Assembly and Annotation Service, a GPL-3.0 Perl toolkit for annotation/assembly with release versions v0.1.1–v1.2.0 and authors such as Jacques Dainat, Johan Viklund, and NBIS staff.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A's description (BLAST-based metagenome abundance/average genome size analysis) has no functional, author, or version overlap with B's genome annotation/assembly service code; both only share the alias 'GAAS'.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "SourceForge code page for GAAS was not directly inspected, but the project summary and website fully characterize it and no cross-link to NBISweden/GAAS exists in either project's retrieved pages."
+  ],
+  "seconds": 29.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/NBISweden/GAAS",
+      "loaded": true,
+      "final": "https://github.com/NBISweden/GAAS",
+      "status": 200
+    },
+    {
+      "requested": "https://gaas.sourceforge.io/",
+      "loaded": true,
+      "final": "https://gaas.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://gaas.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gaas/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/NBISweden/GAAS",
+      "final": "https://github.com/NBISweden/GAAS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gaas.sourceforge.io/",
+      "final": "https://gaas.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11640,
+    "output_tokens": 644
+  }
+}

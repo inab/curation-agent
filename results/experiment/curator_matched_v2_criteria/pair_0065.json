@@ -1,0 +1,79 @@
+{
+  "pair_id": "balrog/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A points to salzberg-lab/Balrog, a Python/Jupyter-notebook implementation of the Balrog gene finder, while record B points to salzberg-lab/BalrogCPP, a separate C++ repository that presents itself as the \"C++ version\" of Balrog built around LibTorch. This is a reimplementation of the same method in a different language released as a separate tool in its own repository (criterion 6), not the same codebase distributed in two places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/salzberg-lab/Balrog",
+      "finding": "Repository A's project is implemented in Jupyter Notebook (86.8%) and Python (13.2%), with the original notebook Balrog_0.3.2.ipynb; it is the publication-backed Balrog (PLOS Comp Biol).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/salzberg-lab/BalrogCPP/blob/main/README.md",
+      "finding": "BalrogCPP's README titles itself 'Bacterial Annotation by Learned Representation Of Genes (C++ version)' and describes building from source with CMake and LibTorch (the C++ API of PyTorch), i.e. a distinct C++ codebase in a separate repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository links",
+      "finding": "Record B's web/repository URLs all point to BalrogCPP repos (salzberg-lab/BalrogCPP, Markusjsommer/BalrogCPP), distinct from record A's URL (salzberg-lab/Balrog).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author/description fields",
+      "finding": "Both records share the same author (Markus J. Sommer), name 'balrog', MIT license, and near-identical purpose descriptions, showing they are closely related but implemented separately.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The original Balrog README does not explicitly state its relationship to BalrogCPP (no 'moved to' or 'superseded by' language), so the distinction rests on the separate repositories and languages rather than an explicit author statement.",
+    "BalrogCPP presents itself as a 'C++ version' of Balrog with overlapping version numbering, which could arguably be viewed as a continuation of the same tool; this interpretation ambiguity is why confidence is not high."
+  ],
+  "criterion": 6,
+  "seconds": 34.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/salzberg-lab/BalrogCPP/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/salzberg-lab/BalrogCPP/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/salzberg-lab/Balrog",
+      "loaded": true,
+      "final": "https://github.com/salzberg-lab/Balrog",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/salzberg-lab/BalrogCPP/blob/main/README.md",
+      "final": "https://github.com/salzberg-lab/BalrogCPP/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/salzberg-lab/Balrog",
+      "final": "https://github.com/salzberg-lab/Balrog",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9623,
+    "output_tokens": 1863
+  }
+}

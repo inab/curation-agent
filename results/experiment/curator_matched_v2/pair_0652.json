@@ -1,0 +1,84 @@
+{
+  "pair_id": "oppl/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the OPPL (Ontology PreProcessor Language) project on SourceForge — the language/library itself — whereas record B describes a Galaxy ToolShed tool that executes OPPL scripts against ontologies, i.e., a Galaxy wrapper interface to the OPPL engine rather than the OPPL software. The wrapper and the underlying software are distinct entities, with B's description referring to OPPL in the third person as the script language it processes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B description and label",
+      "finding": "B is a Galaxy tool (sources: galaxy_metadata, toolshed) whose function is to 'Execute an OPPL file against an ontology', describing a wrapper that runs OPPL scripts on input ontologies.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/oppl",
+      "finding": "Record A is the SourceForge project 'Ontology PreProcessor Language' (OPPL), a Java preprocessor language for altering OWL ontologies, maintained by mikel_egana, last updated 2013 and deprecated in favor of OPPL 2.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description treats OPPL as the language being executed ('an OPPL script ... described in the OPPL script'), consistent with B being an interface to the OPPL engine rather than the engine itself.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Galaxy ToolShed page for B was not accessible (no URL supplied in the record), so the underlying engine's exact provenance (SourceForge OPPL vs. its successor OPPL 2) could not be verified.",
+    "No versioning or authorship overlap between the two records was available to directly confirm or refute a shared codebase."
+  ],
+  "seconds": 57.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://oppl.sourceforge.net/",
+      "loaded": true,
+      "final": "http://oppl.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://oppl.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/oppl/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/oppl",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/oppl",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/oppl",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/oppl/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://oppl.sourceforge.net/",
+      "final": "http://oppl.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/oppl",
+      "final": "https://sourceforge.net/projects/oppl",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7650,
+    "output_tokens": 3047
+  }
+}

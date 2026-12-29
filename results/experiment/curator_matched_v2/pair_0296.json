@@ -1,0 +1,82 @@
+{
+  "pair_id": "express/cmd__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe eXpress (Pachter lab): the Galaxy tool entry is a distribution of the same underlying software, with identical name, label, and description, and its page explicitly cross-links to the bio.tools eXpress record (identical to record A). The different versions (1.5.1 in bio.tools vs 1.1.1 wrapped in Galaxy) reflect different versions/channels of the same tool, not distinct entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "finding": "The Galaxy tool 'eXpress' (Galaxy Version 1.1.1, devteam/express) has the description 'streaming tool for quantifying the abundances of a set of target sequences from sampled subsequences', matching record A's description, and its External links section points to bio.tools: express.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.tools/express",
+      "finding": "The bio.tools page for eXpress matches record A exactly (version 1.5.1, Apache-2.0, repository github.com/adarob/eXpress-d, website pachterlab.github.io/eXpress), confirming record A identifies this eXpress project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "finding": "The Galaxy page states 'Requirements: eXpress (Version 1.1.1)', showing the Galaxy record is a wrapper/distribution of the same eXpress software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A / Record B fields",
+      "finding": "Both records share the name 'express' with label 'eXpress' and the same functional description; only the versions differ (1.5.1 vs 1.1.1), which alone is not a distinguishing factor.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct upstream URL is listed in record B's metadata itself; the connection was made through the Galaxy tool page's bio.tools cross-link and the requirement note on that page."
+  ],
+  "seconds": 26.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/express",
+      "loaded": true,
+      "final": "https://bio.tools/express",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/express",
+      "final": "https://bio.tools/express",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fexpress%2Fexpress%2F1.1.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 17270,
+    "output_tokens": 1176
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "pair_id": "virulign/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A clearly identifies the GitHub VIRULIGN software (rega-cev/virulign), while record B is a bare Galaxy metadata entry known only by the name \"virulign\" and a Galaxy-style version \"1.1.1+galaxy0\" that matches no upstream release (GitHub tags are only v1.0, v1.0.1, v1.0.2). With no repository, author, or cross-reference in B to tie it to A, shared identity cannot be confirmed.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/rega-cev/virulign",
+      "finding": "Record A's repository is VIRULIGN, a codon-correct viral genome alignment/annotation tool by Libin et al. (Bioinformatics 2018), GPL-2.0.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, version, labels)",
+      "finding": "Record B provides only the name virulign, the label VIRULIGN, and version 1.1.1+galaxy0 (indicating a Galaxy tool wrapper); it contains no repository, author, or URL fields.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rega-cev/virulign/tags",
+      "finding": "Upstream GitHub tags are v1.0, v1.0.1, and v1.0.2 only; no 1.1.1 release exists upstream, so B's base version 1.1.1 does not corroborate a match (though version differences alone are not decisive).",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B contains no repository URL, author, or documentation that could link it to the GitHub project in record A.",
+    "The Galaxy toolshed entry for 'virulign' could not be inspected because no link was supplied in either record and no search tool was available.",
+    "The version 1.1.1+galaxy0 cannot be reconciled with the upstream release history (v1.0-v1.0.2); it is unknown whether this is a wrapper-specific version or points to a different upstream source."
+  ],
+  "seconds": 459.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/rega-cev/virulign",
+      "loaded": true,
+      "final": "https://github.com/rega-cev/virulign",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rega-cev/virulign/releases",
+      "loaded": true,
+      "final": "https://github.com/rega-cev/virulign/releases",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rega-cev/virulign/tags",
+      "loaded": true,
+      "final": "https://github.com/rega-cev/virulign/tags",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rega-cev/virulign/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/rega-cev/virulign/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/rega-cev/virulign/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/rega-cev/virulign/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/rega-cev/virulign/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rega-cev/virulign",
+      "final": "https://github.com/rega-cev/virulign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rega-cev/virulign/releases",
+      "final": "https://github.com/rega-cev/virulign/releases",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rega-cev/virulign/tags",
+      "final": "https://github.com/rega-cev/virulign/tags",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rega-cev/virulign/blob/main/README.md",
+      "final": "https://github.com/rega-cev/virulign/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/rega-cev/virulign/blob/master/README.md",
+      "final": "https://github.com/rega-cev/virulign/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 5,
+    "input_tokens": 43582,
+    "output_tokens": 8008
+  }
+}

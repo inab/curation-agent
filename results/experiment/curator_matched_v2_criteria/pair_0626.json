@@ -1,0 +1,59 @@
+{
+  "pair_id": "nextalign/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the same Nextstrain \"nextalign\" viral genome alignment tool: record A is the Bioconda package for nextalign (built from the nextstrain/nextclade monorepo where nextalign lives), and record B is a Galaxy Tool Shed wrapper for the same nextalign CLI (version 1.9.0, matching the historical nextalign release line). Same tool distributed through different channels, with version differences being non-decisive.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A: name/description/repository",
+      "finding": "Record A is the Bioconda package 'nextalign' described as 'Viral genome alignment', built from the nextstrain/nextclade repository, version 2.14.0, MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nextstrain/nextclade",
+      "finding": "The nextclade repository is the Nextstrain project's viral genome 'alignment, mutation calling, clade assignment, quality checks' monorepo, which contains the nextalign alignment code packaged by the Bioconda nextalign recipe.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: name/description/version",
+      "finding": "Record B is a Galaxy Tool Shed wrapper for 'nextalign' described as 'Viral genome sequence alignment' at version 1.9.0+galaxy0, consistent with a Galaxy wrapper around an early nextalign release of the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record B contains no homepage, repository URL, or author metadata that directly links it to the Nextstrain project, so the association rests on the matching tool name, identical described function, and version compatibility with the nextalign release line.",
+    "The version gap (1.9.0 vs 2.14.0) could not be verified against release notes without additional sources."
+  ],
+  "criterion": 2,
+  "seconds": 21.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/nextstrain/nextclade",
+      "loaded": true,
+      "final": "https://github.com/nextstrain/nextclade",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/nextstrain/nextclade",
+      "final": "https://github.com/nextstrain/nextclade",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11867,
+    "output_tokens": 1120
+  }
+}

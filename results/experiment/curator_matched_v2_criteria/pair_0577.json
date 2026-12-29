@@ -1,0 +1,123 @@
+{
+  "pair_id": "modeltest/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the classic ModelTest by Posada & Crandall hosted at darwin.uvigo.es, while record B is ModelTest-NG, a separate C++ tool in its own repository (ddarriba/modeltest) that the authors present as a new tool superseding jModelTest and ProtTest, with its own 2020 publication. ModelTest-NG is an independent reimplementation rather than the same codebase, so the records describe distinct software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A points to the classic ModelTest site at darwin.uvigo.es, distinct from ModelTest-NG's GitHub repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ddarriba/modeltest README",
+      "finding": "ModelTest-NG is described as a new tool that 'supersedes jModelTest and ProtTest in one single tool', i.e., a successor to a different lineage of software, not the original ModelTest codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ddarriba/modeltest README",
+      "finding": "ModelTest-NG has its own citation (Darriba et al. 2020, MBE 37(1):291-294, doi 10.1093/molbev/msz189) and is written in C++ (92.7%), indicating a separate independently developed codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/modeltest-ng/README.html",
+      "finding": "The Bioconda recipe for modeltest-ng links to doi 10.1093/molbev/msz189 for ModelTest-NG, confirming it is a distinct published tool from the classic ModelTest.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The record A homepage (darwin.uvigo.es/software/modeltest_server.html) is inaccessible, so the classic ModelTest site could not be inspected directly.",
+    "Record A has no authors, repository or publication fields to directly compare with record B."
+  ],
+  "criterion": 6,
+  "seconds": 36.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/ddarriba/modeltest/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ddarriba/modeltest/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ddarriba/modeltest/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://darwin.uvigo.es/software/modeltest_server.html",
+      "loaded": true,
+      "final": "https://darwin.uvigo.es/software/modeltest_server.html",
+      "status": 404
+    },
+    {
+      "requested": "http://darwin.uvigo.es/software/modeltest_server.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ddarriba/modeltest",
+      "loaded": true,
+      "final": "https://github.com/ddarriba/modeltest",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/modeltest-ng/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/modeltest-ng/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ddarriba/modeltest/blob/main/README.md",
+      "final": "https://github.com/ddarriba/modeltest/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://darwin.uvigo.es/software/modeltest_server.html",
+      "final": "https://darwin.uvigo.es/software/modeltest_server.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ddarriba/modeltest",
+      "final": "https://github.com/ddarriba/modeltest",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/modeltest-ng/README.html",
+      "final": "https://bioconda.github.io/recipes/modeltest-ng/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 13111,
+    "output_tokens": 1422
+  }
+}

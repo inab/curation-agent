@@ -1,0 +1,114 @@
+{
+  "pair_id": "eoulsan/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's biotools description of Eoulsan (Hadoop/MapReduce framework for HTS analysis, RNA-Seq differential expression) is reproduced verbatim in the README of the Eoulsan GitHub repository linked in record B, and the Bioconda/GitHub project is the same continuous Eoulsan codebase (versions v1.2.2 through v2.x, Hadoop support later deprecated), hosted under the same ENS genomics facility URLs and led by the same author (L. Jourdren).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/GenomiqueENS/eoulsan (README)",
+      "finding": "The repository README contains the exact description text of record A: 'Eoulsan is a versatile framework based on the Hadoop implementation of the MapReduce algorithm, dedicated to high throughput sequencing data analysis...'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GenomiqueENS/eoulsan (repository listing)",
+      "finding": "The repository hosts versions from v1.x to v2.8.2 (26 releases), matching record B's version list and showing the same evolving codebase",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.tools.genomique.bio.ens.psl.eu/eoulsan/",
+      "finding": "The official Eoulsan website (same domain as A's web link) documents Eoulsan 2.8.2 as the current version of the same Eoulsan project, with Hadoop support deprecated but RNA-Seq/scRNA-seq workflows supported",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GenomiqueENS/eoulsan",
+      "finding": "Main contributor is jourdren, matching the author 'Laurent Jourdren' listed in record B; both GenomicParisCentre/eoulsan and GenomiqueENS/eoulsan are the same repository (org renamed)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or authors, relying on the name, description and homepage URL for the match"
+  ],
+  "criterion": 3,
+  "seconds": 35.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/GenomicParisCentre/eoulsan/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/GenomiqueENS/eoulsan/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/GenomicParisCentre/eoulsan/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/GenomiqueENS/eoulsan",
+      "loaded": true,
+      "final": "https://github.com/GenomiqueENS/eoulsan",
+      "status": 200
+    },
+    {
+      "requested": "http://outils.genomique.biologie.ens.fr/eoulsan/",
+      "loaded": true,
+      "final": "https://www.tools.genomique.bio.ens.psl.eu/eoulsan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GenomicParisCentre/eoulsan/blob/main/README.md",
+      "final": "https://github.com/GenomiqueENS/eoulsan/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "final": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/GenomiqueENS/eoulsan",
+      "final": "https://github.com/GenomiqueENS/eoulsan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://outils.genomique.biologie.ens.fr/eoulsan/",
+      "final": "https://www.tools.genomique.bio.ens.psl.eu/eoulsan/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 20241,
+    "output_tokens": 1634
+  }
+}

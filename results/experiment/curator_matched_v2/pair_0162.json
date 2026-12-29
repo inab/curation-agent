@@ -1,0 +1,94 @@
+{
+  "pair_id": "cleanifier/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bioconda recipe) and record B (biotools) both identify \"cleanifier\", and B's linked Anaconda bioconda package page confirms it is the same project: it uses the identical description (\"A fast lightweight tool to remove contamination using k-mers.\"), MIT license, and points to the same GitLab repository (https://gitlab.com/rahmannlab/cleanifier) that A lists.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://anaconda.org/bioconda/cleanifier",
+      "finding": "The Anaconda bioconda package page for cleanifier (B's web link) shows the same description 'A fast lightweight tool to remove contamination using k-mers', MIT license, and home/repository URL https://gitlab.com/rahmannlab/cleanifier — matching A's repository and description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/rahmannlab/cleanifier",
+      "finding": "The GitLab repository listed by A (and by B's Anaconda page) is a real project named cleanifier under rahmannlab with an MIT license and README/CHANGELOG, tying both records to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B lists https://pypi.org/project/cleanifier/ as its repository, consistent with B's description of PyPI availability; the bioconda package in A and PyPI/Anaconda distribution in B are channels differences of the same tool, which do not distinguish entities.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The PyPI page for cleanifier was inaccessible during this run.",
+    "Record B lists no version, so no version-level comparison is possible, but version differences alone would not distinguish the entities."
+  ],
+  "seconds": 16.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://gitlab.com/rahmannlab/cleanifier",
+      "loaded": true,
+      "final": "https://gitlab.com/rahmannlab/cleanifier",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/cleanifier/",
+      "loaded": true,
+      "final": "https://pypi.org/project/cleanifier/",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/cleanifier/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://anaconda.org/bioconda/cleanifier",
+      "loaded": true,
+      "final": "https://anaconda.org/channels/bioconda/packages/cleanifier/overview",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gitlab.com/rahmannlab/cleanifier",
+      "final": "https://gitlab.com/rahmannlab/cleanifier",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pypi.org/project/cleanifier/",
+      "final": "https://pypi.org/project/cleanifier/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://anaconda.org/bioconda/cleanifier",
+      "final": "https://anaconda.org/channels/bioconda/packages/cleanifier/overview",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 6991,
+    "output_tokens": 559
+  }
+}

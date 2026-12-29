@@ -1,0 +1,57 @@
+{
+  "pair_id": "tpp/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the Trans-Proteomic Pipeline (Seattle Proteome Center, MS/MS proteomics command-line tools, GPL/LGPL), while record B describes the Bioconductor R package TPP for thermal proteome profiling experiments (Childs et al., Artistic-2.0 license) — distinct software, developers, licenses, and functionality sharing only the \"TPP\" acronym/name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is the Trans-Proteomic Pipeline, a set of MS/MS proteomics command-line tools (PeptideProphet, ProteinProphet, XPRESS, etc.) from the Seattle Proteome Center, distributed as sourceforge downloads, version 5.0.0, GPL v2/LGPL.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a Bioconductor R package for analyzing thermal proteome profiling (TPP) experiments, versions 3.4–3.42, Artistic-2.0 license, authors Dorothee Childs and Nils Kurzawa.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/release/bioc/html/TPP.html",
+      "finding": "The Bioconductor page confirms B's identity as an R package 'Analyze thermal proteome profiling (TPP) experiments' by Dorothee Childs et al., DOI 10.18129/B9.bioc.TPP — completely unrelated to the Trans-Proteomic Pipeline in A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The tools.proteomecenter.org wiki link in record A could not be retrieved, but the metadata descriptions alone conclusively distinguish the two entities."
+  ],
+  "seconds": 62.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/TPP/",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/TPP.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/TPP/",
+      "final": "https://bioconductor.org/packages/release/bioc/html/TPP.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9335,
+    "output_tokens": 583
+  }
+}

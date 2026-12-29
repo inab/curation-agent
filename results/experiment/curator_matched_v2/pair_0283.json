@@ -1,0 +1,131 @@
+{
+  "pair_id": "estscan/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A (biotools) points to the SIB/myhits web interface of ESTScan, whose description is verbatim-identical to the ESTScan text on the SourceForge homepage that record B distributes (sourceforge/bioconda), so A is a web interface of the same ESTScan program B packages. The match is inferred from the distinctive, near-verbatim description (\"not a gene prediction program, nor an open reading frame detector... may miss a few translated amino acids...\") rather than an explicit cross-link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's description describes ESTScan's coding-region detection with the same distinctive wording as the ESTScan project pages.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://estscan.sourceforge.net/",
+      "finding": "The ESTScan SourceForge homepage text matches A's description nearly verbatim (word-for-word on key sentences), confirming A's tool is the ESTScan software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/estscan/README.html",
+      "finding": "The bioconda recipe for estscan lists homepage http://estscan.sourceforge.net and description matching both records, confirming B's package is the same ESTScan project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://estscan.sourceforge.net/",
+      "finding": "The ESTScan project page notes 'An online version is available on the Swiss EMBNet node', showing the tool is distributed both as downloadable software and web interfaces like the one A references.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's web field is a myhits.isb-sib.ch web interface, an interface layer over the same ESTScan tool; interface/distribution differences alone do not distinguish entities.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The myhits.isb-sib.ch/cgi-bin/estscan page content was unavailable, so the direct connection between the A web service and the SourceForge ESTScan project could not be independently confirmed from that page.",
+    "A lists no version, authors, or repository, so the link rests on the distinctive matching description."
+  ],
+  "seconds": 31.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://myhits.isb-sib.ch/cgi-bin/estscan",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://myhits.isb-sib.ch/cgi-bin/estscan"
+    },
+    {
+      "requested": "http://myhits.isb-sib.ch/cgi-bin/estscan",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/estscan/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/estscan/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://estscan.sourceforge.net/",
+      "loaded": true,
+      "final": "http://estscan.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://estscan.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://estscan.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/estscan",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/estscan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/estscan",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/estscan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://myhits.isb-sib.ch/cgi-bin/estscan",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://myhits.isb-sib.ch/cgi-bin/estscan",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/estscan/README.html",
+      "final": "https://bioconda.github.io/recipes/estscan/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://estscan.sourceforge.net/",
+      "final": "http://estscan.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/estscan",
+      "final": "https://sourceforge.net/projects/estscan",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 13565,
+    "output_tokens": 1164
+  }
+}

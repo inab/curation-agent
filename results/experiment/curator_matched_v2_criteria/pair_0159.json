@@ -1,0 +1,80 @@
+{
+  "pair_id": "civicpy/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe civicpy, the Python client and analysis toolkit for the CIViC (Clinical Interpretations of Variants in Cancer) knowledgebase: record B points to the griffithlab/civicpy repository, whose README contains the exact text quoted in record A's description (\"You have reached the code repository for CIViCpy, a python client and analysis toolkit for the Clinical Interpretations of Variants in Cancer knowledgebase\").",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/griffithlab/civicpy",
+      "finding": "The griffithlab/civicpy repository README describes CIViCpy as a python client and analysis toolkit for the CIViC knowledgebase, matching record A's description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A (biotools) description includes 'You have reached the code repository for CIViCpy, a python client and analysis toolkit for the Clinical Interpretations of Variants in Cancer knowledgebase (CIViC)' — text drawn from the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name civicpy, MIT license, and purpose (Python toolkit for the CIViC knowledgebase); B provides the PyPI package source and GitHub repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The docs.civicpy.org page could not be opened directly, but the GitHub repository and shared name/description/license evidence is sufficient."
+  ],
+  "criterion": 2,
+  "seconds": 13.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/griffithlab/civicpy",
+      "loaded": true,
+      "final": "https://github.com/griffithlab/civicpy",
+      "status": 200
+    },
+    {
+      "requested": "https://docs.civicpy.org/en/1.1/",
+      "loaded": true,
+      "final": "https://docs.civicpy.org/en/1.1/",
+      "status": 404
+    },
+    {
+      "requested": "https://docs.civicpy.org/en/1.1/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/griffithlab/civicpy",
+      "final": "https://github.com/griffithlab/civicpy",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://docs.civicpy.org/en/1.1/",
+      "final": "https://docs.civicpy.org/en/1.1/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8578,
+    "output_tokens": 585
+  }
+}

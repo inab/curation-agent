@@ -1,0 +1,177 @@
+{
+  "pair_id": "gcmodeller/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GCModeller, a genomics CAD modelling system for bioinformatics/systems biology, by the same author (SourceForge project run by \"xieguigang\"; GitHub repo by xieguigang / Guigang Xie), both under GPL-3.0. The SourceForge project is simply the original (dormant since 2015) hosting of the same tool now developed on GitHub (SMRUCC/GCModeller).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gcmodeller",
+      "finding": "SourceForge project 'GCModeller' in Molecular Science / Bio-Informatics, brought to by xieguigang, GPLv3, SVN code last touched in 2015",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SMRUCC/GCModeller",
+      "finding": "GitHub repo 'GCModeller: genomics CAD (Computer Assistant Design) Modeller System' in .NET/R#, main contributor xieguigang, GPL-3.0, project home gcmodeller.org",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A name/Repository",
+      "finding": "Record A name is 'gcmodeller' matching record B name/label 'GCModeller'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/p/gcmodeller/code/",
+      "finding": "SVN commits authored by xie.guigang@gmail.com, consistent with GitHub author xieguigang (Guigang Xie)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project homepage (https://gcmodeller.sourceforge.io/) was unavailable, so no explicit cross-reference between the two hostings could be retrieved",
+    "The SourceForge SVN code content could not be compared directly with the GitHub codebase"
+  ],
+  "criterion": 2,
+  "seconds": 36.8,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/gcmodeller",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gcmodeller",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gcmodeller",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gcmodeller/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/SMRUCC/GCModeller",
+      "loaded": true,
+      "final": "https://github.com/SMRUCC/GCModeller",
+      "status": 200
+    },
+    {
+      "requested": "https://gcmodeller.sourceforge.io/",
+      "loaded": true,
+      "final": "https://gcmodeller.sourceforge.io/",
+      "status": 503
+    },
+    {
+      "requested": "https://gcmodeller.sourceforge.io/",
+      "method": "plain_http",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://gcmodeller.sourceforge.io/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/SMRUCC/GCModeller/blob/main/NOTICE.md",
+      "loaded": true,
+      "final": "https://github.com/SMRUCC/GCModeller/blob/main/NOTICE.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/SMRUCC/GCModeller/blob/main/NOTICE.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/p/gcmodeller/code/",
+      "loaded": true,
+      "final": "https://sourceforge.net/p/gcmodeller/code/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/gcmodeller/code/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/gcmodeller/code/HEAD/tree/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/gcmodeller",
+      "final": "https://sourceforge.net/projects/gcmodeller",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "final": "https://github.com/SMRUCC/GCModeller/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/SMRUCC/GCModeller",
+      "final": "https://github.com/SMRUCC/GCModeller",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gcmodeller.sourceforge.io/",
+      "final": "https://gcmodeller.sourceforge.io/",
+      "status": 503,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "plain_http_error:HTTPStatusError",
+        "http_503",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/SMRUCC/GCModeller/blob/main/NOTICE.md",
+      "final": "https://github.com/SMRUCC/GCModeller/blob/main/NOTICE.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/p/gcmodeller/code/",
+      "final": "https://sourceforge.net/p/gcmodeller/code/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 6,
+    "input_tokens": 49017,
+    "output_tokens": 1189
+  }
+}

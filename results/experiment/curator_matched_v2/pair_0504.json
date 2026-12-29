@@ -1,0 +1,77 @@
+{
+  "pair_id": "maaslin2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MaAsLin2, the bioBakery/Huttenhower Lab R package: record A's name, description, and documentation links (github.com/biobakery/Maaslin2, biobakery forum/wiki) match record B's repositories and the Bioconductor Maaslin2 package, whose page confirms the identical description, authors (Mallick, Rahnavard, McIver), and huttenhower.sph.harvard.edu/maaslin2 URL.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/Maaslin2.html",
+      "finding": "Bioconductor page for Maaslin2 reproduces record A's exact description ('MaAsLin2 is comprehensive R package for efficiently determining multivariable association... general linear models... cross-sectional and longitudinal'), lists the same authors as record B (Himel Mallick, Ali Rahnavard, Lauren McIver), links to http://huttenhower.sph.harvard.edu/maaslin2 and https://github.com/biobakery/maaslin2, and gives version 1.16.0 matching record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A documentation fields",
+      "finding": "A's manual link https://github.com/biobakery/Maaslin2 and wiki/forum links (biobakery wiki 'maaslin2', forum 'Downstream analysis...maaslin') point to the same biobakery Maaslin2 resources listed in B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B labels and names",
+      "finding": "Both records use the name 'maaslin2' with label 'MaAsLin2'; B's aliases (MaAsLin 2, bioconductor-maaslin2, maaslin2) are case/spelling variants of the same package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://huttenhower.sph.harvard.edu/maaslin/",
+      "finding": "Record A's web link now resolves to a page for MaAsLin 3, the successor of MaAsLin 2, showing the lineage of both tools; this does not contradict A's description, which is explicitly about MaAsLin2.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The URL in record A (https://huttenhower.sph.harvard.edu/maaslin/) currently shows MaAsLin 3 content rather than MaAsLin 2, but the record's name, description, and documentation links all unambiguously identify MaAsLin 2."
+  ],
+  "seconds": 23.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/Maaslin2.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/Maaslin2.html",
+      "status": 200
+    },
+    {
+      "requested": "https://huttenhower.sph.harvard.edu/maaslin/",
+      "loaded": true,
+      "final": "https://huttenhower.sph.harvard.edu/maaslin/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/Maaslin2.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/Maaslin2.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://huttenhower.sph.harvard.edu/maaslin/",
+      "final": "https://huttenhower.sph.harvard.edu/maaslin/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10145,
+    "output_tokens": 1186
+  }
+}

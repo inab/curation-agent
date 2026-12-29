@@ -1,0 +1,110 @@
+{
+  "pair_id": "translig/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the de novo transcriptome assembler TransLiG: they share the name \"translig\", the same SourceForge project (transcriptomeassembly) as their web/download source, and B's download link (TransLiG_1.3.tar.gz) and the bioconda \"translig\" recipe (which describe \"a de novo transcriptome assembler that uses line graph iteration\", matching A's description and TransLiG label) confirm the same entity. The bin-packing text in B is a spurious/misattributed description of BinPacker, a different tool hosted in the same SourceForge project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name, description, web, labels",
+      "finding": "A is named 'translig', labeled TransLiG, described as 'de novo transcriptome assembler that uses line graph iteration', and links to https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download and version",
+      "finding": "B's download URL is https://sourceforge.net/projects/transcriptomeassembly/files/TransLiG/TransLiG_1.3.tar.gz with version including 1.3, tying B to the TransLiG 1.3 release",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/translig/README.html",
+      "finding": "The bioconda 'translig' recipe (referenced by B's documentation links) describes the package as 'a de novo transcriptome assembler that uses line graph iteration' with homepage https://sourceforge.net/projects/transcriptomeassembly/, matching A's description, and version 1.3-0",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "finding": "The SourceForge project 'transcriptomeassembly' hosts multiple assemblers (TransLiG, TransComb, BinPacker, TransBorrow, etc.), and TransLiG version 1.1-1.3 updates are documented there, confirming TransLiG is part of this project",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "B's description (bin-packing model) and 'BinPacker' label actually describe BinPacker, a distinct tool hosted in the same SourceForge project — a metadata inconsistency rather than evidence of a different entity, since B's download, version, and bioconda links all point to TransLiG",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "B's description and BinPacker label are misattributed BinPacker content, and the license fields conflict (A: Unlicense, B: GPL3), so some record metadata is unreliable; the shared identity rests on the name, the TransLiG-specific download link, and the bioconda recipe contents.",
+    "No direct statement in either record explicitly disambiguates TransLiG from BinPacker beyond the download URL and bioconda recipe, though these are decisive."
+  ],
+  "seconds": 51.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/translig/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/translig/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/translig/README.html",
+      "final": "https://bioconda.github.io/recipes/translig/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15541,
+    "output_tokens": 2430
+  }
+}

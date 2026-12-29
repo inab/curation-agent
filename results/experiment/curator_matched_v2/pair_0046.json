@@ -1,0 +1,92 @@
+{
+  "pair_id": "artemis/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's primary identity (bioconda recipe artemis, repository sanger-pathogens/Artemis, and its description of a genome viewer/annotation tool with six-frame translation) is the same Sanger Artemis genome browser that Record A (bio.tools record pointing to the Sanger Artemis tool page) identifies; the bioconda recipe explicitly cross-links to biotools:artemis. Note that B also conflates an unrelated ARTEMIS RNA 3D-structure alignment tool (david-bogdan/ARTEMIS), which is a contamination but not the main identified entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/artemis/README.html",
+      "finding": "Bioconda 'artemis' package description covers the Artemis genome browser with homepage sanger-pathogens.github.io/Artemis and a biotools:artemis cross-link, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sanger-pathogens/Artemis",
+      "finding": "Repository 'About' description matches Record B's description verbatim and matches Record A's Sanger Institute Artemis description (genome viewer/annotation tool with six-frame translation); repository is Java, GPL v3, Sanger Pathogens.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records describe the same functionality: free genome browser/annotation tool with six-frame translation, developed at the Sanger Institute.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/david-bogdan/ARTEMIS",
+      "finding": "The david-bogdan/ARTEMIS repository included in Record B is a distinct RNA 3D structure superposition tool (Bohdan et al. 2024, NAR gkae758), unrelated to the Sanger Artemis genome browser.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B appears to merge metadata from two distinct 'ARTEMIS' projects: the Sanger Artemis genome browser (primary: bioconda recipe, sanger-pathogens repository, v18.x versions) and the david-bogdan RNA structure alignment ARTEMIS (david-bogdan-r/ARTEMIS, baulin-group links, versions like 'chains', 'superonly', 'addhits').",
+    "Record A's Sanger web page (www.sanger.ac.uk/science/tools/artemis) could not be directly opened to confirm the redirect, but the bioconda recipe's biotools cross-link and matching descriptions compensate."
+  ],
+  "seconds": 36.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/artemis/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/artemis/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sanger-pathogens/Artemis",
+      "loaded": true,
+      "final": "https://github.com/sanger-pathogens/Artemis",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/david-bogdan/ARTEMIS",
+      "loaded": true,
+      "final": "https://github.com/david-bogdan/ARTEMIS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/artemis/README.html",
+      "final": "https://bioconda.github.io/recipes/artemis/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sanger-pathogens/Artemis",
+      "final": "https://github.com/sanger-pathogens/Artemis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/david-bogdan/ARTEMIS",
+      "final": "https://github.com/david-bogdan/ARTEMIS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 31087,
+    "output_tokens": 1503
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "molgenis/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same MOLGENIS project: the SourceForge project \"MOLGENIS model-driven database platform\" (maintained by mswertz) links to www.molgenis.org, and the current molgenis.org site (matching record B) confirms MOLGENIS is the same long-running project from UMCG/Morris Swertz's team since 2002.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/molgenis",
+      "finding": "SourceForge project maintained by 'mswertz' (Morris Swertz) with external website http://www.molgenis.org, the same URL cited in record A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://molgenis.org/",
+      "finding": "MOLGENIS is an open-source data infrastructure run by UMCG since 2002, with support contact and citations by Swertz et al., matching record B's authors (UMC Groningen, Morris Swertz).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A homepage and repository",
+      "finding": "Record A's homepage http://www.molgenis.org/ matches record B's web link https://molgenis.org/, the project's official site.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project was last updated in 2013 and reflects an early stage of the codebase; however both records clearly describe the same MOLGENIS project at different points in its lifetime."
+  ],
+  "criterion": 2,
+  "seconds": 17.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://molgenis.org/",
+      "loaded": true,
+      "final": "https://molgenis.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/molgenis",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/molgenis",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/molgenis",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/molgenis/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://molgenis.org/",
+      "final": "https://molgenis.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/molgenis",
+      "final": "https://sourceforge.net/projects/molgenis",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10979,
+    "output_tokens": 580
+  }
+}

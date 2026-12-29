@@ -1,0 +1,42 @@
+{
+  "pair_id": "proteomiqonpeptidedb/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the ProteomIQon PeptideDB tool: record B is a Galaxy wrapper whose label (\"ProteomIQon PeptideDB\") matches record A's bioconda package for the same tool, and both list the same version (0.0.7) with matching descriptions (creating a peptide database in SQLite format from proteomes).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name and version fields",
+      "finding": "Record A is the bioconda package 'proteomiqon-peptidedb' version 0.0.7; record B is a Galaxy toolshed metadata record 'proteomiqon_peptidedb' version 0.0.7",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B labels / description",
+      "finding": "Record B's label 'ProteomIQon PeptideDB' matches record A's underlying project ProteomIQon and its PeptideDB tool, and its description ('Creates a peptide database in the SQLite format') matches A's description of PeptideDB creating SQLite peptide databases",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's description explains PeptideDB builds SQLite peptide databases via in silico digestion, part of the ProteomIQon tool suite hosted at https://csbiology.github.io/ProteomIQon/",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks explicit links to the ProteomIQon project, but its label, name, version and description all align with record A"
+  ],
+  "criterion": 2,
+  "seconds": 7.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2123,
+    "output_tokens": 471
+  }
+}

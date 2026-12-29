@@ -1,0 +1,82 @@
+{
+  "pair_id": "evidencemodeler/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge record and the GitHub/bioconda records describe the same tool, EVidenceModeler (EVM), by the same author (bhaas/Brian Haas); the GitHub repository's LICENSE.txt history explicitly begins with an \"initial import from Sourceforge\", showing the project moved from SourceForge to GitHub.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/evidencemodeler",
+      "finding": "SourceForge project 'EVidenceModeler (EVM)' brought to the community by user 'bhaas', with an identical description to record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EVidenceModeler/EVidenceModeler/commit/c3c28f759088f60123a803302881439d9574f3ee",
+      "finding": "LICENSE.txt commit message reads 'initial import from Sourceforge', confirming the GitHub repo continues the SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "finding": "GitHub repo is developed by brianjohnhaas (Brian Haas), the same author as the SourceForge project, with Perl as the main language.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A / B descriptions",
+      "finding": "Both records give the same description: EVidenceModeler combines ab initio gene predictions and protein/transcript alignments evidence into weighted consensus gene structures.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/evidencemodeler",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/evidencemodeler",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/evidencemodeler",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/evidencemodeler/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "loaded": true,
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/evidencemodeler",
+      "final": "https://sourceforge.net/projects/evidencemodeler",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10214,
+    "output_tokens": 551
+  }
+}

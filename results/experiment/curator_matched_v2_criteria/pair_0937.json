@@ -1,0 +1,58 @@
+{
+  "pair_id": "soapsplice/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for soapsplice links directly to bio.tools/SOAPsplice (record A) and both records share the soap.genomics.org.cn homepage, with matching descriptions of the tool's purpose. The Bioconda recipe is simply a package distribution of the same underlying tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "finding": "The recipe's 'Links' section explicitly points to biotools: SOAPsplice (https://bio.tools/SOAPsplice), i.e. record A, and its DOI (10.3389/fgene.2011.00046).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Documentation / B Web",
+      "finding": "Record A's documentation URL and record B's homepage are both http://soap.genomics.org.cn/soapsplice.html, the same official tool page.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description / B Description",
+      "finding": "Both descriptions describe SOAPsplice, a tool for genome-wide ab initio detection of splice junctions from RNA-Seq, matching the published paper abstract.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original soap.genomics.org.cn site could not be directly verified here, but the Bioconda recipe cross-link to bio.tools is decisive on its own."
+  ],
+  "criterion": 2,
+  "seconds": 10.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "final": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5550,
+    "output_tokens": 473
+  }
+}

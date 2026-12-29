@@ -1,0 +1,77 @@
+{
+  "pair_id": "hint/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to Yu Lab (Cornell) software at hint.yulab.org with author Haiyuan Yu, GPL-3.0 license, and TF-footprint/HMM functionality, while record B points to the parklab/HiNT repository (Wang lab, Harvard), MIT license, different authors (Geoff Nelson, suwangbio, Dhawal Jain), and entirely different functionality (CNV and translocation detection from Hi-C data). The shared name \"hint/HiNT\" is coincidental; the web pages, authors, licenses, and functions are all distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://hint.yulab.org/",
+      "finding": "A's website describes HINT as a curated protein-protein interactome resource from Cornell's Yu Lab; the site has no relation to TF footprinting or to Hi-C-based CNV detection. Connects A to the Yu Lab Cornell project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/parklab/HiNT",
+      "finding": "B's repository is HiNT (Hi-C for copy Number variation and Translocation detection) from parklab, MIT-licensed, with contributors Geoff Nelson, suwangbio, and Dhawal Jain — no overlap with A's author (Haiyuan Yu).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. Record B description",
+      "finding": "A describes HMM-based identification of TF footprints; B describes detection of copy number variations and translocations from Hi-C data — different scientific functions.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "License fields",
+      "finding": "A lists GPL-3.0 while B lists MIT, consistent with distinct projects.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's description ('HMM-based Identification of TF Footprints') does not match its own linked website (which presents HINT as a protein interactome database), but either reading is incompatible with B's Hi-C CNV/translocation tool, so the verdict is unaffected."
+  ],
+  "seconds": 18.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://hint.yulab.org/",
+      "loaded": true,
+      "final": "https://hint.yulab.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/parklab/HiNT",
+      "loaded": true,
+      "final": "https://github.com/parklab/HiNT",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://hint.yulab.org/",
+      "final": "https://hint.yulab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/parklab/HiNT",
+      "final": "https://github.com/parklab/HiNT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9409,
+    "output_tokens": 822
+  }
+}

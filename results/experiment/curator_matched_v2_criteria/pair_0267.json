@@ -1,0 +1,88 @@
+{
+  "pair_id": "edena/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same de novo short-read genome assembler \"edena\": identical names, matching descriptions, equivalent homepages on www.genomic.ch, GPL-3.0 licenses, and compatible versions (3 and 3.131028). This is the same tool distributed via bio.tools metadata and a Bioconda recipe.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name field",
+      "finding": "Both records use the name 'edena'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B description and web fields",
+      "finding": "A: 'assembling de novo bacterial genomes from short reads'; B: 'De novo short read assembler'; both point to www.genomic.ch/edena",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B version and license fields",
+      "finding": "Versions 3 and 3.131028 (same major version) and GPL-3.0 licenses are consistent",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The project homepage links could not be opened (dead or unavailable), so no external confirmation was available."
+  ],
+  "criterion": 2,
+  "seconds": 9.8,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.genomic.ch/edena",
+      "loaded": true,
+      "final": "http://www.genomic.ch/edena.php",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genomic.ch/edena",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.genomic.ch/edena.php",
+      "loaded": true,
+      "final": "http://www.genomic.ch/edena.php",
+      "status": 200
+    },
+    {
+      "requested": "http://www.genomic.ch/edena.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.genomic.ch/edena",
+      "final": "http://www.genomic.ch/edena.php",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.genomic.ch/edena.php",
+      "final": "http://www.genomic.ch/edena.php",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4019,
+    "output_tokens": 493
+  }
+}

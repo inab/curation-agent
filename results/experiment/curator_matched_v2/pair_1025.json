@@ -1,0 +1,69 @@
+{
+  "pair_id": "titan/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe different software that share only the name \"TITAN\". Record A is Thijs Stuyver et al.'s electric field generation code (titan-code.github.io, GPLv3, chemistry/enzymatic reactivity), while record B is the PaccMann lab's TCR-epitope specificity prediction model (github.com/PaccMann/TITAN, MIT license, deep learning for immunology). Authors, functionality, and licensing are entirely distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://titan-code.github.io/",
+      "finding": "A's TITAN is 'elecTric fIeld generaTion And maNipulation' code for modeling electric fields in chemical/enzymatic systems, developed by Thijs Stuyver, Jing Huang, Dibyendu Mallick, Sason Shaik, distributed under GPLv3.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PaccMann/TITAN",
+      "finding": "B's TITAN is 'Tcr epITope bimodal Attention Networks' for T-cell receptor specificity prediction, by Anna Weber, Jannis Born, Maria Rodriguez Martinez (IBM/PaccMann), MIT licensed, citing Weber et al. Bioinformatics 2021 (doi:10.1093/bioinformatics/btab294).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PaccMann/TITAN",
+      "finding": "No links between the two projects exist: A's page references J. Comput. Chem. 2020 publication and GPL v3; B's repository contains paccmann_tcr deep-learning code with no relation to electric field or computational chemistry.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 35.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://titan-code.github.io/",
+      "loaded": true,
+      "final": "https://titan-code.github.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/PaccMann/TITAN",
+      "loaded": true,
+      "final": "https://github.com/PaccMann/TITAN",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://titan-code.github.io/",
+      "final": "https://titan-code.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/PaccMann/TITAN",
+      "final": "https://github.com/PaccMann/TITAN",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8160,
+    "output_tokens": 592
+  }
+}

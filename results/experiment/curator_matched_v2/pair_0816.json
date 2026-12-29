@@ -1,0 +1,83 @@
+{
+  "pair_id": "repeatfinder/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is a GPLv2-licensed C command-line tool for microsatellite repeat finding hosted on SourceForge (maintained by \"extropy\", active 2006–2013), while B is Rob Edwards's MIT-licensed pydna_repeatfinder (Python/C++, GitHub/bioconda) for finding direct and inverted repeats in DNA. Different authors, licenses, hosting, and code base indicate two distinct projects that only share the name \"repeatfinder\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://repeatfinder.sourceforge.net/",
+      "finding": "Record A is a command line tool generating non-overlapping matches of microsatellite DNA from FASTA code, licensed GPLv2, written in C, brought by SourceForge user extropy, registered 2006, last updated 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/linsalrob/repeatfinder",
+      "finding": "Record A and B share the name repeatfinder, but B is a separate project: pydna_repeatfinder by Rob Edwards (linsalrob), MIT licensed, distributed via bioconda/PyPI, with versions v0.1.x–v0.2.9, containing Python and C++ code.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "Record A points only to SourceForge project repeatfinder.sourceforge.net; no connection to linsalrob, PhiSpy, Edwards Lab, or bioconda is present.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B's author is Rob Edwards (linsalrob) and its description ('Search for direct and inverted repeats in DNA sequences') matches the GitHub README's description of pydna_repeatfinder, not the SourceForge microsatellite tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No explicit statement in either source comparing the two projects; the distinction rests on author, license, language, hosting, and description differences, none of which overlap."
+  ],
+  "seconds": 18.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://repeatfinder.sourceforge.net/",
+      "loaded": true,
+      "final": "http://repeatfinder.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://repeatfinder.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/repeatfinder/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/linsalrob/repeatfinder",
+      "loaded": true,
+      "final": "https://github.com/linsalrob/repeatfinder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://repeatfinder.sourceforge.net/",
+      "final": "http://repeatfinder.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/linsalrob/repeatfinder",
+      "final": "https://github.com/linsalrob/repeatfinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9818,
+    "output_tokens": 637
+  }
+}

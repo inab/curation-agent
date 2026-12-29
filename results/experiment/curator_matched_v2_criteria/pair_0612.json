@@ -1,0 +1,85 @@
+{
+  "pair_id": "mummergpu/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MUMmerGPU, the GPU-based DNA sequence alignment tool by Michael Schatz and colleagues. The GitHub repository referenced by record B contains the same MUMmerGPU codebase (version 2.0), authored by the same developers as the SourceForge project in record A, and its README points back to the SourceForge mailing list and MUMmer manual links used by both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/rmtheis/mummergpu/tree/master/mummergpu-2.0",
+      "finding": "The GitHub repo README describes 'MUMmerGPU 2.0' by Michael Schatz, Cole Trapnel, Art Delcher & Amitabh Varshney, a GPU DNA sequence alignment tool, matching record A's description and the SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rmtheis/mummergpu/tree/master/mummergpu-2.0",
+      "finding": "The repo README references the SourceForge mailing list (sourceforge.net/mail/?group_id=201280) and MUMmer manual links, tying the GitHub copy to the original SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/mummergpu",
+      "finding": "The SourceForge project is MUMmerGPU, brought to you by ctrapnell and mcschatz, described as a GPU sequence alignment program accelerating MUMmer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B name and description fields",
+      "finding": "Both records use the name 'mummergpu'/'MUMmerGPU' and describe a GPU-accelerated DNA sequence alignment tool derived from MUMmer.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists only Michael C. Schatz as author, while the projects list multiple authors; this is a metadata detail, not a contradiction.",
+    "The GitHub repo is a fork by 'rmtheis' rather than the original authors' repository, but it hosts the same MUMmerGPU 2.0 codebase without divergence."
+  ],
+  "criterion": 2,
+  "seconds": 16.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/rmtheis/mummergpu/tree/master/mummergpu-2.0",
+      "loaded": true,
+      "final": "https://github.com/rmtheis/mummergpu/tree/master/mummergpu-2.0",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mummergpu",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/mummergpu",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/mummergpu",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mummergpu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rmtheis/mummergpu/tree/master/mummergpu-2.0",
+      "final": "https://github.com/rmtheis/mummergpu/tree/master/mummergpu-2.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/mummergpu",
+      "final": "https://sourceforge.net/projects/mummergpu",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8923,
+    "output_tokens": 863
+  }
+}

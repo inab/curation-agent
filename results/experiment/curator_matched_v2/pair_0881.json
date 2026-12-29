@@ -1,0 +1,85 @@
+{
+  "pair_id": "sdm/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Site Directed Mutator (SDM) web server for predicting mutation effects on protein stability, whereas record B identifies Falk Hildebrand's \"sdm\" command-line demultiplexer for DNA sequencing reads. The shared name is coincidental; the functionality, authors, and distribution channels are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web",
+      "finding": "A is a web server for predicting effects of mutations on protein stability, hosted at www-cryst.bioc.cam.ac.uk/~sdm, authored by Arun Prasad Pandurangan.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/sdm/",
+      "finding": "B's GitHub repository README describes sdm as a 'simple demultiplexer' that sorts DNA sequencing reads into samples, filters quality, and dereplicates sequences — a sequence-data processing tool with no protein-stability prediction functionality.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors vs Record A author",
+      "finding": "A's author is Arun Prasad Pandurangan (MRC-LMB); B's authors are Falk Hildebrand, Nicola Soranzo and others, with no overlap with A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/sdm/ repository contents",
+      "finding": "Repository contains C++ source (CoarseDereplication.cpp, Demultipl.cpp, HTSlib integration) and GPL-3.0 license, consistent with B's metadata but unrelated to A's web server.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's web server (www-cryst.bioc.cam.ac.uk/~sdm) was not directly accessed; however, the record descriptions and authors are sufficient to distinguish the entities."
+  ],
+  "seconds": 17.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/hildebra/sdm/",
+      "loaded": true,
+      "final": "https://github.com/hildebra/sdm/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "final": "https://github.com/hildebra/sdm/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/hildebra/sdm/",
+      "final": "https://github.com/hildebra/sdm/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 13518,
+    "output_tokens": 711
+  }
+}

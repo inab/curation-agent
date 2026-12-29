@@ -1,0 +1,76 @@
+{
+  "pair_id": "singlecellsignalr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's biotools entry for singlecellsignalr points to the SCA-IRCM GitHub organization, whose SingleCellSignalR repository is described as \"R package for Bioconductor submission\" and explicitly directs users to install SingleCellSignalR from Bioconductor — the same package linked in record B. Both repos share the same authors (Simon Cabello-Aguilar and Jacques Colinge) and describe the same tool for inferring cell-cell interactions from single-cell RNA-seq.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "biotools record 'singlecellsignalr' with label SingleCellSignalR, described as inference of intercellular networks from single-cell transcriptomics, with web link to the SCA-IRCM GitHub organization",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SCA-IRCM/SingleCellSignalR",
+      "finding": "Repository README states it is the R package for Bioconductor submission and links to https://bioconductor.org/packages/release/bioc/html/SingleCellSignalR.html for installation, the same Bioconductor package as record B",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SCA-IRCM/SingleCellSignalR",
+      "finding": "Contributors of this repo are SCA-IRCM (Simon Cabello-Aguilar) and jcolinge (Jacques Colinge), both listed as authors in record B",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Bioconductor/Bioconda package for SingleCellSignalR with repository https://github.com/jcolinge/SingleCellSignalR and Bioconductor package 3.18/3.20 links",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 18.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/SCA-IRCM",
+      "loaded": true,
+      "final": "https://github.com/SCA-IRCM",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/SCA-IRCM/SingleCellSignalR",
+      "loaded": true,
+      "final": "https://github.com/SCA-IRCM/SingleCellSignalR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/SCA-IRCM",
+      "final": "https://github.com/SCA-IRCM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/SCA-IRCM/SingleCellSignalR",
+      "final": "https://github.com/SCA-IRCM/SingleCellSignalR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16602,
+    "output_tokens": 927
+  }
+}

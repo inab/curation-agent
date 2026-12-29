@@ -1,0 +1,78 @@
+{
+  "pair_id": "opentargets/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the Open Targets partnership and its Platform (the web resource at opentargets.org), while record B is the separate opentargets-py Python client library for the Open Targets REST API — related but distinct software projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes the Open Targets pre-competitive partnership and its Platform/Genetics tools, pointing to https://www.opentargets.org/",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B is a Python client for the Open Targets REST API, packaged in Bioconda with its own repository (opentargets-py) and version 3.1.16",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/opentargets-archive/opentargets-py",
+      "finding": "The GitHub repository README describes opentargets-py as a 'Python client for the Open Targets REST API', i.e. a client library distinct from the Platform itself",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://opentargets.org/",
+      "finding": "The Open Targets website describes the partnership and the Open Targets Platform, a data resource with API and bulk downloads, not a client library",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A does not point to a specific software artifact (no repository or version), so it is matched at the level of the platform/partship versus a client library for that platform's API"
+  ],
+  "criterion": 1,
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/opentargets/opentargets-py",
+      "loaded": true,
+      "final": "https://github.com/opentargets-archive/opentargets-py",
+      "status": 200
+    },
+    {
+      "requested": "https://www.opentargets.org/",
+      "loaded": true,
+      "final": "https://opentargets.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/opentargets/opentargets-py",
+      "final": "https://github.com/opentargets-archive/opentargets-py",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.opentargets.org/",
+      "final": "https://opentargets.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11032,
+    "output_tokens": 669
+  }
+}

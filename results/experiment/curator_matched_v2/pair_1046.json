@@ -1,0 +1,81 @@
+{
+  "pair_id": "trimmomatic/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Trimmomatic, the Illumina NGS read trimming tool, with identical name and identical description, both linking to the same official usadellab.org project page and overlapping versions (A: 0.36; B: 0.36.0, 0.36.4, 0.36.5, 0.39, etc.). The usadellab.org page confirms this is the read trimming tool by Anthony Bolger, and the Bioconda recipe (used by record B) links back to the same usadellab/Trimmomatic upstream project and cites the same Trimmomatic publications. This is a directly documented connection via shared upstream project, websites, and version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A and Record B 'Name' and 'Description' fields",
+      "finding": "Both records use the name 'trimmomatic' with the identical description 'A flexible read trimming tool for Illumina NGS data'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Web' and Record B 'Web'",
+      "finding": "Both records point to the usadellab.org Trimmomatic page (index.php?page=trimmomatic and ?page=trimmomatic), the official project site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Version' and Record B 'Version'",
+      "finding": "A's version 0.36 falls within B's version list (0.32, 0.33, 0.35, 0.36.x, 0.39, 1.0, 1.1), indicating overlapping version of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.usadellab.org/cms/?page=trimmomatic",
+      "finding": "The official page describes Trimmomatic as 'A flexible read trimming tool for Illumina NGS data', lists versions 0.32–0.40, linkssto the Trimmomatic manual V0.32 PDF, the same Trimmomatic-0.36.zip download, and names Anthony Bolger as contact.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/trimmomatic/README.html",
+      "finding": "The Bioconda recipe for trimmomatic (cited in record B's documentation) links to the usadellab/Trimmomatic GitHub and usegalaxy.eu, confirming the same upstream software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 85.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.usadellab.org/cms/?page=trimmomatic",
+      "loaded": true,
+      "final": "http://www.usadellab.org/cms/?page=trimmomatic",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/trimmomatic/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/trimmomatic/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.usadellab.org/cms/?page=trimmomatic",
+      "final": "http://www.usadellab.org/cms/?page=trimmomatic",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/trimmomatic/README.html",
+      "final": "https://bioconda.github.io/recipes/trimmomatic/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11054,
+    "output_tokens": 803
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "hmcan/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge project's homepage (hmcan.sourceforge.io, linked from the SourceForge record) describes HMCan with the exact same wording as the bio.tools record: a Hidden Markov Model tool detecting histone modifications in cancer ChIP-seq data with copy-number, GC-bias and noise-level corrections. The SourceForge project is run by user \"ashoorhm\", matching co-author Haitham Ashoor in record B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://hmcan.sourceforge.io/",
+      "finding": "The SourceForge project homepage describes HMCan identically to bio.tools record B: 'Hidden Markov Model based tool that is developed to detect histone modification in cancer ChIP-seq data... copy number correction, GC bias correction and noise level correction.' It is hosted by KAUST's Computational Bioscience Research Center, consistent with the cbrc.kaust.edu.sa web link in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "SourceForge project page",
+      "finding": "The SourceForge HMCan project is administered by user 'ashoorhm', matching author Haitham Ashoor (haitham.ashoor@kaust.edu.sa) listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the name 'HMCan' and classify it as bioinformatics software for the same purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The KAUST web link (http://www.cbrc.kaust.edu.sa/hmcan/) in record B was not directly checked."
+  ],
+  "criterion": 2,
+  "seconds": 16.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/hmcan",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/hmcan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/hmcan",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/hmcan/",
+      "status": 200
+    },
+    {
+      "requested": "https://hmcan.sourceforge.io/",
+      "loaded": true,
+      "final": "https://hmcan.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://hmcan.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://hmcan.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/hmcan",
+      "final": "https://sourceforge.net/projects/hmcan",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://hmcan.sourceforge.io/",
+      "final": "https://hmcan.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6156,
+    "output_tokens": 539
+  }
+}

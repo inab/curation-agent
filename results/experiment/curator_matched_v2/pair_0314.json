@@ -1,0 +1,113 @@
+{
+  "pair_id": "feems/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe FEEMS, a spatial-population-genetics gene-flow inference package. Record A's description matches the NovembreLab/feems README nearly verbatim, and A's authors (Joe Marcus, Wooseok Ha, Rina Foygel Barber, John Novembre) are exactly the developers/advisors credited on the NovembreLab repository — which also lists jhmarcus and haywse among contributors — confirming the two records point to the same project (with the repository having moved from jhmarcus to the NovembreLab organization).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/NovembreLab/feems (README)",
+      "finding": "NovembreLab/feems README describes FEEMS as 'a python package implementing a statistical method for inferring and visualizing gene-flow in spatial population genetic data', matching record A's description verbatim (modulo 'Fast Estimation of Effective Migration Surfaces (feems) is...').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NovembreLab/feems (README)",
+      "finding": "The repository states 'The FEEMS method and software was developed by Joe Marcus and Wooseok Ha and advised by Rina Foygel Barber and John Novembre', matching record A's full author list (jhmarcus, Wooseok Ha, Rina Foygel Barber, John Novembre).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NovembreLab/feems (contributors)",
+      "finding": "Contributors include @jhmarcus and @haywse, the GitHub handles corresponding to record A's authors, and the repo hosts the FEEMS package distributed via bioconda (matching record B's bioconda source).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors",
+      "finding": "Both records list jhmarcus/joseph and Wooseok Ha (haywse), overlapping author identity between the two records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description; Record B description",
+      "finding": "Identical descriptions: 'a python package implementing a statistical method for inferring and visualizing gene-flow in spatial population genetic data'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's repository https://github.com/jhmarcus/feems and documentation site http://jhmarcus.com/feems/ were inaccessible, so the migration from jhmarcus/feems to NovembreLab/feems could not be directly confirmed."
+  ],
+  "seconds": 22.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/jhmarcus/feems",
+      "loaded": true,
+      "final": "https://github.com/jhmarcus/feems",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/jhmarcus/feems",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://github.com/NovembreLab/feems",
+      "loaded": true,
+      "final": "https://github.com/NovembreLab/feems",
+      "status": 200
+    },
+    {
+      "requested": "http://jhmarcus.com/feems/",
+      "loaded": true,
+      "final": "http://jhmarcus.com/feems/",
+      "status": 404
+    },
+    {
+      "requested": "http://jhmarcus.com/feems/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jhmarcus/feems",
+      "final": "https://github.com/jhmarcus/feems",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://github.com/NovembreLab/feems",
+      "final": "https://github.com/NovembreLab/feems",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://jhmarcus.com/feems/",
+      "final": "http://jhmarcus.com/feems/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 19692,
+    "output_tokens": 1155
+  }
+}

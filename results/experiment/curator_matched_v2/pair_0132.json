@@ -1,0 +1,104 @@
+{
+  "pair_id": "ccpn/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records point to the CCPN software from the same organisation (both hosted under ccpn.ac.uk), and record B's described software (\"A graphical NMR assignment and data analysis program\", labeled CcpNmr Analysis) is contained within the CCPN codebase that record A's SourceForge project hosts (the project displays an \"AnalysisAssign\" screenshot). The connection is corroborating rather than directly documented.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A web field",
+      "finding": "Record A's website is http://www.ccpn.ac.uk/, the same domain as record B's web (www.ccpn.ac.uk/v3-software) and repository (www.ccpn.ac.uk/v2-software) URLs.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccpn.ac.uk/software/version-2/",
+      "finding": "The page linked as B's repository describes 'CcpNmr Analysis', a graphics-based interactive NMR assignment and data analysis program, matching B's description 'A graphical NMR assignment and data analysis program'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccpn.ac.uk/software/",
+      "finding": "The page linked as B's web URL describes CcpNmr Analysis Version 3, confirming B identifies the CcpNmr Analysis software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ccpn",
+      "finding": "The SourceForge project from record A includes a screenshot named 'AnalysisAssign', indicating the project's code contains the CcpNmr Analysis/AnalysisAssign software that record B describes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ccpn",
+      "finding": "The SourceForge project lists its web site as http://www.ccpn.ac.uk/, tying record A's repository to the same organisation as record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A describes the CCPN project at large (project-level scope), while record B describes the specific CcpNmr Analysis program, so the records may cover slightly different scopes of the same software family.",
+    "The exact correspondence between the SourceForge ccpn code repository and the currently distributed CcpNmr Analysis V3 is not directly documented on the inspected pages."
+  ],
+  "seconds": 40.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/ccpn",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ccpn",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ccpn",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ccpn/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ccpn.ac.uk/v3-software",
+      "loaded": true,
+      "final": "https://ccpn.ac.uk/software/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ccpn.ac.uk/v2-software",
+      "loaded": true,
+      "final": "https://ccpn.ac.uk/software/version-2/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/ccpn",
+      "final": "https://sourceforge.net/projects/ccpn",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ccpn.ac.uk/v3-software",
+      "final": "https://ccpn.ac.uk/software/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ccpn.ac.uk/v2-software",
+      "final": "https://ccpn.ac.uk/software/version-2/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 10265,
+    "output_tokens": 2105
+  }
+}

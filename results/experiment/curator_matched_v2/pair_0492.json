@@ -1,0 +1,119 @@
+{
+  "pair_id": "lipidxplorer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe LipidXplorer, the same lipid-identification software: record A's SourceForge project is named LipidXplorer, gives an identical description (\"identify lipids from high to low resolution mass spectra\"), and points to the MPI-CBG wiki as its web site, while record B's lifs-tools.org page is the current home of the same tool (citing Herzog et al. 2012 PLoS ONE) with matching functionality.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/lipidxplorer",
+      "finding": "SourceForge project named LipidXplorer with the exact description from record A, linking to the mpi-cbg wiki as its external web site; authored by 'ronohm', Python/Windows software for lipid identification from mass spectra.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://lifs-tools.org/lipidxplorer",
+      "finding": "The lifs-tools.org LipidXplorer page (record B's web site) describes the same software: shotgun lipidomics lipid identification via MFQL, citing Herzog et al. 2012 PLoS ONE, the canonical LipidXplorer publication.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://lifs-tools.org/wiki/index.php/LipidXplorer_Documentation",
+      "finding": "The LipidXplorer documentation wiki exists and matches the tool in record B, describing the same LipidXplorer functionality (MFQL, MSConvert, tutorials).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both descriptions match the LipidXplorer publication and lifs-tools page: identifying lipids from shotgun mass spectra; record B's author dominik.kopczynski@univie.ac.at is consistent with the LipidXplorer development lineage at MPI-CBG/University of Vienna shown on the lifs-tools page.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The MPI-CBG wiki page in record A could not be retrieved (page content unavailable); its content was confirmed only via the SourceForge project's external link.",
+    "No single source explicitly states that the SourceForge project and the lifs-tools.org hosted software are the same distribution, but the shared name, description, and lineage of the LipidXplorer software strongly corroborate identity."
+  ],
+  "seconds": 37.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://lifs-tools.org/lipidxplorer",
+      "loaded": true,
+      "final": "https://lifs-tools.org/tools/lipidxplorer",
+      "status": 200
+    },
+    {
+      "requested": "https://lifs-tools.org/wiki/index.php/LipidXplorer_Documentation",
+      "loaded": true,
+      "final": "https://lifs-tools.org/wiki/index.php/LipidXplorer_Documentation",
+      "status": 200
+    },
+    {
+      "requested": "https://wiki.mpi-cbg.de/wiki/lipidx/index.php/Main_Page",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://wiki.mpi-cbg.de/wiki/lipidx/index.php/Main_Page"
+    },
+    {
+      "requested": "https://wiki.mpi-cbg.de/wiki/lipidx/index.php/Main_Page",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lipidxplorer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/lipidxplorer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lipidxplorer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/lipidxplorer/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://lifs-tools.org/lipidxplorer",
+      "final": "https://lifs-tools.org/tools/lipidxplorer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://lifs-tools.org/wiki/index.php/LipidXplorer_Documentation",
+      "final": "https://lifs-tools.org/wiki/index.php/LipidXplorer_Documentation",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wiki.mpi-cbg.de/wiki/lipidx/index.php/Main_Page",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://wiki.mpi-cbg.de/wiki/lipidx/index.php/Main_Page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/lipidxplorer",
+      "final": "https://sourceforge.net/projects/lipidxplorer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 15820,
+    "output_tokens": 1172
+  }
+}

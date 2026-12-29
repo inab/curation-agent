@@ -1,0 +1,77 @@
+{
+  "pair_id": "snvmix/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records share the exact name \"snvmix\", the identical label \"SNVMix\", and describe the same function (calling single nucleotide variants from next-generation sequencing data / BAM files); record B is best read as a Galaxy Tool Shed wrapper of the Shah-lab SNVMix tool described in record A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name / B name",
+      "finding": "Both records use the software name 'snvmix'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Labels / B Labels",
+      "finding": "Both records carry the label 'SNVMix'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description vs B Description",
+      "finding": "A detects single nucleotide variants from NGS tumor data; B performs SNV calling on a bam file — consistent function for a tool/wrapper pair.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://shahlab.ca/projects/snvmix/",
+      "finding": "The project homepage listed in record A could not be retrieved, so no direct cross-confirmation was possible.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The shahlab.ca project page is unavailable, so the link between the bio.tools record and the Tool Shed wrapper could not be verified from an external source.",
+    "Record B lacks a homepage or author link, so the identification rests on the matching name, label and described function."
+  ],
+  "criterion": 2,
+  "seconds": 20.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://shahlab.ca/projects/snvmix/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://shahlab.ca/projects/snvmix/"
+    },
+    {
+      "requested": "http://shahlab.ca/projects/snvmix/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://shahlab.ca/projects/snvmix/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://shahlab.ca/projects/snvmix/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://shahlab.ca/projects/snvmix/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 5956,
+    "output_tokens": 1180
+  }
+}

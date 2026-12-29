@@ -1,0 +1,78 @@
+{
+  "pair_id": "unphased/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe UNPHASED, a genetic association analysis tool: the SourceForge project is maintained by \"frankdudbridge\", matching the bio.tools record whose documentation points to Frank Dudbridge's site, and the descriptions are nearly identical. The bio.tools record simply links the author's personal distribution site while the SourceForge record hosts the repository of the same tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/unphased",
+      "finding": "The SourceForge project 'Unphased' is 'Brought to you by: frankdudbridge' and its summary reads 'UNPHASED is a versatile application for performing genetic association analysis'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "The bio.tools record for 'unphased' describes genetic association analysis and links to https://sites.google.com/site/fdudbridge/software/unphased-3-1, i.e. the software page of Frank Dudbridge.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://unphased.sourceforge.net/",
+      "finding": "The project home linked from the SourceForge page is unphased.sourceforge.net, consistent with record A's web link for the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Google Sites page (fdudbridge/software/unphased-3-1) could not be opened without a Google sign-in, so its content could not be directly verified."
+  ],
+  "criterion": 2,
+  "seconds": 11.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/unphased",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/unphased",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/unphased",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/unphased/",
+      "status": 200
+    },
+    {
+      "requested": "https://sites.google.com/site/fdudbridge/software/unphased-3-1",
+      "loaded": true,
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/fdudbridge/software/unphased-3-1&followup=https://sites.google.com/site/fdudbridge/software/unphased-3-1&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-516664089:1798505028873116",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/unphased",
+      "final": "https://sourceforge.net/projects/unphased",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sites.google.com/site/fdudbridge/software/unphased-3-1",
+      "final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/fdudbridge/software/unphased-3-1&followup=https://sites.google.com/site/fdudbridge/software/unphased-3-1&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-516664089:1798505028873116",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7042,
+    "output_tokens": 557
+  }
+}

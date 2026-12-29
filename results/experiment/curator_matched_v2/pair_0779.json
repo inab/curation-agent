@@ -1,0 +1,77 @@
+{
+  "pair_id": "pyrad/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify pyrad, a RADseq assembly tool written by Deren Eaton, and record A's author/site (dereneaton.com/software/pyrad/, Deren Eaton) is directly connected to record B's GitHub repository (github.com/dereneaton/pyrad), whose README documents the same project. The match is corroborated by matching name, author, description, and license.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dereneaton/pyrad",
+      "finding": "The repository README describes pyrad as 'Assembly and analysis of RADseq data sets', authored by Deren Eaton, licensed GPLv3, matching both records' descriptions and the versioned releases (up to 3.0.66) listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dereneaton/pyrad",
+      "finding": "The README links to http://www.dereneaton.com/software/pyrad/ (record A's Web field) as the location of tutorials/detailed information, tying record A's project site to record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records list Deren Eaton (deren.eaton@yale.edu) as the author/lead of pyrad.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both descriptions describe the same functionality: assembling de novo RADseq loci / assembly and analysis of RADseq data sets.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original project website http://dereneaton.com/software/pyrad/ is no longer accessible (domain appears parked/for sale), so the original site content confirming record A could not be directly inspected."
+  ],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://dereneaton.com/software/pyrad/",
+      "loaded": true,
+      "final": "http://dereneaton.com/software/pyrad/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dereneaton/pyrad",
+      "loaded": true,
+      "final": "https://github.com/dereneaton/pyrad",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://dereneaton.com/software/pyrad/",
+      "final": "http://dereneaton.com/software/pyrad/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dereneaton/pyrad",
+      "final": "https://github.com/dereneaton/pyrad",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6311,
+    "output_tokens": 636
+  }
+}

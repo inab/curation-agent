@@ -1,0 +1,71 @@
+{
+  "pair_id": "vase/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records share only the name/label \"vase\" but describe two distinct tools: A is the CMBI \"Visualization of Alignments, Structures and Entropy\" protein-structure web tool, while B is David A. Parry's \"Variant Annotation, Segregation and Exclusion\" VCF-filtering command-line program. Their repositories, authors, languages, and functionality are entirely different.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cmbi/vase",
+      "finding": "Repository README describes VASE as 'Visualization of Alignments Structures and Entropy', a Java/JavaScript web tool built with maven/tomcat, by CMBI (Radboud University). Matches record A's biotools description (PDB alignment visualization).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/david-a-parry/vase",
+      "finding": "Repository README describes VASE as 'a program for Variant Annotation, Segregation and Exclusion for family or cohort based rare-disease sequencing studies', a Python3 VCF-filtering tool by David A. Parry. Matches record B's bioconda description.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/description vs Record B authors/description",
+      "finding": "A's author is Gert Vriend (biotools record, PDB alignment visualization); B's author is David A. Parry (bioconda/github, VCF variant filtering). Different authors, different functions, different repositories (cmbi/vase vs david-a-parry/vase).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The bioconda recipe page (https://bioconda.github.io/recipes/vase/README.html) was not separately opened, but the GitHub repository for david-a-parry/vase fully confirms record B's identity."
+  ],
+  "seconds": 42.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cmbi/vase",
+      "loaded": true,
+      "final": "https://github.com/cmbi/vase",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/david-a-parry/vase",
+      "loaded": true,
+      "final": "https://github.com/david-a-parry/vase",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cmbi/vase",
+      "final": "https://github.com/cmbi/vase",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/david-a-parry/vase",
+      "final": "https://github.com/david-a-parry/vase",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11543,
+    "output_tokens": 774
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "pair_id": "covenntree/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) explicitly points to the Tool Shed repository a28ac1e84572e3ca, and that repository page shows the tool 'CoVennTree (Comparative weighted Venn Tree) - Rooted Tree' v1.6.0 by owner 'steffen' — exactly matching record B's name, version, label and description. Both records therefore describe the same Galaxy Tool Shed tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "Record A's web link is the Tool Shed repository a28ac1e84572e3ca, and A's description matches CoVennTree's purpose (comparing up to three datasets via weighted Venn structures, output in Cytoscape).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://toolshed.g2.bx.psu.edu/repository?repository_id=a28ac1e84572e3ca",
+      "finding": "The repository page shows tool 'CoVennTree (Comparative weighted Venn Tree) - Rooted Tree' v1.6.0, owner 'steffen', with description 'Comparative rooted tree analysis for files in dsv format', matching record B exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version and labels",
+      "finding": "Record B lists version 1.6.0 and label 'CoVennTree (Comparative weighted Venn Tree) - Rooted Trees', consistent with the Tool Shed page.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://toolshed.g2.bx.psu.edu/repository?repository_id=a28ac1e84572e3ca",
+      "loaded": true,
+      "final": "https://toolshed.g2.bx.psu.edu/repositories/a28ac1e84572e3ca",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/repository?repository_id=a28ac1e84572e3ca",
+      "final": "https://toolshed.g2.bx.psu.edu/repositories/a28ac1e84572e3ca",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/repos?text=True&chunk=1&str=None&od=all&q=all",
+      "offset": 0
+    },
+    {
+      "url": "https://toolsched.g2.bx.psu.edu",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 10165,
+    "output_tokens": 613
+  }
+}

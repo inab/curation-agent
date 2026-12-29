@@ -1,0 +1,82 @@
+{
+  "pair_id": "phasetank/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same PhaseTank tool for characterizing phasiRNA/tasiRNA regulatory cascades in plants; the SourceForge project page (record A) and the bio.tools record's homepage (phasetank.sourceforge.net) serve identical content, including the same contact email and version 1.0 download from the same SourceForge project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://phasetank.sourceforge.io/",
+      "finding": "Identical page content to phasetank.sourceforge.net; both describe PhaseTank for characterizing phasiRNA/tasiRNA regulatory cascades in plants, contact guoql.karen@gmail.com, and link to the SourceForge project download.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B descriptions",
+      "finding": "Descriptions match closely: PhaseTank systematically characterizes 'miRNA/phasiRNA -> PHAS gene -> phasiRNAs -> target genes' regulatory cascades in plants.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://phasetank.sourceforge.net/",
+      "finding": "Record B's homepage resolves to the same project page, listing Version 1.0 download at https://sourceforge.net/projects/phasetank/file/, matching record A's SourceForge repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://phasetank.sourceforge.io/",
+      "loaded": true,
+      "final": "https://phasetank.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://phasetank.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://phasetank.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://phasetank.sourceforge.net/",
+      "loaded": true,
+      "final": "http://phasetank.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://phasetank.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://phasetank.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://phasetank.sourceforge.io/",
+      "final": "https://phasetank.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://phasetank.sourceforge.net/",
+      "final": "http://phasetank.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4950,
+    "output_tokens": 431
+  }
+}

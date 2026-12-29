@@ -1,0 +1,76 @@
+{
+  "pair_id": "kraken2tax/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Galaxy devteam tool \"kraken2tax\": the .shed.yml in the tools-devteam GitHub directory (record A's web link) declares name \"kraken2tax\" with owner \"devteam\", which matches the toolshed repository devteam/kraken2tax referenced by record B's tool_id (toolshed.g2.bx.psu.edu/repos/devteam/kraken2tax/Kraken2Tax/1.2). Descriptions and label \"Kraken2Tax\" also agree.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "finding": "The .shed.yml for the directory referenced by record A declares 'name: kraken2tax', 'owner: devteam', and a description 'Convert Kraken output to Galaxy taxonomy data', identifying the devteam toolshed repository devteam/kraken2tax.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B field 'Web' / tools_id",
+      "finding": "Record B's tools_id is toolhed.g2.bx.psu.edu/repos/devteam/kraken2tax/Kraken2Tax/1.2, i.e., the devteam/kraken2tax toolshed repository, same as A's source project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B 'Description'/'Labels'",
+      "finding": "Both describe converting Kraken output to a Galaxy taxonomy representation and share the label 'Kraken2Tax'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The usegalaxy.eu tool page could not be opened directly; identity was resolved via the toolshed repository ID and the tools-devteam .shed.yml instead."
+  ],
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/main/tool_collections/taxonomy/kraken2tax",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/main/tool_collections/taxonomy/kraken2tax/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fkraken2tax%2FKraken2Tax%2F1.2",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9125,
+    "output_tokens": 826
+  }
+}

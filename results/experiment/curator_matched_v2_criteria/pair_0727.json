@@ -1,0 +1,78 @@
+{
+  "pair_id": "plink/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "PLINK 1.9 (plink-ng), packaged by Bioconda/Galaxy (record B), is the official continuation and comprehensive update of the original PLINK described in record A: the cog-genomics.org page states \"PLINK 1.9 is a comprehensive update to the original version developed by Shaun Purcell\", mirrors the original PLINK 1.07 binaries from the Harvard site, and the Bioconda recipe itself cross-links to the bio.tools \"plink\" record (record A).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.cog-genomics.org/plink/",
+      "finding": "\"PLINK 1.9 is a comprehensive update to the original version developed by Shaun Purcell\" and lists mirrors of the original (v1.07) binaries from the Harvard site, showing it carries the same toolset forward under the same name.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plink/README.html",
+      "finding": "The Bioconda 'plink' recipe (source of record B) links to \"biotools: plink\" and \"usegalaxy-eu: plink\", i.e., it explicitly cross-references the bio.tools PLINK record underlying record A; its description 'Whole genome association analysis toolset' matches record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plink/README.html",
+      "finding": "The recipe identifies the package as PLINK 1.9 with homepage https://www.cog-genomics.org/plink/1.9 and developer docs chrchang/plink-ng.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B web URLs",
+      "finding": "Record B lists both https://www.cog-genomics.org/plink2 and https://www.cog-genomics.org/plink/ as homepages, consistent with the PLINK tool family.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (zzz.bwh.harvard.edu/plink/) is the original PLINK 1.07 site and its current status was not directly verified; the relationship was established via the cog-genomics.org PLINK 1.9 page and the Bioconda recipe's cross-links."
+  ],
+  "criterion": 4,
+  "seconds": 27.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.cog-genomics.org/plink/",
+      "loaded": true,
+      "final": "https://www.cog-genomics.org/plink/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/plink/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/plink/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.cog-genomics.org/plink/",
+      "final": "https://www.cog-genomics.org/plink/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/plink/README.html",
+      "final": "https://bioconda.github.io/recipes/plink/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12465,
+    "output_tokens": 1469
+  }
+}

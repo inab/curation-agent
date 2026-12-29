@@ -1,0 +1,76 @@
+{
+  "pair_id": "rodice/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RoDiCE, an R package for copula-based two-sample differential co-expression testing, with the same author Yusuke Matsui (matching email mail.to.matsui@gmail.com). The Bioconductor package is simply the same tool distributed through a different channel than its GitHub repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A and B name/author fields",
+      "finding": "Both records are named RoDiCE, authored by Yusuke Matsui, with the same email (mail.to.matsui@gmail.com in A, matching the GitHub README author field).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B description fields",
+      "finding": "A describes 'empirical copula-based two sample co-expression testing' and B describes 'Robust differential protein co-expression analysis', matching the GitHub README: 'empirical copula-based two-sample testing for differential co-expression analysis'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ymatts/RoDiCE",
+      "finding": "The GitHub repository README confirms RoDiCE is an R package for copula-based two-sample differential co-expression testing by Yusuke Matsui (mail.to.matsui@gmail.com), GPL-3 license, matching the Bioconductor record's fields.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ymatts/RoDiCE",
+      "finding": "B's documentation link (rpubs.com/ymatts/RoDiCE) is cited as the tutorial in the GitHub README, confirming the biotools record points to this same GitHub project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 18.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ymatts/RoDiCE",
+      "loaded": true,
+      "final": "https://github.com/ymatts/RoDiCE",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/RoDiCE",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ymatts/RoDiCE",
+      "final": "https://github.com/ymatts/RoDiCE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/RoDiCE",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15452,
+    "output_tokens": 719
+  }
+}

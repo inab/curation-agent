@@ -1,0 +1,75 @@
+{
+  "pair_id": "pyloh/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same GitHub repository (uci-cbcl/PyLOH), which is authored by Yi Li (yil8@uci.edu, appearing in both records) and whose functionality matches both descriptions (cancer-genome copy-number/LOH analysis via tumor purity and ploidy deconvolution). Record A's documentation link and record B's repository/web links resolve to the identical project, directly documenting the shared identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field; Record B repository field",
+      "finding": "Both records reference the GitHub repository https://github.com/uci-cbcl/PyLOH.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/uci-cbcl/PyLOH",
+      "finding": "The repository README describes PyLOH as a tool for deconvolving tumor purity and ploidy by integrating copy number alterations and LOH, authored by Yi Li (yil8@uci.edu), GPL-2.0 licensed, matching both record descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A author field; Record B author field",
+      "finding": "Both records list the contact email yil8@uci.edu, corresponding to Yi Li, the sole contributor of the GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pyloh/README.html",
+      "finding": "The Bioconda recipe for pyloh lists uci-cbcl/PyLOH as its homepage with the same description, confirming Record B's package are distributions of that repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/uci-cbcl/PyLOH",
+      "loaded": true,
+      "final": "https://github.com/uci-cbcl/PyLOH",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pyloh/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pyloh/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/uci-cbcl/PyLOH",
+      "final": "https://github.com/uci-cbcl/PyLOH",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pyloh/README.html",
+      "final": "https://bioconda.github.io/recipes/pyloh/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10361,
+    "output_tokens": 568
+  }
+}

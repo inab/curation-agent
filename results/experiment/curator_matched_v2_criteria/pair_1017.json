@@ -1,0 +1,58 @@
+{
+  "pair_id": "tefinder/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B (te_finder, Galaxy) is a wrapper for the same TEfinder tool as Record A: its version 1.0.1+galaxy1 matches the GitHub release 1.0.1 of VistaSohrab/TEfinder, and the description \"transposable element insertions finder\" matches the same purpose as record A's description.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/VistaSohrab/TEfinder",
+      "finding": "The GitHub repository for TEfinder by Vista Sohrab (a bioinformatics tool for detecting novel transposable element insertions using discordant reads) has its latest release tagged version 1.0.1.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B version field",
+      "finding": "Record B's version string 1.0.1+galaxy1 follows the Galaxy wrapper convention of underlying tool version 1.0.1 plus a wrapper revision, matching the TEfinder 1.0.1 release.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B labels/description",
+      "finding": "Record B is labeled TEfinder and described as 'transposable element insertions finder', matching record A's tool name and purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed documentation link for record B was not directly verifiable from the displayed links, but the version naming convention and matching tool purpose and name provide strong support."
+  ],
+  "criterion": 2,
+  "seconds": 13.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/VistaSohrab/TEfinder",
+      "loaded": true,
+      "final": "https://github.com/VistaSohrab/TEfinder",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/VistaSohrab/TEfinder",
+      "final": "https://github.com/VistaSohrab/TEfinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6196,
+    "output_tokens": 703
+  }
+}

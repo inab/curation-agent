@@ -1,0 +1,77 @@
+{
+  "pair_id": "cellppdmod/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A, despite its name field \"cellppd-mod\", identifies PhageTB: its description, website (https://webs.iiitd.edu.in/raghava/phagetb/), and labels all refer to PhageTB, a phage–host interaction prediction tool, while Record B identifies CellPPD-Mod, a modified cell-penetrating peptide prediction server. The two websites (both verified) describe functionally distinct tools from Raghava's lab with different publications.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, web, and labels",
+      "finding": "Record A's description, URL (webs.iiitd.edu.in/raghava/phagetb/), and label 'PhageTB' all identify PhageTB, a tool for predicting bacteriophage–host interactions; only its name field reads 'cellppd-mod'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web, and authors",
+      "finding": "Record B identifies CellPPD-Mod, an in silico method for predicting efficient modified cell-penetrating peptides, hosted at webs.iiitd.edu.in/raghava/cellppdmod/.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "finding": "The PhageTB site describes a phage-host prediction method for phage-based therapy, citing Aggarwal et al. (2023) Front. Microbiol.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "finding": "The CellPPD-Mod site describes a server for predicting modified cell-penetrating peptides, citing Kumar V. et al. (2018) Front. Microbiol. and Kumar & Raghava (2021) Methods Mol. Biol.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's name field ('cellppd-mod') is inconsistent with the rest of its content, indicating a probable metadata error in record A; the identity determination relies on record A's description, website, and labels."
+  ],
+  "seconds": 20.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "loaded": true,
+      "final": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "status": 200
+    },
+    {
+      "requested": "http://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "loaded": true,
+      "final": "https://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "final": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "final": "https://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4547,
+    "output_tokens": 866
+  }
+}

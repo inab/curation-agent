@@ -1,0 +1,59 @@
+{
+  "pair_id": "extractseq/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the EMBOSS extractseq application, which extracts arbitrary user-specified regions(s) from a sequence (verified from the EMBOSS documentation page). Record B is a Galaxy tool whose purpose is specifically to extract sequence around variant/variant positions, with versions (0.03, 1.01) unrelated to EMBOSS's r6 — indicating two tools that merely share the name \"extractseq\" but have different purposes and codebases.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bio.tools)",
+      "finding": "extractseq, version r6, part of EMBOSS; web links point to emboss.open-bio.org EMBOSS release 6.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolshed)",
+      "finding": "Galaxy tool 'extractseq' described as 'Extract Sequence around variant position' with versions 0.03 and 1.01, no repository or author information linking it to EMBOSS.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "finding": "EMBOSS extractseq reads a sequence and writes sub-sequences specified by arbitrary start/end regions; version EMBOSS:6.4.0.0; purpose is generic region extraction, not variant-centred extraction.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B has no URL, repository or author fields in the panel, so the underlying implementation of the Galaxy 'extractseq' tool could not be inspected directly.",
+    "It could not be conclusively verified whether the Galaxy tool is an independent implementation or a wrapper around some other tool; however its stated purpose (extraction around variant) differs from EMBOSS's generic region extraction."
+  ],
+  "criterion": 1,
+  "seconds": 28.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "loaded": true,
+      "final": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "final": "http://emboss.open-bio.org/rel/rel6/apps/extractseq.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 13086,
+    "output_tokens": 1604
+  }
+}

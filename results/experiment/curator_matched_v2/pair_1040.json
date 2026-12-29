@@ -1,0 +1,136 @@
+{
+  "pair_id": "transtermhp/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe TransTermHP, the tool by Kingsford/Salzberg that finds rho-independent transcription terminators in bacterial genomes. Record A is the Bioconda package of upstream version 2.09, and record B's Galaxy tool hed wrapper (IUC/transtermhp 2.09.1) packages the same TransTermHP 2.09 command-line tool for use in Galaxy; the identical description, matching upstream homepage, and versions consistent with the single 2.09 release confirm they are the same software entity. The upstream website confirms a single TransTermHP release 2.09 exists.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "finding": "Bioconda recipe transtermhp, described as finding rho-independent transcription terminators in bacterial genomes; homepage https://transterm.cbcb.umd.edu/index.php; license GPL-3.0-or-later.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://transterm.cbcb.umd.edu/index.php",
+      "finding": "Upstream project homepage confirms TransTermHP is a tool that finds rho-independent transcription terminators in bacterial genomes, currently distributed as version 2.09, 2.09-1, 2.09-2.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://transterm.cbcb.umd.edu/index.php",
+      "finding": "Upstream website states TransTermHP v2.09 is a command-line C++ tool for finding rho-independent transcription terminators, matching the description in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy/toolshed)",
+      "finding": "Galaxy tools hed wrapper for transtermhp version 2.09 and 2.09.1, described as finding rho-independent transcription terminators in bacterial genomes, pinned to upstream 2.09.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "https://transterm.cbcb.umd.edu/index.php",
+      "finding": "Upstream project homepage confirms the tool is named TransTermHP and finds rho-independent transcription terminators in bacterial genomes, matching both records' descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy tools hed page (usegalaxy.eu) could not be retrieved directly; identification relies on the wrapper's version pin (2.09, 2.09.1) being tied to the same upstream 2.09 release.",
+    "The upstream website download specific to the Galaxy tools hed wrapper (2.09.1) were not directly accessible, but the wrapper-to-upstream version correspondence is confirmed by the Bioconda recipe (2.09-0, 2.09-1, 2.09-2)."
+  ],
+  "seconds": 154.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://transterm.cbcb.umd.edu/index.php",
+      "loaded": true,
+      "final": "https://transterm.cbcb.umd.edu/index.php",
+      "status": 200
+    },
+    {
+      "requested": "https://depot.galaxyproject.org/software/transtermhp/transtermhp_2.09_src_all.zip",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "https://depot.galaxyproject.org/software/transtermhp/transtermhp_2.09_src_all.zip",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "final": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://transterm.cbcb.umd.edu/index.php",
+      "final": "https://transterm.cbcb.umd.edu/index.php",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://depot.galaxyproject.org/software/transtermhp/transtermhp_2.09_src_all.zip",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "final": "https://bioconda.github.io/recipes/transtermhp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tools_id%3Dtoolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tools_id%3Dtoolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "offset": 0
+    },
+    {
+      "url": "[]",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 8,
+    "tool_calls": 8,
+    "input_tokens": 39985,
+    "output_tokens": 3258
+  }
+}

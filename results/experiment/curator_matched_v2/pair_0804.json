@@ -1,0 +1,84 @@
+{
+  "pair_id": "rdml/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the RDML file/XML schema format development project on SourceForge (a data-format specification), while record B is the \"RDML\" R package on CRAN (github.com/PCRuniversum/RDML), a distinct software tool that reads files conforming to that format; they share only the name and the RDML subject matter, with no overlapping authors, repositories, or code.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rdml",
+      "finding": "Record A's project is the RDML format/schema development project, maintained by SourceForge users jvdesomp and untergasser, last updated 2017; it publishes the file-format specification (XML schema), not an analysis package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "finding": "Record B's entity is the CRAN R package RDML (v1.1) by Konstantin Blagodatskikh et al., with repository https://github.com/PCRuniversum/RDML — a package that imports and edits RDML-format qPCR data, i.e., a consumer/tool for the format rather than the format project itself.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "finding": "The CRAN page links to the PCRuniversum/RDML GitHub repository, which is distinct from the SourceForge rdml project that record A points to; no record links the R package to the SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description explicitly frames the package as importing data 'from Real-time PCR Data Markup Language (RDML)' files, i.e., it depends on the format rather than being the format-development project described in A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct statement from either project distinguishing or linking the two entities was found; the distinction is inferred from differing authors, repositories, and functionality.",
+    "The record B link to the SourceForge/GitHub sources is about the format, not the R package; the R package's GitHub repository was not inspected to check for any reference to the SourceForge project."
+  ],
+  "seconds": 19.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/rdml",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rdml",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rdml",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rdml/",
+      "status": 200
+    },
+    {
+      "requested": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/rdml",
+      "final": "https://sourceforge.net/projects/rdml",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "final": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7333,
+    "output_tokens": 1017
+  }
+}

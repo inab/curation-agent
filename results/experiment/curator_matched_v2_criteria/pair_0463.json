@@ -1,0 +1,70 @@
+{
+  "pair_id": "jamm/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy tool \"jamm\" is the JAMM Galaxy wrapper: the Galaxy page cites the JAMM publication (Ibrahim et al. 2015), and the JAMM GitHub README explicitly states that JAMM has a Galaxy wrapper developed by Clemens Messerschmidt (messersc), matching the Galaxy toolshed path repos/messersc/jamm. Both wrap the same underlying JAMM peak finder.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "finding": "The Galaxy tool is named JAMM, 'Calls peaks on NGS data', and its references list Ibrahim et al. 2015 'JAMM: a peak finder for joint analysis of NGS replicates'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mahmoudibrahim/JAMM",
+      "finding": "The JAMM README states 'JAMM has a Galaxy wrapper... The Galaxy wrapper was developed by Clemens Messerschmidt', linking to https://github.com/mahmoudibrahim/JAMMalaxy — messersc is Clemens Messerschmidt's GitHub account, matching the Galaxy toolshed owner in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / tool version",
+      "finding": "Both records describe a peak caller for NGS data with matching name 'jamm'/'JAMM', and overlapping version numbers (Galaxy version 1.0.7 vs JAMM v1.0.7.x/1.0.8.x).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 18.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mahmoudibrahim/JAMM",
+      "loaded": true,
+      "final": "https://github.com/mahmoudibrahim/JAMM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "final": "https://usegalaxy.eu/root?tool_id=testtoolshed.g2.bx.psu.edu%2Frepos%2Fmessersc%2Fjamm%2Fjamm%2F1.0.7",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mahmoudibrahim/JAMM",
+      "final": "https://github.com/mahmoudibrahim/JAMM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12729,
+    "output_tokens": 822
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "cellpaint/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge project explicitly links to ccsb.scripps.edu/cellpaint as its website, and that Scripps page in turn directs users to download the stand-alone version from the same SourceForge project — the two records are cross-linked views of the same CellPAINT software. The Scripps page also names the same developers (Goodsell, Gardner, Autin) listed in record B and documents CellPAINT-2.0, matching B's version field.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Web field and description",
+      "finding": "Record A (cell-paint on SourceForge) lists https://ccsb.scripps.edu/cellpaint as 'our website', the same URL given in record B's Web field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccsb.scripps.edu/cellpaint",
+      "finding": "The CellPAINT project page states the stand-alone version can be downloaded from SourceForge and points to https://sourceforge.net/projects/cell-paint/, which is record A's repository; it also documents CellPAINT-2.0 and names developers Adam Gardner, Ludovic Autin, Arthur Olson and David Goodsell, matching record B's authors and version 2.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://cell-paint.sourceforge.io/",
+      "finding": "The SourceForge project page for Cell Paint lists 'https://ccsb.scripps.edu/cellpaint' as the project's external web site, confirming the two are the same project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cell-paint.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cell-paint.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cell-paint.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cell-paint/",
+      "status": 200
+    },
+    {
+      "requested": "http://ccsb.scripps.edu/cellpaint",
+      "loaded": true,
+      "final": "https://ccsb.scripps.edu/cellpaint/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cell-paint.sourceforge.io/",
+      "final": "https://cell-paint.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://ccsb.scripps.edu/cellpaint",
+      "final": "https://ccsb.scripps.edu/cellpaint/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7477,
+    "output_tokens": 600
+  }
+}

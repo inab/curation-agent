@@ -1,0 +1,80 @@
+{
+  "pair_id": "iqtree/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the bio.tools entry for IQ-TREE (maximum-likelihood phylogenetics with ultrafast bootstrap), and record B is the IQ-TREE 2 distribution cluster (GitHub, Bioconda, Galaxy). The official IQ-TREE site shows IQ-TREE 1/2/3 as successive versions of the same software project, and both records point to the same project domain and documentation (iqtree.org/doc).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Web field / B Documentation field",
+      "finding": "Both records reference the same project documentation URL http(s)://www.iqtree.org/doc/ and the IQ-TREE project, and both are labeled IQ-TREE.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://iqtree.github.io/",
+      "finding": "The official IQ-TREE website presents IQ-TREE v2 (github.com/iqtree/iqtree2) and v3 as successive releases of the same tool, including downloads and the same documentation, and cites Minh et al. 2020 (IQ-TREE 2) as the same software lineage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's description (ML tree reconstruction, ultrafast bootstrap, based on IQPNNI algorithm) matches the IQ-TREE feature set shown on the project website (UFBoot, fast ML search).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no repository or version, so the link rests on shared website/documentation and matching purpose rather than an explicit cross-reference."
+  ],
+  "criterion": 3,
+  "seconds": 26.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/iqtree/iqtree2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/iqtree/iqtree2/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/iqtree/iqtree2/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.iqtree.org/",
+      "loaded": true,
+      "final": "https://iqtree.github.io/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/iqtree/iqtree2/blob/main/README.md",
+      "final": "https://github.com/iqtree/iqtree2/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.iqtree.org/",
+      "final": "https://iqtree.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9484,
+    "output_tokens": 1187
+  }
+}

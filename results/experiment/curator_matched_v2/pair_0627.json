@@ -1,0 +1,72 @@
+{
+  "pair_id": "ngs.plot/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe ngs.plot: record A is the bio.tools entry for Li Shen's ngs.plot NGS visualization tool, and record B is the ngs.plot entry in the Galaxy tool shed, which the ngs.plot project itself provides and documents (the repository contains a \"galaxy\" folder and links to the Tool Shed). The Galaxy toolshed record is an official distribution channel of the same software, so the records identify the same tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/shenlab-sinai/ngsplot (README.md, 'Galaxy Tool Shed' section)",
+      "finding": "The ngs.plot project's own README states 'ngs.plot is now available on the Galaxy tool shed. You can also easily find it by searching \"ngsplot\" for repositories' and links to https://toolshed.g2.bx.psu.edu/view/ngsplot/ngsplot, tying record B's Galaxy toolshed source to the same software as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shenlab-sinai/ngsplot (repository file tree)",
+      "finding": "The ngs.plot repository includes a 'galaxy' folder and instructions for installing the ngsplot package in Galaxy, confirming the Galaxy tool shed entry is maintained by the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "Record A's description and its code.google.com / shenlab-sinai GitHub links identify Li Shen's ngs.plot NGS visualization program; record B's name 'ngs.plot' matches this tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains only a name, sources (galaxy_metadata, toolshed) and version 1.0.0, with no description, URL, or author fields, so the link relies on the name match and the project's documented Galaxy Tool Shed presence.",
+    "Version 1.0.0 in record B may refer to the Tool Shed repository revision rather than an ngs.plot program version, which was not independently verified."
+  ],
+  "seconds": 23.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "loaded": true,
+      "final": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/p/ngsplot/",
+      "loaded": true,
+      "final": "https://github.com/shenlab-sinai/ngsplot",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "final": "https://github.com/shenlab-sinai/ngsplot/blob/develop/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/p/ngsplot/",
+      "final": "https://github.com/shenlab-sinai/ngsplot",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16157,
+    "output_tokens": 1097
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "tabix/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe tabix, the TAB-delimited genome position indexer/retriever, and both tie it to the same upstream project: A's web link (htslib.org/doc/tabix.html) is the official tabix manual hosted within the HTSlib project that B's repository (samtools/htslib) and bioconda tabix recipe point to, and the bioconda \"tabix\" package builds the tabix tools from the htslib codebase. The connection is corroborated by documentation rather than a single explicit cross-reference, and B mixes HTSlib library metadata with the tabix tool, so confidence is not high.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.htslib.org/doc/tabix.html",
+      "finding": "The page is the official tabix manual ('Manual page from htslib-1.25') whose text matches A's description verbatim; the same page's AUTHOR section names Heng Li, matching A's author field. It is hosted by the htslib project, connecting A's tabix to samtools/htslib.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/tabix/README.html",
+      "finding": "The bioconda tabix package (listed as B's documentation source) has homepage samtools/htslib, description 'C library and command line tools for high-throughput sequencing data formats', and depends on htslib, showing B's tabix sources build the tabix tool from the htslib codebase that A's manual documents.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Repository/Web fields",
+      "finding": "B's repository and web links (github.com/samtools/htslib, htslib.org) are the project under which the tabix manual at A's web link is published, linking both records to the same software distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Description field",
+      "finding": "B's description is the HTSlib library description ('The main purpose of HTSlib is to provide access to genomic information files...'), which is broader than the tabix tool A describes; B aggregates the tabix tool with the HTSlib library identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "B's description and version list match the HTSlib library rather than the tabix tool specifically, so it is ambiguous whether B's core identity is the tabix tool or the HTSlib library that contains it.",
+    "A contains no repository or version information that would directly link it to the samtools/htslib repository listed in B."
+  ],
+  "seconds": 65.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/tabix/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/tabix/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.htslib.org/doc/tabix.html",
+      "loaded": true,
+      "final": "http://www.htslib.org/doc/tabix.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/tabix/README.html",
+      "final": "https://bioconda.github.io/recipes/tabix/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.htslib.org/doc/tabix.html",
+      "final": "http://www.htslib.org/doc/tabix.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13796,
+    "output_tokens": 3730
+  }
+}

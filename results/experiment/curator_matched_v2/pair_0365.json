@@ -1,0 +1,86 @@
+{
+  "pair_id": "gepard/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Gepard, the Genome Pair Rapid Dotter dotplot tool: the GitHub repository cited by record B credits the original publication to Krumsiek, Arnold, and Rattei (Bioinformatics 2007), matching record A's authors list, and the tool's domain (DNA dotplot creation) is identical. This is a direct documentary connection — A describes the original software entity that B's repository packages and maintains.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/univieCUBE/gepard README",
+      "finding": "Repository is named 'gepard', described as 'Genome Pair Rapid Dotter', matching both records' name and description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/univieCUBE/gepard README 'Cite' section",
+      "finding": "Cites 'Jan Krumsiek, Roland Arnold, Thomas Rattei, Gepard: a rapid and sensitive tool for creating dotplots on genome scale, Bioinformatics 2007', matching record A's authors Jan Krumsiek and Roland Arnold.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/univieCUBE/gepard README 'Introduction'",
+      "finding": "Describes an application for interactive dotplot creation on genome scale, matching record A's input (DNA sequence) to output (Dotplot) function.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B lists Thomas Rattei and Julius Krämer (univieCUBE maintainers), consistent with Rattei being a co-author cited in the GitHub README and with A's univie (cube@univie.ac.at) contact.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's Helmholtz München web page is no longer accessible, so A's web link could not be directly confirmed to point to the same project site.",
+    "Record A lists version 1 while B lists versions up to 2.1.0, but differing versions alone do not distinguish entities."
+  ],
+  "seconds": 15.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/univieCUBE/gepard",
+      "loaded": true,
+      "final": "https://github.com/univieCUBE/gepard",
+      "status": 200
+    },
+    {
+      "requested": "http://www.helmholtz-muenchen.de/icb/gepard",
+      "loaded": true,
+      "final": "https://www.helmholtz-munich.de/icb/gepard",
+      "status": 404
+    },
+    {
+      "requested": "http://www.helmholtz-muenchen.de/icb/gepard",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/univieCUBE/gepard",
+      "final": "https://github.com/univieCUBE/gepard",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.helmholtz-muenchen.de/icb/gepard",
+      "final": "https://www.helmholtz-munich.de/icb/gepard",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7646,
+    "output_tokens": 768
+  }
+}

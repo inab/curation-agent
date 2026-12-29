@@ -1,0 +1,78 @@
+{
+  "pair_id": "bioface/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's homepage (y-s.wikidot.com/bioface, maintained by the same author \"y-s\" as the SourceForge project) links its download directly to the SourceForge project page, and both records carry the identical BioFace description. These are clearly the same software, just recorded from two sources.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://y-s.wikidot.com/bioface",
+      "finding": "The BioFace wikidot page says 'download from sourceforge.net' and links to the SourceForge download page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioface.sourceforge.io/",
+      "finding": "SourceForge project BioFace is maintained by user 'y-s', matching the wikidot site author 'y-s' (YS-lab).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Description fields of records A and B",
+      "finding": "Both records describe BioFace identically: a Java/SWT/JFace tool for editing and analyzing DNA, RNA, and protein sequences.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The old wikidot download link points to a legacy SourceForge URL and could not be followed to the current project page."
+  ],
+  "criterion": 2,
+  "seconds": 11.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioface.sourceforge.io/",
+      "loaded": true,
+      "final": "https://bioface.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioface.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioface/",
+      "status": 200
+    },
+    {
+      "requested": "http://y-s.wikidot.com/bioface",
+      "loaded": true,
+      "final": "https://y-s.wikidot.com/bioface",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioface.sourceforge.io/",
+      "final": "https://bioface.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://y-s.wikidot.com/bioface",
+      "final": "https://y-s.wikidot.com/bioface",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7065,
+    "output_tokens": 400
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "pair_id": "inforna/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Freiburg INFORNA web server (record A) and the BackofenLab/INFO-RNA GitHub repository (record B) are two distributions of the same inverse RNA folding tool by the Backofen/Freiburg group: the web server's description, \"A Fast Approach to Inverse RNA Folding Satisfying Sequence Constraints,\" exactly matches the GitHub README title, and the server itself states results are computed with INFORNA, the same tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://rna.informatik.uni-freiburg.de/INFORNA/",
+      "finding": "The INFORNA web server describes INFO-RNA as 'A Fast Approach to Inverse RNA Folding Satisfying Sequence Constraints' and cites Busch & Backofen, the same authors as record B's GitHub repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/INFO-RNA",
+      "finding": "The GitHub README is titled 'A Fast Approach to Inverse RNA Folding Satisfying Sequence Constraints', copyright Anke Busch 2006-2007, hosting the INFO-RNA 2.1.2 source code.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://rna.informatik.uni-freiburg.de/INFORNA/",
+      "finding": "The server says 'Results are computed with INFORNA version 2.2.0 linking Vienna RNA package 1.8.4', matching record A's version 2.2.0 and linking the same Vienna RNA package dependency the GitHub code uses.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B's description ('a server for the design of RNA sequences that fold into a given pseudo-knot free RNA secondary structure') mirrors the web server's description of INFO-RNA verbatim.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 30.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/BackofenLab/INFO-RNA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/INFO-RNA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/BackofenLab/INFO-RNA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/BackofenLab/INFO-RNA",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/INFO-RNA",
+      "status": 200
+    },
+    {
+      "requested": "http://rna.informatik.uni-freiburg.de/INFORNA/",
+      "loaded": true,
+      "final": "http://rna.informatik.uni-freiburg.de/INFORNA/Input.jsp;jsessionid=AAD70484A6933714DB39CDD27F0DBC70",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BackofenLab/INFO-RNA/blob/main/README.md",
+      "final": "https://github.com/BackofenLab/INFO-RNA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/BackofenLab/INFO-RNA",
+      "final": "https://github.com/BackofenLab/INFO-RNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://rna.informatik.uni-freiburg.de/INFORNA/",
+      "final": "http://rna.informatik.uni-freiburg.de/INFORNA/Input.jsp;jsessionid=AAD70484A6933714DB39CDD27F0DBC70",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 24344,
+    "output_tokens": 1603
+  }
+}

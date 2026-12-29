@@ -1,0 +1,100 @@
+{
+  "pair_id": "crass/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The SourceForge record (A) points to the Perl tool \"crAss: comparative metagenomics by cross-assembly\" by dutilh and rschmieder, while record B is the C++ CRISPR assembler \"crass\" by Skennerton, Imelfort and Tyson — two distinct projects sharing a similar name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/crass",
+      "finding": "The SourceForge project 'crass' is described as 'crAss: comparative metagenomics by cross-assembly', written in Perl, maintained by dutilh and rschmieder, registered 2011-11-25.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ctSkennerton/crass",
+      "finding": "The GitHub repository is 'crass -- CRisprASSembler', C++ code, copyright 2011-2015 Connor Skennerton & Michael Imelfort, with citation Skennerton et al., NAR 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://edwards.sdsu.edu/crass/",
+      "finding": "Page unavailable; could not verify whether it hosted either tool.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The SDSU homepage listed in record A is inaccessible, so its content could not be checked.",
+    "No direct statement from either project explicitly disclaiming a relationship with the other."
+  ],
+  "criterion": 1,
+  "seconds": 50.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/crass",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/crass",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/crass",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/crass/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ctSkennerton/crass",
+      "loaded": true,
+      "final": "https://github.com/ctSkennerton/crass",
+      "status": 200
+    },
+    {
+      "requested": "http://edwards.sdsu.edu/crass/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://edwards.sdsu.edu/crass/"
+    },
+    {
+      "requested": "http://edwards.sdsu.edu/crass/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/crass",
+      "final": "https://sourceforge.net/projects/crass",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ctSkennerton/crass",
+      "final": "https://github.com/ctSkennerton/crass",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://edwards.sdsu.edu/crass/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://edwards.sdsu.edu/crass/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 20406,
+    "output_tokens": 2023
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "pair_id": "biocutils/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is an R/Bioconductor package (Artistic-2.0, authors Ramos/Morgan/Pagès, hosted on git.bioconductor.org), while record B is a Python package in the BiocPy ecosystem (MIT, distributed on PyPI/Bioconda, authors Kancherla/Lun, hosted on github.com/biocpy/biocutils). They share a name but are separate codebases in different languages with different authors, licenses and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A is an R package hosted by Bioconductor (git.bioconductor.org/packages/BiocUtils), license Artistic-2.0, authors Marcel Ramos, Martin Morgan, Hervé Pagès; purpose is utility functions for R package development (slot replacement, show-method selectors).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B is a Python package from the BiocPy project (github.com/biocpy/biocutils, PyPI tarball, MIT license, authors Jayaram Kancherla and LTLA), described as utilities 'for BiocPy, mostly to mimic base functionality in R'.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Attempts to open the BiocPy README, documentation pages and GitHub pages returned unavailable content, so the projects' self-descriptions could not be directly inspected; however the metadata alone (languages, ecosystems, authors, licenses, hosting) is decisive."
+  ],
+  "criterion": 6,
+  "seconds": 16.6,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://github.com/biocpy/biocutils/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/biocpy/biocutils/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/biocpy/biocutils/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://biocpy.github.io/BiocUtils/",
+      "loaded": true,
+      "final": "https://www.biocpy.org/BiocUtils/",
+      "status": 404
+    },
+    {
+      "requested": "https://biocpy.github.io/BiocUtils/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/biocpy/biocutils/blob/main/docs/index.md",
+      "loaded": true,
+      "final": "https://github.com/biocpy/biocutils/blob/main/docs/index.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/biocpy/biocutils/blob/main/docs/index.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/biocpy/biocutils/blob/main/README.md",
+      "final": "https://github.com/biocpy/biocutils/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://biocpy.github.io/BiocUtils/",
+      "final": "https://www.biocpy.org/BiocUtils/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/biocpy/biocutils/blob/main/docs/index.md",
+      "final": "https://github.com/biocpy/biocutils/blob/main/docs/index.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9501,
+    "output_tokens": 691
+  }
+}

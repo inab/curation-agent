@@ -1,0 +1,81 @@
+{
+  "pair_id": "rnmr/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge page explicitly directs users to the rNMR homepage at rnmr.nmrfam.wisc.edu, which is the exact website listed in record B, and record B's description matches the text on that homepage verbatim. Both records describe the same rNMR NMR visualization/metabolomics software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnmr (via https://rnmr.sourceforge.io/)",
+      "finding": "The rNMR SourceForge project (record A's repository) states its summary points to the rNMR homepage at http://rnmr.nmrfam.wisc.edu, which is record B's web URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://rnmr.nmrfam.wisc.edu/",
+      "finding": "The homepage states 'rNMR is an open source software package for visualizing and interpreting one and two dimensional NMR data', matching record B's description; both records concern the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://rnmr.sourceforge.io/",
+      "finding": "Record A's SourceForge project is named rNMR, described as software for visualizing and interpreting NMR data with an emphasis on metabolomics, consistent with record B's rNMR entity.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name fields",
+      "finding": "Both records use the name 'rnmr' (rNMR), directly connecting the two identifiers.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 21.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://rnmr.sourceforge.io/",
+      "loaded": true,
+      "final": "https://rnmr.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://rnmr.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnmr/",
+      "status": 200
+    },
+    {
+      "requested": "http://rnmr.nmrfam.wisc.edu/",
+      "loaded": true,
+      "final": "http://rnmr.nmrfam.wisc.edu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://rnmr.sourceforge.io/",
+      "final": "https://rnmr.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://rnmr.nmrfam.wisc.edu/",
+      "final": "http://rnmr.nmrfam.wisc.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6346,
+    "output_tokens": 536
+  }
+}

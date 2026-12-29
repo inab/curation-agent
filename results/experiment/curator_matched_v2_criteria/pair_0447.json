@@ -1,0 +1,70 @@
+{
+  "pair_id": "intact/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the EBI IntAct Java package (Apache license) for storing and manipulating molecular interaction data, hosted on SourceForge/google code; record B is an R/Bioconductor package by Okamoto and Wen for TWAS-colocalization gene set enrichment. Despite the shared name, they are unrelated projects with different purposes, authors, languages and licenses.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/intact",
+      "finding": "SourceForge IntAct is a Java bioinformatics package to store and manipulate molecular interaction data (Apache license, EBI-related maintainers baranda/hhe/skerrien), hosted at http://intact.googlecode.com.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/INTACT.html",
+      "finding": "Bioconductor INTACT is an R package (GPL-3) by Jeffrey Okamoto and Xiaoquan Wen for integrating TWAS and colocalization analysis for gene set enrichment; hosted at github.com/jokamoto97/INTACT.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/INTACT.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/INTACT.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/intact",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/intact",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/intact",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/intact/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/INTACT.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/INTACT.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/intact",
+      "final": "https://sourceforge.net/projects/intact",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10451,
+    "output_tokens": 440
+  }
+}

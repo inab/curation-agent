@@ -1,0 +1,63 @@
+{
+  "pair_id": "leehom/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (bioinf.eva.mpg.de/leehom/) explicitly directs users to the GitHub repository https://github.com/grenaud/leeHom, which is the repository referenced by record B. Both describe leeHom, the Bayesian reconstruction/adapter-trimming tool for ancient DNA by Gabriel Renaud, so they are the same software distributed via bio.tools and Bioconda/GitHub.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioinf.eva.mpg.de/leehom/",
+      "finding": "A's homepage states the latest version of the code and documentation is on https://github.com/grenaud/leeHom, the repository underlying record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors vs B authors",
+      "finding": "Record A lists Gabriel Renaud (gabriel_renaud@eva.mpg.de) as author, and record B's GitHub repo is grenaud/leehom maintained by Gabriel Renaud.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description vs B description",
+      "finding": "A describes 'Bayesian reconstruction of ancient DNA'; B describes 'Maximum-likelihood adapter trimming and removal'; leeHom performs both Bayesian and ML reconstructions, consistent with the same tool described at different levels of detail.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The README links for record B could not be opened directly, but the homepage and repository evidence is sufficient."
+  ],
+  "criterion": 2,
+  "seconds": 8.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioinf.eva.mpg.de/leehom/",
+      "loaded": true,
+      "final": "https://bioinf.eva.mpg.de/leehom/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioinf.eva.mpg.de/leehom/",
+      "final": "https://bioinf.eva.mpg.de/leehom/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/grenaud/leeHom/blob/main/README.md",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5524,
+    "output_tokens": 495
+  }
+}

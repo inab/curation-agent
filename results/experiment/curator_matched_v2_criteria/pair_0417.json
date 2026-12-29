@@ -1,0 +1,70 @@
+{
+  "pair_id": "homer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools HOMER, the UCSD motif discovery tool at homer.ucsd.edu) and record B (the Bioconda recipe 'homer') both point to the same UCSD HOMER project; the Bioconda recipe's homepage is http://homer.ucsd.edu/homer/index.html and it cross-references biotools:homer and the same publication (DOI 10.1016/j.molcel.2010.004) cited on the HOMER site. The version difference (4.9.1 vs 4.11) is irrelevant.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/homer/README.html",
+      "finding": "The Bioconda 'homer' recipe lists homepage http://homer.ucsd.edu/homer/index.html, documentation at homer.ucsd.edu, GPL3 license, and links to biotools:homer and DOI 10.1016/j.molcel.2010.05.004",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://homer.ucsd.edu/homer/index.html",
+      "finding": "HOMER is a UCSD suite for motif discovery and NGS analysis, citing Heinz et al. Mol Cell 2010 (DOI 10.1016/j.molcel.2010.05.004), matching both records' purpose and homepage domain",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records are named 'homer', describe the UCSD motif discovery software on homer.ucsd.edu; only versions differ (4.9.1 vs 4.11)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/homer/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/homer/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://homer.ucsd.edu/homer/index.html",
+      "loaded": true,
+      "final": "http://homer.ucsd.edu/homer/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/homer/README.html",
+      "final": "https://bioconda.github.io/recipes/homer/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://homer.ucsd.edu/homer/index.html",
+      "final": "http://homer.ucsd.edu/homer/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7844,
+    "output_tokens": 634
+  }
+}

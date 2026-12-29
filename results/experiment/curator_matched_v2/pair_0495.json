@@ -1,0 +1,47 @@
+{
+  "pair_id": "lncrna/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the FANTOM-ZENBU lncRNA annotation web portal (RIKEN, Michiel de Hoon) that annotates nuclear lncRNAs from chromatin interaction/Hi-C data, whereas record B is the lncRna Bioconductor/GitHub package providing an RNA-Seq-based lncRNA identification and analysis workflow by an entirely different set of authors. The two share only the broad lncRNA topic and a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A points to https://fantom.gsc.riken.jp/zenbu/reports/#F6_3D_lncRNA, the FANTOM-ZENBU interactive visualization web portal for nuclear lncRNA annotation.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A's sole author is Michiel J. L. de Hoon at RIKEN, with no overlap with B's author list.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository fields",
+      "finding": "B is a Bioconductor/GitHub package (github.com/prodakt/lncRna, git.bioconductor.org/packages/lncRna) for identifying and functionally annotating lncRNAs from RNA-Seq data with coding-potential tool evaluation — a distinct tool and distribution channel from A's web portal.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version and license fields",
+      "finding": "B has versioned releases (0.99.3, 1.2.0, etc.) and MIT license, inconsistent with A's unversioned web annotation resource.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The FANTOM-ZENBU portal URL in record A was not opened; however, the distinct descriptions, authors, and distribution channels are sufficient to distinguish the entities."
+  ],
+  "seconds": 8.8,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1999,
+    "output_tokens": 609
+  }
+}

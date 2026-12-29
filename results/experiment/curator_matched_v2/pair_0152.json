@@ -1,0 +1,104 @@
+{
+  "pair_id": "chipster/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same Chipster software: record A (SourceForge project) explicitly points to http://chipster.csc.fi, which record B (bio.tools) also uses as its website, and record A and B share the same name and bioinformatics high-throughput-analysis function. The GitHub repository referenced by B (chipster.github.io/chipster) confirms it is the Chipster platform developed by CSC and hosted at chipster.csc.fi, directly connecting both records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "Record A's description directs users to http://chipster.csc.fi for more information, and its website/repository is the SourceForge project 'chipster'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web and repository fields",
+      "finding": "Record B's website is http://chipster.csc.fi/ and its repository is http://chipster.github.io/chipster/; authors include csc.fi.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://chipster.sourceforge.net/",
+      "finding": "The SourceForge project page for Chipster (record A's repository) contains the identical description text and links to http://chipster.csc.fi, confirming A's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://chipster.github.io/chipster/",
+      "finding": "The GitHub pages (record B's repository) describe Chipster as originally developed by CSC – IT Center for Science, reference the Chipster at CSC site (chipster.csc.fi), and use SourceForge-hosted chipster-users/chipster-tech mailing lists, tying B's repository to both chipster.csc.fi and the SourceForge ecosystem of A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://chipster.csc.fi/",
+      "finding": "chipster.csc.fi is the live Chipster service and project site, describing the same user-friendly high-throughput data analysis software and linking to local server installation via the github.com/chipster repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The current chipster.github.io page states an MIT license while record B lists GPL-3.0 and the SourceForge page listed GPLv2; this is a minor license discrepancy across time/channels but does not distinguish the software entities.",
+    "Record B's 'Version: 1' field does not map to a specific release, so exact version correspondence between records is unresolved."
+  ],
+  "seconds": 24.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://chipster.sourceforge.net/",
+      "loaded": true,
+      "final": "http://chipster.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://chipster.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/chipster/",
+      "status": 200
+    },
+    {
+      "requested": "http://chipster.github.io/chipster/",
+      "loaded": true,
+      "final": "http://chipster.github.io/chipster/",
+      "status": 200
+    },
+    {
+      "requested": "http://chipster.csc.fi/",
+      "loaded": true,
+      "final": "https://chipster.csc.fi/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://chipster.sourceforge.net/",
+      "final": "http://chipster.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://chipster.github.io/chipster/",
+      "final": "http://chipster.github.io/chipster/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://chipster.csc.fi/",
+      "final": "https://chipster.csc.fi/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13275,
+    "output_tokens": 779
+  }
+}

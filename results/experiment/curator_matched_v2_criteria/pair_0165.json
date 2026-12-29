@@ -1,0 +1,58 @@
+{
+  "pair_id": "clinod/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe clinod, the command-line NoD predictor of nucleolar localization sequences (NoLSs) in protein sequences from the Barton Group (Dundee); the Galaxy record is a wrapper of the same underlying tool, with versions 0.1.x referring to the wrapper.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "clinod predicts NoLSs in FASTA protein sequences from the command line",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description/labels",
+      "finding": "Galaxy tool 'Find nucleolar localization signals (NoLSs) in protein sequences', labelled 'Nucleolar Localization sequence Detector (NoD)'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+      "finding": "Official help page confirms clinod is the command-line NoD predictor for NoLSs",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct link in record B to the Barton Group toolshed repository or the underlying clinod source, so the connection rests on matching name, description and purpose (NoD/NoLS prediction) rather than an explicit repository link."
+  ],
+  "criterion": 2,
+  "seconds": 31.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+      "loaded": true,
+      "final": "https://www.compbio.dundee.ac.uk/nod/cli_help.jsp",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.compbio.dundee.ac.uk/www-nod/cli_help.jsp",
+      "final": "https://www.compbio.dundee.ac.uk/nod/cli_help.jsp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6434,
+    "output_tokens": 810
+  }
+}

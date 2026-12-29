@@ -1,0 +1,55 @@
+{
+  "pair_id": "acre/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a forestry tool for calculating tree growing-space/stand-density and weighted Voronoi diagrams hosted on SourceForge, while record B (ACRE) is a Java tool for exploring the absolute concentration robustness property in biochemical reaction networks on GitHub; They share only the coincidental name \"acre\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository fields",
+      "finding": "A identifies 'acre', a SourceForge-hosted tool for tree stand-density/growing-space calculation and weighted Voronoi diagrams.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, authors, and web fields",
+      "finding": "B identifies ACRE (Absolute concentration robustness explorer), a biochemical network analysis tool by Kuwahara and Gao hosted at github.com/ramzan1990/ACRE.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ramzan1990/ACRE",
+      "finding": "The GitHub repository confirms B's identity: a Java project that enumerates biochemical reaction networks and applies Shinar and Feinberg's theorem to detect the ACR property, licensed Apache-2.0 — no relation to forestry or Voronoi diagrams.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 10.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ramzan1990/ACRE",
+      "loaded": true,
+      "final": "https://github.com/ramzan1990/ACRE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ramzan1990/ACRE",
+      "final": "https://github.com/ramzan1990/ACRE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5125,
+    "output_tokens": 491
+  }
+}

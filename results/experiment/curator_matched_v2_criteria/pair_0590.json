@@ -1,0 +1,89 @@
+{
+  "pair_id": "mpa/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes \"Multiple Peak Alignment\" from Stefano Toppo at the University of Padova, while record B is \"MoBiDiC Prioritization Algorithm\", a genetic variant prioritization tool from the MoBiDiC lab (INSERM Montpellier). They share only the acronym MPA; purpose, authors and institutions are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "A's MPA stands for 'Multiple Peak Alignment', authored by Stefano Toppo / ELIXIR-ITA-PADOVA at University of Padova",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "B's MPA stands for 'MoBiDiC Prioritization Algorithm', a variant prioritization tool with GitHub repo mobidic/MPA and PyPI package mobidic-mpa",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "No shared homepage, repository, authors or publications between the two records",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (http://www.medcomp.medicina.unipd.it/stefano/mpa/) could not be retrieved to verify its description",
+    "Record B's GitHub README could not be retrieved to confirm its purpose directly"
+  ],
+  "criterion": 1,
+  "seconds": 11.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.medcomp.medicina.unipd.it/stefano/mpa/",
+      "loaded": true,
+      "final": "https://www.medcomp.medicina.unipd.it/stefano/mpa/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.medcomp.medicina.unipd.it/stefano/mpa/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.medcomp.medicina.unipd.it/stefano/mpa/",
+      "final": "https://www.medcomp.medicina.unipd.it/stefano/mpa/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "final": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5233,
+    "output_tokens": 581
+  }
+}

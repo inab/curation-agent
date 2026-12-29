@@ -1,0 +1,81 @@
+{
+  "pair_id": "iqtree/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the IQ-TREE phylogenetic software project. A's biotools record (IQPNNI-based, ultrafast bootstrap, cibiv.at/iqtree, iqtree.org/doc) is confirmed by the B-linked GitHub repo github.com/iqtree/iqtree2, whose README describes the same IQ-TREE software (\"successor of IQPNNI\", ultrafast bootstrap, GPL-2.0) and shares the documentation URL http://www.iqtree.org/doc/. The v1/v2 version difference alone does not distinguish the entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A fields: name iq-tree, web http://www.cibiv.at/software/iqtree/, docs http://www.iqtree.org/doc/",
+      "finding": "A is the biotools record for IQ-TREE, phylogenetic ML software based on IQPNNI with ultrafast bootstrap.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B fields: repository https://github.com/iqtree/iqtree2, web http://www.iqtree.org/",
+      "finding": "B aggregates galaxy/bioconda/github records for iqtree, with versions spanning 1.5.5.1 through 2.4.0 and the iqtree2 repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/iqtree/iqtree2 (README)",
+      "finding": "The iqtree2 repository README states IQ-TREE 'was created as the successor of IQPNNI', features ultrafast bootstrap (UFBoot), GPL-2.0 license, and links www.iqtree.org — matching both A's description and B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://iqtree.github.io/",
+      "finding": "The IQ-TREE project site lists iqtree2 as its version-2 release stream (v2.4.0) alongside v3.x, confirming IQ-TREE 1.x and 2.x are versions of the same software project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A documentation field and B documentation field",
+      "finding": "Both records list the same documentation URL, http://www.iqtree.org/doc/.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 23.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.iqtree.org/",
+      "loaded": true,
+      "final": "https://iqtree.github.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/iqtree/iqtree2",
+      "loaded": true,
+      "final": "https://github.com/iqtree/iqtree2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.iqtree.org/",
+      "final": "https://iqtree.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/iqtree/iqtree2",
+      "final": "https://github.com/iqtree/iqtree2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16806,
+    "output_tokens": 1033
+  }
+}

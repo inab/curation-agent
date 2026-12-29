@@ -1,0 +1,77 @@
+{
+  "pair_id": "circrna/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies chl556/Contextual_Regression_for_CircRNA, a Python/TensorFlow machine-learning tool for predicting circRNA-containing regions from sequence features, while record B identifies the nf-core/circrna Nextflow pipeline for circRNA quantification and miRNA target prediction from RNA-Seq data. The two records share only the \"circRNA\" topic; their repositories, functionality, licenses, and communities differ.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/chl556/Contextual_Regression_for_CircRNA",
+      "finding": "Repository of record A is an ML implementation that trains/predicts circRNA regions from sequence features using Python/TensorFlow; single contributor chl556.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://nf-co.re/circrna/dev",
+      "finding": "Record B's website confirms nf-core/circrna is a Nextflow pipeline for circRNA quantification, differential expression and miRNA target prediction, developed by Digley/Finn/Ó Broin and the nf-core community.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Web' and 'Description' fields",
+      "finding": "A's description is about biogenesis mechanism categorization via ML feature extraction, GPL-3.0 license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'Web'/'Repository' fields",
+      "finding": "B's repository is github.com/nf-core/circrna with MIT license and completely different documentation set.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records share the name 'circrna' and topic label, but no other connection exists; no shared authors, repositories, or functionality."
+  ],
+  "seconds": 14.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/chl556/Contextual_Regression_for_CircRNA",
+      "loaded": true,
+      "final": "https://github.com/chl556/Contextual_Regression_for_CircRNA",
+      "status": 200
+    },
+    {
+      "requested": "https://nf-co.re/circrna",
+      "loaded": true,
+      "final": "https://nf-co.re/circrna/dev",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/chl556/Contextual_Regression_for_CircRNA",
+      "final": "https://github.com/chl556/Contextual_Regression_for_CircRNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://nf-co.re/circrna",
+      "final": "https://nf-co.re/circrna/dev",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8652,
+    "output_tokens": 537
+  }
+}

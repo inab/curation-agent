@@ -1,0 +1,67 @@
+{
+  "pair_id": "simba/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Both records share the name \"SIMBA\" but describe entirely different tools: A is a web-based bacterial genome assembly project manager from UFMG (Vasco A. C. Azevedo), while B is a single-cell embedding analysis package by Huidong Chen et al. hosted at github.com/huidongchen/simba. Function, authors, and repositories all diverge.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A's website (ufmg-simba.sourceforge.net) confirms SIMBA is 'SImple manager for Bacterial Assemblies', a web interface for managing bacterial genome assembly projects, from UFMG.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://ufmg-simba.sourceforge.net/",
+      "finding": "The site describes SIMBA as a bacterial genome assembly management tool requiring Apache, PHP, Biopython, and BLAST, developed at Universidade Federal de Minas Gerais — no relation to single-cell analysis.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository, and authors",
+      "finding": "Record B is 'SIMBA - SIngle-cell eMBedding Along with features', a Python package at github.com/huidongchen/simba by Huidong Chen, Luca Pinello, Adam Lerer, and Renjie Wu, distributed via bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Author sets are disjoint: A lists Vasco A. C. Azevedo (UFMG); B lists Chen, Pinello, Lerer, and Wu (Harvard/MGH affiliated).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 53.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://ufmg-simba.sourceforge.net/",
+      "loaded": true,
+      "final": "http://ufmg-simba.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://ufmg-simba.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://ufmg-simba.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ufmg-simba.sourceforge.net/",
+      "final": "http://ufmg-simba.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5491,
+    "output_tokens": 570
+  }
+}

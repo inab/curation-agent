@@ -1,0 +1,88 @@
+{
+  "pair_id": "sparc/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is JGI/LBNL's Apache Spark-based read clustering tool by Zhong Wang (Bitbucket, Unlicense), while record B is Chengxi Ye's sparsity-based consensus algorithm for long erroneous reads (GitHub, MIT). They have different authors, repositories, licenses, and different purposes despite sharing the lowercase name \"sparc\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is an Apache Spark based Read Clustering tool for clustering DNA/RNA sequences (JGI/LBNL, author Zhong Wang, hosted at bitbucket.org/berkeleylab/jgi-sparc, Unlicense).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description/repository",
+      "finding": "B is a sparsity-based consensus algorithm for long erroneous sequencing reads by Chengxi Ye, hosted at github.com/yechengxi/Sparc with MIT license and a Bioconda recipe.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B authors",
+      "finding": "Authors differ: Zhong Wang (LBL) vs Chengxi Ye (UMD); repositories, licenses and tool purposes are all distinct.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket page and both README links were inaccessible, so the comparison rests on the metadata descriptions, authors and repository links alone."
+  ],
+  "criterion": 1,
+  "seconds": 13.3,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/berkeleylab/jgi-sparc/",
+      "loaded": true,
+      "final": "https://id.atlassian.com/login?application=bitbucket&continue=https%3A%2F%2Fbitbucket.org%2Faccount%2Fsignin%2F%3Fnext%3D%252Fberkeleylab%252Fjgi-sparc%252F%26redirectCount%3D1",
+      "status": 202
+    },
+    {
+      "requested": "https://bitbucket.org/berkeleylab/jgi-sparc/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/yechengxi/Sparc/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/yechengxi/Sparc/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/yechengxi/Sparc/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/berkeleylab/jgi-sparc/",
+      "final": "https://id.atlassian.com/login?application=bitbucket&continue=https%3A%2F%2Fbitbucket.org%2Faccount%2Fsignin%2F%3Fnext%3D%252Fberkeleylab%252Fjgi-sparc%252F%26redirectCount%3D1",
+      "status": 202,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/yechengxi/Sparc/blob/main/README.md",
+      "final": "https://github.com/yechengxi/Sparc/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4703,
+    "output_tokens": 618
+  }
+}

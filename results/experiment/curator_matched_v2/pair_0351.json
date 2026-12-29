@@ -1,0 +1,77 @@
+{
+  "pair_id": "genbank/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the GenBank nucleotide database maintained by NCBI, while record B is a GPL-licensed Python package by Katelyn McNair (deprekate) for parsing and manipulating GenBank-format files. A is a data resource, B is third-party software that operates on files in that format; only the shared name ties them together.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and labels",
+      "finding": "A is described as the comprehensive public nucleotide sequence database (GenBank, NCBI), a data resource, not a software library.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/web fields",
+      "finding": "A's authors are NCBI and DRCAT, with web address ncbi.nlm.nih.gov, matching the database resource identity.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/deprekate/genbank",
+      "finding": "B's repository is confirmed as 'Python code to work with Genbank files', written in Python/C under GPL-3.0 by deprekate (Katelyn).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repository",
+      "finding": "B's sole author is Katelyn McNair, unrelated to NCBI, and the entity is distributed via bioconda/PyPI, distinguishing it from the NCBI-maintained database.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both records share the name 'genbank' and B processes GenBank-format data, so name-only registries could conflate them; however, no evidence links the two records to the same entity."
+  ],
+  "seconds": 16.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/deprekate/genbank/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/deprekate/genbank/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/deprekate/genbank",
+      "loaded": true,
+      "final": "https://github.com/deprekate/genbank",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/deprekate/genbank/blob/main/README.md",
+      "final": "https://github.com/deprekate/genbank/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/deprekate/genbank",
+      "final": "https://github.com/deprekate/genbank",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9471,
+    "output_tokens": 594
+  }
+}

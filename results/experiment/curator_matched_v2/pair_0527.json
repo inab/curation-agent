@@ -1,0 +1,100 @@
+{
+  "pair_id": "maxquant/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MaxQuant, the quantitative proteomics software (Cox & Mann), distributed through different channels: A is the Bioconda recipe packaging MaxQuant 2.0.3.0, and B is the Galaxy toolshed wrapper \"maxquant\" 1.6.10.43+galaxy3. The Bioconda page links the package to the Galaxy tool (\"usesgalaxy-eu: maxquant\"), and the Galaxy tool page confirms it wraps the same MaxQuant software (its requirements list the maxquant package itself). Different versions and distribution channels alone do not distinguish the entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda recipe)",
+      "finding": "A identifies MaxQuant, 'quantitative proteomics software package designed for analyzing large mass-spectrometric data sets', version 2.0.3.0, homepage coxdocs.org.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/maxquant/README.html",
+      "finding": "The Bioconda maxquant recipe page lists 'usesgalaxy-eu: maxquant' as a related link, connecting the bioconda package to the Galaxy tool named maxquant.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/?tool_id=maxquant",
+      "finding": "The Galaxy maxquant tool page states 'This tool is a wrapper for MaxQuant' and lists 'maxquant (Version 2.0.3.0)' among its requirements — i.e., the Galaxy wrapper (record B) runs the same MaxQuant software packaged in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolshed)",
+      "finding": "B's name 'maxquant' and label 'MaxQuant' with version '1.6.10.43+galaxy3' follows the Galaxy convention of upstream version + wrapper revision, consistent with the same MaxQuant software at an earlier version.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The coxdocs.org homepage for MaxQuant was inaccessible ('Page content unavailable'), so identification of A's homepage content relied on the bioconda recipe metadata.",
+    "Record B contains minimal metadata (name, version, label only); no toolshed repository URL was available to inspect directly, so the connection was established via the usegalaxy.eu tool page."
+  ],
+  "seconds": 60.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/maxquant/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/maxquant/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.coxdocs.org/doku.php?id=maxquant:start",
+      "loaded": true,
+      "final": "https://cox-labs.github.io/coxdocs//doku.php?id=maxquant:start",
+      "status": 404
+    },
+    {
+      "requested": "http://www.coxdocs.org/doku.php?id=maxquant:start",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://usegalaxy.eu/?tool_id=maxquant",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/?tool_id=maxquant",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/maxquant/README.html",
+      "final": "https://bioconda.github.io/recipes/maxquant/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.coxdocs.org/doku.php?id=maxquant:start",
+      "final": "https://cox-labs.github.io/coxdocs//doku.php?id=maxquant:start",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://usegalaxy.eu/?tool_id=maxquant",
+      "final": "https://usegalaxy.eu/?tool_id=maxquant",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14505,
+    "output_tokens": 3174
+  }
+}

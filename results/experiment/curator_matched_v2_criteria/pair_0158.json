@@ -1,0 +1,72 @@
+{
+  "pair_id": "citeviz/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (Bioconductor package CITEViz) and record B (maxsonBraunLab/CITEViz GitHub repo + bio.tools) describe the same R/Shiny tool for interactive flow-cytometry-style gating in CITE-Seq data. The GitHub repo confirms CITEViz is an R/Shiny package matching A's description, and the contributor/author lists overlap substantially (Theodore Braun, Julia Maxson, Garth Kong, Thai Nguyen, Wesley Rosales, Anjali Panikar, John Cheney).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/maxsonBraunLab/CITEViz",
+      "finding": "The GitHub repository maxsonBraunLab/CITEViz is an R/Shiny package for CITE-Seq gating, matching record A's description, with contributors gartician (Garth Kong), bioThai (Thai Nguyen), WesleyRosales, johncheney, anjalipanikar, kevinrue — overlapping with record A's authors.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records describe a Shiny app for gating cells in CITE-Seq data (ADT surface protein) with Seurat object input, MIT license, same name CITEViz.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/maxsonBraunLab/CITEViz README",
+      "finding": "README cites paper 'CITEViz: interactively classifying cell populations in CITE-Seq via a flows cytometry-like gating workflow using R-Shiny' (doi 10.1186/s12859-024-05762-1), the same tool the Bioconductor package distributes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package landing page could not be inspected directly (redirected to a removed-packages listing), so the link between the Bioconductor package and the GitHub repository was established from metadata overlap and the GitHub content rather than an explicit URL in the Bioconductor record."
+  ],
+  "criterion": 2,
+  "seconds": 18.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/maxsonBraunLab/CITEViz",
+      "loaded": true,
+      "final": "https://github.com/maxsonBraunLab/CITEViz",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/CITEViz",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/maxsonBraunLab/CITEViz",
+      "final": "https://github.com/maxsonBraunLab/CITEViz",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/CITEViz",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16578,
+    "output_tokens": 723
+  }
+}

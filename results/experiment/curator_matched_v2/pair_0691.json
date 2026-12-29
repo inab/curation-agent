@@ -1,0 +1,104 @@
+{
+  "pair_id": "percolator/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (the SourceForge \"Percolator, binary downloads\" project) explicitly states its source code is hosted at github.com/percolator/percolator, which is the repository in record B; percolator.ms (B's web page) confirms this GitHub repo holds the percolator source code for postprocessing shotgun proteomics data. Both records therefore identify the same software, with A as the binary-download distribution and B as the source/bioconda distribution of the same project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/percolator",
+      "finding": "SourceForge project page states: 'Binary download for percolator the proteomics post processor... The source code is hosted on git hub, https://github.com/percolator/percolator', matching record A's description and linking to B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://percolator.ms/",
+      "finding": "Percolator's web page (B's Web field) describes github.com/percolator/percolator as the repository holding the source code for percolator, a shotgun proteomics postprocessing software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description field",
+      "finding": "A describes the project as the proteomics data post processor percolator whose source is on GitHub at percolator/percolator.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Repository field",
+      "finding": "B's repository is https://github.com/percolator/percolator with versions up to rel-3-08, matching the source repository A points to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "http://per-colator.com/ (A's Web link) was inaccessible; however, the SourceForge project page confirms the same description and GitHub link, so the connection is established through other sources."
+  ],
+  "seconds": 25.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://per-colator.com/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://per-colator.com/"
+    },
+    {
+      "requested": "http://per-colator.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://percolator.ms/",
+      "loaded": true,
+      "final": "http://percolator.ms/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/percolator",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/percolator",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/percolator",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/percolator/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://per-colator.com/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://per-colator.com/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://percolator.ms/",
+      "final": "http://percolator.ms/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/percolator",
+      "final": "https://sourceforge.net/projects/percolator",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12282,
+    "output_tokens": 812
+  }
+}

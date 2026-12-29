@@ -1,0 +1,64 @@
+{
+  "pair_id": "mikado/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's repository (lucventurini/mikado) is a fork of the EI-CoreBioinformatics/mikado repository used in record B, indicating the project was moved to an organizational home — the classic case of the same software hosted under a different owner. Both records describe the same Mikado RNA-Seq annotation pipeline, share the LGPL-3.0 license, the readthedocs documentation, and list Luca Venturini among the authors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/lucventurini/mikado",
+      "finding": "The lucventurini/mikado repository shown in record A is marked as 'forked from EI-CoreBioinformatics/mikado', the repository used in record B, and its README describes the same Mikado pipeline for selecting best transcripts from RNA-Seq assemblies.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and license; Record B description and license",
+      "finding": "Both records describe a Python3 pipeline to identify expressed loci from RNA-Seq and select the best gene models in each locus, and both list the LGPL-3.0 license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors",
+      "finding": "Luca Venturini is listed as an author in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A documentation link; Record B documentation link",
+      "finding": "Both records point to the same Mikado documentation on readthedocs (mikado.readthedocs.io), just the 'latest' versus 'stable' versions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's version information spans many releases, while record A has no version, but per criterion 3 this is not evidence of difference."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/lucventurini/mikado",
+      "loaded": true,
+      "final": "https://github.com/lucventurini/mikado",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/lucventurini/mikado",
+      "final": "https://github.com/lucventurini/mikado",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 14266,
+    "output_tokens": 622
+  }
+}

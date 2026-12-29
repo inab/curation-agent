@@ -1,0 +1,83 @@
+{
+  "pair_id": "taxondna/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A describes the TaxonDNA project (SourceForge, maintained by ggvaidya/Gaurav Vaidya). Record B (\"sequencematrix\") resolves to the same TaxonDNA project: its repository is github.com/gaurav/taxondna, its web is www.ggvaidya.com/taxondna/, and its version strings include taxondna-1.7.9. The GitHub repository's README confirms TaxonDNA is the project that contains the SequenceMatrix tool and lists \"sequencematrix\" as a topic, tying the B record's name, website, and repo to the same software entity as A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/taxondna",
+      "finding": "SourceForge project 'TaxonDNA' by ggvaidya: 'a simple but extensible system for performing simple DNA (and other) sequence manipulations in Java', GPL v2, external website http://gaurav.github.io/taxondna. Identifies record A and B's shared project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gaurav/taxondna",
+      "finding": "The GitHub repo gaurav/taxondna (the repository listed in record B) is TaxonDNA itself; its README states 'TaxonDNA consists of three tools - Species Identifier, SequenceMatrix, and GenBank Explorer', with topics 'sequencematrix', 'speciesidentifier', and latest release 'TaxonDNA v1.10' (B lists v1.10 among versions).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gaurav/taxondna",
+      "finding": "Repo description 'Taxonomy-aware DNA sequence processing toolkit' matches B's description and B's web (www.ggvaidya.com/taxondna/) matches the repo's homepage link; repo license GPL-2.0 matches B's license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B's version list includes 'taxondna-1.7.9' and its repository/web/labels point to the TaxonDNA GitHub repo and project website, not a separate SequenceMatrix-only repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "SequenceMatrix is a named tool within TaxonDNA rather than a strictly separate application; the records were compared at the level of the software project they identify."
+  ],
+  "seconds": 87.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/taxondna",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/taxondna",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/taxondna",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/taxondna/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/gaurav/taxondna",
+      "loaded": true,
+      "final": "https://github.com/gaurav/taxondna",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/taxondna",
+      "final": "https://sourceforge.net/projects/taxondna",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/gaurav/taxondna",
+      "final": "https://github.com/gaurav/taxondna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10475,
+    "output_tokens": 1332
+  }
+}

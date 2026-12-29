@@ -1,0 +1,69 @@
+{
+  "pair_id": "sequoia/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a sequent-calculus proof construction tool by Giselle Reis, while record B identifies an unrelated nanopore-sequencing visualization platform by Ratanond Koonchanok and colleagues — same name but different codebases, authors, functionality, and licenses.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/meta-logic/sequoia",
+      "finding": "Sequoia (meta-logic) is a sequent calculus proof construction tool, GPL-3.0, written mostly in Standard ML, with contributor Giselle Reis — matching record A's description, author, license and repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dnonatar/Sequoia",
+      "finding": "Sequoia (dnonatar) is a web interface tool for visualizing similarities of nanopore sequencing data, with no license, contributor Ratanond Koonchanok — matching record B's description, author and repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B fields",
+      "finding": "The two records point to different GitHub organizations/users (meta-logic vs dnonatar), different author sets (Giselle Reis vs Koonchanok/Reda/Janga et al.), and entirely different functionality (logic proof tool vs nanopore sequencing analytics).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 89.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/meta-logic/sequoia",
+      "loaded": true,
+      "final": "https://github.com/meta-logic/sequoia-v0",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dnonatar/Sequoia",
+      "loaded": true,
+      "final": "https://github.com/dnonatar/Sequoia",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/meta-logic/sequoia",
+      "final": "https://github.com/meta-logic/sequoia-v0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dnonatar/Sequoia",
+      "final": "https://github.com/dnonatar/Sequoia",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9497,
+    "output_tokens": 456
+  }
+}

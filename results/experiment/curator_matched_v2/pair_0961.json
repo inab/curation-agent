@@ -1,0 +1,63 @@
+{
+  "pair_id": "splitcode/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (splitcode.readthedocs.io) is the documentation for the splitcode tool hosted at github.com/pachterlab/splitcode — exactly the repository and GitHub Pages site recorded in B — and both records describe the same functionality (flexible parsing/interpretation/editing of sequencing reads).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://splitcode.readthedocs.io/",
+      "finding": "Record A's documentation site links directly to https://github.com/pachterlab/splitcode and links splitcode to the pachterlab GitHub repository, matching record B's repository and web fields.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://splitcode.readthedocs.io/",
+      "finding": "The readthedocs page cites 'Sullivan DK, Pachter L. (2024) ... splitcode, Bioinformatics', consistent with record B's authors (Delaney K. Sullivan, Lior Pachter's lab).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe the same tool: 'flexible parsing, interpretation, and editing of sequencing reads' (A) vs 'flexible parsing, interpretation, and editing of technical sequences' (B), with B additionally listing installers/distributions via bioconda and GitHub.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field vs Record B web field",
+      "finding": "A's web URL is the splitcode.readthedocs.io documentation, which is the same project whose GitHub Pages site (pachterlab.github.io/splitcode) is listed in B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version, so no version-to-version comparison is possible; identity is established via repository, documentation, authors, and functionality rather than versions."
+  ],
+  "seconds": 12.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://splitcode.readthedocs.io/",
+      "loaded": true,
+      "final": "https://splitcode.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://splitcode.readthedocs.io/",
+      "final": "https://splitcode.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6005,
+    "output_tokens": 580
+  }
+}

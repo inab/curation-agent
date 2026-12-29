@@ -1,0 +1,89 @@
+{
+  "pair_id": "tagger/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge \"tagger\" (GPLv2, written in C) that maps short sequence tags against genomes/mRNA databases, developed by Christian Iseli and Giovanna Ambrosini, whereas record B identifies the GitHub \"tagger\" by Lars Juhl Jensen et al. (BSD-2-Clause) that tags Medline documents with search terms — distinct functionality, authors, licenses, and repositories sites with no documented connection.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://tagger.sourceforge.net/",
+      "finding": "Record A's tool searches entire genomes/mRNA databases with sequence tags for exact matches; originally written by Christian Iseli (LICR) and further developed by Giovanna Ambrosini (ISREC).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/tagger",
+      "finding": "The SourceForge project is GPLv2, written in C, maintained by c4chris and gio31415, categorized as Bio-Informatics.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and download fields",
+      "finding": "Record B points to https://github.com/larsjuhljensen/tagger (version 1.1, BSD-2-Clause), a tool for tagging Medline documents with search terms such as proteins, species, diseases.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B's authors (Lars Juhl Jensen, Katerina Nastou, Helen Cook, Alexander Junge, Juan Miguel Cejada, etc.) are a different group from record A's developers (Christian Iseli, Giovanna Ambrosini).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The GitHub repository (record B's web/repo) was not directly opened; the distinction rests on the records' own descriptions and the confirmed SourceForge project details."
+  ],
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/tagger",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/tagger",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tagger",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tagger/",
+      "status": 200
+    },
+    {
+      "requested": "http://tagger.sourceforge.net/",
+      "loaded": true,
+      "final": "http://tagger.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://tagger.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://tagger.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/tagger",
+      "final": "https://sourceforge.net/projects/tagger",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://tagger.sourceforge.net/",
+      "final": "http://tagger.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6699,
+    "output_tokens": 629
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pair_id": "seas/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (GitHub, AI.MED Lab) is \"Statistical Enrichment Analysis of Samples,\" a tool for identifying enriched clinical/metadata attributes within a sample subset, while record B is a SEED-database pathway enrichment tool for bacterial gene sets from UGA (csbl.bmb.uga.edu). The two tools share only the acronym SEAS; their purpose, authors, and hosting are unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository (github.com/aimed-uab/SEAS)",
+      "finding": "SEAS is described as a general-purpose tool to annotate metadata neighborhoods of biological samples groups, developed by Samuel Bharti at AI.MED Lab.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://aimed-lab.github.io/SEAS/",
+      "finding": "Project homepage confirms SEAS = Statistical Enrichment Analysis of Samples, a tool to find which clinical (metadata) attributes are enriched within a sample subset, linked to AI.MED Lab and UAB.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web link (csbl.bmb.uga.edu/~xizeng/research/seas/)",
+      "finding": "Record B is a pathway enrichment analysis tool mapping bacterial genes to the SEED pathway database, by author 'xizeng' at UGA, a different purpose, author group, and codebase from record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The UGA SEAS homepage (http://csbl.bmb.uga.edu/~xizeng/research/seas/) was not accessible, so record B's tool could only be assessed from its bio.tools description."
+  ],
+  "criterion": 1,
+  "seconds": 22.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://aimed-lab.github.io/SEAS/",
+      "loaded": true,
+      "final": "https://aimed-lab.github.io/SEAS/",
+      "status": 200
+    },
+    {
+      "requested": "http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://csbl.bmb.uga.edu/~xizeng/research/seas/"
+    },
+    {
+      "requested": "http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://aimed-lab.github.io/SEAS/",
+      "final": "https://aimed-lab.github.io/SEAS/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4838,
+    "output_tokens": 586
+  }
+}

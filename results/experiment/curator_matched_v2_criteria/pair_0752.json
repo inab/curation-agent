@@ -1,0 +1,87 @@
+{
+  "pair_id": "proteincontactmap/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the SourceForge project \"Protein Contact Matrix Generator\" (PCMGen), a Java command-line tool that computes contact matrices from PDB files, authored by \"geniussank\". Record B is a biotools entry for a MATLAB visualization tool by Guangdi Li hosted on the MathWorks File Exchange; these are distinct codebases with different authors, languages and distribution platforms, sharing only a similar name and general topic.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/proteincontactmap",
+      "finding": "SourceForge project 'Protein Contact Matrix Generator' (PCMGen) is a Java-based CLI application by user 'geniussank', licensed GPLv3, producing contact matrices from PDB files.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "Record B's web link points to the MATLAB File Exchange entry 'proteincontactmap.zip' by author Guangdi Li, a MATLAB visualization tool distinct from the Java SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B describes only 'Visualization of protein contact map' with no link to the SourceForge repository or to PCMGen.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The MATLAB File Exchange page for record B could not be retrieved, so its content was assessed from the biotools metadata only.",
+    "No publication or author-overlap information is available to fully rule out a connection between the two projects."
+  ],
+  "criterion": 1,
+  "seconds": 17.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/47157-proteincontactmap-zip",
+      "loaded": true,
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/47157-proteincontactmap-zip",
+      "status": 403
+    },
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/47157-proteincontactmap-zip",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/proteincontactmap",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/proteincontactmap",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/proteincontactmap",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/proteincontactmap/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.mathworks.com/matlabcentral/fileexchange/47157-proteincontactmap-zip",
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/47157-proteincontactmap-zip",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/proteincontactmap",
+      "final": "https://sourceforge.net/projects/proteincontactmap",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8768,
+    "output_tokens": 924
+  }
+}

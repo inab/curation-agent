@@ -1,0 +1,58 @@
+{
+  "pair_id": "smapdesign/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy toolshed record for smap_design links to the exact same GitLab repositories (gitlab.com/ilvo/smap-design and gitlab.com/ilvo/smap) and the same readthedocs documentation as the bio.tools record, confirming the Galaxy wrapper packages the same underlying SMAP design tool described in record A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B links",
+      "finding": "The Galaxy metadata record's links include https://gitlab.com/ilvo/smap-design, https://gitlab.com/ilvo/smap and https://ngs-smap.readthedocs.io/en/latest/design/index.html, identical to the URLs in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the same name 'smap_design' and refer to the SMAP design component of the SMAP pipeline.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/ilvo/smap-design",
+      "finding": "The GitLab project page confirms 'SMAP Design' is a real project under the ILVO group licensed under GNU AGPLv3, matching record A's stated AGPL-3.0 license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B carries little metadata beyond the link set (no description, authors or license), so identity rests primarily on the shared repository URLs."
+  ],
+  "criterion": 2,
+  "seconds": 14.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://gitlab.com/ilvo/smap-design",
+      "loaded": true,
+      "final": "https://gitlab.com/ilvo/smap-design",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gitlab.com/ilvo/smap-design",
+      "final": "https://gitlab.com/ilvo/smap-design",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4665,
+    "output_tokens": 740
+  }
+}

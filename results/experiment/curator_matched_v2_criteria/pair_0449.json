@@ -1,0 +1,112 @@
+{
+  "pair_id": "intenz/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge project's site (intenz.sourceforge.net) is the IntEnz project run by EMBL-EBI, carrying an EMBL-EBI copyright, EBI maintainers, and a direct link to the live IntEnz service at http://www.ebi.ac.uk/intenz — which is exactly the web link and content described in the bio.tools record (NC-IUBMB curated enzyme nomenclature/classification). Both records describe the same IntEnz resource, one as the code repository and one as the EBI-hosted service.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://intenz.sourceforge.net/",
+      "finding": "The IntEnz SourceForge site states 'IntEnz is the name for the Integrated relational Enzyme database... curated and approved by the Nomenclature Committee of the International Union of Biochemistry and Molecular Biology (NC-IUBMB)', identical in substance to both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://intenz.sourceforge.net/",
+      "finding": "The site footer says 'Copyright © 2013 EMBL-EBI' and links directly to 'IntEnz http://www.ebi.ac.uk/intenz', the URL given in record B, and lists EBI team members and EBI project links (ChEBi, Rhea, Metabolights).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/intenz",
+      "finding": "The SourceForge project is maintained by EBI accounts (chebi-developer, mtbl-ebi) and is titled 'IntEnz - Integrated Enzyme Database', matching record B's IntEnz name and NC-IUBMB description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records share the name 'intenz' and describe the NC-IUBMB-curated enzyme database.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The live EBI page http://www.ebi.ac.uk/intenz could not be opened (content unavailable), so the current state of the EBI-hosted service was not directly verified."
+  ],
+  "criterion": 2,
+  "seconds": 24.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/intenz",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/intenz",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/intenz",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/intenz/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/intenz",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/intenz",
+      "status": 404
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/intenz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://intenz.sourceforge.net/",
+      "loaded": true,
+      "final": "http://intenz.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://intenz.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://intenz.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/intenz",
+      "final": "https://sourceforge.net/projects/intenz",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/intenz",
+      "final": "https://www.ebi.ac.uk/intenz",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://intenz.sourceforge.net/",
+      "final": "http://intenz.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12658,
+    "output_tokens": 1004
+  }
+}

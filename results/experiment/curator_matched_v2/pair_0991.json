@@ -1,0 +1,105 @@
+{
+  "pair_id": "svist4get/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's Bitbucket URL (artegorov/svist4get) is explicitly identified in the GitHub repository referenced by record B as the project's former home (\"It was moved from bitbucket: artegorov/svist4get\"), and both records share the same name, description, WTFPL license, and author Artyom Egorov. The Bitbucket page itself is no longer accessible, but the GitHub README provides the documented connection.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/art-egorov/svist4get",
+      "finding": "GitHub README states: 'It was moved from bitbucket: artegorov/svist4get', explicitly linking B's repository to A's listed Bitbucket URL",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description; Record B bioconda description",
+      "finding": "Identical tool description ('A simple visualization tool for genomic tracks from sequencing experiments') and identical name svist4get",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license; Record B license",
+      "finding": "Both records list WTFPL as the license",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors (Artyom Egorov); Record B authors (art-egorov, artem.egorov@med.lu.se); GitHub contributor art-egorov/Artyom Egorov",
+      "finding": "Both records credit the same developer, Artyom Egorov",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/artegorov/svist4get/",
+      "finding": "Bitbucket page content unavailable (project migrated)",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The original Bitbucket repository page is inaccessible, so the connection rests on the GitHub README's explicit migration note rather than direct inspection of the Bitbucket content."
+  ],
+  "seconds": 19.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/art-egorov/svist4get",
+      "loaded": true,
+      "final": "https://github.com/art-egorov/svist4get",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/artegorov/svist4get/",
+      "loaded": true,
+      "final": "https://bitbucket.org/artegorov/svist4get/",
+      "status": 410
+    },
+    {
+      "requested": "https://bitbucket.org/artegorov/svist4get/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/svist4get/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/svist4get/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/art-egorov/svist4get",
+      "final": "https://github.com/art-egorov/svist4get",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/artegorov/svist4get/",
+      "final": "https://bitbucket.org/artegorov/svist4get/",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/svist4get/README.html",
+      "final": "https://bioconda.github.io/recipes/svist4get/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15603,
+    "output_tokens": 773
+  }
+}

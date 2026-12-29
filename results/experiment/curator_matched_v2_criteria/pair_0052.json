@@ -1,0 +1,80 @@
+{
+  "pair_id": "atlas/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Baylor HGSC Atlas whole-genome-shotgun assembly suite from 2005, while record B is Phelim Bradley's mykatlas, a Python tool for bacterial genotyping/antibiotic-resistance prediction. They share the name \"atlas\" but have unrelated purposes, authors, publications and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A describes 'software tools to facilitate the assembly of large genomes from whole genome shotgun reads' hosted at hgsc.bcm.edu (Baylor HGSC), version 2005.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phelimb/atlas",
+      "finding": "B's repository is Phelimb/atlas, a Python tool whose subcommands are add, dump-probes, make-probes, genotype, citing Bradley et al., Nature Communications 2015 on antibiotic-resistance prediction for S. aureus and M. tuberculosis.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phelimb/atlas (citation section)",
+      "finding": "B's citation and usage (genotyping samples with probe sets) show no connection to genome assembly or HGSC/Baylor.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The HGSC web page for record A could not be opened, but the biotools metadata description is sufficient to identify the software's purpose and source."
+  ],
+  "criterion": 1,
+  "seconds": 13.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://github.com/phelimb/atlas",
+      "loaded": true,
+      "final": "https://github.com/phelimb/atlas",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "final": "https://github.com/phelimb/atlas/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://github.com/phelimb/atlas",
+      "final": "https://github.com/phelimb/atlas",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10839,
+    "output_tokens": 538
+  }
+}

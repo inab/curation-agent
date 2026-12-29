@@ -1,0 +1,78 @@
+{
+  "pair_id": "snmf/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy record is a wrapper for sNMF by the same authors (Frichot/Francois): both records use the name and label \"sNMF\", describe \"a fast and efficient program for estimating individual admixture/ancestry coefficients\", and the Galaxy version 2.0.0 aligns with the sNMF R-package version 2.0 listed on the project's official homepage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/label and Record B name/label",
+      "finding": "Both records are named 'snmf' and share the label 'sNMF'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B descriptions",
+      "finding": "Descriptions match in substance: A says 'fast and efficient program for estimating individual admixture coefficients based on sparse non-negative matrix factorization'; B says 'fast and efficient program for estimating individual ancestry coefficients', matching the official site title 'Fast and Efficient Estimation of Individual Ancestry Coefficients'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "finding": "Official sNMF software page lists version 2.0 (R/LEA package, 2017) and 1.2 command line; Galaxy record version 2.0.0 corresponds to the 2.x release line",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://membres.timc.fr/Olivier.Francois/snmf/index.htm",
+      "finding": "Official homepage confirms sNMF is a program for estimating individual admixture coefficients, matching both records' descriptions",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy/toolshed record provides no homepage or repository URL, so the link between it and the sNMF project is inferred from matching name, label, description and version rather than an explicit cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 20.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://membres-timc.imag.fr/Olivier.Francois/snmf/index.htm",
+      "loaded": true,
+      "final": "https://membres.timc.fr/Olivier.Francois/snmf/index.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "loaded": true,
+      "final": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://membres-timc.imag.fr/Olivier.Francois/snmf/index.htm",
+      "final": "https://membres.timc.fr/Olivier.Francois/snmf/index.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "final": "https://membres.timc.fr/Olivier.Francois/snmf/software.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7280,
+    "output_tokens": 944
+  }
+}

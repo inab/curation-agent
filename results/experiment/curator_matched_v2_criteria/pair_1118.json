@@ -1,0 +1,79 @@
+{
+  "pair_id": "xenogi/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's GitHub repository is a fork of ecbush/xenoGI whose README explicitly states it is xenoGI (v3.1.0 plus one function), packaged as \"xenoGI for PHANTASM\", and it cites the same xenoGI publication (Bush et al., BMC Bioinformatics 2018) that matches record A's description and author (Eliot Bush). The bioconda recipe phantasm-xenogi simply packages this same xenoGI codebase, so both records refer to the same underlying tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dr-joe-wirth/xenoGI",
+      "finding": "Repo README says 'This fork was created to provide a stable version of xenoGI for PHANTASM. It is xenoGI v3.1.0 with the addition of the function xenoGI.trees.createAlignments' — i.e. the same xenoGI codebase with one added function.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dr-joe-wirth/xenoGI",
+      "finding": "The repo is a fork of ecbush/xenoGI and cites 'Bush EC ... xenoGI: reconstructing the history of genomic island insertions in clades of closely related bacteria. BMC Bioinformatics 2018' — the same purpose and lead author as record A (Eliot Bush, description 'Reconstructing the history of genomic island insertions in clades of closely related bacteria').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "finding": "The bioconda package phantasm-xenogi builds directly from the dr-joe-wirth/xenoGI repository, confirming record B is a packaging of that xenoGI codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors list",
+      "finding": "Record B's author list includes ecbush and Eliot Bush (bush@hmc.edu), the same author/contact as record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web link (siva.cs.hmc.edu) could not be opened directly to confirm it resolves to the same tool; however the matching description, author and cited publication make the identity clear.",
+    "The relationship between record A's biotools entry and the upstream ecbush/xenoGI repository is inferred from the matching name, description and author rather than a direct link."
+  ],
+  "criterion": 4,
+  "seconds": 22.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dr-joe-wirth/xenoGI",
+      "loaded": true,
+      "final": "https://github.com/dr-joe-wirth/xenoGI",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dr-joe-wirth/xenoGI",
+      "final": "https://github.com/dr-joe-wirth/xenoGI",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "final": "https://bioconda.github.io/recipes/phantasm-xenogi/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13032,
+    "output_tokens": 1081
+  }
+}

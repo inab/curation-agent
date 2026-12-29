@@ -1,0 +1,75 @@
+{
+  "pair_id": "idr/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to the upstream nboley/idr repository, while record B points to kundajelab/idr, which GitHub explicitly identifies as a fork of nboley/idr. Both describe the same IDR (Irreproducible Discovery Rate) tool — identical README descriptions, shared contributors (Nathan Boley, Ryan Dale, Sergei Lebedev), same license — so B is a fork/distribution channel of the same software entity as A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/kundajelab/idr",
+      "finding": "GitHub shows kundajelab/idr is 'forked from nboley/idr' and its README is the identical IDR (Irreproducible Discovery Rate) documentation with the same contributors and method, directly connecting B's repository to A's URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nboley/idr",
+      "finding": "nboley/idr (record A's URL) hosts the IDR framework for measuring reproducibility of replicate experiments, with releases including 2.0.3 — matching version 2.0.3 listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (Repository, Download, Web)",
+      "finding": "B's repository (kundajelab/idr) and authors overlap with A's upstream repo' contributor set (Nathan Boley, Ryan Dale, Sergei Lebedev appear in both nboley/idr and kundajelab/idr contributor lists).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. GitHub README",
+      "finding": "A's description ('The IDR framework is a unified approach to measure the reproducibility of findings...') is verbatim the README text of both nboley/idr and kundajelab/idr, confirming both records describe the same IDR software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 35.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/nboley/idr",
+      "loaded": true,
+      "final": "https://github.com/nboley/idr",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/kundajelab/idr",
+      "loaded": true,
+      "final": "https://github.com/kundajelab/idr",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/nboley/idr",
+      "final": "https://github.com/nboley/idr",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/kundajelab/idr",
+      "final": "https://github.com/kundajelab/idr",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13369,
+    "output_tokens": 689
+  }
+}

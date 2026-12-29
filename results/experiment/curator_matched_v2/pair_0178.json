@@ -1,0 +1,120 @@
+{
+  "pair_id": "comparems2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe compareMS2, Magnus Palmblad's tool for comparing tandem mass spectra (MGF) between datasets. Record A pins the original v1 C tool from ms-utils.org, while record B points to the same tool's continuing GitHub project (524D/compareMS2, including v1.0 and the 2.x JavaScript reimplementation by Palmblad, Marissen et al.); the shared identity is inferred from corroboring details — same name, same author, same function, and both cite the same 2012 Palmblad & Deelder paper (doi 10.1002/rcm.6162). Different licenses and codebases are version/implementation differences, not distinct software entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A / bioconda recipe meta.yaml",
+      "finding": "Bioconda's comparems2 packages a single C source (compareMS2.c from ms-utils.org), version 1, GPL3, homepage http://www.ms-utils.org/compareMS2.html, and cites biotools:comparems2 and doi:10.1002/rcm.6162",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.ms-utils.org/compareMS2.html",
+      "finding": "The ms-utils page identifies compareMS2 as Copyright 2010 Magnus Palmblad, a tool comparing all MS/MS spectra between two MGF datasets",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/524D/compareMS2",
+      "finding": "The GitHub repo README describes compareMS2 (same name and function, consuming MGF files), credits Magnus Palmblad and Rob Marissen as contributors, cites the same 2012 paper (doi 10.1002/rcm.6162) as 'the original use for which compareMS2 was developed', and includes version tags spanning v0.0.x, 1.0, and 2.x",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "A and B differ in license (GPL3 vs MIT) and implementation (C vs JavaScript), reflecting different versions/eras of the same tool rather than distinct tools",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A covers only the original v1 C implementation from ms-utils.org, while record B covers the broader GitHub project including the 2.x reimplementation; the exact degree of code continuity between v1 and the GitHub project could not be verified.",
+    "The bio.tools record (B) and bioconda record (A) cite the same DOI (10.1002/rcm.6162), which supports but does not by itself prove shared identity between the packaged v1 C tool and the 2.x GitHub project."
+  ],
+  "seconds": 72.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.ms-utils.org/compareMS2.html",
+      "loaded": true,
+      "final": "http://www.ms-utils.org/compareMS2.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/524D/compareMS2",
+      "loaded": true,
+      "final": "https://github.com/524D/compareMS2",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/comparems2",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/comparems2",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/comparems2/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/comparems2/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.ms-utils.org/compareMS2.html",
+      "final": "http://www.ms-utils.org/compareMS2.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/524D/compareMS2",
+      "final": "https://github.com/524D/compareMS2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "final": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/comparems2",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/comparems2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/comparems2/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/comparems2/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 58678,
+    "output_tokens": 3619
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "dstruct/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools dStruct, pointing to github.com/AviranLab/dStruct) and record B (the Bioconductor dStruct package) describe the same tool: identical description, same authors (Choudhary and Aviran), and the same publication (Choudhary et al., Genome Biology 2019). The AviranLab repository states it holds the initial release of dStruct and directs users to dataMaster-Kris/dStruct for updates, which is the development repository of the Bioconductor package.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description and web field",
+      "finding": "A's description 'Method for identifying differential reactive regions from RNA structurome profiling data' matches B's description exactly; A's web link is github.com/AviranLab/dStruct.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/AviranLab/dStruct README",
+      "finding": "The AviranLab repository README says 'This repository contains the code for the initial release of dStruct' and directs users to https://github.com/dataMaster-Kris/dStruct for updates and issue reporting.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/dStruct.html",
+      "finding": "The Bioconductor package dStruct is authored by Krishna Choudhary and Sharon Aviran, cites the same Genome Biology 2019 publication, and lists https://github.com/dataMaster-Kris/dStruct as its development repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B repository and documentation fields",
+      "finding": "B's sources list the same authors (Krishna Choudhary, Sharon Aviran) and repository https://github.com/dataMaster-Kris/dStruct, connecting B directly to the continuation repo referenced by A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Minor metadata discrepancies (license listed as BSD-2-Clause in A vs GPL (>=2) in B) are not evidence of distinct software and were not treated as such."
+  ],
+  "criterion": 2,
+  "seconds": 17.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/AviranLab/dStruct",
+      "loaded": true,
+      "final": "https://github.com/AviranLab/dStruct",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/dStruct.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/dStruct.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/AviranLab/dStruct",
+      "final": "https://github.com/AviranLab/dStruct",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/dStruct.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/dStruct.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11401,
+    "output_tokens": 701
+  }
+}

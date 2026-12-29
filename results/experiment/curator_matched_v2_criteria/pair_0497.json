@@ -1,0 +1,70 @@
+{
+  "pair_id": "locater/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe unrelated tools with entirely different purposes: A (locater) is an R package for testing tree structures/genealogies for trait association in GWAS, while B (Locate-R) is a web tool predicting subcellular localization of lncRNAs from nucleotide composition. Their documentation, authors, and websites share nothing beyond similar-sounding names.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Description fields of records A and B",
+      "finding": "A tests tree structures/relatedness matrices for trait association (genealogy-based GWAS); B predicts subcellular location of lncRNAs from nucleotide compositions.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://ryanchrist.github.io/locater/",
+      "finding": "locater is an R package for clade distillation in genome-wide association studies, developed by Ryan Christ/Ira Hall et al., published in Genetics.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://locate-r.azurewebsites.net/",
+      "finding": "Locate-R is an ASP.NET web application taking RNA sequences and predicting subcellular localization (cytoplasm, exosome, nucleus, ribosome).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 10.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ryanchrist.github.io/locater/",
+      "loaded": true,
+      "final": "https://ryanchrist.github.io/locater/",
+      "status": 200
+    },
+    {
+      "requested": "http://locate-r.azurewebsites.net/",
+      "loaded": true,
+      "final": "http://locate-r.azurewebsites.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ryanchrist.github.io/locater/",
+      "final": "https://ryanchrist.github.io/locater/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://locate-r.azurewebsites.net/",
+      "final": "http://locate-r.azurewebsites.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6178,
+    "output_tokens": 460
+  }
+}

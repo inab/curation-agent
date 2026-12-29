@@ -1,0 +1,78 @@
+{
+  "pair_id": "orfquant/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ORFquant, the same R package for splice-aware quantification of translation from Ribo-seq data (same description, GPL-3 license, and same biorXiv publication by Calviello/Hirsekorn/Ohler). The ohlerlab/ORFquant repo is a fork of lcalviell/ORFquant within the same author team, and its README explicitly directs users to the lcalviell repo for the most recent version — same codebase, hosted separately.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ohlerlab/ORFquant",
+      "finding": "ohlerlab/ORFquant is 'forked from lcalviell/ORFquant'; its README says the most recent version of ORFquant can be found at https://github.com/lcalviell/ORFquant, and cites the same biorXiv manuscript (Calviello, Hirsekorn & Ohler, 2019, doi:10.1101/608794).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/lcalviell/ORFquant",
+      "finding": "The lcalviell/ORFquant repository README carries the identical description of the package, same GPL-3.0 license, same biorXiv manuscript, and lists the same core functionality (prepare_annotation_files, prepare_for_ORFquant, run_ORFquant).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B descriptions",
+      "finding": "Both records describe 'Splice-aware quantification of translation using Ribo-seq data' with essentially identical text and GPL-3(-or-above) licensing; contributors of both repos include lcalviell (Lorenzo Calviello) and zslastman.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B versions",
+      "finding": "B's version 1.1.0 corresponds to the v1.1 release tag in the ohlerlab fork, while the lcalviell repo has advanced to v1.02 — a version difference only, not a project difference.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version, so only the repository-level evidence (fork relationship, shared authors, shared publication) was available to link the records."
+  ],
+  "criterion": 2,
+  "seconds": 17.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ohlerlab/ORFquant",
+      "loaded": true,
+      "final": "https://github.com/ohlerlab/ORFquant",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/lcalviell/ORFquant",
+      "loaded": true,
+      "final": "https://github.com/lcalviell/ORFquant",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ohlerlab/ORFquant",
+      "final": "https://github.com/ohlerlab/ORFquant",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/lcalviell/ORFquant",
+      "final": "https://github.com/lcalviell/ORFquant",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11967,
+    "output_tokens": 820
+  }
+}

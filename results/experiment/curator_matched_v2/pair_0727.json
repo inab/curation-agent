@@ -1,0 +1,99 @@
+{
+  "pair_id": "plink/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PLINK, the whole genome association analysis toolset. The cog-genomics.org/plink page (B's homepage) carries the identical description as both records and states PLINK 1.9 is a \"comprehensive update to the original version developed by Shaun Purcell\" — the original PLINK whose site is record A's URL. The bioconda recipe for \"plink\" (B's primary source) even cross-references biotools:plink, A's source, tying the two records together.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.cog-genomics.org/plink/",
+      "finding": "PLINK 1.9 page opens with 'PLINK is a free, open-source whole genome association analysis toolset, designed to perform a range of basic, large-scale analyses in a computationally efficient manner' — verbatim the description in both records — and states 'PLINK 1.9 is a comprehensive update to the original version developed by Shaun Purcell'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plink/README.html",
+      "finding": "The bioconda 'plink' recipe (versions 1.90b6.21, 1.90b7.7, matching record B) describes PLINK 1.9 with the same whole-genome association toolset description, links to chrchang/plink-ng, and cross-references 'biotools: plink' — record A's source registry.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.cog-genomics.org/plink/",
+      "finding": "The page notes old PLINK 1.07 binaries are mirrors of the original zzz.nyspi.org/plink download site, showing the cog-genomics distribution and the original PLINK site (record A's URL domain family) are the same software lineage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field; Record B web fields",
+      "finding": "Record A points to the original PLINK site (zzz.bwh.harvard.edu/plink/) while record B points to the successor PLINK site (cog-genomics.org); both names are 'plink' and the descriptions are identical, consistent with the same tool at different versions/distribution channels.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original PLINK site (zzz.bwh.harvard.edu/plink/) could not be retrieved, so record A's link to the original PLINK could not be directly confirmed from page content.",
+    "A gives no version; B gives PLINK 1.9 beta versions, so the records may describe the tool at different points releases, though within the same PLINK software lineage."
+  ],
+  "seconds": 41.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://zzz.bwh.harvard.edu/plink/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://zzz.bwh.harvard.edu/plink/"
+    },
+    {
+      "requested": "http://zzz.bwh.harvard.edu/plink/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.cog-genomics.org/plink/",
+      "loaded": true,
+      "final": "https://www.cog-genomics.org/plink/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/plink/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/plink/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://zzz.bwh.harvard.edu/plink/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://zzz.bwh.harvard.edu/plink/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.cog-genomics.org/plink/",
+      "final": "https://www.cog-genomics.org/plink/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/plink/README.html",
+      "final": "https://bioconda.github.io/recipes/plink/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 20867,
+    "output_tokens": 2257
+  }
+}

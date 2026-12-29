@@ -1,0 +1,48 @@
+{
+  "pair_id": "progressivemauve/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe progressiveMauve, the multiple genome alignment tool from the Mauve project. The Galaxy toolshed version 2015_02_13.1 matches the bioconda snapshot date 2015-02-13, and the descriptions align on multiple genome alignment.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A version field",
+      "finding": "Bioconda records version snapshot_2015_02_13, built from the darlinglab.org 2015-02-13 snapshot.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version field",
+      "finding": "Galaxy metadata lists versions 19.1.0.0 and 2015_02_13.1, matching the same 2015-02-13 ProgressiveMauve snapshot.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B description fields",
+      "finding": "Both descriptions describe multiple genome alignment (progressiveMauve computing multiple genome alignments with gene gain/loss/rearrangement vs Galaxy's 'Constructs multiple genome alignments').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "The bioconda recipe points to the official ProgressiveMauve user guide at darlinglab.org, the same underlying tool the Galaxy wrapper wraps.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct link between the Galaxy toolshed record and the bioconda recipe was verified by opening the toolshed page, but version and description evidence is consistent."
+  ],
+  "criterion": 2,
+  "seconds": 7.3,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1977,
+    "output_tokens": 492
+  }
+}

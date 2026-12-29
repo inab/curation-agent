@@ -1,0 +1,42 @@
+{
+  "pair_id": "beacon/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is an automated bacterial genome annotation comparison tool from KAUST (CBRC), while record B is a Bayesian framework from the Huang lab for identifying expression-driven genetic dependencies in cancer. They share the name \"BEACON\" but have entirely different purposes, authors and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is 'Automated tool for Bacterial GEnome Annotation ComparisON' hosted at cbrc.kaust.edu.sa/BEACON",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a Bayesian framework for identifying expression-driven genetic dependencies across cancer cell lineages, hosted at github.com/Huang-lab/BEACON",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B authors and web links",
+      "finding": "A links only to KAUST's CBRC web page with no listed authors; B lists Kuan-lin Huang and Abdulkadir Elmas with a GitHub repository — no overlap in authors or hosting",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The KAUST BEACON website was not opened, but the distinct descriptions, purposes, authors and repositories locations are sufficient to decide."
+  ],
+  "criterion": 1,
+  "seconds": 5.7,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2249,
+    "output_tokens": 379
+  }
+}

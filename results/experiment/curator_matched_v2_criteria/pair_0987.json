@@ -1,0 +1,58 @@
+{
+  "pair_id": "supervisedlearning/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (biotools \"supervised-learning\") is the GenePlexus repository from Krishnan Lab, code for network-based human gene classification (supervised learning vs label propagation). Record B is a Galaxy/ToolShed tool \"supervised_learning\" that performs supervised classification using OTUs as predictors and a mapping file category as class labels — a completely different tool, codebase, and purpose. The near-identical names are coincidental, not a shared project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Biotools record named 'supervised-learning' links to https://github.com/krishnanlab/GenePlexus and describes network-based gene classification.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/krishnanlab/GenePlexus README",
+      "finding": "GenePlexus repo contains data and code for 'Supervised learning is an accurate method for network-based gene classification' (Bioinformatics, btaa150), comparing supervised learning and label propagation for gene classification in molecular networks.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Galaxy ToolShed tool 'supervised_learning' v1.2.1 runs supervised classification using OTUs as predictors and a mapping file category as class labels — an amplicon/microbiome analysis workflow with no link to GenePlexus or gene networks.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No links in record B were available, but its description (OTU predictors, mapping file, version 1.2.1) clearly indicates a distinct Galaxy microbiome tool, while record A points to a human gene network classification project."
+  ],
+  "criterion": 1,
+  "seconds": 13.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/krishnanlab/GenePlexus",
+      "loaded": true,
+      "final": "https://github.com/krishnanlab/GenePlexus",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/krishnanlab/GenePlexus",
+      "final": "https://github.com/krishnanlab/GenePlexus",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9367,
+    "output_tokens": 667
+  }
+}

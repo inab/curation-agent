@@ -1,0 +1,69 @@
+{
+  "pair_id": "mglex/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same MGLEX Python package: the repositories in each record (hzi-bifo/mglex in A, fungs/mglex in B) are the same project — hzi-bifo/mglex is explicitly a fork of fungs/mglex, with identical READMEs, GPLv3 license, author Johannes Dröge, and PyPI package \"mglex\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.github.com/hzi-bifo/mglex/",
+      "finding": "The hzi-bifo/mglex repository (record A's repository) is marked 'forked from fungs/mglex', i.e., a fork of record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.github.com/hzi-bifo/mglex/ and https://github.com/fungs/mglex",
+      "finding": "Both repositories carry identical content: same README describing MGLEX as a Python package for probabilistic modeling and binning of metagenomes, GPLv3 license, credits to Johannes Dröge at Helmholtz Centre for Infection Research, and pip-installable PyPI package 'mglex'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records list GPL-3.0 license and the same project name 'mglex' with matching descriptions ('A Python Package for Probabilistic Modeling and Binning of Metagenomes').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.github.com/hzi-bifo/mglex/",
+      "loaded": true,
+      "final": "https://github.com/hzi-bifo/mglex/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/fungs/mglex",
+      "loaded": true,
+      "final": "https://github.com/fungs/mglex",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.github.com/hzi-bifo/mglex/",
+      "final": "https://github.com/hzi-bifo/mglex/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/fungs/mglex",
+      "final": "https://github.com/fungs/mglex",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8856,
+    "output_tokens": 593
+  }
+}

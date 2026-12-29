@@ -1,0 +1,80 @@
+{
+  "pair_id": "praline/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the original PRALINE multiple sequence alignment program, while record B (PRALINE 2) is explicitly described in its own metadata and GitHub README as \"a reimplementation of the PSI-PRALINE multiple sequence alignment program\" — a new, separately developed codebase (Python/C) released in its own repository. This is an independent reimplementation, not the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "PRALINE 2 is described as \"a reimplementation of the PSI-PRALINE multiple sequence alignment program\" and \"Next-generation PRALINE sequence alignment program\".",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ibivu/PRALINE",
+      "finding": "The GitHub README states: \"PRALINE 2, a reimplementation of the PSI-PRALINE multiple sequence alignment program.\" The codebase is Python (86.7%) and C (7.6%), a distinct rewrite rather than the original codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "Record A points to the original PRALINE web server at ibivu.cs.vu.nl, with no GitHub repository or version, representing the original tool rather than the rewrite.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The original PRALINE web server link (ibivu.cs.vu.nl) was not inspected directly, but the PRALINE 2 README's own description of itself as a reimplementation is decisive."
+  ],
+  "criterion": 6,
+  "seconds": 14.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ibivu/PRALINE",
+      "loaded": true,
+      "final": "https://github.com/ibivu/PRALINE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "final": "https://github.com/ibivu/PRALINE/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ibivu/PRALINE",
+      "final": "https://github.com/ibivu/PRALINE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10409,
+    "output_tokens": 671
+  }
+}

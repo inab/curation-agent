@@ -1,0 +1,84 @@
+{
+  "pair_id": "exomiser/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "B is a bioconda distribution record for the Exomiser REST interface, built from the same GitHub repository (exomiser/Exomiser) that represents the Exomiser software A describes; the bioconda recipe explicitly cross-links biotools:exomiser, confirming shared identity despite the interface/distribution difference.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/exomiser/Exomiser",
+      "finding": "The Exomiser repository is a monorepo containing exomiser-core, exomiser-cli, exomiser-web and exomiser-rest-prioritiser, all released under the same version line; A's manual URL (exomiser.github.io/Exomiser) and B's repository both point to this project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/exomiser-rest-prioritiser/README.html",
+      "finding": "The bioconda package exomiser-rest-prioritiser is described as 'Exomiser prioritiser REST API' with homepage exomiser/Exomiser, and links directly to biotools:exomiser — the same software record as A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B's labels include both 'exomiser-rest-prioritiser' and 'Exomiser', and its repository and releases (e.g. exomiser-rest-prioritiser-15.0.0.jar from the Exomiser releases page) tie it to the Exomiser project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Jules Jacobsen is an author/maintainer of both records (A: Sanger address; B: current project maintainer on GitHub), consistent with the same project's development over time.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B license fields",
+      "finding": "A lists GPL-3.0 while B lists AGPL-3.0; the current repository licence is AGPL-3.0, indicating A's licence field is likely outdated metadata rather than a distinct project.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "A's Sanger web link (http://www.sanger.ac.uk/science/tools/exomiser) was not opened, but the shared repository, bioconda cross-link, and author overlap are sufficient.",
+    "The exact equivalence between the bio.tools 'exomiser' entry and the bioconda 'exomiser-rest-prioritiser' package is at the distribution/interface level; both, however, resolve to the same Exomiser project."
+  ],
+  "seconds": 36.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/exomiser-rest-prioritiser/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/exomiser-rest-prioritiser/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/exomiser/Exomiser",
+      "loaded": true,
+      "final": "https://github.com/exomiser/Exomiser",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/exomiser-rest-prioritiser/README.html",
+      "final": "https://bioconda.github.io/recipes/exomiser-rest-prioritiser/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/exomiser/Exomiser",
+      "final": "https://github.com/exomiser/Exomiser",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13949,
+    "output_tokens": 1906
+  }
+}

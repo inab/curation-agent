@@ -1,0 +1,83 @@
+{
+  "pair_id": "chemfp/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe chemfp, the fingerprint generation and similarity search toolset from Andrew Dalke, pointing to the same homepage (chemfp.com, with and without www), sharing the same description and author's project site; the official chemfp.com page confirms that chemfp 1.6.1 (record B's version) is the no-cost/open-source track of the same project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Web field; B Web field",
+      "finding": "Both records point to the same project homepage: http://www.chemfp.com/ (A) and https://chemfp.com/ (B), which is the same domain.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description; B Description",
+      "finding": "The descriptions match nearly verbatim: chemfp is a set of command-line tools and a Python library for cheminformatics fingerprint generation and Tanimoto similarity search, supporting RDKit, Open Babel, and OpenEye toolkits.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.chemfp.com/",
+      "finding": "The official chemfp site states 'Chemfp 1.6.1 is the latest version of the no-cost/open source chemfp development track', confirming that B's version 1.6.1 is a release of the same chemfp project described on chemfp.com.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/chemfp/README.html",
+      "finding": "The Bioconda recipe for B links to the homepage https://chemfp.com and the DOI 10.1186/s13321-019-0398-8 for 'The chemfp project' paper, which the chemfp.com site also cites, tying B's package to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.chemfp.com/",
+      "finding": "The chemfp.com site description (fingerprint generation, similarity search, command-line tools, Python API, multiple toolkit support) matches both records' descriptions of chemfp.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's repository links point to bitbucket (chemfp_benchmark, chemfp_paper_reproducibles), which could not be inspected, but these are auxiliary/benchmark repositories rather than the chemfp package itself; identity does not hinge on them."
+  ],
+  "seconds": 19.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/chemfp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/chemfp/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.chemfp.com/",
+      "loaded": true,
+      "final": "https://www.chemfp.com/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/chemfp/README.html",
+      "final": "https://bioconda.github.io/recipes/chemfp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.chemfp.com/",
+      "final": "https://www.chemfp.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7470,
+    "output_tokens": 789
+  }
+}

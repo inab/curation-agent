@@ -1,0 +1,42 @@
+{
+  "pair_id": "ucscchainnet/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the UCSC chainNet command-line utility from the UCSC Genome Browser toolset (\"Make alignment net out of chains\"), packaged for Bioconda (A) and wrapped for Galaxy (B); the version numbers (455 vs 482+galaxy0) reflect the same codebase at different UCSC userApps versions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's description 'Make alignment net out of chains' and its UCSC download URLs identify it as the UCSC chainNet utility from the genome.ucsc.edu userApps distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name and version",
+      "finding": "B's name ucsc_chainnet with version 482+galaxy0 and label chainNet identifies the same UCSC chainNet tool wrapped for Galaxy.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A version",
+      "finding": "A's version 455 corresponds to userApps.v455, the same UCSC source tree as B's 482, indicating versions of the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Galaxy record B contains minimal metadata (no description or homepage), but naming and versioning conventions (+galaxy0, ucsc_ prefix) clearly identify the same UCSC tool."
+  ],
+  "criterion": 2,
+  "seconds": 5.7,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1856,
+    "output_tokens": 386
+  }
+}

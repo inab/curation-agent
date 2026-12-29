@@ -1,0 +1,77 @@
+{
+  "pair_id": "inforna/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda package for \"inforna\" explicitly links to the biotools entry \"inforna\" (bio.tools/inforna), which is record A, directly documenting the identity connection. Corroborating details also align: both records describe inverse RNA folding software from the Backofen Lab / University Freiburt, with Anke Busch as author (copyright notice on the GitHub repo) and record A's authors including Backofen lab personnel.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/inforna/README.html",
+      "finding": "The Bioconda 'inforna' package page (record B) includes a cross-reference link labeled 'biotools: inforna' pointing to https://bio.tools/inforna, the same biotools entry record A is drawn from.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BackofenLab/INFO-RNA",
+      "finding": "The GitHub repo (record B's repository) states 'Copyright by Anke Busch, 2006-2007' and is hosted under BackofenLab, matching record A's authors (Anke Busch, Rolf Backofen, University Freiburg) and the INFOrna web-server context.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records describe the same functionality: designing RNA sequences that fold into a given pseudo-knot-free RNA secondary structure (inverse folding) — record A: 'RNA sequence design by inverse folding'; record B: 'design of RNA sequences that fold into a given pseudo-knot free RNA secondary structure'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A labels 'INFORNA Sequence Design'",
+      "finding": "Record A's label 'INFORNA' matches record B's labels 'inforna, INFO-RNA', i.e., both use the same name for the Backofen lab inverse-folding software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A describes the web server at rna.informatik.uni-freiburg.de while record B packages the standalone command-line source (version 2.1.2); this distribution-channel difference is not treated as distinguishing since the bioconda recipe explicitly cross-references the biotools inforna entry and both trace to the same authors and software."
+  ],
+  "seconds": 22.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/BackofenLab/INFO-RNA",
+      "loaded": true,
+      "final": "https://github.com/BackofenLab/INFO-RNA",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/inforna/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/inforna/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BackofenLab/INFO-RNA",
+      "final": "https://github.com/BackofenLab/INFO-RNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/inforna/README.html",
+      "final": "https://bioconda.github.io/recipes/inforna/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11160,
+    "output_tokens": 1167
+  }
+}

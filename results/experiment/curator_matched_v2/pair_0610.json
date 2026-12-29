@@ -1,0 +1,81 @@
+{
+  "pair_id": "multiwgcna/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository listed in record A (fogellab/multiWGCNA) explicitly states that the multiWGCNA R package is installed from Bioconductor, and the repository's version (1.9.3), authors (Dario Tommasini and Brent Fogel), publication (Tommasini & Fogel 2023, BMC Bioinformatics), and functionality all match the Bioconductor package in record B. This is a directly documented connection.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/fogellab/multiWGCNA",
+      "finding": "README of A's GitHub repo states the package installs via BiocManager::install(\"multiWGCNA\") from Bioconductor, identifying it as the same package distributed by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fogellab/multiWGCNA",
+      "finding": "Repo version tag 1.9.3 and latest commit reference '1.9.3', matching version 1.9.3 listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/multiWGCNA",
+      "finding": "Bioconductor page lists authors Dario Tommasini [aut, cre] and Brent Fogel [aut, ctb], matching record A's author list; citation is the same Tommasini & Fogel 2023 BMC Bioinformatics paper cited on the GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fogellab/multiWGCNA",
+      "finding": "GitHub README description 'an R package for deep mining gene co-expression networks in multi-trait expression data' matches the description in both records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/multiWGCNA",
+      "finding": "Bioconductor source repository is git.bioconductor.org/packages/multiWGCNA (record B's repository field), while record A points to the GitHub development repo; the GitHub repo is the upstream of the Bioconductor package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/fogellab/multiWGCNA",
+      "loaded": true,
+      "final": "https://github.com/fogellab/multiWGCNA",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/multiWGCNA",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/multiWGCNA.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fogellab/multiWGCNA",
+      "final": "https://github.com/fogellab/multiWGCNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/multiWGCNA",
+      "final": "https://bioconductor.org/packages/release/bioc/html/multiWGCNA.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10459,
+    "output_tokens": 698
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "pair_id": "flash/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is FLASh (Fast Length Adjustment of SHort reads), a paired-end read merging tool from JHU CCB; record B is a Galaxy ToolShed wrapper named \"flash\" (labels \"FLASH\") whose versions 1.2.11.3/1.2.11.4 match the upstream FLASH release version 1.2.11 and whose description (\"identifies paired-end reads which overlap... converting to single long reads\" vs \"adjust length of short read\") align with FLASh's documented function. This is a match inferred from corroborating, distinctive details (matching version number and overlapping functionality/label), not a direct documented link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Contact email flash.comment@gmail.com matches the FLASh project's contact listed on the CCB website.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://ccb.jhu.edu/software/FLASH/",
+      "finding": "Official FLASh page describes merging paired-end reads pairs into longer reads and offers FLASH-1.2.11 source/binary downloads.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Galaxy wrapper versions 1.2.11.3 and 1.2.11.4 correspond to the upstream FLASh release 1.2.11 available from the official site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "Description 'Adjust length of short read' and labels FLASH/flash align with FLASh (Fast Length Adjustment of SHort reads) functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy ToolShed page (https://usegalaxy.eu/root?...) could not be opened to directly verify that the wrapper's underlying dependency is the JHU FLASh.",
+    "No explicit cross-reference (e.g., upstream URL or homepage in the wrapper metadata) was available from record B."
+  ],
+  "seconds": 19.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://ccb.jhu.edu/software/FLASH/",
+      "loaded": true,
+      "final": "https://ccb.jhu.edu/software/FLASH/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ccb.jhu.edu/software/FLASH/",
+      "final": "https://ccb.jhu.edu/software/FLASH/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fflash%2Fflash%2F1.2.11.3",
+      "offset": 0
+    },
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/repos/iuc/flash/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 6982,
+    "output_tokens": 1042
+  }
+}

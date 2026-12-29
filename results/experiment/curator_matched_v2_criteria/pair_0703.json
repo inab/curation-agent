@@ -1,0 +1,105 @@
+{
+  "pair_id": "phycas/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"Phycas\", a Python/C++ framework for Bayesian phylogenetic analysis. The SourceForge project is maintained by Mark Holder, Paul Lewis and David Swofford, while the bio.tools record points to Paul Lewis's UConn lab server (hydrodictyon.eeb.uconn.edu), matching the same tool with the same purpose, just hosted in different places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/phycas",
+      "finding": "SourceForge project 'Phycas' described as 'A python/C++ framework for Bayesian phylogenetic analysis', maintained by davidswofford, mholder, polewis (David Swofford, Mark Holder, Paul Lewis).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web link",
+      "finding": "bio.tools record describes Phycas as a Python/C++ phylogenetics framework with homepage at hydrodictyon.eeb.uconn.edu, Paul Lewis's lab server at the University of Connecticut.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/p/phycas/code/",
+      "finding": "The SourceForge project hosts an SVN repository with tags such as '1.1 release', showing the same Phycas codebase that the bio.tools documentation (v2.2 manual) refers to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools homepage link (hydrodictyon.eeb.uconn.edu) is no longer available, so the connection relies on matching name, description, purpose and authors rather than a direct cross-link."
+  ],
+  "criterion": 2,
+  "seconds": 19.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://phycas.sourceforge.io/",
+      "loaded": true,
+      "final": "https://phycas.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://phycas.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/phycas/",
+      "status": 200
+    },
+    {
+      "requested": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home"
+    },
+    {
+      "requested": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/p/phycas/code/",
+      "loaded": true,
+      "final": "https://sourceforge.net/p/phycas/code/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/phycas/code/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/phycas/code/HEAD/tree/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://phycas.sourceforge.io/",
+      "final": "https://phycas.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://hydrodictyon.eeb.uconn.edu/projects/phycas/index.php/Phycas_Home",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/p/phycas/code/",
+      "final": "https://sourceforge.net/p/phycas/code/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12407,
+    "output_tokens": 873
+  }
+}

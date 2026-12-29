@@ -1,0 +1,79 @@
+{
+  "pair_id": "miga/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a microsatellite-detection tool by Ioannis Kavakiotis, while record B (caioss/miga) is a Python/CUDA package for optimizing mutual information between multiple sequence alignments by Caio S. Souza. They are unrelated tools that merely share the name \"miga\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is 'MiGA', a user friendly programme for detection of all microsatellite loci in genomic data, authored by Ioannis Kavakiotis.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/caioss/miga",
+      "finding": "B's GitHub README describes MIGA as a Python package providing an MSA mutual information genetic algorithm optimizer running on CPU/GPU, with Caio S. Souza as sole contributor.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/caioss/miga",
+      "finding": "Repository has no link to or mention of the microsatellite tool; different purpose, authors and codebase.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The MiGA homepage (mlkd.csd.auth.gr/bio/miga/) is inaccessible, but the bio.tools description is sufficient to distinguish the two projects."
+  ],
+  "criterion": 1,
+  "seconds": 22.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/caioss/miga",
+      "loaded": true,
+      "final": "https://github.com/caioss/miga",
+      "status": 200
+    },
+    {
+      "requested": "http://mlkd.csd.auth.gr/bio/miga/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mlkd.csd.auth.gr/bio/miga/"
+    },
+    {
+      "requested": "http://mlkd.csd.auth.gr/bio/miga/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/caioss/miga",
+      "final": "https://github.com/caioss/miga",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://mlkd.csd.auth.gr/bio/miga/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mlkd.csd.auth.gr/bio/miga/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7308,
+    "output_tokens": 469
+  }
+}

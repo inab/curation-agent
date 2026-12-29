@@ -1,0 +1,95 @@
+{
+  "pair_id": "conodictor/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe ConoDictor, a conopeptide superfamily classifier using HMMs and generalized profiles; the GitHub repo (A) is ConoDictor 2, which its README presents as a significant upgrade of the decade-old ConoDictor web server at conco.ebc.ee (the site linked in B), and the same author Dominique Koua appears in both records. This is the same tool distributed via different channels, with B's dead web link reflecting the older web-server distribution.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/koualab/conodictor (README)",
+      "finding": "README states ConoDictor 2 'Building on a decade-old web server, we have significantly upgraded ConoDictor', explicitly linking the repo to the web-server lineage B points to; authors include Dominique Koua.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "A's description ('predicts conopeptides superfamily using generalized profiles and hidden Markov models') matches B's description of the same method and purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A authors / record B authors",
+      "finding": "A lists Dominique Koua; B lists 'Koua D (dominique.koua@atheris.ch)' — the same person is credited in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B web link",
+      "finding": "B's web link http://cono.ebc.ee/ points to the original ConoDictor web server that the GitHub README identifies as the predecessor of ConoDictor 2.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The web server URL http://cono.ebc.ee/ is unreachable, so the bio.tools record's exact scope (original web server vs ConoDictor 2) could not be confirmed directly.",
+    "The bio.tools record (A and B) list no version number, so B could not be tied to a specific ConoDictor release."
+  ],
+  "criterion": 2,
+  "seconds": 73.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/koualab/conodictor",
+      "loaded": true,
+      "final": "https://github.com/koualab/conodictor",
+      "status": 200
+    },
+    {
+      "requested": "http://conco.ebc.ee/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://conco.ebc.ee/"
+    },
+    {
+      "requested": "http://conco.ebc.ee/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/koualab/conodictor",
+      "final": "https://github.com/koualab/conodictor",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://conco.ebc.ee/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://conco.ebc.ee/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bio.tools/conodictor",
+      "offset": 0
+    },
+    {
+      "url": "http://cono.ebc.ee/index.php?pid=17",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 26763,
+    "output_tokens": 3673
+  }
+}

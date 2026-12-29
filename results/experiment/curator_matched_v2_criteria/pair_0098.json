@@ -1,0 +1,76 @@
+{
+  "pair_id": "bioword/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Erill lab page (record B's homepage) explicitly points to the SourceForge project https://sourceforge.net/projects/bioword/ as its source-code repository and download location, and both records give near-identical descriptions of the same Microsoft Word add-in by Ivan Erill at UMBC.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://erilllab.umbc.edu/bioword-2/",
+      "finding": "The Erill lab BioWord page links to 'http://sourceforge.net/projects/bioword/' for downloads, source code and the latest version, and states 'The most up-to-date version of the code can be found at sourceforge.net/projects/bioword/'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both descriptions describe BioWord, a Microsoft Word add-in for sequence manipulation (reverse-complementing, translating, FASTA formatting, pair-wise alignment, motif discovery), with nearly identical wording.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioword",
+      "finding": "The SourceForge project BioWord is administered by 'ivanerill' and 'lanzaldi'; the B publication (Anzaldi, Muñoz-Fernández & Erill, BMC Bioinformatics 2012) matches the SourceForge authors.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/bioword",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/bioword",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioword",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioword/",
+      "status": 200
+    },
+    {
+      "requested": "http://erilllab.umbc.edu/bioword-2/",
+      "loaded": true,
+      "final": "https://erilllab.umbc.edu/bioword-2/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/bioword",
+      "final": "https://sourceforge.net/projects/bioword",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://erilllab.umbc.edu/bioword-2/",
+      "final": "https://erilllab.umbc.edu/bioword-2/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9186,
+    "output_tokens": 544
+  }
+}

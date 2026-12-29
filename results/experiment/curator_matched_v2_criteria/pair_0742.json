@@ -1,0 +1,76 @@
+{
+  "pair_id": "primer3/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Primer3, the widely used PCR primer design tool. The ut.ee site referenced by record A explicitly states its source code is available at github.com/primer3-org — the same repository listed in record B — and both cite the same authors/publications (Koressaar, Untergasser, Remm). The bio.tools record points to the same project's web interface, while the Bioconda record packages the same underlying core.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://primer3.ut.ee/",
+      "finding": "The Primer3web site referenced by record A states 'Source code available at https://github.com/primer3-org', linking it to the repository in record B",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/primer3-org/primer3",
+      "finding": "The GitHub repository in record B is the primer3 core: 'Design PCR primers from DNA sequence... primer3 does it. C, C++ and Perl'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://primer3.ut.ee/",
+      "finding": "Copyright lists Triinu Koressaar, Maido Remm, Andreas Untergasser — matching the team in record B's repository (triinukoressaar, untergasser, bioinfo-ut)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "Record A describes PCR primer design with thermodynamic models and lowercase masked template — features of the primer3 core",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 19.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://primer3.ut.ee/",
+      "loaded": true,
+      "final": "https://primer3.ut.ee/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/primer3-org/primer3",
+      "loaded": true,
+      "final": "https://github.com/primer3-org/primer3",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://primer3.ut.ee/",
+      "final": "https://primer3.ut.ee/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/primer3-org/primer3",
+      "final": "https://github.com/primer3-org/primer3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15470,
+    "output_tokens": 768
+  }
+}

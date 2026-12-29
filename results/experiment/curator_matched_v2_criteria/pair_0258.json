@@ -1,0 +1,72 @@
+{
+  "pair_id": "drawcell/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is an R/Bioconductor package that generates cell images via the SwissBioPics API, while record B is a MATLAB File Exchange tool that draws a single bacterial cell with given geometry; they share only the name drawcell and have different authors, platforms and purposes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is an R package on Bioconductor that generates cell images with highlighted subcellular components using the SwissBioPics API.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a MATLAB tool that plots a filled bacteria cell with specified length, width, position, angle and color.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors / B authors",
+      "finding": "A's authors are Alvaro Sanchez-Villalba and Greg Yannes; B's author is Andrew Woodward.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A repository / B web",
+      "finding": "A is hosted on Bioconductor, while B is hosted on the MATLAB Central File Exchange — different codebases and distribution channels.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The MATLAB File Exchange page could not be opened to verify its content, but the record's own metadata is sufficient to establish the projects are unrelated."
+  ],
+  "criterion": 1,
+  "seconds": 7.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "loaded": true,
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "status": 403
+    },
+    {
+      "requested": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "final": "https://www.mathworks.com/matlabcentral/fileexchange/70264-drawcell",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3909,
+    "output_tokens": 476
+  }
+}

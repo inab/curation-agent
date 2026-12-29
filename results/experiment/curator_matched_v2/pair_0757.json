@@ -1,0 +1,45 @@
+{
+  "pair_id": "proteomiqonpeptidedb/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the ProteomIQon PeptideDB tool at version 0.0.7, with matching name (modulo punctuation), matching version, and matching functionality (creating a peptide database in SQLite format); record B's label \"ProteomIQon PeptidesDB\" and description tie it to the same CSBiology ProteomIQon tool distributed via bioconda and NuGet.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B version field",
+      "finding": "Both records specify version 0.0.7.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B name field",
+      "finding": "Names differ only by punctuation: 'proteomiqon-peptidedb' vs 'proteomiqon_peptidedb'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description vs B description/labels",
+      "finding": "A's PeptideDB tool creates a SQLite peptide database; B's description says it 'Creates a peptide database in the SQLite format' and is labeled 'ProteomIQon PeptidesDB'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A repository/download fields",
+      "finding": "Record A ties PeptideDB to the ProteomIQon suite (github.com/CSBiology/ProteomIQon) and the NuGet package ProteomIQon.PeptidesDB 0.0.7, consistent with B's ProteomIQon identity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 7.8,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1715,
+    "output_tokens": 506
+  }
+}

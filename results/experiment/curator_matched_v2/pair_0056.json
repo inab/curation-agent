@@ -1,0 +1,139 @@
+{
+  "pair_id": "atomicchargecalculator/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies Atomic Charge Calculator III (ACC III), the rewritten web platform hosted at acc.biodata.ceitec.cz with the sb-ncbr GitHub repository and the Raček et al. (2026, NAR) publication, while record B identifies the earlier Atomic Charge Calculator web application (version 1.0, authors Sehnal/Ionescu/Geidl/Pravda, NCBR Masaryk, tied to the 2016 J Cheminformatics \"ACC II\" paper). They belong to the same tool family (ACC III is the successor of the original ACC), but are distinct software entities with different author teams, codebases, and publications.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/sb-ncbr/AtomicChargeCalculator",
+      "finding": "Repository A's page shows Atomic Charge Calculator III, citing Raček et al. (2026) NAR paper, using the ChargeFW2 C++ engine; different authors and codebase from B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (biotools)",
+      "finding": "B lists version 1.0, authors David Sehnal, Crina Maria Ionescu, Stanislav Geidl, Lukáš Pravda (Masaryk University), and documentation hosted on the legacy webchem.ncbr.muni.cz wiki — describing the original ACC web application.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B citation link http://www.jcheminf.com/content/7/1/50/citation",
+      "finding": "B's citation points to the Journal of Cheminformatics article for the earlier ACC/ACC II tool, distinct from ACC III's NAR 2026 publication.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A labels",
+      "finding": "A's labels include 'Atomic Charge Calculator II: web-based tool for the calculation of partial atomic charges', showing A's GitHub record is cross-linked to the earlier ACC publication lineage rather than only ACC III.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://ncbr.muni.cz/ACC",
+      "finding": "B's web URL now redirects to ACC III's site (acc.biodata.ceitec.cz), showing ACC III is deployed as successor of the old ACC service, but this does not make the two records' subjects identical.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [],
+  "seconds": 73.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/krab1k/AtomicChargeCalculator2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/sb-ncbr/AtomicChargeCalculator/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/krab1k/AtomicChargeCalculator2/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.jcheminf.com/content/7/1/50/citation",
+      "loaded": true,
+      "final": "https://link.springer.com/journal/13321",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sb-ncbr/AtomicChargeCalculator",
+      "loaded": true,
+      "final": "https://github.com/sb-ncbr/AtomicChargeCalculator",
+      "status": 200
+    },
+    {
+      "requested": "https://ncbr.muni.cz/ACC",
+      "loaded": true,
+      "final": "https://acc.biodata.ceitec.cz/",
+      "status": 200
+    },
+    {
+      "requested": "http://webchem.ncbr.muni.cz/Wiki/ChargeCalculator:UserManual",
+      "loaded": true,
+      "final": "http://webchem.ncbr.muni.cz/Wiki/ChargeCalculator:UserManual",
+      "status": 400
+    },
+    {
+      "requested": "http://webchem.ncbr.muni.cz/Wiki/ChargeCalculator:UserManual",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/krab1k/AtomicChargeCalculator2/blob/main/README.md",
+      "final": "https://github.com/sb-ncbr/AtomicChargeCalculator/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.jcheminf.com/content/7/1/50/citation",
+      "final": "https://link.springer.com/journal/13321",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sb-ncbr/AtomicChargeCalculator",
+      "final": "https://github.com/sb-ncbr/AtomicChargeCalculator",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://ncbr.muni.cz/ACC",
+      "final": "https://acc.biodata.ceitec.cz/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://webchem.ncbr.muni.cz/Wiki/ChargeCalculator:UserManual",
+      "final": "http://webchem.ncbr.muni.cz/Wiki/ChargeCalculator:UserManual",
+      "status": 400,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_400",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 6,
+    "input_tokens": 44317,
+    "output_tokens": 3303
+  }
+}

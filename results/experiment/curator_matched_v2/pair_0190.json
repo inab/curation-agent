@@ -1,0 +1,69 @@
+{
+  "pair_id": "corgi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies CORGi, a complex genomic rearrangement detection tool by Zachary Stephens at Mayo (github.com/zstephens/CORGi, Unlicense), while record B identifies \"corgi\", an organelle-genome classifier by Robert Turnbull et al. at University of Melbourne (github.com/rbturnbull/corgi, Apache-2.0, PyPI bio-corgi). The shared name \"corgi\" is the only overlap; verified repositories confirm entirely different codebases, authors, licenses, and functions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/zstephens/CORGi",
+      "finding": "A's repository is 'CORGi - COmplex Rearrangement analysis with Graph-search' maintained by Zachary Stephens, requiring BLAST/SAMTools, unrelated to organelle classification.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rbturnbull/corgi",
+      "finding": "B's repository is 'Classifier for ORGanelles (Inter alia)' by Robert Turnbull, Vini Salazar et al., distributed as bio-corgi on PyPI and via bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/licenses vs Record B authors/licenses",
+      "finding": "A lists J.P. Kocher with Unlicense; B lists Robert Turnbull et al. with Apache-2.0 — no shared authors, license, or repository.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zstephens/CORGi",
+      "loaded": true,
+      "final": "https://github.com/zstephens/CORGi",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rbturnbull/corgi",
+      "loaded": true,
+      "final": "https://github.com/rbturnbull/corgi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zstephens/CORGi",
+      "final": "https://github.com/zstephens/CORGi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rbturnbull/corgi",
+      "final": "https://github.com/rbturnbull/corgi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9544,
+    "output_tokens": 548
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "animalqtldb/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Animal QTLdb livestock QTL resource: identical tool names (differing only by an underscore), identical \"Animal QTLdb\" labels, both hosted under animalgenome.org (one URL a cgi-bin variant of the same site), and descriptions referring to the same QTL mapping resource for livestock. This is an inferred match based on corroborating distinctive details.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A 'Name'/'Labels' vs Record B 'Name'/'Labels'",
+      "finding": "Names animalqtldb/animal_qtldb and labels 'Animal QTLdb' are effectively identical, identifying the same database.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Web' and Record B 'Web'",
+      "finding": "Both URLs are on animalgenome.org and point to the QTLdb service (https://www.animalgenome.org/QTLdb and its cgi-bin/index variant), the same canonical host for the Animal QTL Database.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Description' and Record B 'Description'",
+      "finding": "Both describe the livestock QTL mapping/genetics resource (QTLomes enrichment; 'Animal QTLdb and CorrDB ... livestock animal genetics'), matching the same database.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The linked web pages (https://www.animalgenome.org/cgi-bin/QTLdb/index and https://www.animalgenome.org/QTLdb) were inaccessible, so the connection between the two URLs could not be verified directly.",
+    "Author lists differ (Jahuey-Martínez vs Hu/Reecy), which may reflect different biotools record curators rather than distinct software, but this is unverified."
+  ],
+  "seconds": 36.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://www.animalgenome.org/cgi-bin/QTLdb/index",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.animalgenome.org/cgi-bin/QTLdb/index"
+    },
+    {
+      "requested": "https://www.animalgenome.org/cgi-bin/QTLdb/index",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.animalgenome.org/QTLdb",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.animalgenome.org/QTLdb"
+    },
+    {
+      "requested": "https://www.animalgenome.org/QTLdb",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.animalgenome.org/cgi-bin/QTLdb/index",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.animalgenome.org/cgi-bin/QTLdb/index",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.animalgenome.org/QTLdb",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://www.animalgenome.org/QTLdb",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 2953,
+    "output_tokens": 774
+  }
+}

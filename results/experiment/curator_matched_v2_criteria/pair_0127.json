@@ -1,0 +1,70 @@
+{
+  "pair_id": "catnet/script",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records point to entirely separate codebases: A's repository is a cross-slice attention transformer for prostate zonal MRI segmentation by Alex Hung, while B's repository is a cross-event attention network for medical event prediction using MIMIC-III/eICU data by a different author (sherry6247). They share a similar name (CAT-Net/CATNet) but are unrelated tools.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "finding": "Official code for the TMI paper 'CAT-Net: A Cross-Slice Attention Transformer Model for Prostate Zonal Segmentation in MRI'; sole contributor aL3x-O-o-Hung (Alex Hung).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sherry6247/CATNet",
+      "finding": "CATNet repository by sherry6247 with no links to A's project; contains MIMIC-III and eICU data for medical event prediction, separate codebase with different structure.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Descriptions differ: A is prostate zonal segmentation in MRI; B is cross-event attention-based time-aware network for medical event prediction. Different authors (Alex Ling Yu Hung vs Sicen Liu).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "loaded": true,
+      "final": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sherry6247/CATNet.git",
+      "loaded": true,
+      "final": "https://github.com/sherry6247/CATNet",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "final": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sherry6247/CATNet.git",
+      "final": "https://github.com/sherry6247/CATNet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7271,
+    "output_tokens": 505
+  }
+}

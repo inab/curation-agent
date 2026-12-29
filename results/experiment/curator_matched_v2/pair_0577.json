@@ -1,0 +1,85 @@
+{
+  "pair_id": "modeltest/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record B's own repository identifies it as ModelTest-NG, a distinct tool by Diego Darriba et al. (2020, MBE) that \"supersedes jModelTest and ProtTest,\" while record A points to the original ModelTest server page at Uvigo — a separate program from a different codebase and authors. The shared substring \"modeltest\" and overlap in purpose (best-fit nucleotide substitution model selection) does not make them the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ddarriba/modeltest",
+      "finding": "B's repository is ModelTest-NG, a tool by Darriba, Posada et al. (2020) that supersedes jModelTest and ProtTest; this identifies B as the ModelTest-NG software, not the original ModelTest.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ddarriba/modeltest",
+      "finding": "ModelTest-NG handles both DNA and protein, is written in C++, and has its own releases (v0.1.x) and citation (Darriba et al. 2020), distinct from the original ModelTest.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A, Web field",
+      "finding": "A's web link (darwin.uvigo.es/software/modeltest_server.html) points to the original ModelTest site (Uvigo/Posada), a different project URL from B's GitHub repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name fields",
+      "finding": "A is 'modeltest' while B is 'modeltest-ng' with versions 0.1.x and authors Diego Darriba et al.; the -NG suffix denotes a next-generation separate tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (darwin.uvigo.es/software/modeltest_server.html) was inaccessible, so the original ModelTest details could not be retrieved directly; however, B's documentation explicitly establishes ModelTest-NG as a distinct, separately cited tool that supersedes jModelTest and ProtTest, not the original ModelTest."
+  ],
+  "seconds": 30.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/ddarriba/modeltest",
+      "loaded": true,
+      "final": "https://github.com/ddarriba/modeltest",
+      "status": 200
+    },
+    {
+      "requested": "http://darwin.uvigo.es/software/modeltest_server.html",
+      "loaded": true,
+      "final": "https://darwin.uvigo.es/software/modeltest_server.html",
+      "status": 404
+    },
+    {
+      "requested": "http://darwin.uvigo.es/software/modeltest_server.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ddarriba/modeltest",
+      "final": "https://github.com/ddarriba/modeltest",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://darwin.uvigo.es/software/modeltest_server.html",
+      "final": "https://darwin.uvigo.es/software/modeltest_server.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7890,
+    "output_tokens": 947
+  }
+}

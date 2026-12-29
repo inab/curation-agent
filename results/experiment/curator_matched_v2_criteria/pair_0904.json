@@ -1,0 +1,92 @@
+{
+  "pair_id": "shore/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SHORE, the NGS/short-read analysis suite, and B's documentation link (http://shore.sourceforge.net/wiki) points to the same manual referenced by the SourceForge project. The SourceForge project members include 'hagmann', matching B's author Jörg Hagmann.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "B documentation field",
+      "finding": "B's manual URL (http://shore.sourceforge.net/wiki) is the same wiki referenced by the SourceForge project A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B name and description",
+      "finding": "Both records describe SHORE, an NGS/short-read data analysis suite.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/shore",
+      "finding": "SourceForge project members include 'hagmann' and 'joffreyfitz', consistent with B's listed authors Jörg Hagmann (and known SHORE team).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://shore.sourceforge.net/",
+      "finding": "The SourceForge project summary restates the same description: 'SHORE is a Next Generation Sequencing data analysis suite' with manual at the same wiki.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The 1001genomes.org download page (B's web link) was inaccessible and could not be consulted."
+  ],
+  "criterion": 2,
+  "seconds": 14.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://1001genomes.org/downloads/shore.html",
+      "loaded": true,
+      "final": "https://1001genomes.org/downloads/shore.html",
+      "status": 404
+    },
+    {
+      "requested": "http://1001genomes.org/downloads/shore.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/shore",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/shore",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/shore",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/shore/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://1001genomes.org/downloads/shore.html",
+      "final": "https://1001genomes.org/downloads/shore.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/shore",
+      "final": "https://sourceforge.net/projects/shore",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6162,
+    "output_tokens": 546
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "pair_id": "alignme/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe AlignMe, a C++ tool for aligning distantly related membrane proteins using substitution matrices, PSSMs, hydrophobicity scales and profiles, and both are tied to the same research group (Forrest lab, Max Planck Institute / bioinfo.mpg.de). The bio.tools record is the tool's homepage/documentation entry while the SourceForge record hosts the same codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "AlignMe is a C++ program to align distantly related membrane proteins using substitution matrices, PSSMs, hydrophobicity scales and profiles.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "AlignMe (Alignment of Membrane Proteins) for examining similarity between homologous membrane proteins, with gap/weight sets optimized for membrane proteins.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/alignme",
+      "finding": "SourceForge project 'AlignMe – Alignment of membrane proteins' is maintained by 'forrestlab', matching the forrestlab.org/AlignMe homepage in Record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.bioinfo.mpg.de/AlignMe",
+      "finding": "The bio.tools homepage bioinfo.mpg.de/AlignMe could not be retrieved (dead link), but the matching descriptions and research group affiliation indicate the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bioinfo.mpg.de/AlignMe page and forrestlab.org/AlignMe page were inaccessible, so a direct cross-reference between the two records' web pages could not be verified."
+  ],
+  "criterion": 2,
+  "seconds": 12.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/alignme",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/alignme",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/alignme",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/alignme/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bioinfo.mpg.de/AlignMe",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://www.bioinfo.mpg.de/AlignMe"
+    },
+    {
+      "requested": "http://www.bioinfo.mpg.de/AlignMe",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/alignme",
+      "final": "https://sourceforge.net/projects/alignme",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.bioinfo.mpg.de/AlignMe",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://www.bioinfo.mpg.de/AlignMe",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6477,
+    "output_tokens": 641
+  }
+}

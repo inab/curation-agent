@@ -1,0 +1,75 @@
+{
+  "pair_id": "catnet/script",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records point to entirely separate GitHub repositories with different authors, codebases, and purposes: A is Hung et al.'s CAT-Net for prostate zonal MRI segmentation, while B is sherry6247's CATNet for medical event prediction on MIMIC-III/eICU. The name similarity (CAT-Net/CATNet) is coincidental.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A links to https://github.com/aL3x-O-o-Hung/CAT-Net, authored by Alex Ling Yu Hung, described as a Cross-Slice Attention Transformer for prostate zonal segmentation in MRI.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web fields",
+      "finding": "Record B links to https://github.com/sherry6247/CATNet.git, authored by Sicen Liu, described as a cross-event attention-based time-aware network for medical event prediction.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "finding": "The repo README confirms CAT-Net is official code for a TMI paper on prostate zonal segmentation in MRI, by Hung, Zheng, Miao, Raman, Terzopoulos, Sung (2022); contributor is aL3x-O-o-Hung.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sherry6247/CATNet",
+      "finding": "The repo contains MIMIC-III and eICU data with train_eval.py for medical event prediction, unrelated to image segmentation or the CAT-Net paper.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "loaded": true,
+      "final": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sherry6247/CATNet.git",
+      "loaded": true,
+      "final": "https://github.com/sherry6247/CATNet",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "final": "https://github.com/aL3x-O-o-Hung/CAT-Net",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sherry6247/CATNet.git",
+      "final": "https://github.com/sherry6247/CATNet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6451,
+    "output_tokens": 588
+  }
+}

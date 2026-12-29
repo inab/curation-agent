@@ -1,0 +1,99 @@
+{
+  "pair_id": "kataegis/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository (record B) is the developers' copy of the same R package catalogued by Bioconductor (record A): its DESCRIPTION matches A exactly — package name \"kataegis\", version 0.99.2, Artistic-2.0 license, authors Xue Lin (xue.lin@njmu.edu.cn) and Jian Li — and its README repeats A's description verbatim. The identity is established through direct metadata correspondence between the two repositories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/flosalbizziae/kataegis/blob/master/DESCRIPTION",
+      "finding": "The GitHub DESCRIPTION file identifies the package as kataegis version 0.99.2, license Artistic-2.0, authors Xue Lin (xue.lin@njmu.edu.cn) and Jian Li — matching record A's version, license, and authors exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/flosalbizziae/kataegis/blob/main/README.txt",
+      "finding": "GitHub README text ('The Kataegis program provide a convenient tool to define the Kataegis region in cancer samples...') matches record A and B descriptions verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "Record B lists Xue Lin (xue.lin@njmu.edu.cn) and Jian Li, the same authors as record A, and the repo's sole contributor is 'Lin Xue 林 雪' (flosalbizziae).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package landing page now redirects to a removed-packages list and the Bioconductor git server returns an error for the package, so the upstream Bioconductor repository itself could not be directly inspected."
+  ],
+  "seconds": 23.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/flosalbizziae/kataegis",
+      "loaded": true,
+      "final": "https://github.com/flosalbizziae/kataegis",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/kataegis",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/kataegis",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/kataegis",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/flosalbizziae/kataegis/blob/master/DESCRIPTION",
+      "loaded": true,
+      "final": "https://github.com/flosalbizziae/kataegis/blob/master/DESCRIPTION",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/flosalbizziae/kataegis",
+      "final": "https://github.com/flosalbizziae/kataegis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/kataegis",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/kataegis",
+      "final": "https://git.bioconductor.org/packages/kataegis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/flosalbizziae/kataegis/blob/master/DESCRIPTION",
+      "final": "https://github.com/flosalbizziae/kataegis/blob/master/DESCRIPTION",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 38704,
+    "output_tokens": 826
+  }
+}

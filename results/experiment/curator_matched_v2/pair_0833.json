@@ -1,0 +1,69 @@
+{
+  "pair_id": "rnaseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A resolves to NIPPY, a Denk-laboratory web resource (rna-seq-browser.herokuapp.com) for browsing cell-type-specific peripheral neuro-immune RNA-seq datasets, while record B is the nf-core/rnaseq Nextflow analysis pipeline (github.com/nf-core/rnaseq, nf-co.re/rnaseq) from nf-core authors (Ewels, Patel, Manning, et al.). They are entirely different software entities that share only an RNA-seq-related name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://rna-seq-browser.herokuapp.com/",
+      "finding": "Record A's website is 'NIPPY - Neuro-Immune interactions in the Periphery' from the Denk Laboratory, a browser for cell-type-specific RNA-seq datasets on peripheral neurons, Schwann cells, macrophages and T cells.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://nf-co.re/rnaseq",
+      "finding": "Record B's website identifies it as the nf-core/rnaseq Nextflow analysis pipeline, written by Phil Ewels, Rickard Hammarén and Harshil Patel, maintained by Jonathan Manning and nf-core.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description, authors and repository",
+      "finding": "A has no repository, no versions, and describes a data-browser for neuro-immune interactions; B has dozens of versions, a MIT license, GitHub repository github.com/nf-core/rnaseq, and describes a sequencing analysis pipeline — no overlapping authors, websites, or functionality.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://rna-seq-browser.herokuapp.com/",
+      "loaded": true,
+      "final": "http://rna-seq-browser.herokuapp.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://nf-co.re/rnaseq",
+      "loaded": true,
+      "final": "https://nf-co.re/rnaseq/3.28.0",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://rna-seq-browser.herokuapp.com/",
+      "final": "http://rna-seq-browser.herokuapp.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://nf-co.re/rnaseq",
+      "final": "https://nf-co.re/rnaseq/3.28.0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12234,
+    "output_tokens": 649
+  }
+}

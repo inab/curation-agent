@@ -1,0 +1,98 @@
+{
+  "pair_id": "mstmap/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MSTMap, the genetic linkage map construction tool from UCR's Lonardi Lab: record A's page and record B's homepage (mstmap.org) use identical descriptions of the same tool (MST-based construction of linkage maps from BC1, DH, Hap, RIL populations), and record B cites the tool's original publication (Wu et al., PLoS Genetics 2008) with a version-1 source tarball from the same UCR lab domain (cs.ucr.edu/~stelo). This is a directly corroborated identity, not merely a name match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://alumni.cs.ucr.edu/~yonghui/mstmap.html",
+      "finding": "Record A's page describes MSTMap: genetic linkage map construction via Minimum Spanning Tree, handling BC1, DH, Hap, RIL populations, up to 10,000-100,000 markers; downloadable v1 source (source.tar.gz) and Linux command-line usage (record A web field).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://mstmap.org/",
+      "finding": "Record B's homepage (mstmap.org, 2024 Lonardi Lab) hosts 'MSTmap Online' and describes the same tool verbatim: linkage map construction via MST for BC1, DH, Hap, RIL populations, ~100,000 markers.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "finding": "Bioconda recipe for mstmap (record B) cites Wu et al., PLoS Genetics 4(10):e1000212 (2008), the original MSTMap publication, linking the packaged tool to the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.cs.ucr.edu/~stelo/pub/mstmap_v1.tar.gz",
+      "finding": "Record B's download URL is on cs.ucr.edu (Lonardi lab server), matching the UCR origin of record A's page; not directly fetched (tarball), but domain and version (v1) align.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "finding": "Bioconda README cross-links biotools entry 'mstmap', the same source as record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The mstmap_v1.tar.gz download URL could not be inspected (binary tarball) to confirm it is byte-identical to the source.tar.gz on record A's page.",
+    "Record A lists no version or publication; the identity match rests on the matching descriptions, shared UCR/Lonardi lab provenance, and the Wu et al. 2008 citation in record B."
+  ],
+  "seconds": 53.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://alumni.cs.ucr.edu/~yonghui/mstmap.html",
+      "loaded": true,
+      "final": "http://alumni.cs.ucr.edu/~yonghui/mstmap.html",
+      "status": 200
+    },
+    {
+      "requested": "http://mstmap.org/",
+      "loaded": true,
+      "final": "http://mstmap.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://alumni.cs.ucr.edu/~yonghui/mstmap.html",
+      "final": "http://alumni.cs.ucr.edu/~yonghui/mstmap.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://mstmap.org/",
+      "final": "http://mstmap.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "final": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11185,
+    "output_tokens": 1487
+  }
+}

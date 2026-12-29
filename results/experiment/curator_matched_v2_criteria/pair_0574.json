@@ -1,0 +1,106 @@
+{
+  "pair_id": "mlst/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the CGE/DTU web service for MLST (authors Mette Voldby Larsen, CBS, hosted at cge.cbs.dtu.dk), while record B is Torsten Seemann's command-line mlst tool on GitHub that \"scans genomes against PubMLST schemes\". These are independently developed tools by different authors and organizations that happen to share the name \"mlst\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors/web fields",
+      "finding": "Record A lists CBS and Mette Voldby Larsen as authors and points to http://cge.cbs.dtu.dk/services/MLST/",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repository fields",
+      "finding": "Record B lists Torsten Seemann et al. as authors and points to https://github.com/tseemann/mlst",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mlst/README.html",
+      "finding": "The bioconda recipe describes 'Scan contig files against PubMLST typing schemes', consistent with Seemann's tool, and its bio.tools link is a separate record from the DTU web-service record",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The CGE web service page (cge.cbs.dtu.dk) was not directly accessible, but the bio.tools metadata (authors, web link, versioning) is sufficient to distinguish the two records"
+  ],
+  "criterion": 1,
+  "seconds": 19.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://cge.cbs.dtu.dk/services/MLST/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cge.cbs.dtu.dk/services/MLST/"
+    },
+    {
+      "requested": "http://cge.cbs.dtu.dk/services/MLST/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mlst/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mlst/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "final": "https://github.com/tseemann/mlst/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://cge.cbs.dtu.dk/services/MLST/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cge.cbs.dtu.dk/services/MLST/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mlst/README.html",
+      "final": "https://bioconda.github.io/recipes/mlst/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/tseemann/mlst/main/README.md",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 10512,
+    "output_tokens": 798
+  }
+}

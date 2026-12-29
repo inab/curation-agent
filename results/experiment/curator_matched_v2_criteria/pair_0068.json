@@ -1,0 +1,76 @@
+{
+  "pair_id": "basic/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (BaSiC) is an ImageJ plugin for background and shading correction of optical microscopy images by Carsten Marr at Helmholtz Munich, while record B (BASIC) is a Python tool for BCR/TCR assembly from single-cell RNA-seq by Khan/Croote at TTIC/University of Chicago. Despite the shared name \"basic\", they are entirely unrelated projects with different purposes, authors, and homepages.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A: 'Background and shading correction of optical microscopy images', ImageJ site, author Carsten Marr (Helmholtz Munich)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B: 'BCR and TCR assemblies from single cells RNA-seq', GitHub repo akds/BASIC, MIT license, authors Derek Croote and A. A. Khan",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/akds/BASIC",
+      "finding": "GitHub README confirms BASIC assembles B-cell and T-cell receptor sequences from single-cell RNA-seq, citing Canzar et al. 2017 Bioinformatics",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/basic/README.html",
+      "finding": "Bioconda recipe for 'basic' links to akds/BASIC and doi 10.1093/bioinformatics/btw631, confirming B's identity as the immune-receptor assembler",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 14.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/akds/BASIC",
+      "loaded": true,
+      "final": "https://github.com/akds/BASIC",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/basic/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/basic/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/akds/BASIC",
+      "final": "https://github.com/akds/BASIC",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/basic/README.html",
+      "final": "https://bioconda.github.io/recipes/basic/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12935,
+    "output_tokens": 607
+  }
+}

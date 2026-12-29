@@ -1,0 +1,58 @@
+{
+  "pair_id": "sparse/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes SPARSE, a structure-based RNA alignment tool from the University of Freiburg (Miladi, Will, Backofen), while record B is SPARSE/meta-sparse by Zhemin Zhou, a metagenomic strain prediction tool (\"Strain Prediction and Analysis with Representative SEquence\"). They are unrelated projects that coincidentally share the acronym SPARSE.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is 'Very efficient structure-based alignment of RNAs' from the Freiburg bioinformatics group (Miladi, Will, Backofen).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zheminzhou/SPARSE",
+      "finding": "B's repository README confirms SPARSE indexes >100,000 reference genomes into hierarchical clusters to predict origins of metagenomic reads, authored by Zhemin Zhou et al. (RECOMB 2018 publication on microbial strain reconstruction).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors/description",
+      "finding": "B's authors (Zhou, Luhmann, Borry, Alikhan) and purpose (metagenomic strain prediction) share nothing with A's RNA structure alignment purpose and authors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A record's homepage (bioinf.uni-freiburg.de/Software/SPARSE) was not opened, but the differing descriptions, authors, publications and codebases are decisive on their own."
+  ],
+  "criterion": 1,
+  "seconds": 11.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zheminzhou/SPARSE",
+      "loaded": true,
+      "final": "https://github.com/zheminzhou/SPARSE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zheminzhou/SPARSE",
+      "final": "https://github.com/zheminzhou/SPARSE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11333,
+    "output_tokens": 539
+  }
+}

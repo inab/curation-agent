@@ -1,0 +1,58 @@
+{
+  "pair_id": "panacus/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) explicitly states panacus is available via Bioconda and its only web link is the Bioconda recipe page for panacus, which is exactly the software documented in record B (Bioconda recipe + GitHub). Both describe the same Rust tool for computing counting statistics for pangenome graph/GFA files under the MIT license.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.description / A.web",
+      "finding": "Record A states panacus is 'available via Bioconda' and its web link is https://bioconda.github.io/recipes/panacus/README.html, the same package documented in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.license, B.license",
+      "finding": "Both records list the MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/panacus/README.html",
+      "finding": "The Bioconda recipe page linked by both records describes 'panacus is a tool for computing counting statistics for GFA files', matching both records' descriptions, and points to the codialab/panacus GitHub repository also listed in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A has no explicit repository, homepage or author fields, so the match rests on name, description, license, and the shared Bioconda link rather than on a direct repository cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 11.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/panacus/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/panacus/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/panacus/README.html",
+      "final": "https://bioconda.github.io/recipes/panacus/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6379,
+    "output_tokens": 560
+  }
+}

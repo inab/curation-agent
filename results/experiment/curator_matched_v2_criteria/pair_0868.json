@@ -1,0 +1,70 @@
+{
+  "pair_id": "scar/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is SCAR (Single-cell and Spatially-resolved CAncer Resources), a web-based cancer database by Xiangdong Wang et al., whereas record B is scAR (single-cell Ambient Remover), a Python/PyTorch deep-learning package by Caibin Sheng at Novartis for denoising single-cell omics data. They are unrelated only by a coincidental shared acronym/name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://8.142.154.29/SCAR2023/",
+      "finding": "Record A's site describes SCAR as 'Single-cell and Spatially-resolved CAncer Resources', a cancer database combining single-cell transcriptome and spatial transcriptomic datasets, hosted at an IP address.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Novartis/scar",
+      "finding": "Record B's GitHub README describes scAR (single-cell Ambient Remover), a deep-learning tool for removing ambient signals in droplet-based single-cell omics, with a biorxiv citation by Sheng et al. (Novartis), MIT license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "The two records list entirely different authors (Xiangdong Wang, Li Huang, Dongsheng Chen vs. Caibin Sheng/Novartis) and different licenses types (CC-BY-4.0 database vs MIT software).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 31.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://8.142.154.29/SCAR2023",
+      "loaded": true,
+      "final": "http://8.142.154.29/SCAR2023/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Novartis/scar",
+      "loaded": true,
+      "final": "https://github.com/Novartis/scar",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://8.142.154.29/SCAR2023",
+      "final": "http://8.142.154.29/SCAR2023/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Novartis/scar",
+      "final": "https://github.com/Novartis/scar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9312,
+    "output_tokens": 626
+  }
+}

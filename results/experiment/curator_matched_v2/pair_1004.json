@@ -1,0 +1,146 @@
+{
+  "pair_id": "tagdust/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe Timo Lassmann's TagDust software for filtering artifactual library-preparation reads from NGS data; record B (tagdust2, v2.33.1) is the version-2 successor of the original TagDust program in record A, corroborated by shared author, identical GPL-3.0 license, and continuous functionality, with the connection documented on the project's own README.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors field; Record B authors field",
+      "finding": "Timo Lassmann appears as the author/contact in both records (A: timolassmann@gmail.com; B: timolassmann@icloud.com, lassmann@gmail.com)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and Record B license fields",
+      "finding": "Both records specify GPL-3.0-family licensing",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "finding": "The repo README states it is a maintained continuation of the original TagDust2 software created by Timo Lassmann, describing the same artifact-filtering functionality (discarding sequences not matching expected read architecture) and citing Lassmann's TagDust2 paper",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "finding": "The bioconda recipe identifies tagdust2 as a tool to extract high-confidence reads / filter NGS reads, homepage aradar46/tagdust, version 2.33.1",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A describes the original FDR-based artifact identification; B describes the HMM-based v2.x functionality — a methodological rewrite of the same tool lineage rather than a distinct tool",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A has no version and links to a RIKEN page (http://genome.gsc.riken.jp/osc/english/software/) that was not accessible from the displayed links, so A's exact version could not be confirmed",
+    "TagDust2 is an algorithmic rewrite (HMM-based) of the original TagDust with a separate publication, leaving slight ambiguity about whether the two should be treated as one software entity or as successor tools"
+  ],
+  "seconds": 64.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "status": 502
+    },
+    {
+      "requested": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/aradar46/tagdust",
+      "loaded": true,
+      "final": "https://github.com/aradar46/tagdust",
+      "status": 502
+    },
+    {
+      "requested": "https://github.com/aradar46/tagdust",
+      "method": "github_api",
+      "summary_available": true
+    },
+    {
+      "requested": "https://github.com/aradar46/tagdust/blob/main/CLAUDE.md",
+      "loaded": true,
+      "final": "https://github.com/aradar46/tagdust/blob/main/CLAUDE.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "final": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "status": 502,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_502",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "final": "https://bioconda.github.io/recipes/tagdust2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/aradar46/tagdust",
+      "final": "https://github.com/aradar46/tagdust",
+      "status": 502,
+      "served": "summary",
+      "plain_http": false,
+      "problems": [
+        "http_502"
+      ]
+    },
+    {
+      "url": "https://github.com/aradar46/tagdust/blob/main/CLAUDE.md",
+      "final": "https://github.com/aradar46/tagdust/blob/main/CLAUDE.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "final": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/aradar46/tagdust/blob/main/AUTHORS",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 6,
+    "input_tokens": 24105,
+    "output_tokens": 2725
+  }
+}

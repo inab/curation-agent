@@ -1,0 +1,98 @@
+{
+  "pair_id": "gramm/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the R package gramm4R implementing GRaMM by Tianlu Chen: the GitHub repo listed in B (chentianlu/gramm4R) has a DESCRIPTION file (Package: gramm4R, Maintainer: Tianlu Chen <chentianlu@sjtu.edu.cn>, GPL-2, identical description text) that matches record A's Bioconductor package, confirming a directly documented connection rather than a mere name match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/chentianlu/gramm4R/blob/master/DESCRIPTION",
+      "finding": "DESCRIPTION shows Package: gramm4R, Maintainer: Tianlu Chen <chentianlu@sjtu.edu.cn>, License GPL-2, Version 1.7.0, and description 'Generalized Correlation Analysis for Metabolome and Microbiome (GRaMM)...' identical to record A's description; biocViews field indicates it is the Bioconductor development repo. Connects B's repository to A's Bioconductor package/gramm4R.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository and Record B repository fields",
+      "finding": "Both records reference gramm4R as the software name (A's Bioconductor git repo git repo; B lists https://github.com/chentianlu/gramm4R as its repository, matching A's package name and author).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records list Tianlu Chen as author/person, consistent with the GitHub DESCRIPTION maintainer, corroborating shared identity.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chentianlu/GRaMM",
+      "finding": "B's 'web' link is the separate GRaMM MATLAB repository (MATLAB code for the GRaMM strategy), which is the underlying method/strategy rather than the R package; B's repository and description ('An R package for GRaMM') center on gramm4R, so B identifies the same R package as A despite also linking the related MATLAB repo.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B's web field points to the GRaMM MATLAB repo (github.com/chentianlu/GRaMM), which is a related but distinct codebase; the match rests on the gramm4R R package, which B identifies via its repository, description, and labels.",
+    "B's license field (GPL-3.0) conflicts with the GPL-2 in A and in the GitHub DESCRIPTION; this may be an aggregation error in B's source records and does not change the identity verdict.",
+    "Versions differ (A: 1.9.0; GitHub DESCRIPTION: 1.7.0), expected for different snapshots of the same package."
+  ],
+  "seconds": 29.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/chentianlu/GRaMM",
+      "loaded": true,
+      "final": "https://github.com/chentianlu/GRaMM",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/chentianlu/gramm4R",
+      "loaded": true,
+      "final": "https://github.com/chentianlu/gramm4R",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/chentianlu/gramm4R/blob/master/DESCRIPTION",
+      "loaded": true,
+      "final": "https://github.com/chentianlu/gramm4R/blob/master/DESCRIPTION",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/chentianlu/GRaMM",
+      "final": "https://github.com/chentianlu/GRaMM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/chentianlu/gramm4R",
+      "final": "https://github.com/chentianlu/gramm4R",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/chentianlu/gramm4R/blob/master/DESCRIPTION",
+      "final": "https://github.com/chentianlu/gramm4R/blob/master/DESCRIPTION",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/chentianlu/gramm4r",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 17754,
+    "output_tokens": 1442
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "pair_id": "pals/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes PaLS, a CNIO web tool by A. Alibés for annotating gene/protein lists with PubMed, GO, KEGG and Reactome descriptors, while record B describes PALS (Pathway Activity Level Scoring) from the Glasgow computational biology group, a metabolomics pathway-activity analysis tool with different authors, website, repository and license. The names coincide but the functionality, authors, and project infrastructure are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field (http://pals.bioinfo.cnio.es/)",
+      "finding": "A's tool is hosted at CNIO (Spanish National Cancer Research Centre) and annotates user lists with PubMed, GO, KEGG and Reactome descriptors.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "A's sole author is A. Alibés, with no overlap with B's authors.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and web fields (https://github.com/glasgowcompbio/PALS, https://pals.glasgowcompbio.org/)",
+      "finding": "B is maintained by the Glasgow computational biology group (authors Rónán Daly, Joe Wandy, Karen McLuskey), describing Pathway Activity Level Scoring via the PLAGE method for metabolomics data.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A performs descriptor-based annotation of user lists; B performs pathway activity scoring and decomposition — different functionalities with different aims (robustness to noise/missing peaks vs descriptor overlap).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (pals.bioinfo.cnio.es) was not retrieved to independently confirm its content; the distinction rests on the differing metadata (authors, descriptions, sites) alone."
+  ],
+  "seconds": 9.6,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1665,
+    "output_tokens": 609
+  }
+}

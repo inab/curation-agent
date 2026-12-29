@@ -1,0 +1,126 @@
+{
+  "pair_id": "traitar/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "B's own source, the Bioconda recipe for \"traitar\" (https://bioconda.github.io/recipes/traitar/README.html), distributes a single package named \"traitar\" with versions 1.1.2-0 (the original Traitar from the hzi-bifo/aweimann repository, matching record A's repo and releases) and 3.0.1-1 (built from nick-youngblut/traitar3, record B's repo). The two repositories also share exact commit hashes (e.g., traits.tsv a8e4518e..., workflow.png 4a5b8cb82..., LICENSE 7a496a84...), proving common git history — traitar3 is a Python3 fork/port of the same codebase, not an independent project. This is a direct, documented connection via the distribution channel, corroborated by shared git history and identical functionality. The main counterweight is that traitar3's README frames itself as \"a Python3 implementation of Traitar\" with a different repo and maintainers, but the Bioconda packaging of both under one package/version line ties them to the same software entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/traitar/README.html",
+      "finding": "The Bioconda recipe for package 'traitar' lists versions 3.0.1-1, 3.0.1-0, and 1.1.2-0, with homepage nick-youngblut/traitar3. The 1.1.2 version matches the original Traitar releases in hzi-bifo/traitar, meaning the same Bioconda package spans both A's original Traitar and B's traitar3.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hzi-bifo/traitar (commits section)",
+      "finding": "Commit hashes in hzi-bifo/traitar (traits.tsv a8e4518e4accb25cd58cd9dcf8e0f7432e4005d3, workflow.png 4a5b8cb82f2b8cf3575108053be1fb0fdba8ae46, LICENSE 7a496a8427a04044ad85ec6349deee59bf1af19c) also appear in nick-youngblut/traitar3, showing a shared git history (traitar3 is a fork of the original Traitar repository).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nick-youngblut/traitar3 (README)",
+      "finding": "The traitar3 README describes 'Traitar3 – the microbial trait analyzer (for Python3)' and states 'Traitar3 is a Python3 implementation of Traitar', with the same CLI (traitar phenotype ... from_nucleotides/from_genes), same 67 traits, and cites the same paper (Weimann et al., mSystems 2016, doi:10.1128/mSystems.00101-16) also cited on A's repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hzi-bifo/traitar (header)",
+      "finding": "hzi-bifo/traitar is a fork of aweimann/traitar; both record A's repo and record B's repo trace to the same upstream Traitar project, and traitar3's contributors include aweimann (Aaron Weimann), the original Traitar author, indicating overlapping developer community.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nick-youngblut/traitar3 (README, Citing section)",
+      "finding": "Traitar3 asks users to cite 'From genomes to phenotypes: Traitar, the microbial trait analyzer' (Weimann, Mooren, Frank, Pope, Bremges, McHardy, mSystems 2016), the same publication associated with record A's software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B descriptions",
+      "finding": "Record A (biotools) describes Traitar as software for deriving phenotypes from genome sequences; record B describes Traitar/Traitar3 as software for characterizing microbial samples from nucleotide or protein sequences — functionally the same tool, same GPL-3.0 license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The traitar3 README explicitly frames itself as a Python3 'implementation of' Traitar rather than the identical project, and its primary maintainer (Nick Youngblut) differs from the original Traitar authors; the records' repositories (hzi-bifo/traitar vs nick-youngblut/traitar3) are distinct, which is why the identity rests on the Bioconda packaging and shared git history rather than on a single canonical project.",
+    "Record A's version is unspecified (biotools record has no version), so the exact version correspondence relies on the Bioconda recipe's version list rather than on A's metadata."
+  ],
+  "seconds": 366.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/nick-youngblut/traitar3",
+      "loaded": true,
+      "final": "https://github.com/nick-youngblut/traitar3",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/hzi-bifo/traitar",
+      "loaded": true,
+      "final": "https://github.com/hzi-bifo/traitar",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/traitar/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/traitar/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nick-youngblut/traitar3/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/nick-youngblut/traitar3/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/nick-youngblut/traitar3/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/nick-youngblut/traitar3",
+      "final": "https://github.com/nick-youngblut/traitar3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/hzi-bifo/traitar",
+      "final": "https://github.com/hzi-bifo/traitar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/traitar/README.html",
+      "final": "https://bioconda.github.io/recipes/traitar/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nick-youngblut/traitar3/blob/main/README.md",
+      "final": "https://github.com/nick-youngblut/traitar3/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 42204,
+    "output_tokens": 6349
+  }
+}

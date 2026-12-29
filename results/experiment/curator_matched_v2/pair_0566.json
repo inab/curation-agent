@@ -1,0 +1,83 @@
+{
+  "pair_id": "mindthegap/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (https://gatb.inria.fr/software/mind-the-gap/) explicitly points to the GitHub repository https://github.com/GATB/MindTheGap, which is the repository identified in record B; both records share the same name, the same core description (detection and assembly of DNA insertion variants in NGS reads), and the author Claire Lemaitre.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://gatb.inria.fr/software/mind-the-gap/",
+      "finding": "Record A's web page states 'More description, source code and released versions on github : https://github.com/GATB/MindTheGap', directly linking A to B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GATB/mindthegap",
+      "finding": "The GitHub repository README describes MindTheGap exactly as in record A: 'performs detection and assembly of DNA insertion variants in NGS read datasets with respect to a reference genome', and lists developers including Claire Lemaitre, matching A's author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A author field; Record B author field",
+      "finding": "Both records list Claire Lemaitre (claire.lemaitre@inria.fr) as author/maintainer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description; Record B description",
+      "finding": "Both descriptions concern insertion variant detection/assembly from NGS read datasets (B adds the local assembly / gap-filling role added in v2.1.0).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GATB/mindthegap (README)",
+      "finding": "GitHub README confirms 'MindTheGap is also distributed as a Bioconda package: conda install -c bioconda mindthegap', connecting B's bioconda distribution to the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists version 1.0 while record B lists versions v2.0.0 through 2.3.0; version differences alone do not distinguish identity."
+  ],
+  "seconds": 15.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://gatb.inria.fr/software/mind-the-gap/",
+      "loaded": true,
+      "final": "https://gatb.inria.fr/software/mind-the-gap/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/GATB/mindthegap",
+      "loaded": true,
+      "final": "https://github.com/GATB/mindthegap",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gatb.inria.fr/software/mind-the-gap/",
+      "final": "https://gatb.inria.fr/software/mind-the-gap/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/GATB/mindthegap",
+      "final": "https://github.com/GATB/mindthegap",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12893,
+    "output_tokens": 621
+  }
+}

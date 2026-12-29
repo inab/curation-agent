@@ -1,0 +1,79 @@
+{
+  "pair_id": "king/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the KING kinship inference tool for GWAS, matching on name (\"king\"), description (\"Kinship-based INference for GWAS\"), and version (2.2.7 in A, 2.2.7+galaxy0 in B, where the \"+galaxy0\" suffix denotes a Galaxy wrapper build of KING 2.2.7). The Bioconda recipe page confirms KING 2.2.7 as a distributed version of the same tool from people.virginia.edu/~wc9c.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "A identifies KING (Kinship-based INference for Gwas), version 2.2.7, homepage people.virginia.edu/~wc9c/KING/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and version",
+      "finding": "B identifies KING (Kinship-based INference for GWAS) at version 2.2.7+galaxy0, a Galaxy wrapper build based on upstream version 2.2.7",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/king/README.html",
+      "finding": "The Bioconda recipe for 'king' is the same tool: 'Kinship-based INference for Gwas (KING)', homepage people.virginia.edu/~wc9c/KING, with 2.2.7 among its listed versions (2.2.7-0 through 2.2.7-3)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream homepage http://people.virginia.edu/~wc9c/KING/ was unavailable, so identity relies on the matching name, description, and version across the Bioconda and Galaxy records"
+  ],
+  "seconds": 21.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://people.virginia.edu/~wc9c/KING/",
+      "loaded": true,
+      "final": "https://www.chen.kingrelatedness.com/",
+      "status": 403
+    },
+    {
+      "requested": "http://people.virginia.edu/~wc9c/KING/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/king/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/king/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://people.virginia.edu/~wc9c/KING/",
+      "final": "https://www.chen.kingrelatedness.com/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/king/README.html",
+      "final": "https://bioconda.github.io/recipes/king/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 6409,
+    "output_tokens": 879
+  }
+}

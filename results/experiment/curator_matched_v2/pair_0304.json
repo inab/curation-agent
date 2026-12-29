@@ -1,0 +1,97 @@
+{
+  "pair_id": "fast5/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to the abandoned SourceForge project \"fast5\" (a probabilistic file format for nucleotide/protein sequences, registered 2009, last updated 2014, maintained by nw3/rnstephens/zerojinx, BSD/LGPL), while record B points to the GitHub project mateidavid/fast5 (a C++ header-only library for reading Oxford Nanopore fast5 files by Matei David, Jared Simpson et al., MIT-licensed, distributed via Bioconda). The two have different repositories, different author teams, different licenses models, and different functionality, with no documented relationship — they share only the name \"fast5\" and an HDF5 connection.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://fast5.sourceforge.io/",
+      "finding": "Record A's SourceForge project is a probabilistic file format for nucleotide and protein sequences based on HDF5, registered 2009-03-16, last updated 2014-06-26, abandoned, maintained by nw3/rnstephens/zerojinx, licensed BSD/LGPLv2, written in C++.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mateidavid/fast5",
+      "finding": "Record B identifies the GitHub repository mateidavid/fast5: a lightweight C++ header-only library for Oxford Nanopore sequencing data, MIT-licensed, with contributors Matei David, Jared Simpson (jts), etc., and current version 0.6.2 in master.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/fast5/README.html",
+      "finding": "The Bioconda recipe confirms record B's project is mateidavid/fast5 (MIT license, versions up to 0.6.5), tying record B unambiguously to the GitHub repository rather than to any SourceForge project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B",
+      "finding": "The records share only the name 'fast5' and a bioinformatics context; A's maintainers (nw3, rnstephens, zerojinx) and 2009-2014 activity window do not overlap with B's authors (Matei David, Jared Simpson, et al.) and 2016+ Bioconda distribution, and the licenses differ (BSD/LGPLv2 vs MIT).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page no longer exposes source code or detailed release history, so its exact functionality beyond the summary description could not be independently verified; however, the author, license, era, and platform differences are sufficient to distinguish the two entities."
+  ],
+  "seconds": 35.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://fast5.sourceforge.io/",
+      "loaded": true,
+      "final": "https://fast5.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://fast5.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/fast5/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mateidavid/fast5",
+      "loaded": true,
+      "final": "https://github.com/mateidavid/fast5",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/fast5/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/fast5/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://fast5.sourceforge.io/",
+      "final": "https://fast5.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mateidavid/fast5",
+      "final": "https://github.com/mateidavid/fast5",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/fast5/README.html",
+      "final": "https://bioconda.github.io/recipes/fast5/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18369,
+    "output_tokens": 1477
+  }
+}

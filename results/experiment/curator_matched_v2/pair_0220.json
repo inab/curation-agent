@@ -1,0 +1,75 @@
+{
+  "pair_id": "dapcy/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A identifies the bioconda/PyPI package \"dapcy\" with repository https://gitlab.com/uhasselt-bioinfo/dapcy, and record B's website (https://uhasselt-bioinfo.gitlab.io/dapcy/, the project's GitLab Pages documentation) explicitly states all source code is in that same GitLab repository, with matching functionality (Python/scikit-learn DAPC for population genetics) and matching maintainer Alejandro Correa Rojo.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://uhasselt-bioinfo.gitlab.io/dapcy/",
+      "finding": "B's website states 'All source code is available in the GitLab repository: https://gitlab.com/uhasselt-bioinfo/dapcy/' which is exactly A's repository field, and confirms pip/PyPI and conda/bioconda distribution of dapcy.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both describe DAPCy, a Python/scikit-learn implementation of Discriminant Analysis of Principal Components for population genetics.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field / web documentation contributors",
+      "finding": "B's author Alejandro Correa Rojo is listed as the first contributor on the project's documentation pages, which also cite the same bioinformatics publication.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/uhasselt-bioinfo/dapcy",
+      "finding": "The GitLab repo confirms the project is a Python implementation of DAPC with MIT license and GitLab Pages at the B website URL.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://uhasselt-bioinfo.gitlab.io/dapcy/",
+      "loaded": true,
+      "final": "https://uhasselt-bioinfo.gitlab.io/dapcy/",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.com/uhasselt-bioinfo/dapcy",
+      "loaded": true,
+      "final": "https://gitlab.com/uhasselt-bioinfo/dapcy",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://uhasselt-bioinfo.gitlab.io/dapcy/",
+      "final": "https://uhasselt-bioinfo.gitlab.io/dapcy/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.com/uhasselt-bioinfo/dapcy",
+      "final": "https://gitlab.com/uhasselt-bioinfo/dapcy",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6497,
+    "output_tokens": 645
+  }
+}

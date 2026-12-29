@@ -1,0 +1,58 @@
+{
+  "pair_id": "cellmap/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the \"Cell Motility Analysis Package\" for analyzing timelapse sequences of moving cells on SourceForge, while record B (sacdallago/cellmap on GitHub) is a protein-protein interaction and subcellular localization visualization tool in JavaScript. They share only the name but have entirely different purposes, repositories and authors.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Describes a Cell Motility Analysis Package analyzing timelapse sequences of moving cells, calculating motility quantities like membrane velocity and cell contact area.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository link",
+      "finding": "Record B points to https://github.com/sacdallago/cellmap and describes a PPI network / subcellular localization visualization tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sacdallago/cellmap",
+      "finding": "GitHub README describes CellMap as a 'Protein Localization and Protein-Protein Interaction (PPI) visualization tool' developed in JavaScript by Christian Dallago, with a MongoDB/Node.js stack — no relation to cell' physical motility analysis.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page was not opened, but the descriptions, repositories, authors and scientific purposes of A and B are so distinct that this is not needed."
+  ],
+  "criterion": 1,
+  "seconds": 9.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sacdallago/cellmap",
+      "loaded": true,
+      "final": "https://github.com/sacdallago/cellmap",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sacdallago/cellmap",
+      "final": "https://github.com/sacdallago/cellmap",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6972,
+    "output_tokens": 447
+  }
+}

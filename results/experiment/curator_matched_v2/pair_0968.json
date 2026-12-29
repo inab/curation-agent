@@ -1,0 +1,83 @@
+{
+  "pair_id": "ssake/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SSAKE, the short-read genome assembly program by Rene L. Warren (bio.tools record A and the GitHub/Bioconda/Galaxy channels in record B). The bio.tools entry is cross-linked from the Bioconda ssake recipe (which links to https://bio.tools/ssake and doi:10.1093/bioinformatics/btl629, the Warren et al. 2007 SSAKE paper), and the GitHub repo (warrenlr/SSAKE, maintained by Rene Warren, GPL-2.0) matches A's author, license, and algorithm description (hash table, prefix tree, k-mer search).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A author field; Record B authors field",
+      "finding": "Both records credit Rene (L.) Warren at bcgsc.ca as the author of ssake.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B license fields",
+      "finding": "Both records specify GPL-2.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ssake/README.html",
+      "finding": "The Bioconda ssake recipe links to bio.tools:ssake and doi:10.1093/bioinformatics/btl629, and its homepage is warrenlr/SSAKE, tying the bio.tools entity in record A to record B's GitHub/bioconda channels.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/warrenlr/SSAKE (README)",
+      "finding": "The repo README describes SSAKE by Rene L. Warren, a de novo assembly program for very short DNA sequences using a hash table and prefix tree k-mer search — matching A's description — under GPL-2.0, with versions up to v4.0 matching B's listed versions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ssake/README.html (citing SSAKE paper)",
+      "finding": "The SSAKE citation is Warren RL et al. 2007, Bioinformatics 23(4):500-501, consistent with A's author Rene Warren.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web page http://www.bcgsc.ca/platform/bioinfo/software/ssake was not opened, but the name, author, license, and algorithm description match sufficiently across records."
+  ],
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/warrenlr/SSAKE",
+      "loaded": true,
+      "final": "https://github.com/BirolLab/SSAKE",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/ssake/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ssake/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/warrenlr/SSAKE",
+      "final": "https://github.com/BirolLab/SSAKE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ssake/README.html",
+      "final": "https://bioconda.github.io/recipes/ssake/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13498,
+    "output_tokens": 794
+  }
+}

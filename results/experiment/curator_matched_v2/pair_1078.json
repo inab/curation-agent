@@ -1,0 +1,148 @@
+{
+  "pair_id": "vanesa/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe VANESA, a biomedical/biological network visualization and analysis software for systems biology. The biotools description mirrors the VANESA acronym (\"visualization and analysis of networks in system biology applications\"), and the sourceforge project (maintained by cbrinkrolf, i.e., Christoph Brinkrolf) connects to VANESA's GitHub home, matching the same project name and function. The distinct name and matching function support shared identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description; sourceforge project page",
+      "finding": "A's source describe VANESA as a platform-independent tool to create pathways and examine biological networks from sources like KEGG and BRENDA, with Petri net modeling and OpenModelica simulation; the project moved to GitHub (cbrinkrolf.github.io/VANESA/), maintained by sourceforge user 'cbrinkro' (Christoph Brinkrolf).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B (biotools) describes 'vanesa' as a software application for visualization and analysis of biomedical networks in system biology applications — the same functionality and a distinctive name matching A's VANESA.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/vanesa",
+      "finding": "The sourceforge page confirms VANESA is a Java bioinformatics/data-visualization tool for creating pathways and examining biological networks, developed by cbrinkro and benny77; identical name and purpose as record A, and cbrinkrolf is the current GitHub maintainer of VANESA at uni-bielefeld-linked institution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://agbi.techfak.uni-bielefeld.de/vanesa/",
+      "finding": "The VANESA project page at Bielefeld University confirms the project continues there under the same name and topic area.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The agbi.techfak.uni-bielefeld.de pages (B's web and documentation links) were unavailable; direct confirmation that B's website points to the same sourceforge/GitHub project could not be retrieved."
+  ],
+  "seconds": 235.1,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "http://agbi.techfak.uni-bielefeld.de/vanesa/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://agbi.techfak.uni-bielefeld.de/vanesa/"
+    },
+    {
+      "requested": "http://agbi.techfak.uni-bielefeld.de/vanesa/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vanesa",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/vanesa",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vanesa",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/vanesa/",
+      "status": 200
+    },
+    {
+      "requested": "http://agbi.techfak.uni-bielefeld.de/vanesa/motivation.php",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://agbi.techfak.uni-bielefeld.de/vanesa/motivation.php"
+    },
+    {
+      "requested": "http://agbi.techfak.uni-bielefeld.de/vanesa/motivation.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://vanesa.sourceforge.net/",
+      "loaded": true,
+      "final": "chrome-error://chromewebdata/",
+      "status": 200
+    },
+    {
+      "requested": "http://vanesa.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://vanesa.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://vanesa.sourceforge.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://agbi.techfak.uni-bielefeld.de/vanesa/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://agbi.techfak.uni-bielefeld.de/vanesa/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/vanesa",
+      "final": "https://sourceforge.net/projects/vanesa",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://agbi.techfak.uni-bielefeld.de/vanesa/motivation.php",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://agbi.techfak.uni-bielefeld.de/vanesa/motivation.php",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://vanesa.sourceforge.net/",
+      "final": "chrome-error://chromewebdata/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": true,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://cbrinkrolf.github.io/VANESA/",
+      "offset": 0
+    },
+    {
+      "url": "https://agbi.techfak.uni-bielefeld.de/vanesa/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 6,
+    "input_tokens": 13511,
+    "output_tokens": 1968
+  }
+}

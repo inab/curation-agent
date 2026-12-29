@@ -1,0 +1,100 @@
+{
+  "pair_id": "surf/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (Bioconductor package surf, v0.99.1) and Record B (biotools/GitHub surf) describe the same SURF software: both share the name \"surf,\" GPL-3 license, author Sündüz Keleş (keles@stat.wisc.edu), identical description of the Statistical Utility for RBP Functions (integrative CLIP-seq/RNA-seq analysis of AS/ATI/APA events), and matching version history (GitHub repo shows v0.99.0 commits and \"release v1.0\", consistent with A's v0.99.1). The connection is inferred from corroborating, distinctive details rather than a single direct cross-reference.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/keleslab/surf",
+      "finding": "The GitHub repo keleslab/surf (linked as Web in record B) is the R package 'SURF, the Statistical Utility for RBP Functions' for integrative analysis of CLIP-seq and RNA-seq to identify AS, ATI, and APA events regulated by RBPs — identical functionality and description to record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/keleslab/surf",
+      "finding": "The repo is GPL-3.0 licensed, has version history including 'v0.99.0' commits and 'release v1.0'/'bump pkg version' commits, consistent with record A's version 0.99.1 (a Bioconductor pre-release version).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records share the same corresponding author, Sündüz Keleş (keles@stat.wisc.edu), with record B adding Fan Chen as co-author; the GitHub README citation 'Chen, F., Keleş, S.' confirms the same authorship team.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B license/name fields",
+      "finding": "Both records report the name 'surf' and GPL-3/GPL-3.0 license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor git URL (git.bioconductor.org/packages/surf) did not return repository content, so the Bioconductor package page itself could not be directly inspected.",
+    "Record B's primary repository is keleslab/surf-paper (source code for the SURF papers), whose README page was inaccessible; the connection is corroborated via the keleslab/surf repo listed as B's web field, which references the same paper (doi:10.1186/s13059-020-02039-7) and the same SURF software."
+  ],
+  "seconds": 24.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/keleslab/surf",
+      "loaded": true,
+      "final": "https://github.com/keleslab/surf",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/surf",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/surf",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "final": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/keleslab/surf",
+      "final": "https://github.com/keleslab/surf",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/surf",
+      "final": "https://git.bioconductor.org/packages/surf",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12128,
+    "output_tokens": 1200
+  }
+}

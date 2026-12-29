@@ -1,0 +1,36 @@
+{
+  "pair_id": "mea/cmd__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a methylomic/epigenomic allele-specific analysis pipeline (bio.tools MEA, github.com/julienrichardalbert/MEA), while record B is a Galaxy tool that predicts MEA (maximum expected accuracy) RNA structures and compares RNA structures. They share only the name \"mea\" but have entirely different purposes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is described as a 'Methylomic and Epigenomic Allele-specific analysis pipeline', MIT-licensed, hosted at github.com/julienrichardalbert/MEA.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is described as a tool to 'Predict MEA structures and compare structures of RNAs' with version 0.6.4.1, with no link to A's repository.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No repository URL for record B to fully confirm it is a distinct codebase, but its stated purpose (RNA structure prediction) is unrelated to A's epigenomics pipeline."
+  ],
+  "criterion": 1,
+  "seconds": 8.5,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1819,
+    "output_tokens": 535
+  }
+}

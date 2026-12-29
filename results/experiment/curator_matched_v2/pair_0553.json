@@ -1,0 +1,72 @@
+{
+  "pair_id": "metfrag/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MetFrag: identical name, identical base version 2.4.5 (B's \"+galaxy3\" suffix denotes the Galaxy wrapper build of the same release), and matching descriptions of the same in silico MS/MS metabolite annotation functionality. B is the Galaxy/galaxy_metadata toolshed packaging of the same upstream tool that A distributes via bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/version",
+      "finding": "Name 'metfrag', version 2.4.5, describing in silico fragmentation of candidate molecules to match tandem MS spectra",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/version/description",
+      "finding": "Name 'metfrag', version 2.4.5+galaxy3, described as an in silico fragmentor for compound annotation of mass spectrometry fragmentation spectra — the Galaxy wrapper of the same 2.4.5 release",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B source: galaxy_metadata, toolshed",
+      "finding": "B is the Galaxy toolshed distribution channel of MetFrag; Galaxy version suffix '+galaxy3' is the conventional wrapper-build notation applied to the upstream version, tying it to MetFrag 2.4.5",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web: http://c-ruttkies.github.io/MetFrag/",
+      "finding": "A points to the official MetFrag project page (inaccessible when opened), corroborating the upstream project identity shared with B",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B supplies no documentation URL or repository link, so the wrapper's upstream could not be independently confirmed via the web; the match rests on name, version, and description agreement.",
+    "The MetFrag project website could not be opened to further verify the upstream identity."
+  ],
+  "seconds": 15.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://c-ruttkies.github.io/MetFrag/",
+      "loaded": true,
+      "final": "http://c-ruttkies.github.io/MetFrag/",
+      "status": 404
+    },
+    {
+      "requested": "http://c-ruttkies.github.io/MetFrag/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://c-ruttkies.github.io/MetFrag/",
+      "final": "http://c-ruttkies.github.io/MetFrag/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3465,
+    "output_tokens": 903
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "pair_id": "gatk/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Broad Institute's Genome Analysis Toolkit (GATK): A is the bio.tools record for GATK (currently version 4.x), while B describes Bioconda/Galaxy distributions of the GATK3 \"framework\" packaging. The Bioconda gatk recipe for GATK3 even cross-links to bio.tools:gatk, A's source record, and both records point to the same Broad GATK project homepage. Version and packaging-channel differences alone do not distinguish the entity, so this is a documented match across versions of the same toolkit.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description and web field",
+      "finding": "A describes GATK, the Genome Analysis Toolkit, versions 4.x, website software.broadinstitute.org/gatk/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B version and web fields",
+      "finding": "B packages GATK v3.x framework releases (bioconda/galaxy/toolshed sources) with homepage broadinstitute.org/gatk/, the same Broad GATK project site",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/gatk/README.html",
+      "finding": "The Bioconda gatk package (GATK v3) explicitly links to bio.tools:gatk, the record source of A, connecting the B distribution to the A entity",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://storage.googleapis.com/gatk-software/package-archive/gatk/GenomeAnalysisTK-3.8-1-0-gf15c1c3ef.tar.bz2 (B download field)",
+      "finding": "B's downloads are official Broad gatk-software archives of GenomeAnalysisTK 3.x, i.e. the same Genome Analysis Toolkit software",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B version fields",
+      "finding": "A covers GATK4 while B covers GATK3 releases, and B's repository is the chapmanb/gatk fork rather than broadinstitute/gatk — version and channel differences only, not distinct software",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [],
+  "seconds": 30.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/gatk/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/gatk/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/chapmanb/gatk/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/chapmanb/gatk/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/chapmanb/gatk/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/gatk/README.html",
+      "final": "https://bioconda.github.io/recipes/gatk/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/chapmanb/gatk/blob/main/README.md",
+      "final": "https://github.com/chapmanb/gatk/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7404,
+    "output_tokens": 1594
+  }
+}

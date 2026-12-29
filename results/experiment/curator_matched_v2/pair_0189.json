@@ -1,0 +1,112 @@
+{
+  "pair_id": "corex/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the CorExplorer portal at ISI (corex.isi.edu), which applies CorEx machine learning algorithms to ovarian cancer gene expression data, whereas record B is the COVID-19 Repositioning Explorer (CoREx) of the Paccanaro lab, a drug-repositioning visualization tool. The two share only a similar-sounding name/label (\"CoREx\") but differ in function, authors, and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is the CorExplorer portal for gene expression analysis of ovarian cancer tumors using CorEx ML algorithms, hosted at corex.isi.edu (ISI).",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web and repository fields",
+      "finding": "B is the COVID-19 Repositioning Explorer (CoREx) hosted at paccanarolab.org/corex, for visualizing FDA-approved drugs with protein targets and interactomes.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://paccanarolab.org/corex/",
+      "finding": "The B website confirms CoREx is a COVID-19 drug/interactome visualization resource authored by Santos, Torres, Galeano, del Mar Sánchez, Cernuzzi, and Paccanaro — no connection to ISI's CorExplorer or gene expression analysis of ovarian cancer.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/paccanarolab/CoREx",
+      "finding": "Both GitHub repositories listed in B resolve to the same paccanarolab CoREx repository with contributors torresmateo and marimar96, consistent with B's author list and distinct from A's ISI project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The record A website (corex.isi.edu) was inaccessible, so A's identity rests solely on its biotools metadata description."
+  ],
+  "seconds": 23.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://corex.isi.edu/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://corex.isi.edu/"
+    },
+    {
+      "requested": "http://corex.isi.edu/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://paccanarolab.org/corex/",
+      "loaded": true,
+      "final": "https://paccanarolab.org/corex/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/paccanarolab/corex",
+      "loaded": true,
+      "final": "https://github.com/paccanarolab/corex",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/paccanarolab/CoREx",
+      "loaded": true,
+      "final": "https://github.com/paccanarolab/CoREx",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://corex.isi.edu/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://corex.isi.edu/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://paccanarolab.org/corex/",
+      "final": "https://paccanarolab.org/corex/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/paccanarolab/corex",
+      "final": "https://github.com/paccanarolab/corex",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/paccanarolab/CoREx",
+      "final": "https://github.com/paccanarolab/CoREx",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 9490,
+    "output_tokens": 891
+  }
+}

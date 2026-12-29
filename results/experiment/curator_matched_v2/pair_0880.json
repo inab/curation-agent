@@ -1,0 +1,89 @@
+{
+  "pair_id": "scvis/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same scvis Python package by Jiarui Ding: record A's bitbucket download points to commit af73849, and record B's GitHub repo (shahcompbio/scvis, by the same author) has \"bug fix\" af73849 as its latest commit, with identical descriptions, license (CC BY 4.0), and dependency sets. The scvis_galaxy recipe is a differently named distribution of the same upstream code.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/shahcompbio/scvis",
+      "finding": "Record B's GitHub repo is authored by Jiarui Ding (Jerry001) and its latest commit is af73849 ('bug fix'), the same commit hash referenced in record A's bitbucket download URL (af73849.tar.gz), tying both records to the identical codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description field",
+      "finding": "Both records describe 'a python package for dimension reduction of high-dimensional biological data, especially single-cell RNA-sequencing (scRNA-seq) data', and both list the same Creative Commons Attribution 4.0 International license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shahcompbio/scvis (README) and bioconda recipe pages",
+      "finding": "The shahcompbio/scvis README describes scvis with the same functionality, dependencies (tensorflow, PyYAML, matplotlib, numpy, pandas) and version 0.1.0 as recorded in both recipes, confirming a single software project across the bitbucket and github distribution channels.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, authors field",
+      "finding": "Record B lists authors Jiarui Ding / Jerry001, matching record A's bitbucket owner jerry00, connecting both records to the same developer.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 25.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/shahcompbio/scvis",
+      "loaded": true,
+      "final": "https://github.com/shahcompbio/scvis",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/scvis/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/scvis/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shahcompbio/scvis",
+      "final": "https://github.com/shahcompbio/scvis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "final": "https://bioconda.github.io/recipes/scvis_galaxy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/scvis/README.html",
+      "final": "https://bioconda.github.io/recipes/scvis/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 9682,
+    "output_tokens": 1097
+  }
+}

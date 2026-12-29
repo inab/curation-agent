@@ -1,0 +1,99 @@
+{
+  "pair_id": "moss/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records identify entirely different software that merely share the name \"moss\": record A is an R package (MOSS) for multi-omics integration via Sparse Value Decomposition distributed on CRAN under GPL-2.0, while record B is a C++ multi-sample somatic SNV caller from the El-Kebir group distributed via Bioconda/GitHub under MIT/BSD licenses.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools): description and license",
+      "finding": "MOSS is an R package for multi-omic integration and feature selection with Sparse Value Decomposition, GPL-2.0, hosted on CRAN",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A: author field",
+      "finding": "Record A's author is Agustin Gonzalez-Reymundez, with no relation to record B's authors",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/moss/README.html",
+      "finding": "Bioconda recipe 'moss' is a multi-sample somatic SNV caller with homepage elkebir-group/Moss, MIT licensed, versions 0.1.x — matching record B exactly",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (bioconda_recipes, github)",
+      "finding": "Record B is a somatic SNV caller built with C++ (CMakeLists.txt) by Chuanyi Zhang and Mohammed El-Kebir, distributed via Bioconda, MIT/BSD licensed",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The CRAN page for MOSS is archived (package removed in 2024), but its description in record A and the Bioconda/GitHub contents of record B suffice to distinguish the two projects"
+  ],
+  "seconds": 19.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://cran.r-project.org/package=MOSS",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/MOSS/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/elkebir-group/Moss/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/elkebir-group/Moss/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/elkebir-group/Moss/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/moss/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/moss/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cran.r-project.org/package=MOSS",
+      "final": "https://cran.r-project.org/web/packages/MOSS/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/elkebir-group/Moss/blob/main/README.md",
+      "final": "https://github.com/elkebir-group/Moss/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/moss/README.html",
+      "final": "https://bioconda.github.io/recipes/moss/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 7696,
+    "output_tokens": 770
+  }
+}

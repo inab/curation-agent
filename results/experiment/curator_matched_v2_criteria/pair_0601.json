@@ -1,0 +1,99 @@
+{
+  "pair_id": "msprep/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "The SourceForge MSPrep project (record A) and the Bioconductor/GitHub MSPrep (record B) share the same name, the same R-package purpose (summarization of replicates, filtering, imputation, normalization of metabolomics data), the same institutional lineage (Grant Hughes at UCDenver, credited as an author of the Bioconductor package), and the same Bioinformatics publication — the project was moved from SourceForge hosting to GitHub/Bioconductor.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/msprep/",
+      "finding": "SourceForge project 'MSPrep — MS Prep R Package' by granthughes441 (Grant Hughes), described as an R package for post processing of metabolomic data (summarization of replicates, filtering, imputation, normalization), last updated 2014.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/MSPrep.html",
+      "finding": "Bioconductor MSPrep package lists Grant Hughes as an author alongside Max McGrath, Katerina Kechris et al., with the same metabolomics pre-processing purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/KechrisLab/MSPrep",
+      "finding": "GitHub README describes MSPrep as the pre-analytic pipeline for mass spectrometry metabolomics data, notes the original manuscript was published in Bioinformatics and the package is hosted by Bioconductor — the same tool name, purpose and author lineage as the SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A description ('post processing of metabolomic data, summarization of replicates, filtering, imputation, normalization') matches record B's Bioconductor description almost verbatim, and both records carry the label 'MSPrep'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit statement on the SourceForge or Bioconductor/GitHub pages linking the SourceForge project to the Bioconductor package; identity is inferred from shared name, purpose, author (Grant Hughes) and institution rather than an explicit redirect or migration note.",
+    "The Bioconductor/GitHub version is a substantially rewritten codebase compared with the 2014 SourceForge release; if treated as an independent reimplementation it could be argued under criterion 6, but the shared name, retained original authors and continued publication lineage support the same-software interpretation."
+  ],
+  "criterion": 2,
+  "seconds": 41.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sourceforge.net/projects/msprep/",
+      "loaded": true,
+      "final": "http://sourceforge.net/projects/msprep/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/projects/msprep/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/msprep/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/KechrisLab/MSPrep",
+      "loaded": true,
+      "final": "https://github.com/KechrisLab/MSPrep",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/MSPrep.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/MSPrep.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sourceforge.net/projects/msprep/",
+      "final": "http://sourceforge.net/projects/msprep/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/KechrisLab/MSPrep",
+      "final": "https://github.com/KechrisLab/MSPrep",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/MSPrep.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/MSPrep.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 21289,
+    "output_tokens": 2032
+  }
+}

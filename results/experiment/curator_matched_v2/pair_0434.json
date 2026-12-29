@@ -1,0 +1,77 @@
+{
+  "pair_id": "ica/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"ica\" / Insilicos Cloud Army, a distributed-computing platform for Amazon cloud by maintainers howbert, pcbrefugee and spacepod, while record B is DeconICA/BIODICA, a suite of Independent Component Analysis tools for cancer omics data by Urszula Czerwinska and colleagues; they share only the short name \"ica\" and otherwise have no overlap of code, authors, repositories, or websites.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ica.sourceforge.io/",
+      "finding": "Record A's project is 'Insilicos Cloud Army': a platform for parallel computation in the Amazon cloud, home to MR-Tandem, with maintainers howbert, pcbrefugee, spacepod, Apache license.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UrszulaCzerwinska/DeconICA",
+      "finding": "Record B's core repository is DeconICA, an R/MATLAB package for immune-related signal identification in transcriptome data by Urszula Czerwinska, GPL-2.0, hosted at urszulaczerwinska.github.io — no connection to Insilicos Cloud Army or SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/Repository fields",
+      "finding": "A's only web presence is the SourceForge project ica (ica.sourceforge.io), not referenced anywhere in B's GitHub/bio.tools metadata.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No page explicitly states the two projects are distinct; the difference is inferred from entirely disjoint repositories, authors, licenses, and functionality."
+  ],
+  "seconds": 16.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ica.sourceforge.io/",
+      "loaded": true,
+      "final": "https://ica.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://ica.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ica/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/UrszulaCzerwinska/DeconICA",
+      "loaded": true,
+      "final": "https://github.com/UrszulaCzerwinska/DeconICA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ica.sourceforge.io/",
+      "final": "https://ica.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/UrszulaCzerwinska/DeconICA",
+      "final": "https://github.com/UrszulaCzerwinska/DeconICA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11520,
+    "output_tokens": 635
+  }
+}

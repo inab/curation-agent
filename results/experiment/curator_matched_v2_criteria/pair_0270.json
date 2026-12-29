@@ -1,0 +1,67 @@
+{
+  "pair_id": "eggnogmapper/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools eggnog-mapper) and record B both describe the eggNOG-mapper functional-annotation tool: A's documentation/wiki link points to jhcepas/eggnog-mapper, the original repository of Jaime Huerta-Cepas, whose tool is now hosted under the eggnogdb GitHub organisation referenced by B; the descriptions match almost verbatim (\"fast functional annotation of novel sequences\" via orthologous groups from the eggNOG database). Version differences (1 vs 2.x) are irrelevant.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records describe functional annotation of novel sequences using precomputed orthologous groups from the eggNOG database.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Documentation field",
+      "finding": "A links to the wiki of github.com/jhcepas/eggnog-mapper, the original repository by Jaime Huerta-Cepas.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/eggnogdb/eggnog-mapper",
+      "finding": "The eggnogdb/eggnog-mapper README confirms it is eggNOG-mapper, with Jaime Huerta-Cepas (jhcepas) as a main contributor and the same purpose ('Fast genome-wide functional annotation through orthology assignment').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/eggnogdb/eggnog-mapper",
+      "finding": "The repository retains a v2 branch and history going back to v1, showing a single continuous codebase across versions 1.x, 2.x and 3.x.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/eggnogdb/eggnog-mapper",
+      "loaded": true,
+      "final": "https://github.com/eggnogdb/eggnog-mapper",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/eggnogdb/eggnog-mapper",
+      "final": "https://github.com/eggnogdb/eggnog-mapper",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/jhcepas/eggnog-mapper",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13067,
+    "output_tokens": 726
+  }
+}

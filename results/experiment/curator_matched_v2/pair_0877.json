@@ -1,0 +1,77 @@
+{
+  "pair_id": "screpertoire/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify scRepertoire, the R toolkit for single-cell immune receptor profiling. Record A's repository (github.com/ncborcherding/scRepertoire) is explicitly a fork of BorchLab/scRepertoire, carries the same README, package name, functionality (single-cell immune profiling with 10x/AIRR/MiXCR formats), and identical citations, directly connecting it to record B's repositories and Bioconductor distribution.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ncborcherding/scRepertoire",
+      "finding": "The repository linked in record A is a public fork 'forked from BorchLab/scRepertoire', with the same README describing scRepertoire as a toolkit for single-cell immune profiling, same installation instructions pointing to BorchLab/scRepertoire and Bioconductor, and the same citations as record B's sources.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BorchLab/scRepertoire",
+      "finding": "The BorchLab repository is the upstream of record A's repo and hosts the same software distributed via Bioconductor and Bioconda as described in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both describe an R-based toolkit for single-cell immune receptor/profiling analysis; A cites the Version-1 F1000Research paper by Borcherding et al., which also appears in B's repository README citation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Record share Nicholas Borcherding (ncborcherding@ / theHumanBorch / Nick Borcherding with ncborch@gmail.com), the lead author and maintainer of both the fork and upstream repos.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or Bioconductor link, but this does not affect identity given the direct fork relationship and matching documentation."
+  ],
+  "seconds": 17.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ncborcherding/scRepertoire",
+      "loaded": true,
+      "final": "https://github.com/ncborcherding/scRepertoire",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BorchLab/scRepertoire",
+      "loaded": true,
+      "final": "https://github.com/BorchLab/scRepertoire",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ncborcherding/scRepertoire",
+      "final": "https://github.com/ncborcherding/scRepertoire",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BorchLab/scRepertoire",
+      "final": "https://github.com/BorchLab/scRepertoire",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13754,
+    "output_tokens": 699
+  }
+}

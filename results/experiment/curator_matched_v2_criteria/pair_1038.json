@@ -1,0 +1,84 @@
+{
+  "pair_id": "translig/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records are named \"translig\" (TransLiG) and link to the same SourceForge project (\"Transcriptome Assembly\", by juntaosdu), whose file tree contains a TransLiG folder with version 1.3 (TransLiG_1.3.tar.gz), matching B's download link and version. The descriptions differ only in wording, which is weak evidence.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A / B web fields",
+      "finding": "Both records point to the same SourceForge project 'transcriptomeassembly' (A: .../files/, B: .../ and its download TransLiG_1.3.tar.gz)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "finding": "The project's file list includes a 'TransLiG' folder containing TransLiG version 1.3, consistent with both records' name 'translig' and B's download URL and version 1.3",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A label / B labels",
+      "finding": "A's label 'TransLiG' matches the tool name and B's bin-packing description matches this suite's assembly approach; only wording and license metadata (Unlicense vs GPL3) differ, which is weak evidence",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Descriptions and licenses differ between the two records (A: 'line graph iteration', Unlicense; B: 'bin-packing', GPL3), but the shared project links and matching name/version support identity; no dedicated TransLiG homepage or paper was opened."
+  ],
+  "criterion": 2,
+  "seconds": 25.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "final": "https://sourceforge.net/projects/transcriptomeassembly/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 13444,
+    "output_tokens": 1294
+  }
+}

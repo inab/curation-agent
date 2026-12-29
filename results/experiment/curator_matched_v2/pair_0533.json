@@ -1,0 +1,77 @@
+{
+  "pair_id": "meat/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies mEAT, a PAR-CLIP microRNA enrichment analysis executable from the Ohler lab, while record B identifies MEAT, a Bioconductor R package by Sarah Voisin for estimating epigenetic age in skeletal muscle — two entirely different software tools that share only a similar lowercase name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes \"microRNA Enrichment Analysis Tool\" for PAR-CLIP deep sequencing motif/enrichment analysis (Ohler lab).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "finding": "The A website confirms A's tool is mEAT v1.0, a Linux executable for microRNA enrichment analysis of Argonaute PAR-CLIP data, distributed with PARalyzer/cERMIT by Uwe Ohler.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes MEAT as estimating epigenetic age in skeletal muscle from Illumina DNA methylation data, a Bioconductor R package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sarah-voisin/MEAT",
+      "finding": "The B repository confirms MEAT is the \"Muscle Epigenetic Age Test\" R package installed via Bioconductor, maintained by Sarah Voisin et al. — unrelated to PAR-CLIP/microRNA enrichment analysis.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools entry lists no authors or version, but its website unambiguously identifies the tool as mEAT, distinct from B's MEAT."
+  ],
+  "seconds": 14.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "loaded": true,
+      "final": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sarah-voisin/MEAT",
+      "loaded": true,
+      "final": "https://github.com/sarah-voisin/MEAT",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "final": "https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sarah-voisin/MEAT",
+      "final": "https://github.com/sarah-voisin/MEAT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10115,
+    "output_tokens": 537
+  }
+}

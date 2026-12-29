@@ -1,0 +1,83 @@
+{
+  "pair_id": "phewas/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website, phewascatalog.org, describes the PheWAS method (same description text as record A) and lists the PheWAS R package as its downloadable software (\"Download PheWAS Software → PheWAS R package\"), which is record B's GitHub project. Both records come from the same Vanderbilt group and carry the PheWAS label.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://phewascatalog.org/",
+      "finding": "The site contains record A's exact description text ('analyze many phenotypes compared to a single genetic variant... BioVU') and links the PheWAS R package as 'PheWAS Software: this package contains methods for performing PheWAS'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Record A's contact is josh.denny@vanderbilt.edu; record B's authors (Leena Choi, Robert Carroll, etc.) are vanderbilt.edu-affiliated, consistent with the same Vanderbilt PheWAS group.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository https://github.com/PheWAS/PheWAS",
+      "finding": "GitHub README: 'The PheWAS R package is designed to provide an accessible interface to the phenome wide association study', matching record A's described purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Labels",
+      "finding": "Both records carry the label 'PheWAS'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository, and the vumc.org blog page linking the R package release could not be opened (not a displayed link)."
+  ],
+  "criterion": 2,
+  "seconds": 27.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://phewascatalog.org/",
+      "loaded": true,
+      "final": "https://phewascatalog.org/phewas/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "final": "https://github.com/PheWAS/PheWAS/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://phewascatalog.org/",
+      "final": "https://phewascatalog.org/phewas/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://www.vumc.org/cpm/center-precision-medicine-blog/phewas-r-packages",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13710,
+    "output_tokens": 1372
+  }
+}

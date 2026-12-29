@@ -1,0 +1,83 @@
+{
+  "pair_id": "morpholibj/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MorphoLibJ: record A's website (ijpb.github.io/MorphoLibJ) is the GitHub Pages site of the ijpb/MorphoLibJ repository that record B points to, and both share the imagej.net/MorphoLibJ documentation link, matching descriptions and overlapping authors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://ijpb.github.io/MorphoLibJ/",
+      "finding": "The page titled MorphoLibJ ('Collection of mathematical morphology methods and plugins for ImageJ') links to GitHub repository https://github.com/ijpb/MorphoLibJ, which is record B's repository, directly connecting A's website to B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ijpb/MorphoLibJ",
+      "finding": "The repository README describes MorphoLibJ with the same functionality as record A's description (morphological filtering, reconstruction, watershed segmentation, 2D/3D measurements for binary/grey-level images) and lists LGPL-3.0 license, matching record B's license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field; Record B Web/Documentation fields",
+      "finding": "Both records point to http://imagej.net/MorphoLibJ as documentation/general reference.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Authors; Record B Authors; https://github.com/ijpb/MorphoLibJ citation",
+      "finding": "A's author Philippe Andrey and B's author dlegland (David Legland, INRAE) are both co-authors of the MorphoLibJ publication (Legland, Arganda-Carreras, Andrey, Bioinformatics 2016) cited in the repository, consistent with the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ijpb/MorphoLibJ releases",
+      "finding": "The repository's releases include MorphoLibJ_-1.6.x versions matching record B's version list (e.g. MorphoLibJ_-1.6.4, MorphoLibJ_-1.6.5), confirming B's versions are releases of this project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B is a Bioconda distribution package (fiji-morpholibj) of the upstream MorphoLibJ project identified by record A; both describe the same software, with B representing a distribution channel rather than a distinct entity."
+  ],
+  "seconds": 16.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://ijpb.github.io/MorphoLibJ/",
+      "loaded": true,
+      "final": "http://ijpb.github.io/MorphoLibJ/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ijpb/MorphoLibJ",
+      "loaded": true,
+      "final": "https://github.com/ijpb/MorphoLibJ",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ijpb.github.io/MorphoLibJ/",
+      "final": "http://ijpb.github.io/MorphoLibJ/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ijpb/MorphoLibJ",
+      "final": "https://github.com/ijpb/MorphoLibJ",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9102,
+    "output_tokens": 846
+  }
+}

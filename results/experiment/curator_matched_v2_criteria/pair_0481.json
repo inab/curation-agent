@@ -1,0 +1,78 @@
+{
+  "pair_id": "krakenuniq/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A points to hurwitzlab/krakenuniq, a small Python/Shell repo of scripts (\"Stampede KrakenUniq\") for running KrakenUniq on a cluster, whereas record B points to fbreitwieser/krakenuniq, the official KrakenUniq classifier maintained by the Salzberg lab. They have different authors, licenses (MIT vs GPLv3), codebases and purposes (a wrapper/pipeline vs the classifier itself).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/hurwitzlab/krakenuniq",
+      "finding": "Repo is a 17-commit project by kyclark (Ken Youens-Clark) titled 'Stampede KrakenUniq', containing scripts and a singularity container; MIT license; Python/Shell languages; no releases or tags.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hurwitzlab/krakenuniq/blob/master/README.md",
+      "finding": "README consists of only two lines: 'krakenuniq' and 'Stampede KrakenUniq', indicating a wrapper for running KrakenUniq on the Stampede cluster.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository",
+      "finding": "Record B points to https://github.com/fbreitwieser/krakenuniq, the Salzberg-lab KrakenUniq classifier (GPLv3) with 25 Bioconda releases and full documentation (README, MANUAL.md, paper.md).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors/license vs Record B",
+      "finding": "Record A: Bonnie L. Hurwitz, MIT license; Record B: Aleksey Zimin, Fredrik Boulund, Steven Salzberg, GPLv3 — no overlap in authors or license.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A is a bio.tools entry named 'krakenuniq' whose description resembles KrakenUniq's purpose; the biotools entry may simply be mis-mapped to the hurwitz lab wrapper repo, but as given its repository is a separate project."
+  ],
+  "criterion": 1,
+  "seconds": 26.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hurwitzlab/krakenuniq",
+      "loaded": true,
+      "final": "https://github.com/hurwitzlab/krakenuniq",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/hurwitzlab/krakenuniq/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/hurwitzlab/krakenuniq/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hurwitzlab/krakenuniq",
+      "final": "https://github.com/hurwitzlab/krakenuniq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/hurwitzlab/krakenuniq/blob/master/README.md",
+      "final": "https://github.com/hurwitzlab/krakenuniq/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 13035,
+    "output_tokens": 1475
+  }
+}

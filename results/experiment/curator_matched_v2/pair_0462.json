@@ -1,0 +1,81 @@
+{
+  "pair_id": "jamg/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge project jamg (Just Annotate My Genome), maintained by Alexie Papanicolaou (alpapan). Record B points to the GitHub repo genomecuration/JAMg, whose README states its full documentation comes from http://jamg.sourceforge.net and whose sole contributor is the same author (alpapan, Alexie Papanicolaou, alexie@butterflybase.org). The shared author, documentation links, and matching functional descriptions directly connect both records to the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/jamg",
+      "finding": "The SourceForge project jamg 'Just_Annotate_My_Genome' is 'Comprehensively annotate your non-model species genome', maintained by alpapan (Alexie Papanicolaou); its summary matches A's description (exonerate output, Augustus/SNAP/geneid inputs).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/genomecuration/JAMg",
+      "finding": "The GitHub README for JAMg says 'Full documentation and tutorials are available from http://jamg.sourceforge.net' and lists bug-report contact Alexie Papanicolaou, alexie@butterflybase.org — the same author and site as record A's project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B lists documentation at jamg.sourceforge.net (procedure.html, tutorial.html) and author Alexie Papanicolaou, tying the bio.tools record to the same sourceforge-hosted project as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/jamg",
+      "finding": "The SourceForge project's description ('Comprehensively annotate your non-model species genome') matches record B's description ('features annotation for all the species that are not models species').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/genomecuration/JAMg",
+      "loaded": true,
+      "final": "https://github.com/genomecuration/JAMg",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/jamg",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/jamg",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/jamg",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/jamg/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/genomecuration/JAMg",
+      "final": "https://github.com/genomecuration/JAMg",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/jamg",
+      "final": "https://sourceforge.net/projects/jamg",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 13270,
+    "output_tokens": 743
+  }
+}

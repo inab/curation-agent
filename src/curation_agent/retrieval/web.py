@@ -459,6 +459,7 @@ async def fetch_url(url: str) -> FetchResult:
             namespace="fetch_url",
             request={
                 "url": url,
+                "adapters": [adapter.__name__ for adapter in ADAPTERS],
                 "browser_fallback": (
                     os.getenv(
                         "ENABLE_BROWSER_FALLBACK",

@@ -1,0 +1,75 @@
+{
+  "pair_id": "rnaz/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RNAz, the noncoding/structural RNA prediction tool from the University of Vienna's Theoretical Biochemistry Group (TBI). Record A's website (rna.tbi.univie.ac.at) and description match the same TBI-hosted RNAz described by the GitHub repository in record B, whose README documents identical functionality (detecting thermodynamically stable, structurally conserved RNA secondary structures in alignments) and cites the same TBI homepage.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ViennaRNA/RNAz",
+      "finding": "The ViennaRNA/RNAz repository README describes RNAz detecting stable and conserved RNA secondary structures in multiple sequence alignments, matching record A's description; it lists www.tbi.univie.ac.at/software/RNAz/ as its homepage and cites the TBI authors, confirming the connection to the TBI-hosted RNAz in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.tbi.univie.ac.at/software/RNAz/",
+      "finding": "The TBI software page for RNAz describes it as detecting functional RNA secondary structures in multiple sequence alignments based on thermodynamic stability and structural conservation — the same description as record A, tying A's biotools entry to the TBI RNAz project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field (rna.tbi.univie.ac.at/cgi-bin/RNAz/RNAz.cgi)",
+      "finding": "Record A points to the RNAz web server at tbi.univie.ac.at, the same institute/domain as record B's links (tbi.univie.ac.at/software/RNAz, ViennaRNA GitHub).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name field",
+      "finding": "Both records use the name 'rnaz'/'RNAz' with matching scope (functional RNA secondary structure detection in multiple sequence alignments).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ViennaRNA/RNAz",
+      "loaded": true,
+      "final": "https://github.com/ViennaRNA/RNAz",
+      "status": 200
+    },
+    {
+      "requested": "http://www.tbi.univie.ac.at/software/RNAz/",
+      "loaded": true,
+      "final": "https://www.tbi.univie.ac.at/software/RNAz/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ViennaRNA/RNAz",
+      "final": "https://github.com/ViennaRNA/RNAz",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.tbi.univie.ac.at/software/RNAz/",
+      "final": "https://www.tbi.univie.ac.at/software/RNAz/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10885,
+    "output_tokens": 716
+  }
+}

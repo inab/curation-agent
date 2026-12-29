@@ -1,0 +1,86 @@
+{
+  "pair_id": "suppa/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SUPPA, the alternative-splicing PSI tool; record A's documentation link points to the same comprna/SUPPA GitHub repository that is the repository in record B, and the GitHub README presents the tool as a continuation of the same SUPPA project (citing both the 2015 SUPPA and 2018 SUPPA2 papers). The Bitbucket page for record A no longer resolves, consistent with the project having moved to GitHub.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field",
+      "finding": "Record A lists https://github.com/comprna/SUPPA as its documentation, the same repository given in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/comprna/SUPPA (README)",
+      "finding": "The README describes SUPPA as a splicing-analysis tool generating AS events and PSI values, matching both records' descriptions, and cites both the SUPPA (2015) and SUPPA2 (2018) publications, showing one continuous project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "finding": "The Bitbucket page for record A is unavailable, consistent with the repository having moved to GitHub rather than being a distinct project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description (generating AS events and PSI from transcript abundances) matches the functionality of the comprna/SUPPA GitHub repository in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bitbucket repository could not be opened to directly confirm it redirects to the GitHub repository."
+  ],
+  "criterion": 2,
+  "seconds": 21.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "loaded": true,
+      "final": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "status": 410
+    },
+    {
+      "requested": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/comprna/SUPPA",
+      "loaded": true,
+      "final": "https://github.com/comprna/SUPPA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "final": "https://bitbucket.org/regulatorygenomicsupf/suppa/",
+      "status": 410,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_410",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/comprna/SUPPA",
+      "final": "https://github.com/comprna/SUPPA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16081,
+    "output_tokens": 867
+  }
+}

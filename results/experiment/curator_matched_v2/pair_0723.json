@@ -1,0 +1,63 @@
+{
+  "pair_id": "planttribeskaksanalysis/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the KaKsAnalysis pipeline from the dePamphilis/PlantTribes project: A is the bioconda recipe for the module, and B is the Galaxy toolshed wrapper of the same tool, matching on name (plant_tribes_kaks_analysis), aligned version (1.0.4 vs 1.0.4.0), and the KaKsAnalysis functionality described verbatim in the PlantTribes README (\"estimates paralogous/orthologous pairwise synonymous/non-synonymous substitution rates\").",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/repository fields",
+      "finding": "A is the bioconda recipe 'plant_tribes_kaks_analysis' pointing to the dePamphilis/PlantTribes repository, version 1.0.4.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description field",
+      "finding": "B's description—'Estimates paralogous and orthologous pairwise synonymous (Ks) and non-synonymous (Ka) substitution rates'—matches the upstream KaKsAnalysis pipeline functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes (README)",
+      "finding": "The PlantTribes README describes the KaKsAnalysis pipeline and states it 'estimates paralogous/orthologous pairwise synonymous/non-synonymous substitution rates,' connecting both records to the same upstream module; the repo's v1.0.4 tag matches both records' versions (Galaxy's 1.0.4.0 is a toolshed-style version of the same 1.0.4 release).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes (Contributors)",
+      "finding": "Greg Von Kuster, a PlantTribes repository contributor, is a known Galaxy team maintainer, consistent with the toolshed record being a Galaxy wrapper of the same upstream software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a direct repository URL, so the link is inferred from the matching name, description, and version rather than an explicit documented cross-reference."
+  ],
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8694,
+    "output_tokens": 774
+  }
+}

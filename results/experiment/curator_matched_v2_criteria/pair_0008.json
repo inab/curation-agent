@@ -1,0 +1,135 @@
+{
+  "pair_id": "acms/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the \"aCMs\" (Ambivalent Covariance Models) tool hosted on BiBiServ at Bielefeld CeBiTec: record A's Bioconda recipe homepage and record B's bio.tools web both point to BiBiServ (bibiserv.cebitec.uni-bielefeld.de/acms and bibiserv2.cebitec.uni-bielefeld.de/acms), and the BiBiServ page for aCMs carries the exact description text used in the Bioconda recipe plus matching purpose (homology search supporting multiple consensus RNA secondary structures). The Bioconda package is simply a distribution channel for the same BiBiServ-hosted tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bibiserv.cebitec.uni-bielefeld.de/acms (via https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/acms.html)",
+      "finding": "BiBiServ page for 'aCMs' states: 'Ambivalent Covariance Models (aCMs) are our prototypic suggestion to extend CMs with more than one consensus structure.' — identical to record A's description and consistent with record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/acms/README.html",
+      "finding": "Bioconda recipe homepage is https://bibiserv.cebitec.uni-bielefeld.de/acms, the same BiBiServ service that record B (bio.tools) points to via bibiserv2.cebitec.uni-bielefeld.de/acms.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "finding": "BiBiServ RNA tools listing includes 'aCMs - Ambivalent Covariance Models are stochastic homology search tools that support more than one consensus secondary RNA structures', matching record B's description word-for-word and confirming it is the BiBiServ-hosted aCMs tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists no authors, repository or version; the identity rests on the shared BiBiServ hosting and matching descriptions, which is nonetheless strong evidence."
+  ],
+  "criterion": 2,
+  "seconds": 101.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bibiserv2.cebitec.uni-bielefeld.de/acms",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bibiserv2.cebitec.uni-bielefeld.de/acms"
+    },
+    {
+      "requested": "http://bibiserv2.cebitec.uni-bielefeld.de/acms",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bibiserv.cebitec.uni-bielefeld.de/acms",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/acms/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/acms/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "status": 200
+    },
+    {
+      "requested": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "status": 200
+    },
+    {
+      "requested": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/acms.html",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/acms.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bibiserv2.cebitec.uni-bielefeld.de/acms",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bibiserv2.cebitec.uni-bielefeld.de/acms",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bibiserv.cebitec.uni-bielefeld.de/acms",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/acms/README.html",
+      "final": "https://bioconda.github.io/recipes/acms/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/tools.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/rna.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/acms.html",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/acms.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 33688,
+    "output_tokens": 1222
+  }
+}

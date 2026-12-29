@@ -1,0 +1,65 @@
+{
+  "pair_id": "starfish/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes Starfish, a CMU algorithm for finding rigid components in 3D via the pebble game (author carlk@cs.cmu.edu), while record B is the SpaceTx Starfish pipeline for image-based transcriptomics with a completely different author community and repository (github.com/spacetx/starfish). Despite the shared name, the tools' purposes, authors, and hosting are entirely unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web URL",
+      "finding": "A is a pebble-game algorithm for guaranteed rigid components in 3D, hosted at www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B is a standardized analysis pipeline for image-based transcriptomics, developed by many spacetx contributors on GitHub",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web link",
+      "finding": "B's documentation is at spacetx-starfish.readthedocs.io, with repository github.com/spacetx/starfish, unrelated to CMU or the pebble game",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The CMU Starfish homepage (record A's web link) could not be opened, so A's metadata could not be corroborated against the live site."
+  ],
+  "criterion": 1,
+  "seconds": 8.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at http://www.cs.cmu.edu/~ckingsf/software/starfish/"
+    },
+    {
+      "requested": "http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_EMPTY_RESPONSE at http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5738,
+    "output_tokens": 509
+  }
+}

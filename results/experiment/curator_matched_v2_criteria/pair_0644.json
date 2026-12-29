@@ -1,0 +1,59 @@
+{
+  "pair_id": "oncotator/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to Oncotator, the Broad Institute's cancer variant annotation tool. The GitHub repository (record B) explicitly links to the same Broad web interface described in record A (\"If you wish to use the web interface: http://www.broadinstitute.org/oncotator\"), and the descriptions match (\"web application to annotate point mutations and indels... relevant to cancer\" vs \"tool for annotating human genomic point mutations and indels with data relevant to cancer researchers\").",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/broadinstitute/oncotator (README.rst)",
+      "finding": "The README describes this as the standalone version of Oncotator and links to the web interface at http://www.broadinstitute.org/oncotator, which is record A's Web URL.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description and B.Description",
+      "finding": "Both describe Oncotator as annotating point mutations/indels with cancer-relevant functional data.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "broadinstitute GitHub organization",
+      "finding": "The GitHub repo is hosted under the Broad Institute organization (broadinstitute/oncotator), and its README points to the Broad Institute Cancer Genome Analysis Oncotator pages, matching record A's affiliation.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's original Broad Institute web links are now dead, so the connection relies on the GitHub README's cross-references.",
+    "Record A lists no version or authors, so no direct author overlap can be shown."
+  ],
+  "criterion": 2,
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/broadinstitute/oncotator",
+      "loaded": true,
+      "final": "https://github.com/broadinstitute/oncotator",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/broadinstitute/oncotator",
+      "final": "https://github.com/broadinstitute/oncotator",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11199,
+    "output_tokens": 562
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "andi/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a SourceForge project for Analytical Data Interchange (ASTM \"ANDI\" standard, mass spectrometry/chromatography data, maintained by Randall K. Julian), while record B is the EvolBioInf/andi program for estimating evolutionary distances between genomes (Haubold, Klötzl et al.). The two share only the name \"andi\" and are otherwise wholly distinct software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://andi.sourceforge.net/",
+      "finding": "A's website describes an open source platform for analytical instrument data interchange based on the ASTM \"ANDI\" standard, supporting mass spectrometry and chromatography; contact Randall K. Julian (indigobio.com), news from 2003.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EvolBioInf/andi",
+      "finding": "B's repository is the andi program for estimating evolutionary distances between closely related genomes, GPLv3, written in C, by Fabian Klötzl, Bernhard Haubold et al. of the Max Planck Institute for Evolutionary Biology.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, sourceforge repo, description)",
+      "finding": "A's only shared attribute with B is the name 'andi'; its description, repository, authors, and domain (analytical chemistry data standards) have no overlap with B's bioinformatics tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://andi.sourceforge.net/",
+      "loaded": true,
+      "final": "http://andi.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://andi.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://andi.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/EvolBioInf/andi",
+      "loaded": true,
+      "final": "https://github.com/EvolBioInf/andi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://andi.sourceforge.net/",
+      "final": "http://andi.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/EvolBioInf/andi",
+      "final": "https://github.com/EvolBioInf/andi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9182,
+    "output_tokens": 530
+  }
+}

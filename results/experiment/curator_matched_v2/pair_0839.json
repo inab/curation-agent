@@ -1,0 +1,132 @@
+{
+  "pair_id": "rnaspace/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge project page (record A's repository) explicitly identifies rnaspace.org as the public web site of the same RNAspace project, and the project's maintainer list includes mjcros, matching record B's author contact (Marie-Josee.Cros@inra.fr). Both records also describe the same integrated ncRNA annotation platform.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://rnaspace.sourceforge.net/",
+      "finding": "The RNAspace project homepage (linked from record A's sourceforge repository) states 'A public web site http://rnaspace.org has been created', directly tying record A's project to record B's web URL; it also describes an integrated environment for ncRNA prediction, annotation and analysis matching both descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rnaspace",
+      "finding": "The SourceForge project is 'Brought to you by: cgaspin, gautheret, jeromemariette, mjcros...' — mjcros corresponds to Marie-Josée Cros, whose INRA email is record B's listed author contact; the sourceforge summary 'A collaborative platform for non-protein-coding RNA annotation' matches record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://rnaspace.sourceforge.net/",
+      "finding": "The partners section lists Marie-Josée Cros (INRA Toulouse) among the developers, corroborating record B's author attribution to the same team.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.rnaspace.org/",
+      "finding": "Record B's website and documentation URL are currently unavailable, preventing direct confirmation from the B-side web resources.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The rnaspace.org website (record B's web and documentation URLs) is inaccessible, so B's side could not be verified directly.",
+    "Record B's version is 'None' and its author field is only an email address, offering limited independent corroboration."
+  ],
+  "seconds": 40.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://rnaspace.sourceforge.net/",
+      "loaded": true,
+      "final": "http://rnaspace.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://rnaspace.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://rnaspace.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.rnaspace.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.rnaspace.org/"
+    },
+    {
+      "requested": "http://www.rnaspace.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaspace",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rnaspace",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rnaspace",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rnaspace/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.rnaspace.org/help/#help1",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.rnaspace.org/help/#help1"
+    },
+    {
+      "requested": "http://www.rnaspace.org/help/#help1",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://rnaspace.sourceforge.net/",
+      "final": "http://rnaspace.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.rnaspace.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.rnaspace.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/rnaspace",
+      "final": "https://sourceforge.net/projects/rnaspace",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.rnaspace.org/help/#help1",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.rnaspace.org/help/#help1",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 8937,
+    "output_tokens": 761
+  }
+}

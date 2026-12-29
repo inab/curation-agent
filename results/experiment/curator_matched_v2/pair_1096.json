@@ -1,0 +1,77 @@
+{
+  "pair_id": "virhunter/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is the Galaxy toolshed distribution of the same VirHunter software described by record A: the Galaxy tool page shows \"virhunter\" version 1.0.0+galaxy3 (exactly matching B's version), with the same name, description, and publication, and it cross-links to bio.tools:virhunter (record A's source). The upstream GitHub repo (linked from record A) contains a virhunter_galaxy folder and references the Galaxy tool — confirming the two records are the same software, one being the Galaxy wrapper distribution of VirHunter 1.0.0.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/iuc/virhunter/virhunter/1.0.0+galaxy1",
+      "finding": "The Galaxy toolshed tool 'virhunter' (repo iuc/virhunter) displays Galaxy Version 1.0.0+galaxy3 — identical to record B's version 1.0.0+galaxy3.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/iuc/virhunter/virhunter/1.0.0+galaxy1",
+      "finding": "The Galaxy tool page lists external links to bio.tools:virhunter and OpenEBench, and cites the VirHunter publication (Sukhorukov et al. 2022, Frontiers in Bioinformatics) — the same publication and bio.tools identity as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbib/virhunter",
+      "finding": "The GitHub repository (record A's Web link) contains a virhunter_galaxy folder with modified scripts for the Galaxy version of virhunter, and its README states VirHunter was uploaded to Galaxy Europe, linking to the toolshed repo iuc/virhunter.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. Galaxy tool help",
+      "finding": "Descriptions match across records and the Galaxy tool page: 'VirHunter is a tool that uses deep learning to identify viruses... classifies previously assembled contigs into virus, host and bacteria classes.'",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's Documentation field is empty, so the connection relies on the toolshed versioning convention (1.0.0+galaxy3 = VirHunter 1.0.0 with Galaxy wrapper revision 3) rather than a direct repository link in B's metadata."
+  ],
+  "seconds": 126.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cbib/virhunter",
+      "loaded": true,
+      "final": "https://github.com/cbib/virhunter",
+      "status": 200
+    },
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/iuc/virhunter/virhunter/1.0.0+galaxy1",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fvirhunter%2Fvirhunter%2F1.0.0%20galaxy1",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cbib/virhunter",
+      "final": "https://github.com/cbib/virhunter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/iuc/virhunter/virhunter/1.0.0+galaxy1",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fvirhunter%2Fvirhunter%2F1.0.0%20galaxy1",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 15317,
+    "output_tokens": 1302
+  }
+}

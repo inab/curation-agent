@@ -1,0 +1,57 @@
+{
+  "pair_id": "supervisedlearning/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the GenePlexus repository (krishnanlab/GenePlexus) for network-based gene classification, confirmed by its web link, description and the retrieved GitHub page. Record B is a Galaxy toolshed \"supervised_learning\" (v1.2.1) that runs supervised classification on OTU predictors with mapping-file class labels — a different tool with different functionality, domain, and distribution; they share only the generic name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/krishnanlab/GenePlexus",
+      "finding": "GenePlexus is a repository with code/data for the paper \"Supervised-learning is an accurate method for network-based gene classification\" by the Krishnan Lab (Liu, Mancuso, Yannakopoulos, Johnson, Krishnan), focusing on comparing supervised learning vs. label propagation for network-based gene classification.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (name, description, web link)",
+      "finding": "Record A explicitly links to https://github.com/krishnanlab/GenePlexus and describes network-based gene classification, tying it to the GenePlexus repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (name, description, version)",
+      "finding": "Record B is a Galaxy toolshed tool named supervised_learning (v1.2.1) that runs supervised classification using OTUs as predictors and mapping file categories as class labels — functionality related to microbiome/OTU data, not molecular-network gene classification, with no link to GenePlexus or its authors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a repository URL or author information, so its provenance is inferred only from its description and Galaxy toolshed source; however, its distinct function (OTU-based classification vs. network-based gene classification) is sufficient to distinguish it from record A's software."
+  ],
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/krishnanlab/GenePlexus",
+      "loaded": true,
+      "final": "https://github.com/krishnanlab/GenePlexus",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/krishnanlab/GenePlexus",
+      "final": "https://github.com/krishnanlab/GenePlexus",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8418,
+    "output_tokens": 631
+  }
+}

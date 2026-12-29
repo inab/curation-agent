@@ -1,0 +1,98 @@
+{
+  "pair_id": "statalign/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe StatAlign, and the distinctive details corroborate: the GitHub repository named in B (github.com/statalign/statalign) hosts a project whose README matches both records' descriptions (Bayesian MCMC co-estimation of alignments, trees and evolutionary parameters, TKF92 model, plugin system, GPL-3.0), and the SourceForge project named in A (sourceforge.net/projects/statalign) is maintained by \"novadam\" — corresponding to B's listed author Adam Novak and the GitHub contributor @novadam. A and B are alternative distribution/record channels for the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/statalign/statalign",
+      "finding": "GitHub README describes StatAlign as an extendable Bayesian MCMC package for protein/DNA/RNA with TKF92 indel model, plugin management system, GPL-3.0 license — matching both records' descriptions; homepage is http://statalign.github.io (B's web link).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/statalign",
+      "finding": "SourceForge project StatAlign carries the exact description text of record A and lists maintainer 'novadam', matching record B's author Adam Novak (novak@stats.ox.ac.uk) and GitHub contributor @novadam.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B descriptions",
+      "finding": "Both descriptions describe the same functionality nearly verbatim (Bayesian co-estimation of alignments, phylogenies and evolutionary parameters via MCMC), and both reference the statalign.github.io/statalign web presence.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The legacy web page http://statalign.github.com/statalign/ from record A could not be loaded (page content unavailable), but its identity is corroborated indirectly via the SourceForge and GitHub pages."
+  ],
+  "seconds": 17.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/statalign/statalign",
+      "loaded": true,
+      "final": "https://github.com/statalign/statalign",
+      "status": 200
+    },
+    {
+      "requested": "http://statalign.github.com/statalign/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://statalign.github.com/statalign/"
+    },
+    {
+      "requested": "http://statalign.github.com/statalign/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/statalign",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/statalign",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/statalign",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/statalign/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/statalign/statalign",
+      "final": "https://github.com/statalign/statalign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://statalign.github.com/statalign/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://statalign.github.com/statalign/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/statalign",
+      "final": "https://sourceforge.net/projects/statalign",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14655,
+    "output_tokens": 795
+  }
+}

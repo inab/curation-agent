@@ -1,0 +1,77 @@
+{
+  "pair_id": "htseq/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge page explicitly states HTSeq moved to GitHub (simon-anders/htseq) and is the Python package for \"analysing high-throughput sequencing data with Python\" by Simon Anders; record B's repo (htseq/htseq, PyPI HTSeq) is the same HTSeq package whose README credits Simon Anders (2010–2015) as original author alongside the newer maintainer team, confirming continuity of the same project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/htseq",
+      "finding": "Record A's SourceForge page describes HTSeq, 'Analysing high-throughput sequencing data with Python', maintained by sanders_muc (Simon Anders), and states the project moved to github.com/simon-anders/htseq.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/htseq/htseq/blob/main/README.md",
+      "finding": "Record B's README describes the same Python library for high-throughput sequencing analysis and lists authors including '2010-2015: Simon Anders (simon-anders), Wolfgang Huber', tying the htseq/htseq repo (and PyPI HTSeq 2.0) to the original HTSeq project that record A points to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and Record B description",
+      "finding": "Both records use the name htseq/HTSeq and describe a Python library for analysis of high-throughput sequencing data; license GPLv3 in both.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The direct link between the archived SourceForge project and the htseq/htseq organization repo is inferred via the shared authorship (Simon Anders) and package identity rather than an explicit migration statement."
+  ],
+  "seconds": 18.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/htseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/htseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/htseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/htseq/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/htseq/htseq/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/htseq/htseq/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/htseq",
+      "final": "https://sourceforge.net/projects/htseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/htseq/htseq/blob/main/README.md",
+      "final": "https://github.com/htseq/htseq/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8924,
+    "output_tokens": 880
+  }
+}

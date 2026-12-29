@@ -1,0 +1,78 @@
+{
+  "pair_id": "pairtools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's readthedocs documentation is copyright \"Open2C\" and describes exactly the pairtools command-line framework hosted at github.com/open2c/pairtools in record B, with overlapping authors (Flyamer, Galitsyna, Goloborodko) and matching purpose (Hi-C pair processing).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pairtools.readthedocs.io/",
+      "finding": "The readthedocs page is copyright '2017-2021, Open2C' and describes pairtools, a command-line framework for processing Hi-C pairs — matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Both records list Ilya Flyamer, Aleksandra (A.) Galitsyna and Anton Goloborodko as authors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pairtools.readthedocs.io/en/latest/installation.html",
+      "finding": "The pairtools documentation's installation page includes 'Install using conda', consistent with the Bioconda recipe in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pairtools.readthedocs.io/",
+      "loaded": true,
+      "final": "https://pairtools.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pairtools.readthedocs.io/",
+      "final": "https://pairtools.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "final": "https://github.com/open2c/pairtools/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7693,
+    "output_tokens": 460
+  }
+}

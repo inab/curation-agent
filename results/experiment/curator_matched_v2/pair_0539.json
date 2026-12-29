@@ -1,0 +1,77 @@
+{
+  "pair_id": "mercat/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to zaandahl/mercat, an R package for molecular epidemiology visualization of Mycobacterium tuberculosis data, while record B points to pnnl/mercat, a Python/Bioconda k-mer counting and diversity estimation tool from Pacific Northwest National Laboratory. Distinct repositories, languages, licenses, and functionality establish these as different software entities that happen to share the name \"mercat\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/zaandahl/mercat",
+      "finding": "MERCAT is an R package (LGPL) for analyzing molecular epidemiological data, by Zach Aandahl, Mark Tanaka et al. at UNSW, with Shiny visualizations and SMEF format",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mercat/README.html",
+      "finding": "Bioconda's mercat is 'a versatile counter and diversity estimator' from GitHub repo pnnl/mercat, BSD licensed, with Python dependencies (dask, scikit-bio, plotly, trimmomatic)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Web' field",
+      "finding": "Record A's URL is github.com/zaandahl/mercat, distinct from record B's repository github.com/pnnl/mercat",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'License' field",
+      "finding": "Record B is BSD licensed, while record A's underlying repo is LGPL-3.0",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A has no version, author, or publication fields to cross-check; the distinction rests on repository URLs, functionality, and license retrieved from the two project pages"
+  ],
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mercat/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mercat/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/zaandahl/mercat",
+      "loaded": true,
+      "final": "https://github.com/zaandahl/mercat",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mercat/README.html",
+      "final": "https://bioconda.github.io/recipes/mercat/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/zaandahl/mercat",
+      "final": "https://github.com/zaandahl/mercat",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9263,
+    "output_tokens": 603
+  }
+}

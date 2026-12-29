@@ -1,0 +1,85 @@
+{
+  "pair_id": "rappas/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RAPPAS, an alignment-free phylogenetic placement tool by Benjamin Linard, and A's documentation link (https://github.com/blinard-BIOINFO/RAPPAS) is exactly the repository B identifies as the project's source; the retrieved repo confirms identical descriptions, authorship, and version history (v1.22, v1.12 etc., matching B's version list). The version differences (A: 1.2; B: 1.22, v1.12, ...) are mere distribution-channel/version differences and do not distinguish the entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B — Documentation/Repository fields",
+      "finding": "A's documentation link and B's repository both point to https://github.com/blinard-BIOINFO/RAPPAS, directly connecting the two records to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phylo42/RAPPAS (retrieved from blinard-BIOINFO/RAPPAS link)",
+      "finding": "The RAPPAS repository describes 'Rapid Alignment-free Phylogenetic Placement via Ancestral Sequences' by Benjamin Linard under GPL-3.0, matching both A's and B's descriptions, license and author.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phylo42/RAPPAS — releases and stub.sh note",
+      "finding": "The repo's releases (v1.22 latest, plus v1.21 etc.) and its stub.sh used in the bioconda recipe match B's bioconda-sourced version list, and its author blinard-BIOINFO (Benjamin Linard) matches A's author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B — Name field",
+      "finding": "Both records use the name 'rappas'/'RAPPAS' with the same expansion (Rapid Alignment-free Phylogenetic Placement via Ancestral Sequences).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The ATGC-Montpellier project website (record A's Web link) was inaccessible, but this does not affect the verdict since the shared GitHub repository and author details are decisive."
+  ],
+  "seconds": 17.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/blinard-BIOINFO/RAPPAS",
+      "loaded": true,
+      "final": "https://github.com/phylo42/RAPPAS",
+      "status": 200
+    },
+    {
+      "requested": "http://www.atgc-montpellier.fr/RAPPAS/",
+      "loaded": true,
+      "final": "https://www.atgc-montpellier.fr/RAPPAS/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.atgc-montpellier.fr/RAPPAS/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/blinard-BIOINFO/RAPPAS",
+      "final": "https://github.com/phylo42/RAPPAS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.atgc-montpellier.fr/RAPPAS/",
+      "final": "https://www.atgc-montpellier.fr/RAPPAS/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11990,
+    "output_tokens": 714
+  }
+}

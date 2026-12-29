@@ -1,0 +1,80 @@
+{
+  "pair_id": "kanalyze/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records are named \"KAnalyze\" and carry essentially identical descriptions (\"Java toolkit designed to convert DNA and RNA sequences into k-mers\"), consistent with the bio.tools record describing the same SourceForge-hosted KAnalyze project under a former lab homepage link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A web/repository vs B web",
+      "finding": "A is the SourceForge project KAnalyze; B links to a (now dead) Vannberg Lab page, and B's description is verbatim the same as the SourceForge summary ('Java toolkit designed to convert DNA and RNA sequences into k-mers').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://kanalyze.sourceforge.io/",
+      "finding": "SourceForge page confirms KAnalyze is a Java k-mer toolkit with the exact description used in record B, matching the displayed record.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools web/documentation URL (http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html) is dead, so the former homepage's relationship to the SourceForge project could not be verified directly.",
+    "The bio.tools record lists Dr. Fredrik Vannberg as author, while the SourceForge maintainer is 'paudano'; the author overlap could not be checked via the dead page."
+  ],
+  "criterion": 2,
+  "seconds": 23.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://kanalyze.sourceforge.io/",
+      "loaded": true,
+      "final": "https://kanalyze.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://kanalyze.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/kanalyze/",
+      "status": 200
+    },
+    {
+      "requested": "http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html"
+    },
+    {
+      "requested": "http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://kanalyze.sourceforge.io/",
+      "final": "https://kanalyze.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6538,
+    "output_tokens": 1158
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "bbmix/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies Elena Vigorito's bbmix (biotools record), while record B identifies StatBiomed's BBMix Python package by Chen and Yuanhua Huang — distinct authors, licenses (GPL-2.0 vs Apache-2.0), languages, and repositories. The shared name \"bbmix\" and the generic \"beta-binomial mixture model\" framing are the only overlap.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A lists Elena Vigorito as sole author, GPL-2.0 license, and repositories on GitLab (evigorito/bbmix) plus CRAN, describing a Bayesian beta-binomial mixture model for RNA-seq genotyping.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.com/evigorito/bbmix",
+      "finding": "The GitLab project is owned by Elena Vigorito, created October 2022, and is R-package style code unrelated to StatBiomed.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/StatBiomed/BBMix",
+      "finding": "Record B's repository StatBiomed/BBMix is a Python package (Apache-2.0) whose README describes 'inference of beta-binomial mixture model', with example notebooks on mitochondria DNA mutations; contributors are qiaochen (Chen) and huangyh09 (Yuanhua Huang).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B lists authors Chen and Yuanhua Huang, Apache-2.0 license, and PyPI/bioconda distribution of version 0.2.2 — none of which match A's GitLab/CRAN distribution, author, or license.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct statement from either project connecting to or distinguishing the other; the 'different' verdict rests on disjoint authors, licenses, languages, and repositories rather than an explicit statement.",
+    "The bioconda recipe page was not opened, but its content is not needed since B's GitHub repository already confirms the identity of record B's software."
+  ],
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://gitlab.com/evigorito/bbmix",
+      "loaded": true,
+      "final": "https://gitlab.com/evigorito/bbmix",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/statbiomed/betabinmix",
+      "loaded": true,
+      "final": "https://github.com/StatBiomed/BBMix",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gitlab.com/evigorito/bbmix",
+      "final": "https://gitlab.com/evigorito/bbmix",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/statbiomed/betabinmix",
+      "final": "https://github.com/StatBiomed/BBMix",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6551,
+    "output_tokens": 759
+  }
+}

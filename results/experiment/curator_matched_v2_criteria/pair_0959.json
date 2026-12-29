@@ -1,0 +1,86 @@
+{
+  "pair_id": "spliceai/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SpliceAI-lookup web service at the Broad Institute (authored by Gilbert and King), which merely displays precomputed SpliceAI/Pangolin scores, while record B is the Illumina SpliceAI deep-learning command-line tool by Jaganathan and McRae. The web service explicitly links to the Illumina SpliceAI repository as a related model/tool rather than being the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://spliceailookup.broadinstitute.org/",
+      "finding": "The record A website is a variant-lookup web service that shows precomputed SpliceAI, Pangolin, PromoterAI, PrimateAI-3D, AlphaMissense and AlphaGenome scores, linking to https://github.com/Illumina/SpliceAI and https://github.com/tkzeng/Pangolin as underlying models.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://spliceailookup.broadinstitute.org/",
+      "finding": "The service's issues are hosted at github.com/broadinstitute/SpliceAI-lookup, a separate repository from Illumina/SpliceAI.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B authors fields",
+      "finding": "Record A authors are Melissa A. Gilbert and Mary-Claire King, with no overlap with Record B's authors (Jaganathan, McRae, Filser, Baux, etc.).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A is described as a web service predicting splicing impact of variants using SpliceAI and Pangolin models, whereas Record B is the SpliceAI deep-learning tool itself distributed via GitHub and Bioconda.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A has no repository link or direct cross-reference to Illumina/SpliceAI in its metadata, so the connection relies on the website content; the two projects are however clearly distinguishable by purpose, authors, and hosting."
+  ],
+  "criterion": 1,
+  "seconds": 16.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://spliceailookup.broadinstitute.org/",
+      "loaded": true,
+      "final": "https://spliceailookup.broadinstitute.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Illumina/SpliceAI/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Illumina/SpliceAI/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Illumina/SpliceAI/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://spliceailookup.broadinstitute.org/",
+      "final": "https://spliceailookup.broadinstitute.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Illumina/SpliceAI/blob/main/README.md",
+      "final": "https://github.com/Illumina/SpliceAI/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6569,
+    "output_tokens": 718
+  }
+}

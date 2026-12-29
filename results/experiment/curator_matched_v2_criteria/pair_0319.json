@@ -1,0 +1,70 @@
+{
+  "pair_id": "flash/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy wrapper explicitly links to bio.tools (flash) and describes the same tool — merging overlapping paired-end reads pairs — with the same Magoc & Salzberg 2011 Bioinformatics publication as the FLASH homepage at ccb.jhu.edu. The Galaxy tool wraps the same FLASH command-line software (version 1.2.11) described by record A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fflash%2Fflash%2F1.2.11.3",
+      "finding": "Galaxy tool page for flash cites the Magoc & Salzberg 2011 Bioinformatics paper, links to bio.tools flash, and lists requirement flash 1.2.11 — the same tool version distributed at the FLASH homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://ccb.jhu.edu/software/FLASH/",
+      "finding": "FLASH homepage describes the same purpose (merging paired-end reads that overlap) and cites Magoc & Salzberg 2011; contact e-mail flash.comment@gmail.com matches the author field in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A vs record B",
+      "finding": "Both records describe FLASH's function of combining overlapping paired-end reads into longer single reads.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fflash%2Fflash%2F1.2.11.3",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fflash%2Fflash%2F1.2.11.3",
+      "status": 200
+    },
+    {
+      "requested": "http://ccb.jhu.edu/software/FLASH/",
+      "loaded": true,
+      "final": "https://ccb.jhu.edu/software/FLASH/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fflash%2Fflash%2F1.2.11.3",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Fflash%2Fflash%2F1.2.11.3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://ccb.jhu.edu/software/FLASH/",
+      "final": "https://ccb.jhu.edu/software/FLASH/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7875,
+    "output_tokens": 520
+  }
+}

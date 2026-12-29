@@ -1,0 +1,79 @@
+{
+  "pair_id": "vespa/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is VESPA from PNNL (Elena Peterson), a visual genome annotation tool integrating proteomics/transcriptomics, while record B is VESPA (vespa-evolution) from the University of Nottingham group (Webb, Constantinides), a Python/Perl pipeline for evolutionary and selective pressure analyses. These are distinct software entities sharing only the name \"VESPA\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes an interactive visual analysis tool for prokaryotic genome annotation integrating proteomics and transcriptomics data, from PNNL (Elena Peterson).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aewebb80/VESPA",
+      "finding": "B's repository confirms B is 'VESPA: Very large-scale Evolutionary and Selective Pressure Analyses', a Python (vespa.py) + Perl (CodeML wrapper) pipeline by Andrew Webb and Bede Constantinides — functionality and authors entirely different from A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/repository",
+      "finding": "B is an evolutionary/selection-pressure analysis pipeline (Perl/Python, GPL-3.0) with authors aewebb80, Bede Constantinides, Andrew Webb.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The PNNL VESPA website (http://cbb.pnnl.gov/portal/software/vespa.html) was inaccessible, so A could not be independently verified beyond its metadata description.",
+    "The mol-evol.org link for B could not be checked, but the GitHub repository fully corroborates B's identity."
+  ],
+  "seconds": 43.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://cbb.pnnl.gov/portal/software/vespa.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cbb.pnnl.gov/portal/software/vespa.html"
+    },
+    {
+      "requested": "http://cbb.pnnl.gov/portal/software/vespa.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/aewebb80/VESPA",
+      "loaded": true,
+      "final": "https://github.com/aewebb80/VESPA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cbb.pnnl.gov/portal/software/vespa.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cbb.pnnl.gov/portal/software/vespa.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/aewebb80/VESPA",
+      "final": "https://github.com/aewebb80/VESPA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7323,
+    "output_tokens": 696
+  }
+}

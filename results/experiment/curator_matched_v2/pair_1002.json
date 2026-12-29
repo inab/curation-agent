@@ -1,0 +1,47 @@
+{
+  "pair_id": "tag/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a metatranscriptome assembly tool using de Bruijn graphs from Indiana University (Yuzhen Ye et al.), while record B is a FASTA sequence-tagging utility by Daniel Standage distributed via bioconda. The functionality, authors, and hosting have no overlap beyond the shared lowercase name \"tag\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a metatranscriptome assembly tool using a de Bruijn graph of a matched metagenome as reference, hosted at omics.informatics.indiana.edu/TAG and github.com/YuzhenYe/TAG.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A's authors are yye@indiana.edu and hatang@indiana.edu (Indiana University).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "B substitutes names with tags in FASTA sequences, is maintained by Daniel Standage at github.com/standage/tag, and is packaged as bioconda recipe 'tag'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels",
+      "finding": "B's labels ('TAG in FASTA', 'tag') describe FASTA header tagging, unrelated to metatranscriptome assembly.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (omics.informatics.indiana.edu) is likely defunct and was not retrieved, but the recorded description and authors already distinguish the two records."
+  ],
+  "seconds": 7.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1872,
+    "output_tokens": 493
+  }
+}

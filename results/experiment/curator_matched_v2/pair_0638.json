@@ -1,0 +1,98 @@
+{
+  "pair_id": "oligomap/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe oligomap, a program for fast identification of nearly-perfect matches of small RNAs, and A's author (Mihaela Zavolan, unibas) matches B's GitHub organization (zavolanlab, the Zavolan lab at Uni Basel) and B's README citation (Berninger et al., Zavolan M., Methods 2008). The description text is verbatim identical between A and the zavolanlab/oligomap README.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. Record B description and https://github.com/zavolanlab/oligomap/blob/main/README.md",
+      "finding": "A's description ('fast identification of nearly-perfect matches of small RNAs... 1-error... 500000 query sequences') matches B's and the GitHub README's introduction verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A's author is Mihaela Zavolan (unibas.ch); B's repository is under the zavolanlab GitHub organization, i.e., the Zavolan lab at University of Basel.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zavolanlab/oligomap",
+      "finding": "The repo README cites 'Berninger P, Gaidatzis D, van Nimwegen E, Zavolan M. Computational analysis of small RNA cloning data, Methods, 2008', linking the tool to the Zavolan group; the Bioconda recipe lists the same DOI (10.1016/j.ymeth.2007.10.002).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "finding": "Bioconda package 'oligomap' points to the zavolanlab/oligomap repository as its homepage, confirming B's distribution channel packages that repository's software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's website (http://www.mirz.unibas.ch/software.php) is no longer accessible, so the original page could not be directly inspected; the connection is instead inferred from matching description text, author (Zavolan/Unibas), and lab affiliation."
+  ],
+  "seconds": 22.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/zavolanlab/oligomap",
+      "loaded": true,
+      "final": "https://github.com/zavolanlab/oligomap",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.mirz.unibas.ch/software.php",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.mirz.unibas.ch/software.php"
+    },
+    {
+      "requested": "http://www.mirz.unibas.ch/software.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zavolanlab/oligomap",
+      "final": "https://github.com/zavolanlab/oligomap",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "final": "https://bioconda.github.io/recipes/oligomap/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.mirz.unibas.ch/software.php",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.mirz.unibas.ch/software.php",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15802,
+    "output_tokens": 1015
+  }
+}

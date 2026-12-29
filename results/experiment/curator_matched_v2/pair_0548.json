@@ -1,0 +1,91 @@
+{
+  "pair_id": "metapath/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A resolves to Pathomx, a Python/Qt workflow-based data analysis tool hosted at SourceForge under the project name \"metapath\" (github.com/pathomx/pathomx, GPLv3, maintainer mafitzpatrick), while Record B is MetaPath, an R package for meta-analysis pathway enrichment (github.com/metaOmics/MetaPath, Apache-2.0, authors Kui Shen and George C. Tseng). They share only the name \"metapath\"; repos, languages, functionality, authors, and licenses all differ.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/metapath",
+      "finding": "Record A's SourceForge URL \"metapath\" hosts Pathomx, a workflow-based data analysis tool built on IPython (Python/JavaScript, Qt interface), GPL v3, maintained by mafitzpatrick, with external website github.com/pathomx/pathomx — matching Record A's description and web link.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/metaOmics/MetaPath",
+      "finding": "Record B's URL is the metaOmics/MetaPath R package for 'Meta analysis pathway enrichment' under Apache-2.0, matching Record B's name, description, license and authors' domain (pitt.edu, University of Pittsburgh).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, web, repository, description)",
+      "finding": "Record A identifies Pathomx (workflow-based visual data analysis, Python/Qt), whose description and web/repository links are corroborated by the SourceForge page; Record B identifies an unrelated R-based statistical package. No repository, author, publication, or functional overlap exists between them.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The GitHub repository github.com/pathomx/pathomx referenced in Record A now contains only a single 'init' commit with a VERSION file, so it could not directly confirm Pathomx's content; identity was established via the SourceForge project page instead."
+  ],
+  "seconds": 20.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/metaOmics/MetaPath",
+      "loaded": true,
+      "final": "https://github.com/metaOmics/MetaPath",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/pathomx/pathomx",
+      "loaded": true,
+      "final": "https://github.com/pathomx/pathomx",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/metapath",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/metapath",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/metapath",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/metapath/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/metaOmics/MetaPath",
+      "final": "https://github.com/metaOmics/MetaPath",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/pathomx/pathomx",
+      "final": "https://github.com/pathomx/pathomx",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/metapath",
+      "final": "https://sourceforge.net/projects/metapath",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13769,
+    "output_tokens": 925
+  }
+}

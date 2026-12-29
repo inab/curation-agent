@@ -1,0 +1,83 @@
+{
+  "pair_id": "alphafold/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A identifies Google DeepMind's AlphaFold (confirmed via the EBI site linking to github.com/google-deepmind/alphafold, which implements AlphaFold v2). Record B is a Galaxy toolshed wrapper named \"alphafold\" whose version \"2.1.2+galaxy2\" follows the Galaxy convention of packaging an upstream release (AlphaFold v2.1.2), with matching function (\"AI-guided 3D structural prediction of proteins\") and \"Alphafold 2\" label — so B distributes the same upstream AlphaFold 2 software A describes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://alphafold.ebi.ac.uk/",
+      "finding": "Confirms AlphaFold is Google DeepMind's AI system predicting protein 3D structures from sequence, with open-source code at github.com/google-deepmind/alphafold; this is what record A identifies.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/google-deepmind/alphafold",
+      "finding": "The repository implements the AlphaFold v2 inference pipeline and mentions upstream versions such as v2.1.0, v2.2.0 and v2.3.0, consistent with version 2.1.2 in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields: Name 'alphafold', Version '2.1.2+galaxy2', Labels 'Alphafold 2', Description 'AI-guided 3D structural prediction of proteins'",
+      "finding": "B's version follow the Galaxy '+galaxy' suffix convention indicating a Galaxy packaging of upstream AlphaFold 2.1.2, and its name, function, and 'Alphafold 2' label match A's AlphaFold entity.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors: Qiqige Wuyun, Yang Cao, Gang Hu et al.",
+      "finding": "A's author list does not correspond to DeepMind or the Galaxy wrapper maintainers; it neither supports nor contradicts the pair-level match.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B provides no web links or documentation, so the connection to DeepMind's AlphaFold repository is inferred from name, function, and the 2.1.2+galaxy2 version convention rather than an explicit statement.",
+    "The GitHub repository's tag list was not directly inspected to verify a v2.1.2 tag; the page navigation to tags was not accessible."
+  ],
+  "seconds": 63.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://alphafold.ebi.ac.uk/",
+      "loaded": true,
+      "final": "https://alphafold.ebi.ac.uk/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/google-deepmind/alphafold",
+      "loaded": true,
+      "final": "https://github.com/google-deepmind/alphafold",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://alphafold.ebi.ac.uk/",
+      "final": "https://alphafold.ebi.ac.uk/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphafold",
+      "final": "https://github.com/google-deepmind/alphafold",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/google-deepmind/alphafold/tags",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 38879,
+    "output_tokens": 3380
+  }
+}

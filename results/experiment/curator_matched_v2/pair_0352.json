@@ -1,0 +1,120 @@
+{
+  "pair_id": "gendb/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GenDB, the Perl/MySQL/web-based genome annotation system for prokaryotic genomes. The connection is corroborated across records: B lists Folker Meyer as an author, and the SourceForge GenDB project from record A is maintained by \"folkermeyer\" under GPL-2.0 with the identical summary text, and B's discontinued web service at gendb.computational.bio (Giessen) matches the same software's later hosting.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gendb",
+      "finding": "SourceForge GenDB project (record A) is maintained by 'folkermeyer' (Folker Meyer), licensed GPL-2.0, written in Perl, and its summary text matches record A's description of the prokaryotic genome annotation system.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "Record B lists Folker Meyer (folker@anl.gov) as an author and gives the GPL-2.0 license, matching the SourceForge project's maintainer and license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://gendb.computational.bio/",
+      "finding": "B's web link resolves to the discontinued 'GenDB web service' after 20+ years, consistent with the long-running GenDB annotation service; not contradicting the identity.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description of an extensible, automatic prokaryotic genome annotation engine with a collection of software tools matches A's description of GenDB's cmd-line and web-based annotation integrating bioinformatics tools.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original Bielefeld CeBiTec GenDB info page (record A's web link) is no longer accessible, so the direct institutional cross-link between the Bielefeld page and the Giessen-hosted service could not be retrieved.",
+    "The precise relationship between the SourceForge GenDB release (last update 2016) and B's version 2.4 could not be verified from the discontinued Giessen web service."
+  ],
+  "seconds": 52.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://gendb.computational.bio/",
+      "loaded": true,
+      "final": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gendb",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gendb",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gendb",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gendb/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.cebitec.uni-bielefeld.de/groups/brf/software/gendb_info/",
+      "loaded": true,
+      "final": "https://www.cebitec.uni-bielefeld.de/comics/index.php/comics-software",
+      "status": 404
+    },
+    {
+      "requested": "http://www.cebitec.uni-bielefeld.de/groups/brf/software/gendb_info/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "loaded": true,
+      "final": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://gendb.computational.bio/",
+      "final": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/gendb",
+      "final": "https://sourceforge.net/projects/gendb",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.cebitec.uni-bielefeld.de/groups/brf/software/gendb_info/",
+      "final": "https://www.cebitec.uni-bielefeld.de/comics/index.php/comics-software",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "final": "https://gendb.computational.bio.uni-giessen.de/cgi-bin/login.cgi",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 18222,
+    "output_tokens": 1445
+  }
+}

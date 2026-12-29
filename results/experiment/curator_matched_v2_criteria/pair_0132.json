@@ -1,0 +1,99 @@
+{
+  "pair_id": "ccpn/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records refer to the CCPN software for NMR analysis: the SourceForge project hosts the CCPN (CcpNmr Analysis) codebase and points to www.ccpn.ac.uk, while the bio.tools record describes CcpNmr Analysis with web/repository links to the same ccpn.ac.uk site (v3 and v2 software pages). The SourceForge project's screenshot is \"AnalysisAssign\", matching the CcpNmr Analysis software described in record B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository fields",
+      "finding": "SourceForge project 'ccpn' (Collaborative Computing Project for NMR) links to http://www.ccpn.ac.uk/ as its project website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/repository fields",
+      "finding": "bio.tools record 'ccpn' links to http://www.ccpn.ac.uk/v3-software and http://www.ccpn.ac.uk/v2-software, the same CCPN website.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ccpn",
+      "finding": "The SourceForge project's screenshot is AnalysisAssign.jpg, showing the CcpNmr Analysis Assign program that record B describes; the CCPN software is hosted there.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccpn.ac.uk/software/version-2/",
+      "finding": "The CCPN website describes CcpNmr Analysis ('a graphics-based interactive NMR assignment and project management program'), matching record B's description 'A graphical NMR assignment and data analysis program'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A describes the CCPN consortium/umbrella project, while record B focuses on the CcpNmr Analysis program; the exact scope match between the SourceForge project and the specific tool relies on the shared ccpn.ac.uk website and matching screenshots.",
+    "No direct statement in the examined pages explicitly ties the SourceForge repository to the bio.tools entry."
+  ],
+  "criterion": 2,
+  "seconds": 43.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/ccpn",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ccpn",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ccpn",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ccpn/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ccpn.ac.uk/v3-software",
+      "loaded": true,
+      "final": "https://ccpn.ac.uk/software/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ccpn.ac.uk/v2-software",
+      "loaded": true,
+      "final": "https://ccpn.ac.uk/software/version-2/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/ccpn",
+      "final": "https://sourceforge.net/projects/ccpn",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ccpn.ac.uk/v3-software",
+      "final": "https://ccpn.ac.uk/software/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ccpn.ac.uk/v2-software",
+      "final": "https://ccpn.ac.uk/software/version-2/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18969,
+    "output_tokens": 2067
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "pair_id": "oncotator/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository in record B explicitly describes itself as the standalone distribution of Oncotator whose web interface is http://www.broadinstitute.org/oncotator — exactly the project website documented in record A — and both records share the same name, institution (Broad Institute), and functional description (annotating point mutations and indels with cancer-relevant data). The records describe the same software, with A the web interface and B the command-line/conda distribution of it.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/broadinstitute/oncotator (README)",
+      "finding": "The README states: 'This distribution is the standalone version of Oncotator. If you wish to use the web interface: http://www.broadinstitute.org/oncotator', explicitly connecting the GitHub distribution (record B) to the web application URL that record A documents.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/description vs Record B name/description",
+      "finding": "Both records use the name 'oncotator' and describe annotating point mutations and indels with functional data relevant to cancer researchers (e.g., PolyPhen-2, COSMIC, MutSig).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field: http://www.broadinstitute.org/oncotator/",
+      "finding": "Record A's web/documentation URLs are Broad Institute Oncotator portals, matching the institution and project referenced by record B's GitHub repository (broadinstitute/oncotator).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/broadinstitute/oncotator",
+      "finding": "The repository belongs to the Broad Institute and lists v1.9.9.0 as the latest release, consistent with record B's version list (bioconda/github) of the same package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A identifies the web application while record B identifies the standalone distribution; the README explicitly ties them to the same Oncotator software, and notes the web interface uses an older version, but the two records cover different interfaces/versions of the software."
+  ],
+  "seconds": 16.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/broadinstitute/oncotator",
+      "loaded": true,
+      "final": "https://github.com/broadinstitute/oncotator",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/broadinstitute/oncotator",
+      "final": "https://github.com/broadinstitute/oncotator",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10412,
+    "output_tokens": 812
+  }
+}

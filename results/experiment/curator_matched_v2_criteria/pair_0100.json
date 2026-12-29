@@ -1,0 +1,60 @@
+{
+  "pair_id": "bmge/cmd__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy wrapper of BMGE version 1.12+galaxy0, which matches the bio.tools BMGE version 1.12 exactly; the \"+galaxy0\" suffix is the standard Galaxy revision convention applied to the underlying tool's version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A vs B version fields",
+      "finding": "A's version is 1.12; B's version is 1.12+galaxy0, i.e. Galaxy tool-shed revision numbering of the same base version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A name / B name",
+      "finding": "Both records carry the BMGE label and refer to the same tool name, Block Mapping and Gathering with Entropy.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Pasteur research software page listed in record A could not be retrieved, so no direct confirmation from the project's own documentation."
+  ],
+  "criterion": 2,
+  "seconds": 10.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "loaded": true,
+      "final": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "status": 403
+    },
+    {
+      "requested": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "final": "https://research.pasteur.fr/en/software/bmge-block-mapping-and-gathering-with-entropy/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5089,
+    "output_tokens": 540
+  }
+}

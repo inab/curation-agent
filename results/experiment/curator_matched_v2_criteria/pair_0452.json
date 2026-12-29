@@ -1,0 +1,72 @@
+{
+  "pair_id": "ipath/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is EMBL's iPath web platform for visualizing cellular pathway maps from KEGG annotations, while record B is an R/Bioconductor package by Su and Qin (Emory) for computing personalized pathway scores and testing association with survival outcomes — entirely different tools sharing a similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web URL",
+      "finding": "A is iPath, a web-based tool at pathways.embl.de by EMBL for visualization/analysis of cellular pathways based on KEGG annotations.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/iPath",
+      "finding": "Bioconductor iPath is an R package for calculating personalized pathway scores and testing association with survival outcomes, authored by Kenong Su and Zhaohui Qin (Emory), citing Su K & Qin S, Cell Reports Methods 2021.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/suke18/iPath",
+      "finding": "The GitHub repository confirms it is the R/C++ source of the Bioconductor package, unrelated to the EMBL web tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No direct statement from either project referencing the other; the conclusion rests on the distinct authors, purposes, and implementations."
+  ],
+  "criterion": 1,
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/iPath",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/iPath.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/suke18/iPath",
+      "loaded": true,
+      "final": "https://github.com/suke18/iPath",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/iPath",
+      "final": "https://bioconductor.org/packages/release/bioc/html/iPath.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/suke18/iPath",
+      "final": "https://github.com/suke18/iPath",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11232,
+    "output_tokens": 530
+  }
+}

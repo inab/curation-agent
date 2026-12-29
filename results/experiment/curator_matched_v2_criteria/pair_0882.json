@@ -1,0 +1,58 @@
+{
+  "pair_id": "searchgui/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Galaxy tool's help page explicitly states it \"Runs multiple searches engines on any number of MGF peak lists using the SearchGUI\" with a searchgui 3.2.13 requirement, matching the SearchGUI project hosted at compomics/searchgui (GitHub, bio.tools, Bioconda) that provides a GUI for running multiple proteomics search engines and preparing results for PeptideShaker. The Galaxy record is just a Galaxy wrapper around the same underlying SearchGUI tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "finding": "Galaxy tool help state 'Runs multiple searches engines on any number of MGF peak lists using the SearchGUI' with requirement 'searchgui (Version 3.2.13)'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's description 'Perform protein identification using various search engines and prepare results for input to Peptide Shaker' matches B's purpose (GUI for proteomics identification search engines, results prepared for PeptideShaker)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository links",
+      "finding": "B points to the canonical SearchGUI project (compomics/searchgui on GitHub, compomics.github.io homepage, Bioconda recipe)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy wrapper's toolshed page does not directly cite the compomics GitHub repository, so the link to the SearchGUI project is inferred from the tool's name, description, and dependency 'searchgui 3.2.13'."
+  ],
+  "criterion": 2,
+  "seconds": 14.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8999,
+    "output_tokens": 719
+  }
+}

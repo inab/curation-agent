@@ -1,0 +1,86 @@
+{
+  "pair_id": "gmdr/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the CRAN R package GMD (a distance measure between frequency distributions, by Sandelin et al.), while record B is GMDR (a gene-environment interaction detection tool by Xiang-Yang Lou at UAB); the distinct functionality, authors, and websites show they are different software despite the similar labels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is an R package on CRAN measuring non-parametric distance between discrete frequency distributions, authored by Albin Sandelin (binf.ku.dk).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, authors and web field",
+      "finding": "B is GMDR, a statistical method/software for detecting nonlinear gene-environment interactions, authored by Xiang-Yang Lou and hosted at ssg.uab.edu.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "The two records list entirely unrelated authors and maintainers, and their descriptions cover unrelated functionality (distributional distance vs. genetic interaction detection).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "External links (CRAN citation page and ssg.uab.edu GMDR site) were inaccessible, so no web confirmation was possible; the decision rests on the supplied metadata alone."
+  ],
+  "seconds": 21.3,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.ssg.uab.edu/gmdr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ssg.uab.edu/gmdr/"
+    },
+    {
+      "requested": "http://www.ssg.uab.edu/gmdr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://cran.r-project.org/web/packages/GMD/citation.html",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/GMD/citation.html",
+      "status": 404
+    },
+    {
+      "requested": "https://cran.r-project.org/web/packages/GMD/citation.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.ssg.uab.edu/gmdr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.ssg.uab.edu/gmdr/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/GMD/citation.html",
+      "final": "https://cran.r-project.org/web/packages/GMD/citation.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3420,
+    "output_tokens": 508
+  }
+}

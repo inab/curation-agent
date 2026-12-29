@@ -1,0 +1,113 @@
+{
+  "pair_id": "opensegspim/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records refer to a bioinformatics tool named OpenSegSPIM: the SourceForge project hosts the OpenSegSPIM codebase (MATLAB, BSD license, bio-informatics), and the bio.tools record describes the same-named SPIM quantification tool with BSD-3-Clause license and matching authors. The highly distinctive name, matching domain and license strongly indicate the same software, though the weebly homepage is dead so no direct cross-link could be verified.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name / B name",
+      "finding": "Both records use the identical, highly distinctive name 'OpenSegSPIM' (case-insensitive).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records classify the software as bio-informatics; the name itself (Seg of SPIM) indicates segmentation of Single Plane Illumination Microscopy data, matching B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/opensegspim",
+      "finding": "The SourceForge project OpenSegSPIM is a Beta-stage bio-informatics MATLAB tool under BSD License, registered 2015, last updated 2016.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B license",
+      "finding": "The bio.tools record lists BSD-3-Clause, consistent with the BSD license on the SourceForge project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools homepage (http://opensegspim.weebly.com/) is unavailable, so a direct cross-reference between the weebly site and the SourceForge project could not be confirmed.",
+    "The SourceForge page does not name the authors, so author identity could not be directly compared."
+  ],
+  "criterion": 2,
+  "seconds": 24.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/opensegspim",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/opensegspim",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/opensegspim",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/opensegspim/",
+      "status": 200
+    },
+    {
+      "requested": "http://opensegspim.weebly.com/",
+      "loaded": true,
+      "final": "http://opensegspim.weebly.com/",
+      "status": 404
+    },
+    {
+      "requested": "http://opensegspim.weebly.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://opensegspim.sourceforge.io/",
+      "loaded": true,
+      "final": "https://opensegspim.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://opensegspim.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/opensegspim/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/opensegspim",
+      "final": "https://sourceforge.net/projects/opensegspim",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://opensegspim.weebly.com/",
+      "final": "http://opensegspim.weebly.com/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://opensegspim.sourceforge.io/",
+      "final": "https://opensegspim.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13780,
+    "output_tokens": 1117
+  }
+}

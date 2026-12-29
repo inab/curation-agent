@@ -1,0 +1,77 @@
+{
+  "pair_id": "pints/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a protein-structure tool that finds recurring three-dimensional amino-acid patterns (Russell lab), while record B is an RNA-seq genomics tool (\"Peak Identifier for Nascent Transcripts Starts\") from a different lab with different authors and codebase; they share only the acronym \"PINTS\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A: 'Find reoccuring three-dimensional patterns of amino acids' — a protein-structure analysis tool, not aiming to find similar folds.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B: 'Peak Identifier for Nascent Transcripts Starts (PINTS)' — a transcriptomics/genomics tool taking BAM/bigWig RNA-seq data and outputting BED coordinates.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors",
+      "finding": "A: Rob Russell and Yvonne Lara (Heidelberg).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors",
+      "finding": "B: Li Yao (hyulab, Cornell) — different authors and repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hyulab/PINTS",
+      "finding": "B is hosted at github.com/hyulab/PINTS and pypi as pyPINTS, unrelated to russelllab.org hosting of A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's homepage (russelllab.org) is unavailable, so its live content could not be checked; however, the recorded metadata descriptions are decisive."
+  ],
+  "criterion": 1,
+  "seconds": 20.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.russelllab.org/cgi-bin/tools/pints.pl",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.russelllab.org/cgi-bin/tools/pints.pl"
+    },
+    {
+      "requested": "http://www.russelllab.org/cgi-bin/tools/pints.pl",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.russelllab.org/cgi-bin/tools/pints.pl",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.russelllab.org/cgi-bin/tools/pints.pl",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5471,
+    "output_tokens": 567
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pair_id": "traitar/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A points to the original Traitar repository (hzi-bifo/traitar, the microbial trait analyzer by Weimann/McHardy et al., Python 2, v1.x), while record B points to nick-youngblut/traitar3, a self-described \"Python3 implementation of Traitar\" released as a separate tool (traitar3, v3.0.1) in its own repository with different lead developers. This is a reimplementation/port released as a distinct project, and the original Traitar repository remains active and separate rather than directing users to traitar3.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/nick-youngblut/traitar3",
+      "finding": "README states 'Traitar3 is a Python3 implementation of Traitar' — presented as a separate, actively developed tool in its own repository under a different name and lead developers.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hzi-bifo/traitar",
+      "finding": "Original Traitar repo (Python, v1.x, Weimann/McHardy et al.) is a live, separate project that does not point users to traitar3.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nick-youngblut/traitar3",
+      "finding": "Version numbering (3.0.1), repo name (traitar3), and release notes ('v3 initial release') indicate a separate release cycle distinct from the original 1.x releases.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/nick-youngblut/traitar3",
+      "finding": "Contributors include original Traitar authors (aweimann, abremges, kmooren), and both projects share the same purpose (phenotyping 67 traits from sequences) and cite the same mSystems 2016 paper.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit statement in either repository about whether traitar3 is the official successor/continuation of Traitar or a permanently separate project.",
+    "Bioconda packages traitar3 under the name 'traitar', which could be read as packaging it as the same tool, but this is a packaging choice rather than author intent."
+  ],
+  "criterion": 6,
+  "seconds": 25.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hzi-bifo/traitar",
+      "loaded": true,
+      "final": "https://github.com/hzi-bifo/traitar",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nick-youngblut/traitar3",
+      "loaded": true,
+      "final": "https://github.com/nick-youngblut/traitar3",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hzi-bifo/traitar",
+      "final": "https://github.com/hzi-bifo/traitar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nick-youngblut/traitar3",
+      "final": "https://github.com/nick-youngblut/traitar3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13422,
+    "output_tokens": 1318
+  }
+}

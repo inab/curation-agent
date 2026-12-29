@@ -1,0 +1,77 @@
+{
+  "pair_id": "planttribesgenefamilyintegrator/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the PlantTribes GeneFamilyIntegrator pipeline from the dePamphilis/PlantTribes repository: record A is its bioconda distribution, and record B's name, description (integrating gene into pre-computed orthologous gene family clusters), version 1.0.2, and label \"GeneFamilyIntegrator\" all match the pipeline documented in that repository, with 1.0.2 appearing in the bioconda version history alongside 1.0.4.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Bioconda recipe plant_tribes_gene_family_integrator v1.0.4, repository https://github.com/dePamphilis/PlantTribes, GPL v3",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "The PlantTribes repository includes the GeneFamilyIntegrator pipeline; its usage matches A's bioconda package and it is distributed via bioconda under module names like plant_tribes_gene_family_integrator",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Galaxy/toolshed record named plant_tribes_gene_family_integrator, version 1.0.2, label GeneFamilyIntegrator, described as integrating gene models in pre-computed orthologous gene family clusters",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plant_tribes_gene_family_integrator/README.html",
+      "finding": "Bioconda package plant_tribes_gene_family_integrator include versions 1.0.4 and 1.0.2, matching record B's version within the same package lineage",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks an explicit homepage or repository URL; the connection relies on the matching name, label, version, and functional description rather than a direct cross-reference"
+  ],
+  "seconds": 21.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/plant_tribes_gene_family_integrator/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/plant_tribes_gene_family_integrator/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/plant_tribes_gene_family_integrator/README.html",
+      "final": "https://bioconda.github.io/recipes/plant_tribes_gene_family_integrator/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10326,
+    "output_tokens": 1108
+  }
+}

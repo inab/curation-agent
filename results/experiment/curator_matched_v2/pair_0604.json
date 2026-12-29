@@ -1,0 +1,78 @@
+{
+  "pair_id": "mugsy/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify the Mugsy multiple whole-genome aligner: record A's bioconda recipe page confirms the package named \"mugsy\" with the exact description \"Mugsy is a multiple whole genome aligner\" and homepage http://mugsy.sourceforge.net, and record B uses the same distinctive name and the same short description (\"Multiple whole genome aligner\"). The version difference (1.2.3 vs 1.0.1) reflects different release snapshots/distribution channels, not different software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://mugsy.sourceforge.net/",
+      "finding": "The upstream Mugsy project page describes Mugsy as 'a multiple whole genome aligner', matching both records' descriptions; current release is Mugsy 1.2.3 (12/21/2011), matching record A's version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "finding": "The bioconda package 'mugsy' (versions 1.2.3-x) has homepage http://mugsy.sourceforge.net and description 'Mugsy is a multiple whole genome aligner', identifying record A as the bioconda packaging of upstream Mugsy.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B name/description fields",
+      "finding": "Both records use the distinctive name 'mugsy' and the same functional description 'Multiple whole genome aligner', tying record B (galaxy toolshed metadata) to the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no external link (no website, repository, or publication), so the connection relies on the identical distinctive name and description rather than a documented cross-reference.",
+    "Record B's version 1.0.1 could not be verified against the upstream Mugsy release history; only the differing version numbers (1.2.3 vs 1.0.1) were noted, which alone would not distinguish the entities."
+  ],
+  "seconds": 21.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://mugsy.sourceforge.net/",
+      "loaded": true,
+      "final": "http://mugsy.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://mugsy.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://mugsy.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "final": "https://bioconda.github.io/recipes/mugsy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://mugsy.sourceforge.net/",
+      "final": "http://mugsy.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5430,
+    "output_tokens": 1001
+  }
+}

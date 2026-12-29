@@ -1,0 +1,111 @@
+{
+  "pair_id": "seqminer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify seqMINER, a ChIP-seq data interpretation platform, and point to the same project website (bips.u-strasbg.fr/seqminer/); the SourceForge project page confirms seqMINER's web site is bips.u-strasbg.fr/seqminer/ and its description matches both records. The direct website match plus the corroborating SourceForge listing establishes shared identity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "Record A lists http://bips.u-strasbg.fr/seqminer/ as the project website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Documentation fields",
+      "finding": "Record B lists http://bips.u-strasbg.fr/seqminer/tiki-index.php, same site and application path as Record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/seqminer",
+      "finding": "The SourceForge project page states seqMINER is 'A genome wide mapping data interpretation platform for NGS(ChIPSeq)' (matching A's description and B's summary 'An integrated platform for ChIP-Seq data interpretation') and lists its web site as http://bips.u-strasbg.fr/seqminer/, linking the SourceForge repository, project website, and both record descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/seqminer",
+      "finding": "The SourceForge review cites the publication 'seqMINER: an integrated ChIP-seq data interpretation platform' (Nucleic Acids Res. 2011), matching Record B's description of SeqMINER's ChIP-seq integration functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The project website http://bips.u-strasbg.fr/seqminer/ and the tiki-index.php page are currently inaccessible, so the website contents could not be directly verified; however, the SourceForge page confirms it as the project official web site."
+  ],
+  "seconds": 83.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://bips.u-strasbg.fr/seqminer/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bips.u-strasbg.fr/seqminer/"
+    },
+    {
+      "requested": "http://bips.u-strasbg.fr/seqminer/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/seqminer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/seqminer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/seqminer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/seqminer/",
+      "status": 200
+    },
+    {
+      "requested": "http://bips.u-strasbg.fr/seqminer/tiki-index.php",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bips.u-strasbg.fr/seqminer/tiki-index.php"
+    },
+    {
+      "requested": "http://bips.u-strasbg.fr/seqminer/tiki-index.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bips.u-strasbg.fr/seqminer/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bips.u-strasbg.fr/seqminer/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/seqminer",
+      "final": "https://sourceforge.net/projects/seqminer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://bips.u-strasbg.fr/seqminer/tiki-index.php",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bips.u-strasbg.fr/seqminer/tiki-index.php",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10561,
+    "output_tokens": 833
+  }
+}

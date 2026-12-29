@@ -1,0 +1,71 @@
+{
+  "pair_id": "angsd/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ANGSD, the software for analyzing NGS data: record A is the Bioconda packaging of angsd, and the Bioconda recipe page explicitly links to biotools:angsd and to the GitHub repo ANGSD/angsd, which is record B's repository. Both records also share the same website (www.popgen.dk/angsd) and overlapping versions (0.940).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/angsd/README.html",
+      "finding": "The Bioconda angsd recipe page links to biotools:angsd and the GitHub repository ANGSD/angsd, connecting the bioconda distribution in record A to record B's biotools/GitHub identity.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ANGSD/angsd",
+      "finding": "The ANGSD/angsd repository (B's repository) is described as 'Program for analysing NGS data' and links to the paper for angsd (biomedcentral.com/1471-2105/15/356), matching the functionality and software in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B description and version fields",
+      "finding": "Both records describe angsd, 'Analysis of next generation Sequencing Data' / 'Program for analysing NGS data', and both reference the website www.popgen.dk/angsd with overlapping versions including 0.940.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "License fields differ between records (A: GPLv3, MIT; B: GPL-2.0), but this reflects inconsistent metadata rather than distinct software, given the direct cross-links between the distributions."
+  ],
+  "seconds": 16.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/angsd/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/angsd/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ANGSD/angsd",
+      "loaded": true,
+      "final": "https://github.com/ANGSD/angsd",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/angsd/README.html",
+      "final": "https://bioconda.github.io/recipes/angsd/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ANGSD/angsd",
+      "final": "https://github.com/ANGSD/angsd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15483,
+    "output_tokens": 624
+  }
+}

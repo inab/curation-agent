@@ -1,0 +1,80 @@
+{
+  "pair_id": "memo/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A links to MEMO-toolbox/MEMO (E-M-Geissen, a MATLAB toolbox for mixture model analysis of censored data), while record B links to mandelbrot-project/memo (memo-ms, a Python metabolomics MS2 sample vectorization package). Different repositories, authors, languages, and functionality.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/MEMO-toolbox/MEMO",
+      "finding": "The repository linked by record A is 'MEMO - A Matlab Toolbox for Multi-Experiment mixture MOdel analysis of censored data', written in MATLAB, maintained by E-M-Geissen (matching record A's author Eva-Maria Geissen).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B points to https://github.com/mandelbrot-project/memo and PyPI package memo-ms, a Python tool by Gaudry et al. for MS2-based sample vectorization in metabolomics.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B descriptions",
+      "finding": "A's description concerns methylation site prediction (SVM), B's concerns metabolomics sample alignment via MS2 fingerprintsing — entirely different functionality and author sets.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's description (methylation prediction via SVM) does not match the actual content of its linked repository (MATLAB censored-data mixture model toolbox), but this does not affect the A/B comparison.",
+    "PyPI page for memo-ms was inaccessible."
+  ],
+  "seconds": 13.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/memo-ms/",
+      "loaded": true,
+      "final": "https://pypi.org/project/memo-ms/",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/memo-ms/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/MEMO-toolbox/MEMO",
+      "loaded": true,
+      "final": "https://github.com/MEMO-toolbox/MEMO",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/memo-ms/",
+      "final": "https://pypi.org/project/memo-ms/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/MEMO-toolbox/MEMO",
+      "final": "https://github.com/MEMO-toolbox/MEMO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5617,
+    "output_tokens": 647
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "gnet2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the GNET2 R package for gene regulatory network modeling: record B's GitHub repository (chrischen1/GNET2) is a direct fork of jianlin-cheng/GNET2, the repository cited by record A, with identical commit history (189 commits, same latest commit) and identical README, and both link to the same Bioconductor package page for GNET2.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jianlin-cheng/GNET2",
+      "finding": "A's repository contains the GNET2 R package for gene regulatory network modeling, with README text identical to that in B's repository, including 'GNET2 is a R package used for build regulator network and cluster genes to functional groups with E-M process' matching record A's description wording.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chrischen1/GNET2",
+      "finding": "B's GitHub repository is explicitly a fork of jianlin-cheng/GNET2, is up to date with jianlin-cheng/GNET2:master, has the same 189 commits with the same latest commit (f450971) and identical file listing as A's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jianlin-cheng/GNET2 (README install section)",
+      "finding": "Both repos' README instruct installing GNET2 from Bioconductor, connecting them to the Bioconductor GNET2 package that record B documents.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B Repository field",
+      "finding": "Record B lists chrischen1/GNET2 (GitHub) and git.bioconductor.org/packages/GNET2 as its repositories, and its authors (Chris Chen, Jianlin Cheng as contributor to A's repo, Nitesh Turaga) overlap with contributors listed in A's repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 24.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jianlin-cheng/GNET2",
+      "loaded": true,
+      "final": "https://github.com/jianlin-cheng/GNET2",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/chrischen1/GNET2",
+      "loaded": true,
+      "final": "https://github.com/chrischen1/GNET2",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jianlin-cheng/GNET2",
+      "final": "https://github.com/jianlin-cheng/GNET2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/chrischen1/GNET2",
+      "final": "https://github.com/chrischen1/GNET2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10265,
+    "output_tokens": 745
+  }
+}

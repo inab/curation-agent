@@ -1,0 +1,55 @@
+{
+  "pair_id": "liquorice/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (liquorice.computational-epigenetics.org) redirects to liquorice.readthedocs.io, the same documentation site listed in record B, and both records describe the same tool for detecting epigenetic signatures in cfDNA from liquid biopsies, with overlapping authors (Peter Peneder). The connection is directly documented.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://liquorice.computational-epigenetics.org/",
+      "finding": "Record A's website redirects to https://liquorice.readthedocs.io/en/latest/, which is record B's documentation site; the page describes LIQUORICE, a tool for detecting epigenetic signatures in cfDNA from liquid biopsies, matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://liquorice.readthedocs.io/en/latest/",
+      "finding": "Documentation instructs installing via 'conda ... -c bioconda liquorice', tying the bioconda distribution in record B to the same project, and links to the GitHub repo github.com/epigen/LIQUORICE, matching record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list Peter Peneder (at ccri.at) as an author, and both use the name/alias liquorice/LIQUORICE.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://liquorice.computational-epigenetics.org/",
+      "loaded": true,
+      "final": "https://liquorice.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://liquorice.computational-epigenetics.org/",
+      "final": "https://liquorice.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7134,
+    "output_tokens": 466
+  }
+}

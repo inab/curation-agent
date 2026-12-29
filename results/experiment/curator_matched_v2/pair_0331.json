@@ -1,0 +1,100 @@
+{
+  "pair_id": "freebayes/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's repository (walaj/freebayes) is explicitly a GitHub fork of freebayes/freebayes, which record B lists as its repository; the fork carries the identical freebayes software, README, description, arXiv citation, and MIT license as the upstream repos in record B. The records describe the same software, with A simply pointing to a personal development fork of the project B identifies.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/walaj/freebayes",
+      "finding": "walaj/freebayes is marked 'forked from freebayes/freebayes'; its About/description ('Bayesian haplotype-based polymorphism discovery and genotyping', arxiv.org/abs/1207.3907) matches record A's fields and the same software as record B's repositories.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/freebayes/freebayes",
+      "finding": "Upstream freebayes README describes it as a Bayesian genetic variant detector for SNPs, indels, MNPs and complex events — matching record B's description and linking the same arXiv preprint cited in record A's Web field.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Authors / Record B Authors",
+      "finding": "Erik Garrison (erik.garrison@gmail.com) appears as an author in both records, and record A's author list (Wala, Garrison, Brightman, Homer, McCarthy, etc.) corresponds to freebayes contributors.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A License / Record B License",
+      "finding": "Both records specify the MIT license for freebayes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's Documentation link (README.md blob URL) returned no page content; the repository page itself was used instead.",
+    "walaj/freebayes is 460 commits behind upstream and contains fork-specific modifications, but the fork relationship and identical project identity were confirmed directly."
+  ],
+  "seconds": 27.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/walaj/freebayes/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/walaj/freebayes/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/walaj/freebayes/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/freebayes/freebayes",
+      "loaded": true,
+      "final": "https://github.com/freebayes/freebayes",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/walaj/freebayes",
+      "loaded": true,
+      "final": "https://github.com/walaj/freebayes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/walaj/freebayes/blob/main/README.md",
+      "final": "https://github.com/walaj/freebayes/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/freebayes/freebayes",
+      "final": "https://github.com/freebayes/freebayes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/walaj/freebayes",
+      "final": "https://github.com/walaj/freebayes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 24806,
+    "output_tokens": 1147
+  }
+}

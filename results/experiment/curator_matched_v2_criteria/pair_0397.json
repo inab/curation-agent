@@ -1,0 +1,95 @@
+{
+  "pair_id": "haplogrep/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe HaploGrep, the mtDNA haplogroup classification tool from the Medical University of Innsbruck (uibk.ac.at / i-med.ac.at) developed by the same team (Kronenberg, Schoenherr, Forer, Weissensteiner). The Bioconda package's homepage and documentation point to the same HaploGrep web service (https://haplogrep.i-med.ac.at) that record A describes, with the CLI repository (seppinho/haplogrep-cmd) being the command-line distribution of the same underlying tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/haplogrep/README.html",
+      "finding": "The Bioconda haplogrep package homepage is https://haplogrep.i-med.ac.at, the same HaploGrep web tool described in record A, and its documentation/development links point to the haplogrep-cmd repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://haplogrep.i-med.ac.at/",
+      "finding": "The HaploGrep site is a free mtDNA haplogroup classification service run by the Institute of Genetic Epidemiology, Medical University of Innsbruck, matching record A's description and institution (uibk.ac.at/i-med.ac.at).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Authors fields of records A and B",
+      "finding": "Both records involve the same Innsbruck group (Florian Kronenberg in A; Schoenherr, Forer, Weissensteiner in B, all @i-med.ac.at), and both describe mtDNA haplogroup classification based on Phylotree.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A provides no version information and its linked URLs (haplogrep.uibk.ac.at) were not directly verified.",
+    "Record B's package represents the HaploGrep 2 CLI while the current web site serves HaploGrep 3; the exact web/CLI version lineage for record A is not fully documented, though both are the same tool family from the same team."
+  ],
+  "criterion": 2,
+  "seconds": 45.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://haplogrep.i-med.ac.at/",
+      "loaded": true,
+      "final": "https://haplogrep.i-med.ac.at/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/haplogrep/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/haplogrep/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "final": "https://github.com/seppinho/haplogrep-cmd/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://haplogrep.i-med.ac.at/",
+      "final": "https://haplogrep.i-med.ac.at/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/haplogrep/README.html",
+      "final": "https://bioconda.github.io/recipes/haplogrep/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12010,
+    "output_tokens": 2463
+  }
+}

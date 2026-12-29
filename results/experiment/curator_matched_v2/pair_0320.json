@@ -1,0 +1,61 @@
+{
+  "pair_id": "flexynesis/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A's PyPI page explicitly documents Flexynesis's Galaxy integration (\"Running Flexynesis on Galaxy\", Galaxy Training Network tutorials), and record A and B share the same distinctive name and matching multi-omics deep-learning functionality. Record B's version format (1.1.3+galaxy0) is the standard convention for the same underlying package distributed through the Galaxy ToolShed, indicating B is the Galaxy distribution channel of the same Flexynesis software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "Record A describes 'flexynesis', a deep-learning multi-omics integration framework focused on precision oncology, with its PyPI project page as source.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/version",
+      "finding": "Record B describes 'flexynesis' at version 1.1.3+galaxy0, the '+galaxy' suffix being the convention for packages wrapped for the Galaxy platform.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/flexynesis/",
+      "finding": "The Flexynesis PyPI project page describes the same deep-learning multi-omics integration suite and explicitly links 'Running Flexynesis on Galaxy' and Galaxy Training Network tutorials, confirming the project distributes and supports the Galaxy deployment of the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/flexynesis/ (maintainer/credits)",
+      "finding": "The package is maintained by author Bora Uyar at BIMSBbioinfo (github.com/BIMSBbioinfo/flexynesis), a single coherent upstream project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/flexynesis/",
+      "loaded": true,
+      "final": "https://pypi.org/project/flexynesis/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/flexynesis/",
+      "final": "https://pypi.org/project/flexynesis/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5520,
+    "output_tokens": 815
+  }
+}

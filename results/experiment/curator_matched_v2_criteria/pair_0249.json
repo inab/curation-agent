@@ -1,0 +1,106 @@
+{
+  "pair_id": "diseaseontology/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same project, the Disease Ontology, a standardized hierarchical controlled vocabulary for human disease. The SourceForge record explicitly states \"The Disease Ontology has moved to Github. New project page: https://github.com/DiseaseOntology\" and redirects to https://github.com/DiseaseOntology/HumanDiseaseOntology, which is the GitHub project backing the disease-ontology.org site referenced by record B.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A states the Disease Ontology moved to GitHub (https://github.com/DiseaseOntology) and describes a structured controlled vocabulary for disease relationships.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B describes the Disease Ontology (DO), a standardized ontology for human disease, with homepage http://disease-ontology.org/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/diseaseontology",
+      "finding": "The SourceForge project page confirms it is the same Disease Ontology project, now found at https://github.com/DiseaseOntology/HumanDiseaseOntology, maintained by elviram, emitraka, lynn_schriml.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The disease-ontology.org website content was not directly retrievable (page unavailable), so the linkage from record B's homepage to the GitHub organization was not confirmed from live web content; however, the descriptions in both records match the same Disease Ontology project."
+  ],
+  "criterion": 2,
+  "seconds": 38.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://disease-ontology.org/about/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/about/"
+    },
+    {
+      "requested": "http://disease-ontology.org/about/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://disease-ontology.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/"
+    },
+    {
+      "requested": "http://disease-ontology.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/diseaseontology",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/diseaseontology",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/diseaseontology",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/diseaseontology/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://disease-ontology.org/about/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/about/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://disease-ontology.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/diseaseontology",
+      "final": "https://sourceforge.net/projects/diseaseontology",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 10956,
+    "output_tokens": 623
+  }
+}

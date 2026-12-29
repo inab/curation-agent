@@ -1,0 +1,77 @@
+{
+  "pair_id": "biocutils/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Bioconductor R package BiocUtils (Artistic-2.0, R authors Marcel Ramos/Martin Morgan/Hervé Pagès, hosted on git.bioconductor.org), while record B is the Python package biocutils from the BiocPy organization (100% Python, MIT license, distributed via PyPI/bioconda), which merely mimics R base functionality for Python workflows. They share a name and a general \"utilities\" purpose but are distinct software projects with different languages, licenses, authors, and distribution channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository fields",
+      "finding": "A points to https://bioconductor.org/packages/BiocUtils and git.bioconductor.org/packages/BiocUtils, the Bioconductor R package with license Artistic-2.0 and authors Ramos, Morgan, Pagès.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/fields",
+      "finding": "B points to https://github.com/biocpy/biocutils, a MIT-licensed Python package distributed via PyPI/bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/biocpy/biocutils",
+      "finding": "The biocpy/biocutils repository is a Python project ('Languages: Python 100%') whose README describes 'Utilities for BiocPy... mostly convenient aspects of R that aren't provided by base Python'; contributors are Aaron Lun (LTLA), Jayaram Kancherla, and bots — none of record A's authors.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A's utilities (slot replacement, show-method selectors for R package development) differ from B's Python utilities (match, factor, intersect, union, subset) implemented to mimic base R in Python.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor landing page for BiocUtils redirected to a generic removed-packages page, so A's live Bioconductor status could not be directly confirmed; the decision rests on the record metadata plus the confirmed B repository."
+  ],
+  "seconds": 20.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/BiocUtils",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/biocpy/biocutils",
+      "loaded": true,
+      "final": "https://github.com/biocpy/biocutils",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/BiocUtils",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/biocpy/biocutils",
+      "final": "https://github.com/biocpy/biocutils",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 17563,
+    "output_tokens": 806
+  }
+}

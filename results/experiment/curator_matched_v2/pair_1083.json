@@ -1,0 +1,117 @@
+{
+  "pair_id": "varscan/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge VarScan project maintained by dkoboldt, whose description itself states the latest version is on GitHub, and the dkoboldt.github.io/varscan site (linked from record B) ties the SourceForge project and the dkoboldt/varscan GitHub repo together as the same tool, matching record B's GitHub repository and web links. Both records describe the same variant-calling software by Dan Koboldt.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/varscan",
+      "finding": "The SourceForge VarScan project is 'Brought to you by: dkoboldt' and its summary states 'THE LATEST VERSION IS AVAILABLE ON GITHUB', connecting record A's project to the GitHub repository in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://dkoboldt.github.io/varscan/",
+      "finding": "The VarScan site (listed as web source in record B) links both to the SourceForge project (older versions at https://sourceforge.net/projects/varscan/files/, support forum, and varscan.sourceforge.net) and to the GitHub repo https://github.com/dkoboldt/varscan for downloads, showing they are the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dkoboldt/varscan",
+      "finding": "The GitHub repository (repo source in record B) is VarScan, a variant-calling and somatic mutation/CNV detection tool by Dan Koboldt, matching the functionality in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "Both records describe VarScan: variant detection in massively parallel sequencing, SNP/indel calling, and somatic/LOH classification — the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 58.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/varscan",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/varscan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/varscan",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/varscan/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dkoboldt/varscan/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/dkoboldt/varscan/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/dkoboldt/varscan/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/dkoboldt/varscan",
+      "loaded": true,
+      "final": "https://github.com/dkoboldt/varscan",
+      "status": 200
+    },
+    {
+      "requested": "http://dkoboldt.github.io/varscan/",
+      "loaded": true,
+      "final": "http://dkoboldt.github.io/varscan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/varscan",
+      "final": "https://sourceforge.net/projects/varscan",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dkoboldt/varscan/blob/main/README.md",
+      "final": "https://github.com/dkoboldt/varscan/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/dkoboldt/varscan",
+      "final": "https://github.com/dkoboldt/varscan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://dkoboldt.github.io/varscan/",
+      "final": "http://dkoboldt.github.io/varscan/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 19638,
+    "output_tokens": 745
+  }
+}

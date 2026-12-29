@@ -1,0 +1,76 @@
+{
+  "pair_id": "deepdr/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies deepDR (ChengF-Lab, network-based drug repositioning using PPMI/cVAE, Unlicense) while record B identifies DeepDR/shinyDeepDR (chenlabgccri, tumor drug-response prediction from genomic profiles, GPL-3.0); these are distinct projects run by different labs on different codebases despite sharing the \"deepDR\" name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ChengF-Lab/deepDR",
+      "finding": "deepDR repo by ChengF-Lab (Feixiong Cheng): 'deepDR: A network-based deep learning approach to in silico drug repositioning', using PPMI matrices and cVAE with drug networks; contributor is Feixiong Cheng.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/chenlabgccri/DeepDR",
+      "finding": "DeepDR repo by chenlabgccri (Yidong Chen lab, University of Pittsburgh/UTHSCSA): 'Predicting drug response of tumors from integrated genomic profiles by deep neural network', transfer-learning autoencoder for IC50 prediction, licensed GPL-3.0, referencing Chiu et al. DeepDEP paper.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B fields",
+      "finding": "Records differ in name (deepDR vs shinyDeepDR), authors (Feixiong Cheng vs Yidong Chen/Yu-Chiao Chiu/chenlabgccri), license (Unlicense vs GPL-3.0), description (drug repositioning vs tumor drug response), and linked repositories are unrelated to each other.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The ChengF-Lab deepDR repo shows no explicit copyright/license file in the listing, but this does not affect the identity verdict."
+  ],
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/chenlabgccri/DeepDR",
+      "loaded": true,
+      "final": "https://github.com/chenlabgccri/DeepDR",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ChengF-Lab/deepDR",
+      "loaded": true,
+      "final": "https://github.com/ChengF-Lab/deepDR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/chenlabgccri/DeepDR",
+      "final": "https://github.com/chenlabgccri/DeepDR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ChengF-Lab/deepDR",
+      "final": "https://github.com/ChengF-Lab/deepDR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/ChengF-Lab/deepdr",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11822,
+    "output_tokens": 757
+  }
+}

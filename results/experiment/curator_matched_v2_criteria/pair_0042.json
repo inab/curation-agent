@@ -1,0 +1,64 @@
+{
+  "pair_id": "arboreto/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "A's readthedocs documentation for arboreto is generated from the GitHub repository tmoerman/arboreto (which is B's repository), and both records describe the same purpose: scalable gene regulatory network inference using tree-based ensemble regressors. The version difference (0.1.5 vs 0.1.6) is immaterial.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://arboreto.readthedocs.io/",
+      "finding": "The arboreto readthedocs documentation (A's homepage) contains 'Edit on GitHub' and other links pointing to github.com/tmoerman/arboreto, the repository listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description / B.Description",
+      "finding": "Both descriptions match: 'Efficient and scalable inference of gene regulatory networks' and 'Scalable gene regulatory network inference using tree-based ensemble regressors'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Web; B.Repository",
+      "finding": "A's web link (arboreto.readthedocs.io) is the documentation of the same project hosted at B's repository github.com/tmoerman/arboreto.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Version / B.Version",
+      "finding": "Versions 0.1.5 and 0.1.6 differ only by version number, which is weak evidence.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A lists Stein Aerts as author while record B lists Thomas Moerman and other contributors; this reflects how each source records metadata and does not indicate distinct projects."
+  ],
+  "criterion": 2,
+  "seconds": 11.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://arboreto.readthedocs.io/",
+      "loaded": true,
+      "final": "https://arboreto.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://arboreto.readthedocs.io/",
+      "final": "https://arboreto.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7174,
+    "output_tokens": 586
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "pair_id": "lca/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A is a Galaxy tool on the Pasteur toolshed (repo afelten/microbiome_analyses) whose functional description (\"find the lowest common ancestor from a BLAST tabular output\") closely matches Falk Hildebrand's LCA command-line tool, but there is no accessible evidence (the Galaxy instance is in maintenance) confirming that the Pasteur wrapper actually wraps hildebra/LCA rather than an independent implementation.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/LCA",
+      "finding": "hildebra/LCA is a standalone C++ command-line program assigning taxonomy from BLAST tabular (m8) alignments using a least common ancestor approach, by Falk Hildebrand.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A is a Galaxy wrapper on galaxy.pasteur.fr (toolshed repo afelten/microbiome_analyses) described as finding the lowest common ancestor from a BLAST tabular file; its described function is compatible with wrapping hildebra/LCA but no toolshed recipe content is available.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://galaxy.pasteur.fr/tool_runner?tool_id=toolshed.pasteur.fr/repos/afelten/microbiome_analyses/LCA/0.1%20beta",
+      "finding": "The Galaxy@Pasteur instance is offline for scheduled maintenance, so the wrapper's underlying tool, repository or authors cannot be inspected.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Record list different contact authors (Galaxy Support Team, Pasteur vs Falk Hildebrand), and A's version 0.1_beta does not overlap B's version series, but neither difference alone is decisive.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Pasteur Galaxy instance and the afelten/microbiome_analyses toolshed recipe are inaccessible, so the wrapper's underlying software cannot be identified.",
+    "No cross-reference (citation, repository link or author overlap) between the Pasteur Galaxy LCA tool and hildebra/LCA could be found in the accessible sources.",
+    "B's galaxy_metadata source could not be inspected to determine whether it concerns the same Pasteur Galaxy wrapper."
+  ],
+  "criterion": null,
+  "seconds": 73.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/hildebra/LCA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/hildebra/LCA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/hildebra/LCA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/lca/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/lca/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://galaxy.pasteur.fr/tool_runner?tool_id=toolshed.pasteur.fr/repos/afelten/microbiome_analyses/LCA/0.1%20beta",
+      "loaded": true,
+      "final": "https://webext.pasteur.fr/maintenance/galaxy.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/hildebra/LCA",
+      "loaded": true,
+      "final": "https://github.com/hildebra/LCA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hildebra/LCA/blob/main/README.md",
+      "final": "https://github.com/hildebra/LCA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/lca/README.html",
+      "final": "https://bioconda.github.io/recipes/lca/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://galaxy.pasteur.fr/tool_runner?tool_id=toolshed.pasteur.fr/repos/afelten/microbiome_analyses/LCA/0.1%20beta",
+      "final": "https://webext.pasteur.fr/maintenance/galaxy.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/hildebra/LCA",
+      "final": "https://github.com/hildebra/LCA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://galaxy.pasteur.fr/tool_runner?tools=toolshed.pasteur.fr/repos/afelten/microbiome_analyses/LCA/0.1%20beta",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 26638,
+    "output_tokens": 3357
+  }
+}

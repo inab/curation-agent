@@ -1,0 +1,118 @@
+{
+  "pair_id": "unitas/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"unitas\", a Perl tool for annotating small non-coding RNA datasets from NGS. Record B's homepage is the Uni Mainz small RNA group (the same institution as record A's author Daniel Gebert, dgebert@students.uni-mainz.de), and the SourceForge project referenced by record A hosts files unitas_1.0.0.pl through unitas_1.7.1.pl, including exactly the version 1.6.1 that record B packages — a direct match on name, function, version, and institutional origin.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/unitas/files/",
+      "finding": "The SourceForge 'unitas' project (record A's web link) is titled 'Complete annotation of small RNA datasets from NGS' and hosts versioned files unitas_1.0.0.pl ... unitas_1.6.1.pl ... unitas_1.7.1.pl, including unitas_1.6.1.pl — the exact version distributed by record B (bioconda).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Record A's author Daniel Gebert is affiliated with Uni Mainz (dgebert@students.uni-mainz.de), and record B's homepage/download URLs are at www.smallrnagroup.uni-mainz.de — the same Mainz small RNA group, tying both records to the same origin.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/unitas/README.html",
+      "finding": "Bioconda recipe 'unitas' describes the same function ('efficient annotation of small non-coding RNA sequence datasets produced by Next Generation Sequencing'), version 1.6.1-0 through 1.6.1-3, homepage smallrnagroup.uni-mainz.de.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The homepage http://www.smallrnagroup.uni-mainz.de/software.html was unavailable, so direct confirmation of the Mainz page linking to the SourceForge project or version could not be retrieved.",
+    "The two records list different licenses (GPL-3.0 vs Creative Commons Attribution Non-Commercial License V2.0); this may reflect different licensing statements across distribution channels rather than different software, but was not resolved directly."
+  ],
+  "seconds": 93.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/unitas/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/unitas/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.smallrnagroup.uni-mainz.de/software.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.smallrnagroup.uni-mainz.de/software.html"
+    },
+    {
+      "requested": "http://www.smallrnagroup.uni-mainz.de/software.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/unitas/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/unitas/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/unitas/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/unitas/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/unitas",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/unitas",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/unitas/README.html",
+      "final": "https://bioconda.github.io/recipes/unitas/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.smallrnagroup.uni-mainz.de/software.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.smallrnagroup.uni-mainz.de/software.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/unitas/files/",
+      "final": "https://sourceforge.net/projects/unitas/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/unitas",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/unitas",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/bioconda/bioconda-recipes/master/recipes/unitas/meta.yaml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 19472,
+    "output_tokens": 1697
+  }
+}

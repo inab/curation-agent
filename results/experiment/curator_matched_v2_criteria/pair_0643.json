@@ -1,0 +1,86 @@
+{
+  "pair_id": "oncocnv/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation link points directly to the BoevaLab/ONCOCNV GitHub repository, which is exactly the repository listed in record B. Both records describe the same ONCOCNV copy-number analysis tool for deep sequencing data, share author Valentina Boeva, and the Bioconda recipe's homepage also points to BoevaLab/ONCOCNV.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field",
+      "finding": "A's documentation URL (https://github.com/BoevaLab/ONCOCNV/) is the same repository B lists as its source",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B author fields",
+      "finding": "Both records list Valentina Boeva as an author/person connected to the tool",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B description fields",
+      "finding": "Both descriptions state the tool detects copy number changes in Deep Sequencing data",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/oncocnv/README.html",
+      "finding": "The Bioconda recipe homepage points to BoevaLab/ONCOCNV on GitHub, matching record A's linked repository",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web page (https://oncocnv.curie.fr/) could not be inspected directly, but the shared repository link and author are sufficient"
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/BoevaLab/ONCOCNV/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/BoevaLab/ONCOCNV/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/BoevaLab/ONCOCNV/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/oncocnv/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/oncocnv/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BoevaLab/ONCOCNV/blob/main/README.md",
+      "final": "https://github.com/BoevaLab/ONCOCNV/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/oncocnv/README.html",
+      "final": "https://bioconda.github.io/recipes/oncocnv/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5930,
+    "output_tokens": 535
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "samscope/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the SourceForge project \"samscope\": record A's repository/download is the same SourceForge project/samscope URL cited as documentation in record B, both homepages fall under samscope.dna.bio.keio.ac.jp, and the descriptions describe the same lightweight OpenGL SAM/BAM viewer with coverage/polarity/allele-frequency statistics.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Repository / B Documentation",
+      "finding": "Record A's repository and download URL (https://sourceforge.net/projects/samscope) is the same SourceForge project that record B's documentation link (https://sourceforge.net/projects/samscope/wiki/) points to.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/samscope",
+      "finding": "The SourceForge project page for samscope describes 'A lightweight OpenGL based interactive SAM/BAM viewer' with coverage, polarity and minor allele frequencies — matching both records' descriptions, and its web site is http://samscope.dna.bio.keio.ac.jp/wiki/, matching record A's Web field and record B's domain.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web / B Web",
+      "finding": "Both records reference the same project homepage domain samscope.dna.bio.keio.ac.jp (record A: .../wiki/, record B: root and wiki).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's homepage link (http://samscope.dna.bio.keio.ac.jp/) could not be opened, but the SourceForge project page independently confirms the same site and description."
+  ],
+  "criterion": 2,
+  "seconds": 10.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/samscope",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/samscope",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/samscope",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/samscope/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/samscope",
+      "final": "https://sourceforge.net/projects/samscope",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6923,
+    "output_tokens": 596
+  }
+}

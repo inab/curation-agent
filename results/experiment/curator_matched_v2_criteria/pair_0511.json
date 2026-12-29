@@ -1,0 +1,40 @@
+{
+  "pair_id": "magicblast/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe NCBI's Magic-BLAST at the same version (1.7.0) and point to the same homepage (https://ncbi.github.io/magicblast/); record B is a Galaxy wrapper of the same underlying tool distributed via Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/version; B name/version",
+      "finding": "Both records name the tool 'magicblast' with matching base version 1.7.0 (B is '1.7.0+galaxy2', indicating the Galaxy wrapper of the same version).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B links",
+      "finding": "Record B links to https://ncbi.github.io/magicblast/ and the Bioconda recipe page (https://bioconda.github.io/recipes/magicblast/README.html), which is the tool referenced by record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Both descriptions concern mapping next-generation RNA/DNA sequencing reads against a whole genome or transcriptome, consistent with the same NCBI Magic-BLAST tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 5.1,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1984,
+    "output_tokens": 365
+  }
+}

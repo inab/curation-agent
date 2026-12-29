@@ -1,0 +1,69 @@
+{
+  "pair_id": "atsnp/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub repo (chandlerzuo/atsnp) is the atSNP software itself: its README describes the same \"Affinity Test for regulatory SNP detection\" tool, points to Bioconductor distribution, and instructs installation via sunyoungshin/atSNP — the exact repo listed in record B. Shared authors (Chandler Zuo et al.) and identical functionality tie both records to the same entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/chandlerzuo/atsnp",
+      "finding": "The repo A points to is titled 'atSNP', its README describes 'Affinity Test for regulatory SNP detection' computing large-scale motif-SNP interactions, states it 'will be available at Bioconductor', and instructs install_github('sunyoungshin/atSNP') — the same GitHub repo listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/atSNP.html",
+      "finding": "Bioconductor atSNP page confirms authors Chandler Zuo, Sunyoung Shin, Sunduz Keles and upstream URL https://github.com/sunyoungshin/atSNP, matching the contributors and authors in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (biotools) vs Record B (bioconda/bioconductor)",
+      "finding": "Record A author 'Chandler Zuo' and description 'Affinity Test for regulatory SNP detection... motif-SNP interactions' match record B's description ('AtSNP performs affinity tests of motif matches with the SNP or the reference genomes') and author list.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 24.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/chandlerzuo/atsnp",
+      "loaded": true,
+      "final": "https://github.com/chandlerzuo/atsnp",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/atSNP.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/atSNP.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/chandlerzuo/atsnp",
+      "final": "https://github.com/chandlerzuo/atsnp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/atSNP.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/atSNP.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16583,
+    "output_tokens": 756
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pair_id": "cytopipeline/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A's biotools entry describes \"an R package suite for building and visualizing automated pre-processing pipelines for flow cytometry data\" by Gatto and Hauchamps — the same CytoPipeline software that record B documents on Bioconductor/GitHub. A's web link points to the companion paper-reproduction repo (2023-CytoPipeline-code) by the same group, which itself installs and uses CytoPipeline, so both records describe the same underlying software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/UCLouvain-CBIO/CytoPipeline/blob/main/README.md",
+      "finding": "CytoPipeline README: 'a package that provides support for automation and visualization of flow cytometry data analysis pipelines... focuses on preprocessing and quality control', by Hauchamps et al., matching record B and record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "finding": "The linked repo is the companion code/data to reproduce the CytoPipeline and CytoPipelineGUI article, by the same authors (phauchamps, lgatto) in the same UCLouvain-CBIO organization; its README instructs installing CytoPipeline and CytoPipelineGUI.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "A's description ('R package suite for building and visualizing automated pre-processing pipelines for flow cytometry data') matches the title/purpose of the CytoPipeline package suite described in B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors / B authors",
+      "finding": "Both records list Laurent Gatto and Philippe Hauchamps (UCLouvain-CBIO) as authors.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's sole web link points to the paper's companion code repository rather than the CytoPipeline package repository itself, so the link does not directly confirm the package identity.",
+    "Record A lacks version, license and repository fields, limiting corroborating metadata."
+  ],
+  "criterion": 2,
+  "seconds": 29.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "loaded": true,
+      "final": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/UCLouvain-CBIO/CytoPipeline/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/UCLouvain-CBIO/CytoPipeline/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "final": "https://github.com/UCLouvain-CBIO/2023-CytoPipeline-code",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/UCLouvain-CBIO/CytoPipeline/blob/main/README.md",
+      "final": "https://github.com/UCLouvain-CBIO/CytoPipeline/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10699,
+    "output_tokens": 1494
+  }
+}

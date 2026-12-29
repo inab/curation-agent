@@ -1,0 +1,87 @@
+{
+  "pair_id": "ulartoto/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "The two records advertise distinct gambling websites (ularbisa.com vs ularlucu.com) with different descriptions and terms; neither is scientific software, and the shared \"Ulartoto\" branding is not sufficient to consider them the same project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "Record A links to https://ularbisa.com/, a site described as a certified togel/slot site.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web link",
+      "finding": "Record B links to https://ularlucu.com/, a different domain, described as a licensed site with specific deposit terms.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Both records are spam-style bio.tools entries for gambling (togel/slot) sites rather than scientific tools.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both websites were unreachable (page content unavailable), so their actual content could not be verified.",
+    "Neither record describes genuine scientific software, so criteria assume treating the advertised sites as the entities."
+  ],
+  "criterion": 1,
+  "seconds": 9.3,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://ularbisa.com/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://ularbisa.com/"
+    },
+    {
+      "requested": "https://ularbisa.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://ularlucu.com/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://ularlucu.com/"
+    },
+    {
+      "requested": "https://ularlucu.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ularbisa.com/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://ularbisa.com/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://ularlucu.com/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://ularlucu.com/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3657,
+    "output_tokens": 534
+  }
+}

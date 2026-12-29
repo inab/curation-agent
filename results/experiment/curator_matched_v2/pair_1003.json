@@ -1,0 +1,87 @@
+{
+  "pair_id": "tagcleaner/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same tool: record A's website (http://tagcleaner.sourceforge.net/) is the same page record B links to (index.html), and the site/project describes the TagCleaner metagenomic tag-removal tool with both web-based and standalone versions (standalone introduced 02/2011), authored by rschmieder — matching B's author Schmieder R. and both records' descriptions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://tagcleaner.sourceforge.net/",
+      "finding": "Project homepage describes TagCleaner for detecting and removing tags from metagenomic datasets; matches descriptions in both records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://tagcleaner.sourceforge.net/",
+      "finding": "News section confirms both standalone and web versions exist (web version uses standalone backend), matching B's description 'available as both standalone and web-based versions'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/tagcleaner",
+      "finding": "SourceForge page lists rschmieder as maintainer and GPL v3 license, consistent with B's authors (Schmieder R.) and license (GPL-3.0).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field: http://tagcleaner.sourceforge.net/; Record B web field: http://tagcleaner.sourceforge.net/index.html",
+      "finding": "Both records reference the same project website (index.html is the default page of the root URL).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://tagcleaner.sourceforge.net/",
+      "loaded": true,
+      "final": "http://tagcleaner.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://tagcleaner.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://tagcleaner.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tagcleaner",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/tagcleaner",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tagcleaner",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tagcleaner/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://tagcleaner.sourceforge.net/",
+      "final": "http://tagcleaner.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/tagcleaner",
+      "final": "https://sourceforge.net/projects/tagcleaner",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 9041,
+    "output_tokens": 564
+  }
+}

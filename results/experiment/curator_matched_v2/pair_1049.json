@@ -1,0 +1,125 @@
+{
+  "pair_id": "tromer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the TromER/transcriptome analyser project: record A's tromer.sourceforge.net site and the ExPASy TromER database page (record B's web) share the same name, verbatim project description, transcriptome data types, and the same four key publications, and both are produced by the same LICR/SIB group (Christian Iseli). The link between the source code and the web service/database is the shared project identity rather than a direct cross-link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records carry the identical project description: 'The transcriptome analyser project aims to provide tools to determine and document all the transcribed parts of a genome...'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://tromer.sourceforge.net/",
+      "finding": "A's project website says the code is written/aintained by Christian Iseli at LICR and lists the same four publications (Genome Res 2005 15:1007-1014; NAR 2004 32:D509-D511; PNAS 2003 100:4702-4705; Genome Res 2002 12:1068-1074) also cited on B's ExPASy TromER page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://epd.expasy.org/tromer/",
+      "finding": "B's web page describes TromER as the transcriptome analyser database/web service of the same project, listing the same publications and data types (transcribed regions, splice variants, SAGE, MPSS, Affymetrix mappings) as A's project site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/tromer",
+      "finding": "The SourceForge project 'tromer' is a C bioinformatics project by user 'c4chris' (Christian Iseli), whose website is http://tromer.sourceforge.net/, confirming A identifies the TromER source code project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GrandPlan.pdf documentation link in record B was inaccessible, so a direct documentary cross-reference between the ExPASy TromER database/web service and the SourceForge code could not be retrieved; the connection rests on the shared description, publications, and name.",
+    "No explicit statement on either live page directly ties the ExPASy TromER web service to the SourceForge tromer codebase (e.g., a download link pointing to the repository)."
+  ],
+  "seconds": 334.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://epd.expasy.org/tromer/",
+      "loaded": true,
+      "final": "https://epd.expasy.org/tromer/",
+      "status": 200
+    },
+    {
+      "requested": "http://tromer.sourceforge.net/",
+      "loaded": true,
+      "final": "http://tromer.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://tromer.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://tromer.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tromer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/tromer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tromer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tromer/",
+      "status": 200
+    },
+    {
+      "requested": "https://ccg.vital-it.ch/tromer/doc/GrandPlan.pdf",
+      "loaded": false,
+      "error": "Page.goto: Download is starting"
+    },
+    {
+      "requested": "https://ccg.vital-it.ch/tromer/doc/GrandPlan.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://epd.expasy.org/tromer/",
+      "final": "https://epd.expasy.org/tromer/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://tromer.sourceforge.net/",
+      "final": "http://tromer.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/tromer",
+      "final": "https://sourceforge.net/projects/tromer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://ccg.vital-it.ch/tromer/doc/GrandPlan.pdf",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Download is starting",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 17322,
+    "output_tokens": 1284
+  }
+}

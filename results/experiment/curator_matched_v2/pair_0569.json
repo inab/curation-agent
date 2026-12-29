@@ -1,0 +1,71 @@
+{
+  "pair_id": "mintmap/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records reference the same project website (cm.jefferson.edu/MINTmap or MINTcodes), the same GitHub repository TJU-CMC-Org/MINTmap, GPL v3 licensing, and the same functionality (\"Generate tRF profiles from short RNA-Seq datasets\"). The bioconda recipe and GitHub README both point back to the same Jefferson website and repository, so the records describe the same software distributed through different channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/TJU-CMC-Org/MINTmap/",
+      "finding": "The GitHub repository README states it is the code repository for MINTmap and links to cm.jefferson.edu/MINTmap/ for downloads — the same Jefferson site cited in both records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mintmap/README.html",
+      "finding": "The bioconda recipe 'mintmap' has the exact description from record A ('Generate tRF profiles from short RNA-Seq datasets'), GPL v3 license, and links to the TJU-CMC-Org/MINTmap repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B web/description fields",
+      "finding": "Both records share the project website cm.jefferson.edu/MINTmap (A via MINTcodes, B via /MINTmap/), GPL-3.0 license, and identical functional description of tRF profiling from short RNA-Seq.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists a different contact (Isidore Rigoutsos) than record B's maintainers (phillipeloher, sinanugur, TJU-CMC), but these are package maintainer/author lists rather than conflicting software identity, and the GitHub contributors overlap with B's author list."
+  ],
+  "seconds": 20.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/TJU-CMC-Org/MINTmap/",
+      "loaded": true,
+      "final": "https://github.com/TJU-CMC-Org/MINTmap/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mintmap/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mintmap/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/TJU-CMC-Org/MINTmap/",
+      "final": "https://github.com/TJU-CMC-Org/MINTmap/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mintmap/README.html",
+      "final": "https://bioconda.github.io/recipes/mintmap/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8563,
+    "output_tokens": 648
+  }
+}

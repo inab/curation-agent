@@ -1,0 +1,77 @@
+{
+  "pair_id": "srprism/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe NCBI's SRPRISM short-read alignment tool: record A points to the official GitHub repository ncbi/SRPRISM (\"Single Read Paired Read Indel Substitution Minimizer\", contact Richa Agarwala), and record B is a Bioconda package whose homepage is NCBI's agarwala FTP directory distributing srprism sources; version 2.4.24 is simply an older release of the same tool (versions do not distinguish entities).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ncbi/SRPRISM",
+      "finding": "GitHub repo ncbi/SRPRISM: 'SRPRISM - Single Read Paired Read Indel Subimization Minimizer', a short read alignment tool, version 3.3.3-pre, contacts Richa Agarwala and Aleksandr Morgulis at NCBI; corroborates record A's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/srprism/README.html",
+      "finding": "Bioconda recipe 'srprism' (SRPRISM - Short Read Alignment Tool), homepage ftp://ftp.ncbi.nlm.nih.gov/pub/agarwala/srprism/, versions 2.4.24-x; this is record B's source.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download field",
+      "finding": "Record B's download is ftp://ftp.ncbi.nlm.nih.gov/pub/agarwala/bmtagger/src/srprism.tar.gz, an NCBI FTP path under agarwala's directory; record A's author is Richa Agarwala (agarwala@ncbi.nlm.nih.gov), the same NCBI maintainer.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ncbi/SRPRISM (paper abstract)",
+      "finding": "The linked publication describes SRPRISM as 'an alignment tool for aligning reads without splices', matching record B's 'Short Read Alignment Tool' description of the same software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The NCBI FTP archive for the 2.4.24 tarball was not directly inspected, so the link between the FTP distribution and the GitHub repository is inferred from the shared NCBI/agarwala provenance and matching names/descriptions rather than verified file contents."
+  ],
+  "seconds": 20.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ncbi/SRPRISM",
+      "loaded": true,
+      "final": "https://github.com/ncbi/SRPRISM",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/srprism/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/srprism/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ncbi/SRPRISM",
+      "final": "https://github.com/ncbi/SRPRISM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/srprism/README.html",
+      "final": "https://bioconda.github.io/recipes/srprism/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7083,
+    "output_tokens": 1038
+  }
+}

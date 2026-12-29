@@ -1,0 +1,75 @@
+{
+  "pair_id": "vision/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the VISION hematopoietic epigenomes project (usevision.org), a web resource/database of regulatory landscapes in mouse hematopoietic cells, while record B is the VISION R package from YosefLab for single-cell RNA-seq functional interpretation — entirely different software sharing only the \"VISION\" name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://usevision.org/",
+      "finding": "Record A's website confirms VISION is 'ValIdated Systematic IntegratiON of hematopoietic epigenomes' — a project site with genome browser track hubs, downloads of datasets, and cCRE databases for hematopoietic epigenomics, not a downloadable analysis package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://yoseflab.github.io/VISION/",
+      "finding": "Record B's project page (YosefLab VISION) describes 'Functional Interpretation for scRNA-seq Data' with an R package installed via devtools from GitHub, with authors Matt Jones, David DeTomaso, Tal Ashuach, Yanay Rosen.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description field",
+      "finding": "Record A's description concerns GATA transcription factors, epigenomes, and mouse hematopoietic cells — unrelated to single-cell RNA-seq signature analysis described in record B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and web fields",
+      "finding": "Record B points to github.com/YosefLab/VISION and yoseflab.github.io/VISION — a bioinformatics R package distributed via bioconda (r-vision), distinct from the usevision.org epigenomics project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 37.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://usevision.org/",
+      "loaded": true,
+      "final": "https://usevision.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://yoseflab.github.io/VISION/",
+      "loaded": true,
+      "final": "https://yoseflab.github.io/VISION/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://usevision.org/",
+      "final": "https://usevision.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://yoseflab.github.io/VISION/",
+      "final": "https://yoseflab.github.io/VISION/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 9894,
+    "output_tokens": 714
+  }
+}

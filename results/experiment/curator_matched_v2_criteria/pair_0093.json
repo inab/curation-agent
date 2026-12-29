@@ -1,0 +1,112 @@
+{
+  "pair_id": "biophp/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project \"biophp\" (renamed \"SBMI Php Library\"), a systems-biology PHP library for web portals (SBML, SBGN, MathML, ORM) by jvf666 and mijaelovic. Record B is BioPHP at biophp.org, a wiki of PHP bioinformatics tools started by Joseba Bikandi whose code is hosted on a different SourceForge project (\"genephp\", BioPHP - PHP for Computational Biology). They share a name but are separate projects with distinct authors, purposes and hosting.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/biophp",
+      "finding": "Record A's project is 'SBMI Php Library', maintained by jvf666 and mijaelovic, registered 2008, described as a systems biology PHP library for web site solutions (SBML, SBGN, MathML, SVG, ORM), license LGPL.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://biophp.org/info.html",
+      "finding": "Record B's site biophp.org is a wiki-like service started in December 2005 by Dr. Joseba Bikandi (University of the Basque Country) to share PHP bioinformatics code, under GPL-2.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/project/showfiles.php?group_id=78551",
+      "finding": "biophp.org's download link resolves to a different SourceForge project, 'genephp' (BioPHP - PHP for Computational Biology, maintained by flipmozart and nicost), not the 'biophp'/'SBMI Php Library' project of record A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's SourceForge project lacks a direct stated link to biophp.org; the distinction is inferred from authors, purposes and hosting locations rather than an explicit statement."
+  ],
+  "criterion": 1,
+  "seconds": 56.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://biophp.sourceforge.io/",
+      "loaded": true,
+      "final": "https://biophp.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://biophp.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/biophp/",
+      "status": 200
+    },
+    {
+      "requested": "http://biophp.org/",
+      "loaded": true,
+      "final": "http://biophp.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://biophp.org/info.html",
+      "loaded": true,
+      "final": "http://biophp.org/info.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/project/showfiles.php?group_id=78551",
+      "loaded": true,
+      "final": "https://sourceforge.net/project/showfiles.php?group_id=78551",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/project/showfiles.php?group_id=78551",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/genephp/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://biophp.sourceforge.io/",
+      "final": "https://biophp.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://biophp.org/",
+      "final": "http://biophp.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://biophp.org/info.html",
+      "final": "http://biophp.org/info.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/project/showfiles.php?group_id=78551",
+      "final": "https://sourceforge.net/project/showfiles.php?group_id=78551",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 28509,
+    "output_tokens": 3032
+  }
+}

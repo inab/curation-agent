@@ -226,10 +226,6 @@ class RetrievalCache:
 
             key = self.make_key(namespace, request)
 
-            print(f"[CACHE] Mode: {self.mode}")
-            print(f"[CACHE] Database: {self.path}")
-            print(f"[CACHE] Request: {request}")
-            print(f"[CACHE] Key: {key[:16]}")
 
             with tracer.start_as_current_span(
                 "retrieval.cache"
@@ -250,13 +246,10 @@ class RetrievalCache:
 
                     if cached is not None:
 
-                        print("[CACHE] HIT")
-
                         span.set_attribute("cache.hit", True)
 
                         return cached
 
-                print("[CACHE] MISS")
 
                 span.set_attribute("cache.hit", False)
 
@@ -265,21 +258,19 @@ class RetrievalCache:
                         "Resource unavailable in replay cache"
                     )
 
-                print("[CACHE] Fetching from internet")
 
                 result = await fetcher()
 
-            await asyncio.to_thread(
-                self.put,
-                key,
-                namespace,
-                request,
-                result,
-            )
+                await asyncio.to_thread(
+                    self.put,
+                    key,
+                    namespace,
+                    request,
+                    result,
+                )
 
-            print("[CACHE] Result stored")
 
-            span.set_attribute("cache.stored", True)
+                span.set_attribute("cache.stored", True)
 
             return result
 

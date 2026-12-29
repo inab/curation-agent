@@ -1,0 +1,56 @@
+{
+  "pair_id": "pydna/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's PyPI link (https://pypi.python.org/pypi/pydna) is the project \"pydna\" by Björn F. Johansson, describing DNA cloning simulation (restriction digestion, ligation, PCR, Gibson assembly, homologous recombination) — the same name, purpose and author as record B's GitHub/Bioconda pydna. Record B's authors and repositories match the PyPI project's maintainers (bjorn, manulera) and its repository links.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/pydna/",
+      "finding": "The PyPI page reached via A's web link describes pydna by Björn F. Johansson for simulating cloning, PCR, restriction digestion, Gibson assembly and homologous recombination, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/pydna/ (project links)",
+      "finding": "PyPI project lists repository https://github.com/pydna-group/pydna, matching record B's GitHub repository, and references the same BMC Bioinformatics publication (Johansson et al. 2015).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repository",
+      "finding": "Record B lists Björn F. Johansson as author and GitHub repositories BjornFJohansson/pydna and pydna-group/pydna, consistent with the PyPI project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.python.org/pypi/pydna",
+      "loaded": true,
+      "final": "https://pypi.org/project/pydna/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.python.org/pypi/pydna",
+      "final": "https://pypi.org/project/pydna/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 12871,
+    "output_tokens": 526
+  }
+}

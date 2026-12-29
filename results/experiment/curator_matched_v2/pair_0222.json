@@ -1,0 +1,85 @@
+{
+  "pair_id": "dasty/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same Dasty web client: the SourceForge project (record A's repository) lists \"Dasty Web Site\" as http://www.ebi.ac.uk/dasty, exactly the Web URL in record B, and its summary description matches A's description word-for-word; B's EBI authors (Rafael C Jimenez, Leyla J Garcia) are consistent with the Dasty development team.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/dasty",
+      "finding": "The SourceForge Dasty project page lists its external 'Dasty Web Site' as http://www.ebi.ac.uk/dasty, the same URL given as the Web in record B, tying record A's repository to record B's project site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/dasty",
+      "finding": "SourceForge summary: 'Dasty is a web client for visualizing protein sequence feature information using DAS, the Distributed Annotation System' — identical to record A's description and matching record B's description of DAS-based visualization of protein sequence.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field http://www.ebi.ac.uk/dasty/index.html",
+      "finding": "Record B's web URL is the same EBI Dasty site that the SourceForge project (record A's repository) points to, and both records describe DAS-based protein visualization.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The EBI Dasty web page itself was inaccessible (page content unavailable), so identity is established via the SourceForge project metadata and the matching URLs and descriptions rather than direct confirmation on the live site."
+  ],
+  "seconds": 14.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/dasty",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/dasty",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/dasty",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/dasty/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/dasty",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/dasty",
+      "status": 404
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/dasty",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/dasty",
+      "final": "https://sourceforge.net/projects/dasty",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/dasty",
+      "final": "https://www.ebi.ac.uk/dasty",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6015,
+    "output_tokens": 634
+  }
+}

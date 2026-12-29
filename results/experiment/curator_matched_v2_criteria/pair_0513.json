@@ -1,0 +1,48 @@
+{
+  "pair_id": "magpie/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a TU Dresden web server for publishing and exchanging mathematical models, while record B is a Bioconductor R package for MeRIP-Seq (mRNA modification) data analysis with entirely different authors, repositories and license. They share only the name \"magpie\" but have unrelated purposes, codebases and maintainers.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "MAGPIE is a web server application for publishing, exchanging and executing models online (Christoph Baldow, TU Dresden).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "magpie is an R/Bioconductor package for MeRIP-Seq data Analysis for Genomic Power Investigation and Evaluation (Daoyu Duan et al.).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web/repository links",
+      "finding": "A points to magpie.imb.medizin.tu-dresden.de and github.com/christbald/magpie, with no overlap with B's repositories.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository links",
+      "finding": "B points to git.bioconductor.org/packages/magpie and github.com/dxd429/magpie, with MIT license, unlike A's web-server distribution.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The MAGPIE web server link (magpie.imb.medizin.tu-dresden.de) was not opened, but the descriptions alone are decisive; no publication or code overlap exists between the records."
+  ],
+  "criterion": 1,
+  "seconds": 7.5,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2864,
+    "output_tokens": 434
+  }
+}

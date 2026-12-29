@@ -1,0 +1,127 @@
+{
+  "pair_id": "jaga/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe two distinct SourceForge projects: A is \"JAGA - Java API for Genetic Algorithms\" (project j-a-g-a, maintainer gragus/Greg Paperin), while B is \"JaGa\" (project jaga, maintainer miguelgarvie/Miguel Garvie). The j-a-g-a project page explicitly lists JaGa as a separate recommended project, and the two projects have different maintainers, registration dates, and websites, so they are separate software entities despite both being Java genetic-algorithm frameworks.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/j-a-g-a",
+      "finding": "Project 'JAGA - Java API for Genetic Algorithms' brought to you by user 'gragus'; its 'Recommended Projects' section links to the separate project https://sourceforge.net/projects/jaga/ (JaGa) as a distinct entity.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/jaga",
+      "finding": "Project 'JaGa' brought to you by user 'miguelgarvie'; different maintainer, registration date (2004-03-18 vs 2004-04-09), and description (digital circuit evolution example) from the j-a-g-a project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://j-a-g-a.sourceforge.net/",
+      "finding": "The JAGA website describes an extensible pluggable API for GA/GP, copyright 2004 by Greg Paperin, confirming A's project is a distinct effort.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://jaga.sourceforge.net/",
+      "finding": "The JaGa project website describes a different framework (hardware/circuit evolution, pluggable architecture, CVS repository under group 104847) maintained for research at Sussex, distinct from JAGA's GA/GP API.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 32.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/j-a-g-a",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/j-a-g-a",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/j-a-g-a",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/j-a-g-a/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/jaga",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/jaga",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/jaga",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/jaga/",
+      "status": 200
+    },
+    {
+      "requested": "http://j-a-g-a.sourceforge.net/",
+      "loaded": true,
+      "final": "http://j-a-g-a.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://j-a-g-a.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://j-a-g-a.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://jaga.sourceforge.net/",
+      "loaded": true,
+      "final": "http://jaga.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://jaga.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://jaga.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/j-a-g-a",
+      "final": "https://sourceforge.net/projects/j-a-g-a",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/jaga",
+      "final": "https://sourceforge.net/projects/jaga",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://j-a-g-a.sourceforge.net/",
+      "final": "http://j-a-g-a.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://jaga.sourceforge.net/",
+      "final": "http://jaga.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 4,
+    "input_tokens": 9233,
+    "output_tokens": 646
+  }
+}

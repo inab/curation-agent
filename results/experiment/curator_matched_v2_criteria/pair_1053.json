@@ -1,0 +1,70 @@
+{
+  "pair_id": "tttrlib/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's PyPI page for tttrlib lists https://github.com/fluorescence-tools/tttrlib as its homepage/repository, and Record B points to that same GitHub repository, confirming both records describe the same software by the same author (Thomas-Otavio Peulen).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/tttrlib/",
+      "finding": "PyPI tttrlib page lists the GitHub repository fluorescence-tools/tttrlib as homepage and repository, cites the same paper as the GitHub README (Peulen et al., Bioinformatics btaf025), and is maintained by tpeulen.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B's repository is https://github.com/Fluorescence-Tools/tttrlib, which redirects to the same project documented on PyPI.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B descriptions",
+      "finding": "Both describe a library for reading/processing time-tagged time-resolved (TTTR) fluorescence data; A's description (biotools) and docs.peulen.xyz documentation match the PyPI/GitHub content.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/tttrlib/",
+      "loaded": true,
+      "final": "https://pypi.org/project/tttrlib/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/fluorescence-tools/tttrlib",
+      "loaded": true,
+      "final": "https://github.com/fluorescence-tools/tttrlib",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/tttrlib/",
+      "final": "https://pypi.org/project/tttrlib/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/fluorescence-tools/tttrlib",
+      "final": "https://github.com/fluorescence-tools/tttrlib",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15549,
+    "output_tokens": 456
+  }
+}

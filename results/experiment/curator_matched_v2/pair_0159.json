@@ -1,0 +1,85 @@
+{
+  "pair_id": "civicpy/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's description text matches the README and docs of the GitHub repository listed in Record B (e.g., \"You have reached the code repository for CIViCpy, a python client and analysis toolkit for the Clinical Interpretations of Variants in Cancer knowledgebase\"), and A's documentation site docs.civicpy.org is the docs for the griffithlab/civicpy project. Both records describe CIViCpy, the same Python toolkit for the CIViC knowledgebase, under the MIT license.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/griffithlab/civicpy",
+      "finding": "The repository README states it is the code repository for CIViCpy, a python client and analysis toolkit for the CIViC knowledgebase — matching Record A's description text and Record B's repository field",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/griffithlab/civicpy",
+      "finding": "Repository homepage is http://civicpy.org/ and docs are hosted under civicpy.org, matching both records' web links (http://civicpy.org/ in B, https://docs.civicpy.org/en/1.1/ in A)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'License' and Record B 'License'",
+      "finding": "Both records list the MIT license",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B's author list (korikuzma, Alex H. Wagner, James Stevenson, Katie Stahl, etc.) matches the contributor list shown on the griffithlab/civicpy repository",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks version information, so version-level overlap cannot be directly confirmed, but name, description, license, documentation site, and repository all align"
+  ],
+  "seconds": 19.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/griffithlab/civicpy",
+      "loaded": true,
+      "final": "https://github.com/griffithlab/civicpy",
+      "status": 200
+    },
+    {
+      "requested": "https://docs.civicpy.org/en/1.1/",
+      "loaded": true,
+      "final": "https://docs.civicpy.org/en/1.1/",
+      "status": 404
+    },
+    {
+      "requested": "https://docs.civicpy.org/en/1.1/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/griffithlab/civicpy",
+      "final": "https://github.com/griffithlab/civicpy",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://docs.civicpy.org/en/1.1/",
+      "final": "https://docs.civicpy.org/en/1.1/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7919,
+    "output_tokens": 857
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "genie3/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A points to the upstream GitHub repo of GENIE3 (by Vân Anh Huynh-Thu), and its README explicitly states that the R/C implementation is installable from Bioconductor — exactly the Bioconductor GENIE3 package described in record B. Both records share the same author/maintainer (Huynh-Thu), the same algorithm description, and the same PLoS ONE citation, so B is a Bioconductor distribution channel of the software in A (a directly documented relationship).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/vahuynh/GENIE3 README",
+      "finding": "The upstream GENIE3 repo states 'the R/C implementation can also be installed from Bioconductor', directly linking the software in record A to the Bioconductor package in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "finding": "Bioconductor GENIE3 package author/maintainer is Van Anh Huynh-Thu, matching the GitHub repo owner (vahuynh) in record A, and it cites the same GENIE3 paper (Huynh-Thu et al., PLoS ONE 2010).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions state the software implements the GENIE3 algorithm for inferring gene regulatory networks from expression data, using the same terminology.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "finding": "The Bioconductor package's own citation (Huynh-Thu et al. 2010 PLoS ONE, plus SCENIC) matches the GitHub README's description of the same project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B specifically identifies the Bioconductor R package (R/C implementation), while the GitHub repo in record A also contains Python, MATLAB, and R/randomForest implementations; the two records overlap but are not perfectly coextensive.",
+    "The Bioconductor package URL field is empty, and no explicit cross-reference from the Bioconductor page back to the GitHub repo was found, though the GitHub README links to Bioconductor."
+  ],
+  "seconds": 25.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/vahuynh/GENIE3",
+      "loaded": true,
+      "final": "https://github.com/vahuynh/GENIE3",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GENIE3.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/vahuynh/GENIE3",
+      "final": "https://github.com/vahuynh/GENIE3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9432,
+    "output_tokens": 1252
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pair_id": "fur/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the biotools entry for evolbioinf/fur (its description matches the GitHub README verbatim), and record B is a Galaxy tool-package entry named \"fur\" with version 4.3+galaxy0; the upstream repository has a released tag v4.3, and the \"+galaxy0\" suffix is the standard convention for a Galaxy wrapper of a Debian-packaged tool — so B is a Galaxy distribution of the same fur software A points to. This is an inferred (distribution-based) rather than directly documented link.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/evolbioinf/fur",
+      "finding": "Record A's description text matches the README of evolbioinf/fur exactly ('Find Unique Region' — regions common to target genomes absent from neighbors); the repo's title and functionality identify A's software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EvolBioInf/fur/tags",
+      "finding": "The upstream repository has released tags v4.0 through v4.4, including v4.3, matching B's version 4.3+galaxy0 (before the Galaxy packaging suffix).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B — Name: fur, Version: 4.3+galaxy0",
+      "finding": "B's name matches the upstream tool name, and the '+galaxy0' version suffix is the standard convention for a Galaxy tool package wrapping a Debian-packaged version of an upstream tool, indicating B is a distribution/wrapper channel of the upstream fur software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B is extremely sparse (only name, version and a label); the direct link between the Galaxy package 'fur' and github.com/evolbioinf/fur was inferred from the name match, the version alignment with the upstream v4.3 tag, and the Galaxy/Debian packaging convention, not from a directly observed cross-reference in B's metadata."
+  ],
+  "seconds": 32.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/evolbioinf/fur",
+      "loaded": true,
+      "final": "https://github.com/evolbioinf/fur",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/EvolBioInf/fur/tags",
+      "loaded": true,
+      "final": "https://github.com/EvolBioInf/fur/tags",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/evolbioinf/fur",
+      "final": "https://github.com/evolbioinf/fur",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/EvolBioInf/fur/tags",
+      "final": "https://github.com/EvolBioInf/fur/tags",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/evolbioinf/fur/tags",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 19453,
+    "output_tokens": 1544
+  }
+}

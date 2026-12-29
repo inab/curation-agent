@@ -1,0 +1,58 @@
+{
+  "pair_id": "multigps/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify \"multigps\" version 0.74 (0.74.0 in B, matching bioconda's versioning), with the same distinctive function: analysis of multi-condition ChIP-seq datasets. Record A ties the name directly to the Mahony lab MultiGPS framework (mahonylab.org homepage, bioconda package), and B matches on name, version, and description, so the connection is inferred from corroborating details.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda_recipes)",
+      "finding": "Identifies multigps v0.74 as MultiGPS, a framework for analyzing multi-condition ChIP-seq datasets, with homepage http://mahonylab.org/software/multigps/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolshed)",
+      "finding": "Identifies multigps version 0.74.0 that analyzes collections of multi-condition ChIP-seq data",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/multigps/README.html",
+      "finding": "Bioconda's multigps package page confirms the recipe exists with description matching Record A and homepage http://mahonylab.org/software/multigps/, corroborating that the bioconda record describes the Mahony lab MultiGPS framework",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no homepage, repository, or documentation links, so its upstream identity rests only on the shared name, matching version, and identical functional description",
+    "No Galaxy toolshed record URL was provided to inspect Record B's wrapper definition directly"
+  ],
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/multigps/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/multigps/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/multigps/README.html",
+      "final": "https://bioconda.github.io/recipes/multigps/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4508,
+    "output_tokens": 736
+  }
+}

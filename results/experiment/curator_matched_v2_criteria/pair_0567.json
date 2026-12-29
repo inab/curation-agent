@@ -1,0 +1,79 @@
+{
+  "pair_id": "miner/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a C++ SourceForge tool for calculating the distribution of transcription factor pairs across a genome, maintained by 'morganx' since 2007; record B (MINER) identifies phylogenetic motifs in multiple sequence alignments and is hosted at UNC Charlotte. The purposes, descriptions and hosting are entirely unrelated, so despite the shared name they are different tools.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/miner",
+      "finding": "SourceForge project 'Miner': 'A tool to calculate distribution of transcription factor pairs across a genome', C++, admin 'morganx', registered in Bio-Informatics category.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B (MINER, biotools) is a tool for identification and visualization of phylogenetic motifs within multiple sequence alignments, hosted at coit-apple01.uncc.edu (UNCC).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The MINER homepage (coit-apple01.uncc.edu/MINER/) is unavailable, so its content could not be directly inspected; however, the distinct descriptions and hosting are sufficient to distinguish the projects."
+  ],
+  "criterion": 1,
+  "seconds": 22.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/miner",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/miner",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/miner",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/miner/",
+      "status": 200
+    },
+    {
+      "requested": "http://coit-apple01.uncc.edu/MINER/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://coit-apple01.uncc.edu/MINER/"
+    },
+    {
+      "requested": "http://coit-apple01.uncc.edu/MINER/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/miner",
+      "final": "https://sourceforge.net/projects/miner",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://coit-apple01.uncc.edu/MINER/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://coit-apple01.uncc.edu/MINER/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6137,
+    "output_tokens": 533
+  }
+}

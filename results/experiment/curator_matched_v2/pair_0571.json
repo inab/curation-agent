@@ -1,0 +1,57 @@
+{
+  "pair_id": "mirprefer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same GitHub repository (https://github.com/hangelwen/miR-PREFeR), which serves as A's documentation link and B's repository and download source; the repo's README describes exactly the functionality A's description gives (plant miRNA prediction from small RNA-Seq data). The records also share the miR-PREFeR label and the same author contact (hangelwen@gmail.com).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field",
+      "finding": "A's documentation link points to https://github.com/hangelwen/miR-PREFeR, which is also B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B Labels/Authors fields",
+      "finding": "Both records use the miR-PREFeR label and include the contact hangelwen@gmail.com.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hangelwen/miR-PREFeR",
+      "finding": "The repository README describes miR-PREFeR as a tool that 'uses expression patterns of miRNA and follows the criteria for plant microRNA annotation to accurately predict plant miRNAs from one or more small RNA-Seq data samples', matching A's description and the Bioinformatics publication context.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's original MSU website (http://www.cse.msu.edu/~leijikai/mir-prefer/) was not verified, but the shared GitHub repository and matching descriptions are sufficient."
+  ],
+  "seconds": 10.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/hangelwen/miR-PREFeR",
+      "loaded": true,
+      "final": "https://github.com/hangelwen/miR-PREFeR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hangelwen/miR-PREFeR",
+      "final": "https://github.com/hangelwen/miR-PREFeR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10592,
+    "output_tokens": 528
+  }
+}

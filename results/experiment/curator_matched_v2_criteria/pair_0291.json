@@ -1,0 +1,87 @@
+{
+  "pair_id": "exomiser/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "The bioconda package exomiser-rest-prioritiser is a distribution artifact of the Exomiser project: its repository, documentation and releases all point to github.com/exomiser/Exomiser, where exomiser-rest-prioritiser is a Maven module of the same codebase (sharing version numbers, authors and license) that exposes the same variant-prioritisation functionality as a REST API rather than the CLI described in the bio.tools record.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/exomiser/Exomiser",
+      "finding": "The Exomiser repository contains exomiser-rest-prioritiser as one of its modules (alongside exomiser-cli, exomiser-core, etc.), all built from the same pom.xml and sharing the same version (15.1.0 at time of viewing). The README describes the same tool as record A: 'A Java program that finds potential disease-causing variants from whole-exome or whole-genome sequencing data'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Download URLs",
+      "finding": "The bioconda recipe releases exomiser-rest-prioritiser jars files from the Exomiser GitHub releases (e.g. releases/download/15.0.0/exomiser-rest-prioritiser-15.0.0.jar), confirming it packages an artifact of the Exomiser project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Authors / B Authors",
+      "finding": "Jules Jacobsen is listed as an author in both records (A lists Dr Jules Jacobsen; B lists Jules Jacobsen), and record B also includes Chris Mungall and Zach Norgaard who are Exomiser project contributors.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B Web links",
+      "finding": "Record B's web links (https://github.com/exomiser/Exomiser and https://exomiser.readthedocs.io/) point to the main Exomiser project, the same project described in record A's documentation link (exomiser.github.io/Exomiser).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B is the REST API artifact (exomiser-rest-prioritiser) rather than the main CLI distribution of Exomiser described in record A; whether such a sub-module distribution counts as the 'same software' or a related-but-distinct entity involves judgement.",
+    "Record A's homepage (sanger.ac.uk) and listed Sanger email addresses are historical; the project has since moved to GitHub/QMUL, so direct homepage comparison was not possible."
+  ],
+  "criterion": 2,
+  "seconds": 34.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/exomiser/Exomiser",
+      "loaded": true,
+      "final": "https://github.com/exomiser/Exomiser",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/exomiser/Exomiser/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/exomiser/Exomiser/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/exomiser/Exomiser/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/exomiser/Exomiser",
+      "final": "https://github.com/exomiser/Exomiser",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/exomiser/Exomiser/blob/main/README.md",
+      "final": "https://github.com/exomiser/Exomiser/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12943,
+    "output_tokens": 1856
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "pair_id": "kanalyze/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A's SourceForge page confirms KAnalyze is a Java toolkit converting DNA/RNA sequences into k-mers with a CLI and API, and record B describes verbatim the same functionality under the same name \"kanalyze\" with a Vannberg Lab homepage, so the two records identify the same software. The match is inferred from the distinctive, verbatim-identical description and name across the two records rather than from a direct cross-link, since B's lab page is no longer accessible.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://kanalyze.sourceforge.io/",
+      "finding": "SourceForge page for KAnalyze: 'KAnalyze is a Java toolkit designed to convert DNA and RNA sequences into k-mers. It is both a command line application and an API.' Registered 2013, Java, maintained by SourceForge user 'paudano'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description 'Java toolkit designed to convert DNA and RNA sequences into k-mers.' is a verbatim match of the SourceForge summary text in A's record.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B name",
+      "finding": "Both records use the name 'kanalyze'/'KAnalyze'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B lists Dr. Fredrik Vannberg (Georgia Tech) as author, with a lab homepage URL; this is consistent with KAnalyze's development history at Georgia Tech, corroborating but not independently verified here.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools web/documentation link (vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html) is no longer accessible, so the lab page could not be inspected to confirm it hosts the same KAnalyze project.",
+    "No direct cross-reference (e.g., the Gatech page linking to the SourceForge project) could be retrieved."
+  ],
+  "seconds": 18.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://kanalyze.sourceforge.io/",
+      "loaded": true,
+      "final": "https://kanalyze.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://kanalyze.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/kanalyze/",
+      "status": 200
+    },
+    {
+      "requested": "http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html"
+    },
+    {
+      "requested": "http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://kanalyze.sourceforge.io/",
+      "final": "https://kanalyze.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://vannberg.biology.gatech.edu:8080/VannbergLab/kanalyze.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5776,
+    "output_tokens": 1045
+  }
+}

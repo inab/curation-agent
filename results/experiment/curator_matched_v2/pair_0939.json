@@ -1,0 +1,85 @@
+{
+  "pair_id": "soda/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is the SODa web tool for predicting Fe/Mn superoxide dismutases from ULB (authors with @ulb.ac.be addresses), while B is Alex Reynolds' Python 'soda-gallery' tool that takes UCSC genome browser snapshots and builds image galleries. The names are near-identical, but functionality, authors, distribution channels, and domains are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, authors, web",
+      "finding": "A predicts Fe/Mn superoxide dismutases (SODs), hosted at babylone.ulb.ac.be, authored by mrooman@ulb.ac.be and dgilis@ulb.ac.be.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository, authors",
+      "finding": "B is 'soda-gallery', a Python UCSC genome browser snapshot-taker and gallery-maker on PyPI/Bioconda, authored by Alex Reynolds with GitHub repo alexpreynolds/soda.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/alexpreynolds/soda",
+      "finding": "The GitHub README confirms B's tool generates galleries of UCSC genome browser snapshots, credits Alex Reynolds as the Python rewrite author, and mentions no connection to SOD enzymes or ULB.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name vs Record A Name",
+      "finding": "Names are similar ('soda'/'SODa' vs 'soda-gallery') but the name similarity alone does not link the two entities.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The A record's website (babylone.ulb.ac.be/SODa/index3.php) was inaccessible, but its metadata description, authors, and hosting domain are sufficient to distinguish it from B."
+  ],
+  "seconds": 12.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://babylone.ulb.ac.be/SODa/index3.php",
+      "loaded": true,
+      "final": "http://babylone.ulb.ac.be/SODa/index3.php",
+      "status": 404
+    },
+    {
+      "requested": "http://babylone.ulb.ac.be/SODa/index3.php",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/alexpreynolds/soda",
+      "loaded": true,
+      "final": "https://github.com/alexpreynolds/soda",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://babylone.ulb.ac.be/SODa/index3.php",
+      "final": "http://babylone.ulb.ac.be/SODa/index3.php",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/alexpreynolds/soda",
+      "final": "https://github.com/alexpreynolds/soda",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7877,
+    "output_tokens": 622
+  }
+}

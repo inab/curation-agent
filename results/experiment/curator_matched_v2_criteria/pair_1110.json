@@ -1,0 +1,58 @@
+{
+  "pair_id": "wesa/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is WESA, a solvent-accessibility meta-predictor hosted at FSU (pipe.scs.fsu.edu/wesa), while record B's tool is WeSA (weighted socioaffinity), a Flask web application for ranking bait-prey protein-protein interaction data, hosted at wesa.russelllab.org with its own GitHub repo. Despite the near-identical name, the two tools have entirely different purposes, methods, hosting and authors.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a weighted ensemble meta-predictor for residue solvent accessibility from protein sequence, hosted at pipe.scs.fsu.edu/wesa.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a statistical score for ranking affinity purification / proximity labelling bait-prey experiment results, hosted at wesa.russelllab.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/russelllab/wesa (README)",
+      "finding": "The russelllab/wesa README describes WeSA as a tool for improving affinity proteomics data, implemented as a Flask app with input of protein-interaction lists; no mention of solvent accessibility or the FSU predictor.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (pipe.scs.fsu.edu) was not opened, but its description and context make the distinction clear."
+  ],
+  "criterion": 1,
+  "seconds": 10.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/russelllab/wesa",
+      "loaded": true,
+      "final": "https://github.com/russelllab/wesa",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/russelllab/wesa",
+      "final": "https://github.com/russelllab/wesa",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6786,
+    "output_tokens": 514
+  }
+}

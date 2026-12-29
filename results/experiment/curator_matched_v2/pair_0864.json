@@ -1,0 +1,75 @@
+{
+  "pair_id": "sbpipe/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SBpipe, a pure-Python pipeline collection for systems modelling of biological networks by Piero Dalle Pezze: record A points to the project website pdp10.github.io/sbpipe (repo pdp10/sbpipe), whose content matches the shared description and MIT license, and record B is the Bioconda recipe whose homepage (sbpipe.readthedocs.io) and citation DOI 10.1186/s12918-017-0423-3 tie it to the same upstream project (B merely packages the PyPI distribution 4.18.0–4.21.0).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field https://pdp10.github.io/sbpipe/",
+      "finding": "A identifies the SBpipe project site (GitHub repo pdp10/sbpipe), describing SBpipe as a pure-Python package for biological network modelling; its citation is Dalle Pezze & le Novère, BMC Systems Biology 2017, DOI 10.1186/s12918-017-0423-3, MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pdp10.github.io/sbpipe/",
+      "finding": "The official project site confirms SBpipe's identity, functionality (pipelines for simulation and parameter estimation of biological networks models), MIT license, and the 2017 citation, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/sbpipe/README.html",
+      "finding": "The Bioconda recipe (record B's documentation source) describes SBpipe with the same functionality and description text, links homepage http://sbpipe.readthedocs.io and DOI 10.1186/s12918-017-0423-3, i.e. it packages the same upstream software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Both records' description and license fields",
+      "finding": "Both records give identical SBpipe descriptions and MIT license, consistent with the same software entity; B is a distribution channel (Bioconda/PyPI) for the upstream project identified in A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/sbpipe/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/sbpipe/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://pdp10.github.io/sbpipe/",
+      "loaded": true,
+      "final": "https://pdp10.github.io/sbpipe/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/sbpipe/README.html",
+      "final": "https://bioconda.github.io/recipes/sbpipe/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pdp10.github.io/sbpipe/",
+      "final": "https://pdp10.github.io/sbpipe/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5734,
+    "output_tokens": 762
+  }
+}

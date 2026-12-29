@@ -1,0 +1,81 @@
+{
+  "pair_id": "imdev/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe imDEV, the RExcel/Excel-based multivariate data analysis tool: A's SourceForge project links its external site to the same imdevsoftware.wordpress.com/imdev/ page that B uses as its web/documentation field, both name the tool imDEV, and B's author (D Grapov) matches the SourceForge maintainer (dgrapov).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A 'Repository/Download' and Record B 'Web/Documentation'",
+      "finding": "Both records reference the imDEV project via imdevsoftware.wordpress.com and SourceForge, the same shared infrastructure.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/imdev",
+      "finding": "The SourceForge imDEV page (record A's source) explicitly lists its external 'imDEV Web Site' as http://imdevsoftware.wordpress.com/imdev/, the exact URL in record B, confirming the same project website for both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/imdev and https://imdevsoftware.wordpress.com/imdev/",
+      "finding": "SourceForge maintainer is dgrapov (donations to dgrapov@gmail.com), matching record B's author 'D Grapov'; both describe the RExcel-based Excel tool for multivariate data visualization, exploration and analysis with modules like imPCA, imPLS, imCorrelations, imGraph.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://imdevsoftware.wordpress.com/imdev/",
+      "finding": "The WordPress imDEV page describes 'Interactive modules for Data Exploration and Visualization (imDEV) ... Microsoft Excel spreadsheet embedded application', matching B's description 'Data exploration and visualization in Excel' and A's functionality.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://imdevsoftware.wordpress.com/imdev/",
+      "loaded": true,
+      "final": "https://imdevsoftware.wordpress.com/imdev/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/imdev",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/imdev",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/imdev",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/imdev/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://imdevsoftware.wordpress.com/imdev/",
+      "final": "https://imdevsoftware.wordpress.com/imdev/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/imdev",
+      "final": "https://sourceforge.net/projects/imdev",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13140,
+    "output_tokens": 654
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "pair_id": "transgenescan/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge project explicitly states that TransGeneScan migrated to https://github.com/COL-IU/TransGeneScan, which is exactly the repository identified by record B; both describe the same gene-finding tool for metatranscriptomic sequences. The connection is directly documented, and the GitHub README's description matches both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/transgenescan",
+      "finding": "The SourceForge project page (record A's repository) states: 'TransGeneScan is migrated to Github (https://github.com/COL-IU/TransGeneScan). TransGeneScan is no longer maintained in SourceForge.' This directly links record A's project to the repository identified in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/COL-IU/TransGeneScan",
+      "finding": "The GitHub repository named in record B exists and its README describes TransGeneScan, a gene finding tool for metatranscriptomic sequences using a strand-specific HMM similar to FragGeneScan — matching the descriptions in both records A and B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / SourceForge page",
+      "finding": "Record A and the SourceForge page describe the same functionality (gene finding for metatranscriptomic sequences with strand-specific HMM) as the GitHub README for record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/transgenescan",
+      "finding": "SourceForge project list wazimismail and yuzhenye as maintainers; the GitHub repo list wazimismail (Wazim Mohammed Ismail) as the sole contributor, matching record B's author 'Wazim Mohammed Ismail'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconda recipe for transgenescan was not directly inspected; the connection relies on the GitHub repository, which is the authoritative upstream for record B and the documented migration target of record A."
+  ],
+  "seconds": 75.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/COL-IU/TransGeneScan",
+      "loaded": true,
+      "final": "https://github.com/COL-IU/TransGeneScan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transgenescan",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/transgenescan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/transgenescan",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/transgenescan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/COL-IU/TransGeneScan",
+      "final": "https://github.com/COL-IU/TransGeneScan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/transgenescan",
+      "final": "https://sourceforge.net/projects/transgenescan",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16944,
+    "output_tokens": 790
+  }
+}

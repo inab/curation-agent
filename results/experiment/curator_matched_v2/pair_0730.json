@@ -1,0 +1,125 @@
+{
+  "pair_id": "pocketdepth/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same PocketDepth software for ligand binding-site detection: record A's SourceForge project (maintained by \"ykalidasy\") cites the author's thesis page (openwetware.org/wiki/Kalidas_Y), and that page explicitly links the PocketDepth web-service at http://proline.physics.iisc.ernet.in/pocketdepth/ (record B's web site) to the SourceForge source code at https://sourceforge.net/projects/pocketdepth/ (record A's repository). Both records also share the same publication (PMID 17949996) and matching functionality descriptions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pocketdepth (via https://pocketdepth.sourceforge.io/)",
+      "finding": "SourceForge project 'PocketDepth : binding site prediction' by 'ykalidasy', citing literature PMID 17949996 and the author's thesis at openwetware.org/wiki/Kalidas_Y; description matches record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://openwetware.org/wiki/Kalidas_Y",
+      "finding": "Kalidas Yeturu's PhD thesis page states PocketDepth detects ligand binding sites, links its web-service to http://proline.physics.iisc.ernet.in/pocketdepth/ (record B's web URL) and its source code to https://sourceforge.net/projects/pocketdepth/ (record A's repository), and cites PMID 17949996.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://openwetware.org/wiki/Kalidas_Y",
+      "finding": "The publication 'PocketDepth: a new depth based algorithm for identification of ligand binding sites in proteins' (Journal of Structural Biology, PMID 17949996) is authored by Kalidas Yeturu and Nagasuma Chandra at IISc, whose server proline.physics.iisc.ernet.in hosts record B's web site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "Record B's description ('Algorithm for finding bindings site (pockets) in proteins structures') and web URL match the PocketDepth web-service described in the thesis page and the SourceForge project's function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The proline.physics.iisc.ernet.in pages (record B's web and documentation URLs) are currently inaccessible, so their live content could not be inspected directly; the connection was established via the author's thesis page and the SourceForge project."
+  ],
+  "seconds": 27.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://pocketdepth.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pocketdepth.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pocketdepth.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pocketdepth/",
+      "status": 200
+    },
+    {
+      "requested": "http://proline.physics.iisc.ernet.in/pocketdepth/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://proline.physics.iisc.ernet.in/pocketdepth/"
+    },
+    {
+      "requested": "http://proline.physics.iisc.ernet.in/pocketdepth/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://proline.physics.iisc.ernet.in/pocketdepth/other_info/algorithm.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://proline.physics.iisc.ernet.in/pocketdepth/other_info/algorithm.html"
+    },
+    {
+      "requested": "http://proline.physics.iisc.ernet.in/pocketdepth/other_info/algorithm.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://openwetware.org/wiki/Kalidas_Y",
+      "loaded": true,
+      "final": "https://openwetware.org/wiki/Kalidas_Y",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pocketdepth.sourceforge.io/",
+      "final": "https://pocketdepth.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://proline.physics.iisc.ernet.in/pocketdepth/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://proline.physics.iisc.ernet.in/pocketdepth/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://proline.physics.iisc.ernet.in/pocketdepth/other_info/algorithm.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://proline.physics.iisc.ernet.in/pocketdepth/other_info/algorithm.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://openwetware.org/wiki/Kalidas_Y",
+      "final": "https://openwetware.org/wiki/Kalidas_Y",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 18435,
+    "output_tokens": 1090
+  }
+}

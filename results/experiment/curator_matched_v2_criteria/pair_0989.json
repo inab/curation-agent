@@ -1,0 +1,78 @@
+{
+  "pair_id": "surf/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SURF (Statistical Utility for RBP Functions) by the same authors (Sündüz Keleş, Fan Chen), with identical purpose (integrative analysis of CLIP-seq/RNA-seq for RBP-regulated AS/ATI/APA events), GPL-3 license, and matching version numbers (Bioconductor 0.99.x, GitHub v0.99.0/v1.0.0). The GitHub README cites the same SURF publication (Chen & Keleş, Genome Biol 2020) describing the same tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/keleslab/surf",
+      "finding": "GitHub repo is a fork of fchen365/surf, R package 'surf' implementing Statistical Utility for RBP Functions, GPL-3.0, version tags v0.99.0 and v1.0.0, referencing Chen & Keleş Genome Biol 2020.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A: name surf, bioconductor, GPL-3, v0.99.1, author keles@stat.wisc.edu",
+      "finding": "Bioconductor package 'surf' = Statistical Utility for RBP Functions by Sündüz Keleş for integrative CLIP-seq/RNA-seq analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/keleslab/surf/blob/master/README.md",
+      "finding": "README describes SURF as an integrative analysis framework for AS/ATI/APA events regulated by RBPs — identical purpose and scope to record A's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/keleslab/surf",
+      "loaded": true,
+      "final": "https://github.com/keleslab/surf",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/keleslab/surf",
+      "final": "https://github.com/keleslab/surf",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "final": "https://github.com/keleslab/surf-paper/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7513,
+    "output_tokens": 758
+  }
+}

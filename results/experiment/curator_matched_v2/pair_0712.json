@@ -1,0 +1,83 @@
+{
+  "pair_id": "piranha/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Smith Lab Piranha peak-caller for CLIP-/RIP-Seq (bioconda package \"piranha\", smithlabresearch.org), while Record B identifies the poliovirus nanopore haplotype analysis tool PIRANHA (bioconda package \"piranha-polio\", github.com/polio-nanopore/piranha). The two are distinct software packages that happen to share the name \"piranha\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a peak-caller for CLIP- and RIP-Seq data, hosted at smithlabresearch.org/software/piranha, distributed as piranha-1.2.1.tar.gz.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/piranha/README.html",
+      "finding": "The bioconda recipe 'piranha' matches record A: 'Piranha is a peak-caller for CLIP- and RIP-Seq data' with homepage http://smithlabresearch.org/software/piranha/ and version 1.2.1.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web and repository fields",
+      "finding": "B is 'Poliovirus Investigation Resource Automating Nanopore Haplotype Analysis', repository github.com/polio-nanopore/piranha, with many version numbers (0.1.0 to 1.5.3).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "finding": "The bioconda recipe 'piranha-polio' matches record B: 'Poliovirus Investigation Resource Automating Nanopore Haplotype Analysis' with homepage polio-nanopore/piranha; its dependency list (mafft, medaka, minimap2, samtools, snakemake) reflects a nanopore viral analysis pipeline, unrelated to the peak-caller.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "Comparison of the two bioconda recipe pages",
+      "finding": "Bioconda hosts two distinct packages, 'piranha' (peak-caller, version 1.2.1) and 'piranha-polio' (poliovirus pipeline), corresponding to records A and B respectively.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B aggregates multiple sources (Galaxy, toolshed, GitHub, bioconda) whose linkage to one another is assumed via shared 'piranha-polio' labels and repository URL; the smithlabresearch.org page was not opened but is not needed to distinguish the two software."
+  ],
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/piranha/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/piranha/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/piranha/README.html",
+      "final": "https://bioconda.github.io/recipes/piranha/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "final": "https://bioconda.github.io/recipes/piranha-polio/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7972,
+    "output_tokens": 859
+  }
+}

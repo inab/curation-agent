@@ -1,0 +1,86 @@
+{
+  "pair_id": "metacluster/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same HKU MetaCluster project homepage (http://i.cs.hku.hk/~alse/MetaCluster/), and both describe the same unsupervised binning method for metagenomic sequences; the bioconda recipe packages MetaCluster5.1 from that same site, while the bio.tools record is the same project's entry without a pinned version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web URL",
+      "finding": "Record A's homepage is http://i.cs.hku.hk/~alse/MetaCluster/index.html",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web URL",
+      "finding": "Record B's homepage is http://i.cs.hku.hk/~alse/MetaCluster/",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metacluster/README.html",
+      "finding": "The bioconda recipe lists http://i.cs.hku.hk/~alse/MetaCluster/ as homepage and describes MetaCluster5.1 as an unsupervised binning method, the same tool and purpose described in Record A",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metacluster/README.html",
+      "finding": "Publication doi 10.1093/bioinformatics/bts397 (MetaCluster 5.0) linked by the recipe, confirming the same HKU MetaCluster lineage",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The HKU project page itself could not be opened (content unavailable), so the relationship of the unversioned bio.tools entry to the MetaCluster5.1 release was inferred from the shared homepage and matching descriptions."
+  ],
+  "criterion": 2,
+  "seconds": 23.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://i.cs.hku.hk/~alse/MetaCluster/index.html",
+      "loaded": true,
+      "final": "http://i.cs.hku.hk/~alse/MetaCluster/index.html",
+      "status": 403
+    },
+    {
+      "requested": "http://i.cs.hku.hk/~alse/MetaCluster/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/metacluster/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/metacluster/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://i.cs.hku.hk/~alse/MetaCluster/index.html",
+      "final": "http://i.cs.hku.hk/~alse/MetaCluster/index.html",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metacluster/README.html",
+      "final": "https://bioconda.github.io/recipes/metacluster/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5912,
+    "output_tokens": 1098
+  }
+}

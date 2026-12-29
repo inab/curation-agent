@@ -1,0 +1,85 @@
+{
+  "pair_id": "biomenet/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records describe two unrelated tools that share the name \"BiomeNet\": A is a hierarchical Bayesian statistical model for metabolic networks in metagenomic communities hosted on SourceForge, while B is a KOBIC-hosted database of scored functional interaction networks for genome annotation. The functionality, hosting, and described purpose are entirely distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://biomenet.sourceforge.io/",
+      "finding": "A's website confirms BiomeNet is a Bayesian inference model for metabolic divergence among microbial communities (C++/S/R, SourceForge project by mshafiei, last updated 2014), matching record A's description.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B describes BiomeNet as a database of scored functional interaction networks enabling network biology for sequenced genomes (Earth BioGenome Project context), hosted at kobic.re.kr/biomenet/ — a database/web service, not a Bayesian statistical model.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web link",
+      "finding": "B's website (http://kobic.re.kr/biomenet/) is a KOBIC (Korea) resource, distinct from A's SourceForge project, with no documented connection to it.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The KOBIC BiomeNet page (http://kobic.re.kr/biomenet/) was inaccessible, but B's record description is sufficiently detailed to distinguish it from A's tool."
+  ],
+  "seconds": 13.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://kobic.re.kr/biomenet/",
+      "loaded": true,
+      "final": "http://kobic.re.kr/biomenet/",
+      "status": 500
+    },
+    {
+      "requested": "http://kobic.re.kr/biomenet/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://biomenet.sourceforge.io/",
+      "loaded": true,
+      "final": "https://biomenet.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://biomenet.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/biomenet/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://kobic.re.kr/biomenet/",
+      "final": "http://kobic.re.kr/biomenet/",
+      "status": 500,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_500",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://biomenet.sourceforge.io/",
+      "final": "https://biomenet.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6100,
+    "output_tokens": 542
+  }
+}

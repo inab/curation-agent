@@ -1,0 +1,69 @@
+{
+  "pair_id": "starfish/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the CMU \"Starfish\" (Kingsford/Duggal) tool for finding rigid components via the pebble game, while record B identifies the spacetx/starfish Python library for image-based transcriptomics pipelines — completely different software that merely shares the name \"starfish\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "finding": "A's linked website is Starfish by Geet Duggal and Carl Kingsford, for 'Identifying Rigid Components with the Pebble Game and a Body-Bar-and-Hinge Reduction', distributed as starfish2.tgz — matching A's description and author affiliation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/spacetx/starfish",
+      "finding": "B's repository is spacetx/starfish, a Python library for processing images for image-based spatial transcriptomics (FISH), MIT licensed, maintained by many contributors — no relation to the CMU pebble-game tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B descriptions and authors",
+      "finding": "A's description (pebble game / rigid components, single CMU author) and B's description (image-based transcriptomics pipeline) describe unrelated functionality, and the author sets are disjoint.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "loaded": true,
+      "final": "http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/spacetx/starfish",
+      "loaded": true,
+      "final": "https://github.com/spacetx/starfish",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "final": "http://www.cs.cmu.edu/~ckingsf/software/starfish/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/spacetx/starfish",
+      "final": "https://github.com/spacetx/starfish",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12208,
+    "output_tokens": 642
+  }
+}

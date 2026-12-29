@@ -1,0 +1,73 @@
+{
+  "pair_id": "spatialde/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B (the Bioconductor spatialDE package) is an R wrapper that invokes the original Python SpatialDE library from record A via reticulate/basilisk — it is a distribution/interface layer over the same underlying tool, not an independent reimplementation. The package's own documentation states it \"merely provides a wrapper to use the original Python methods in R\" and cites the original Svensson et al. SpatialDE paper.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.bioconductor.org/packages/release/bioc/html/spatialDE.html",
+      "finding": "Bioconductor page describes spatialDE as 'R wrapper for SpatialDE' that 'provides wrappers to use the Python SpatialDE library in R, using reticulate and basilisk', and cites the original Svensson/Teichmann/Stegle Nature Methods paper.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sales-lab/spatialDE/blob/main/README.md",
+      "finding": "The sales-lab/spatialDE README says 'Please note that this package merely provides a wrapper to use the original Python methods in R' and links to https://github.com/Teichlab/SpatialDE (record A's repository) as the 'SpatialDE' reference.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "Record A points to Teichlab/SpatialDE, the original Python implementation of the SpatialDE method for identifying spatially variable genes, which is the same method and library wrapped by record B's package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B is a separate R package with its own repository (sales-lab/spatialDE) and authors; whether a wrapper package counts as the same software entity versus a related-but-distinct project is a judgment call under criterion 2.",
+    "The sales-lab/spatialDE and Teichlab/SpatialDE codebases are distinct projects that must be maintained separately; the wrapper depends on but does not contain the original code."
+  ],
+  "criterion": 2,
+  "seconds": 31.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.bioconductor.org/packages/release/bioc/html/spatialDE.html",
+      "loaded": true,
+      "final": "https://www.bioconductor.org/packages/release/bioc/html/spatialDE.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sales-lab/spatialDE/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/sales-lab/spatialDE/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.bioconductor.org/packages/release/bioc/html/spatialDE.html",
+      "final": "https://www.bioconductor.org/packages/release/bioc/html/spatialDE.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sales-lab/spatialDE/blob/main/README.md",
+      "final": "https://github.com/sales-lab/spatialDE/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12926,
+    "output_tokens": 1616
+  }
+}

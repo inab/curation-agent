@@ -1,0 +1,68 @@
+{
+  "pair_id": "musket/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project for Musket and record B is a bio.tools entry pointing to the same project's website (musket.sourceforge.net), which the project homepage confirms is hosted on SourceForge; the descriptions match verbatim and the bio.tools version 1.1 matches the latest release advertised on that homepage.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://musket.sourceforge.io/",
+      "finding": "The Musket homepage links to the SourceForge project page (http://sourceforge.net/projects/musket/) for downloads and lists version 1.1 as the latest source code, matching both records' web/repository URLs.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records give essentially identical descriptions of Musket as a multistage k-mer spectrum based error corrector for Illumina short read data.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B web URL",
+      "finding": "Record B's web URL http://musket.sourceforge.net/ is the same site as record A's https://musket.sourceforge.io/, which describes the same tool and its SourceForge hosting.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://musket.sourceforge.io/",
+      "loaded": true,
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://musket.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://musket.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://musket.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://musket.sourceforge.io/",
+      "final": "https://musket.sourceforge.net/homepage.htm",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6678,
+    "output_tokens": 458
+  }
+}

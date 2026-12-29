@@ -1,0 +1,57 @@
+{
+  "pair_id": "happy/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Peter Kraft's HAPPY, a tool for haplotype-specific odds ratios in genetic association studies, while record B is Antoine Houtain's HapPy, a Python tool for estimating haploidy of genome assemblies. They share only similar names; authors, functionality, and repositories are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and author field",
+      "finding": "A is HAPPY by Peter Kraft (Harvard), estimating haplotype-specific odds ratios from genotype data on cases/controls via unconditional logistic regression.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors and repository",
+      "finding": "B is HapPy by Antoine Houtain, Jean-François Flot, et al., hosted at github.com/AntoineHo/HapPy with bioconda recipes.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/AntoineHo/HapPy",
+      "finding": "The GitHub repo (README) describes HapPy as assessing haploidy of a genome assembly from coverage histograms (H=C/(C+U/2)), tied to a BMC Bioinformatics publication on non-model organism assemblies — completely unrelated to haplotype odds ratios in association studies.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's Harvard webpage (http://www.hsph.harvard.edu/peter-kraft/software/) was not retrieved, but A's description and author (Peter Kraft) alone are sufficient to distinguish it from B."
+  ],
+  "seconds": 12.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/AntoineHo/HapPy",
+      "loaded": true,
+      "final": "https://github.com/AntoineHo/HapPy",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/AntoineHo/HapPy",
+      "final": "https://github.com/AntoineHo/HapPy",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7265,
+    "output_tokens": 576
+  }
+}

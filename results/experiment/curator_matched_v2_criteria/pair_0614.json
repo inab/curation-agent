@@ -1,0 +1,62 @@
+{
+  "pair_id": "mustang/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool for multiple protein structure alignment and point to the same project homepage (lcb.infotech.monash.edu.au/mustang). The Bioconda recipe explicitly links the package to bio.tools/mustang, i.e. record A's own record, and version differences are irrelevant under criterion 3/2.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both describe software for structural alignment of multiple protein structures.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A documentation / B web",
+      "finding": "Both point to the same project homepage http://lcb.infotech.monash.edu.au/mustang/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mustang/README.html",
+      "finding": "The Bioconda recipe links to biotools: mustang (https://bio.tools/mustang) and doi 10.1002/prot.20921, identifying the bioconda package with the bio.tools record.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mustang/README.html",
+      "finding": "Homepage field in the recipe is https://lcb.infotech.monash.edu.au/mustang, matching record A's documentation link.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mustang/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mustang/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mustang/README.html",
+      "final": "https://bioconda.github.io/recipes/mustang/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5572,
+    "output_tokens": 516
+  }
+}

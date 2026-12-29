@@ -1,0 +1,83 @@
+{
+  "pair_id": "reditools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A explicitly states REDItools \"are now hosted at https://github.com/BioinfoUNIBA/REDItools,\" the same URL record B lists as its web and documentation source; the retrieved GitHub page confirms it is the REDItools suite of Python scripts for RNA editing detection from RNA-seq. Both records match on name, purpose, implementation language, and hosting repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Description field",
+      "finding": "A states REDItools are now hosted at https://github.com/BioinfoUNIBA/REDItools, connecting the SourceForge-era tool to the GitHub repository that B identifies.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B, Description fields",
+      "finding": "Both describe Python scripts for detecting RNA editing in NGS/RNA-seq data, sharing near-identical wording about post-transcriptional RNA editing and python scripts for large-scale investigation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BioinfoUNIBA/REDItools",
+      "finding": "The GitHub repository is titled 'REDItools: python scripts for RNA editing detection by RNA-Seq data', is written in Python, and lists contributors BioinfoUNIBA and Ernesto Picardi, matching B's authors and A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://reditools.sourceforge.net/",
+      "finding": "The SourceForge-era project page title describes 'REDItools: a suite of python scripts to investigate RNA editing in the next generation sequencing era', authored by Ernesto Picardi (UNIBA), matching the GitHub-hosted project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The sourceforge.net project page was not directly retrieved, though the project's own website and the GitHub repository corroborate the continuity of the project."
+  ],
+  "seconds": 13.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://reditools.sourceforge.net/",
+      "loaded": true,
+      "final": "http://reditools.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://reditools.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://reditools.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BioinfoUNIBA/REDItools",
+      "loaded": true,
+      "final": "https://github.com/BioinfoUNIBA/REDItools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://reditools.sourceforge.net/",
+      "final": "http://reditools.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BioinfoUNIBA/REDItools",
+      "final": "https://github.com/BioinfoUNIBA/REDItools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15371,
+    "output_tokens": 615
+  }
+}

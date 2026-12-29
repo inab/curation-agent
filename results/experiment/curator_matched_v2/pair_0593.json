@@ -1,0 +1,78 @@
+{
+  "pair_id": "mreps/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe mreps, a tool for identifying tandem repeats in DNA sequences by Gregory Kucherov. The connection is corroborated by the GitHub repository (record B), which lists Gregory Kucherov as author, describes \"software for tandem repeat identification in DNA,\" links to mreps.univ-mlv.fr as the homepage (the same domain as record A's documentation), and carries the 2.6.01 release matching B's version.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A/B name, description, author fields",
+      "finding": "Both records are named 'mreps', both describe software for identifying tandem repeats in DNA sequences, and both list Gregory Kucherov as an author/person.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/gregorykucherov/mreps",
+      "finding": "The GitHub repository, cited in record B, is 'mreps: software for tandem repeat identification in DNA' by Gregory Kucherov, with GPL-2.0 license, release tag 2.6.01, and homepage mreps.univ-mlv.fr.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A documentation URLs vs. Record B web URL",
+      "finding": "Record A's documentation links (mreps.univ-mlv.fr/tutorial.html, howto.html) are on the same domain as record B's homepage (mreps.univ-mlv.fr), which the GitHub repository also declares as its webpage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bioinfo.lifl.fr page from record A could not be retrieved (page content unavailable), so that specific link was not verified; however, other evidence suffices for the verdict."
+  ],
+  "seconds": 24.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/gregorykucherov/mreps",
+      "loaded": true,
+      "final": "https://github.com/gregorykucherov/mreps",
+      "status": 200
+    },
+    {
+      "requested": "http://bioinfo.lifl.fr/mreps/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.lifl.fr/mreps/"
+    },
+    {
+      "requested": "http://bioinfo.lifl.fr/mreps/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gregorykucherov/mreps",
+      "final": "https://github.com/gregorykucherov/mreps",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioinfo.lifl.fr/mreps/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bioinfo.lifl.fr/mreps/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7219,
+    "output_tokens": 681
+  }
+}

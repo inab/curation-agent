@@ -1,0 +1,58 @@
+{
+  "pair_id": "best/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a program for optimal planning of X-ray data collection from protein crystals by Alexander Popov (EMBL Hamburg), while record B is a web server for brain expression spatio-temporal pattern analysis by Jing Wang (psych.ac.cn); the shared name \"BEST\" is only an acronym coincidence, and the purposes, authors and hosting sites are entirely unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a program for optimal planning of X-ray data collection from protein crystals, hosted at embl-hamburg.de, author Alexander Popov.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a web server for brain expression spatio-temporal pattern analysis, hosted at best.psych.ac.cn, authors Jing Wang and xixidnn.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GuoLiyuan-github/BEST",
+      "finding": "The GitHub repository for B contains a Flask web project with no relation to crystallography data collection planning.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (embl-hamburg.de/BEST) was not accessed, but the metadata description is sufficient to establish distinct purposes."
+  ],
+  "criterion": 1,
+  "seconds": 9.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/GuoLiyuan-github/BEST",
+      "loaded": true,
+      "final": "https://github.com/GuoLiyuan-github/BEST",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GuoLiyuan-github/BEST",
+      "final": "https://github.com/GuoLiyuan-github/BEST",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5417,
+    "output_tokens": 479
+  }
+}

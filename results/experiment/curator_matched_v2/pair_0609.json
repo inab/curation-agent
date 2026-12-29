@@ -1,0 +1,71 @@
+{
+  "pair_id": "multispeciesorthologousmicrosats/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Galaxy tool \"multispecies_orthologous_microsats\": A's GitHub URL points to the tools-devteam repository's tool directory, whose .shed.yml declares name \"multispecies_orthologous_microsats\", owner \"devteam\", and description \"Extract orthologous microsatellites\" — matching B's Galaxy Tool Shed metadata (name and label) and A's description.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats/.shed.yml",
+      "finding": "The .shed.yml identifies the tool as name 'multispecies_orthologous_microsats', owner 'devteam', description 'Extract orthologous microsatellites', linking A's GitHub URL to the devteam Tool Shed tool that B's galaxy_metadata/toolshed record describes.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A: Web URL and description",
+      "finding": "A's URL is the tools-devteam repository directory for multispecies_orthologous_microsats, and A's description ('extracts/finds orthologous microsatellite blocks for >2 species alignments') matches the .shed.yml long_description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: Name, sources, label",
+      "finding": "B's label 'Extract orthologous microsatellites' matches the .shed.yml description for the same tool name in the Galaxy Tool Shed (galaxy_metadata/toolshed sources).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Version comparison is not possible because A specifies no version and the repository snapshot predates explicit versioning; B lists version 1.0.0."
+  ],
+  "seconds": 16.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats",
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats/.shed.yml",
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/multispecies_orthologous_microsats/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 9514,
+    "output_tokens": 804
+  }
+}

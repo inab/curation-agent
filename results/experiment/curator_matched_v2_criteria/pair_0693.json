@@ -1,0 +1,65 @@
+{
+  "pair_id": "pgap/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the same pan-genome analysis pipeline: the bio.tools record PGAP v1.12 points to the SourceForge project \"PGAP – a pipeline for Pan-genome analysis,\" and the Galaxy record is a wrapper of the identically named \"Pan-Genome Analysis Pipeline\" (v1.0), a difference that is only a version-level distinction.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "PGAP (pan-genome analysis pipeline) performs five analytic functions including cluster analysis of functional genes, pan-genome profile analysis, genetic variation analysis, species evolution and function enrichment.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/projects/pgap/",
+      "finding": "SourceForge project PGAP is 'a pipeline for Pan-genome analysis' with matching description of the five analytic functions; project maintained by ybzhao, last updated 2016.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description",
+      "finding": "Galaxy record is named pgap and described as 'Pan-Genome Analysis Pipeline', matching the name and purpose of the SourceForge PGAP project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct link from the Galaxy toolshed record to the SourceForge PGAP project was accessible to confirm the wrapper wraps this exact codebase.",
+    "Author information missing in both records, so identity relies on name, description and purpose only."
+  ],
+  "criterion": 2,
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sourceforge.net/projects/pgap/",
+      "loaded": true,
+      "final": "http://sourceforge.net/projects/pgap/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/projects/pgap/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pgap/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sourceforge.net/projects/pgap/",
+      "final": "http://sourceforge.net/projects/pgap/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4955,
+    "output_tokens": 896
+  }
+}

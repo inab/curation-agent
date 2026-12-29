@@ -1,0 +1,94 @@
+{
+  "pair_id": "discovardenovo/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) and record B (bioconda) both describe the Broad Institute's DISCOVAR de novo genome assembler: identical purpose (\"de novo assembly of large and small genomes\"), both point to the same Broad Institute website (software.broadinstitute.org/software/discovar/), differing only in distribution channel (bio.tools registry vs Bioconda package).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Web",
+      "finding": "Points to http://www.broadinstitute.org/software/discovar/blog/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Web",
+      "finding": "Points to https://www.broadinstitute.org/software/discovar/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description",
+      "finding": "\"Genome assembler designed for states-of-the-art data... de novo assemblies for both large and small genomes\"",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Description",
+      "finding": "\"Suitable for de novo assembly of large and small genomes\"",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Live pages were unreachable (dead links), so descriptions from the websites themselves could not be consulted."
+  ],
+  "criterion": 2,
+  "seconds": 9.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "status": 404
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.broadinstitute.org/software/discovar/",
+      "loaded": true,
+      "final": "https://www.broadinstitute.org/software/discovar/",
+      "status": 403
+    },
+    {
+      "requested": "https://www.broadinstitute.org/software/discovar/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "final": "https://bioconda.github.io/recipes/discovardenovo/README.html",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.broadinstitute.org/software/discovar/",
+      "final": "https://www.broadinstitute.org/software/discovar/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4136,
+    "output_tokens": 535
+  }
+}

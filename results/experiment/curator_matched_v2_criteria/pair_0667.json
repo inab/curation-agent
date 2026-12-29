@@ -1,0 +1,127 @@
+{
+  "pair_id": "particlestats/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"ParticleStats\" for particle motility analysis from X,Y coordinates over time, with Russell Hamilton as author; the SourceForge project is the same tool as the bio.tools record, whose web site particlestats.com is even used as the download host on the project homepage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B descriptions",
+      "finding": "Both records describe analysis of tracked particles from X,Y coordinates over time, producing motility parameters, plots and statistics.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://particlestats.sourceforge.net/",
+      "finding": "The SourceForge project homepage describes 'ParticleStats, open source software for the analysis of intracellular particle motility' by Russell S. Hamilton, Vendra & Davis, and links its download to www.particlestats.com — the same site given in the bio.tools record.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/particlestats",
+      "finding": "SourceForge project is maintained by 'darogan' (Russell Hamilton), the author named in the bio.tools record; darogan.co.uk hosts the ParticleStats user guide cited by bio.tools.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools record describes a web server version; if the web server were a separate implementation, it could indicate a distinct entity, but shared name, author, function and download site make this likely the same underlying software."
+  ],
+  "criterion": 2,
+  "seconds": 23.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/particlestats",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/particlestats",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/particlestats",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/particlestats/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.particlestats.com/",
+      "loaded": true,
+      "final": "https://forsale.godaddy.com/forsale/www.particlestats.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&",
+      "status": 200
+    },
+    {
+      "requested": "http://www.particlestats.com/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://particlestats.sourceforge.net/",
+      "loaded": true,
+      "final": "http://particlestats.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://particlestats.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://particlestats.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.darogan.co.uk/ParticleStats/ParticleStats_UserGuide.pdf",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.darogan.co.uk/ParticleStats/ParticleStats_UserGuide.pdf"
+    },
+    {
+      "requested": "http://www.darogan.co.uk/ParticleStats/ParticleStats_UserGuide.pdf",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/particlestats",
+      "final": "https://sourceforge.net/projects/particlestats",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.particlestats.com/",
+      "final": "https://forsale.godaddy.com/forsale/www.particlestats.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "blocked_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://particlestats.sourceforge.net/",
+      "final": "http://particlestats.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.darogan.co.uk/ParticleStats/ParticleStats_UserGuide.pdf",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.darogan.co.uk/ParticleStats/ParticleStats_UserGuide.pdf",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 11226,
+    "output_tokens": 914
+  }
+}

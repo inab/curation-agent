@@ -1,0 +1,42 @@
+{
+  "pair_id": "pscan/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the EMBOSS \"pscan\" tool that scans protein sequences against PRINTS database fingerprints, while record B is PSCAN2020, an R package for protein-structure-guided gene-level association tests in genetic disease research. They share only the name and are otherwise unrelated tools with different purposes, authors, and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A scans protein with fingerprints from the PRINTS database as part of EMBOSS, GPL-3.0 licensed, r6.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B implements protein-structure-guided scan methods for gene-level association tests and signal variant detection (PSCAN, Genome Biology 2020), MIT licensed.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "authors fields",
+      "finding": "A is attributed to EMBOSS contributors; B to Tang, Capra and others — entirely disjoint author groups.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Not strictly needed, but the EMBOSS pscan page and the PSCAN GitHub repositories were not opened since the metadata alone is decisive."
+  ],
+  "criterion": 1,
+  "seconds": 5.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2594,
+    "output_tokens": 340
+  }
+}

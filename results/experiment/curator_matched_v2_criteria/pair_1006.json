@@ -1,0 +1,98 @@
+{
+  "pair_id": "tagger/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's tagger searches short nucleotide sequence tags against genomes/transcriptomes (developed by Christian Iseli and Giovanna Ambrosini at ISREC/LICR), while record B's tagger is a C++ text-mining tool that tags biomedical entities (proteins, diseases, GO terms) in document corpora, developed by Lars Juhl Jensen. They share only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://tagger.sourceforge.net/",
+      "finding": "The SourceForge tagger maps short sequence tags against genomic/mRNA databases; written by Christian Iseli (LICR) and developed by Giovanna Ambrosini (ISREC).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/larsjuhljensen/tagger",
+      "finding": "The GitHub repository README describes tagcorpus, a C++ program for tagging a corpus of documents with search terms, used for Medline text mining; contact is Lars Juhl Jensen.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository field",
+      "finding": "Record A is hosted on SourceForge (sourceforge.net/projects/tagger), with no link to the GitHub repository in record B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 14.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://tagger.sourceforge.net/",
+      "loaded": true,
+      "final": "http://tagger.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://tagger.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://tagger.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/larsjuhljensen/tagger/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/larsjuhljensen/tagger/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/larsjuhljensen/tagger/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/larsjuhljensen/tagger",
+      "loaded": true,
+      "final": "https://github.com/larsjuhljensen/tagger",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://tagger.sourceforge.net/",
+      "final": "http://tagger.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/larsjuhljensen/tagger/blob/main/README.md",
+      "final": "https://github.com/larsjuhljensen/tagger/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/larsjuhljensen/tagger",
+      "final": "https://github.com/larsjuhljensen/tagger",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15405,
+    "output_tokens": 554
+  }
+}

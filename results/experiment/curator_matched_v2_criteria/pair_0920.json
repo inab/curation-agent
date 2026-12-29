@@ -1,0 +1,56 @@
+{
+  "pair_id": "smalt/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Sanger Institute's SMALT read aligner, and record B is a Galaxy toolshed wrapper of the same SMALT aligner: both use the name \"smalt\", both describe mapping reads onto reference sequences, and B's version \"0.7.6+galaxy1\" corresponds to SMALT 0.7.6 documented on the Sanger page.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.sanger.ac.uk/science/tools/smalt-0",
+      "finding": "The Sanger SMALT page describes aligning DNA sequencing reads to a reference genome, GPL-3.0, authors Hannes Ponstingl and Zemin Ning, with instructions for smalt 0.7.6 — matching record A's description, license and authors.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B version field",
+      "finding": "B's version 0.7.6+galaxy1 indicates a Galaxy wrapper around SMALT version 0.7.6, the version documented on the Sanger page.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A and B description fields",
+      "finding": "Both descriptions refer to mapping/aligning sequencing reads (FASTA/FASTQ) onto reference sequences, the same underlying function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.sanger.ac.uk/science/tools/smalt-0",
+      "loaded": true,
+      "final": "https://www.sanger.ac.uk/tool/smalt/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.sanger.ac.uk/science/tools/smalt-0",
+      "final": "https://www.sanger.ac.uk/tool/smalt/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5259,
+    "output_tokens": 605
+  }
+}

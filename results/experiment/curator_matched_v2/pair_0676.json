@@ -1,0 +1,77 @@
+{
+  "pair_id": "pbgcpp/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the PacBio GenomicConsensus-in-C++ tool \"pbgcpp\": A is the bioconda package (2.0.2) backed by the PacificBiosciences/gcpp release artifacts, and B is the Galaxy toolshed wrapper of the same tool at version 2.0.2+galaxy0, whose description (\"Compute genomic consensus and call variants using PacBio reads mapped to a reference\") matches GenomicConsensus functionality. The shared name, exact version 2.0.2, and matching functionality corroborate that B is a Galaxy-packaged distribution of the same software as A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A download URL",
+      "finding": "A's download URL points to PacificBiosciences/gcpp releases version 2.0.2, identifying pbgcpp as GenomicConsensus in C++ (gcpp).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pbgcpp/README.html",
+      "finding": "The bioconda recipe page confirms pbgcpp is 'GenomicConsensus in C++' with latest version 2.0.2, matching record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version and description",
+      "finding": "B's version 2.0.2+galaxy0 indicates a Galaxy wrapper revision of the same 2.0.2 software, and its description of computing genomic consensus from PacBio reads matches GenomicConsensus/gcpp functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B names",
+      "finding": "Both records use the identical name 'pbgcpp' and version 2.0.2.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct link to B's Galaxy toolshed entry was supplied, so the Galaxy wrapper's explicit dependency on the bioconda pbgcpp package could not be directly inspected; the connection is inferred from matching name, version, and functionality."
+  ],
+  "seconds": 20.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/PacificBiosciences/pbbioconda",
+      "loaded": true,
+      "final": "https://github.com/PacificBiosciences/pbbioconda",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pbgcpp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pbgcpp/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/PacificBiosciences/pbbioconda",
+      "final": "https://github.com/PacificBiosciences/pbbioconda",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pbgcpp/README.html",
+      "final": "https://bioconda.github.io/recipes/pbgcpp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 15656,
+    "output_tokens": 1002
+  }
+}

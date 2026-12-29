@@ -1,0 +1,77 @@
+{
+  "pair_id": "spiat/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The deprecated repository in record A (cancer-evolution/SPIAT) explicitly redirects to TrigosTeam/SPIAT, the repository in record B, confirming the same SPIAT project; both also share the same description, purpose (OPAL multiplex image analysis R package), and Anna Trigos as author. Record A identifies the original, now-deprecated GitHub location, while record B describes the active Bioconductor distribution of the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cancer-evolution/SPIAT",
+      "finding": "README states 'THIS REPO IS NOW DEPRECATED For the latest version of SPIAT, please visit: https://github.com/TrigosTeam/SPIAT. SPIAT is also available on Bioconductor' — directly linking record A's repository to record B's repository and Bioconductor distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cancer-evolution/SPIAT",
+      "finding": "Old README describes 'R package for the analysis of OPAL multiplex immunohistochemistry images' and lists Anna S. Trigos among authors, matching record A's description and author and consistent with record B's SPIAT authors.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/trigosteam/SPIAT/blob/main/README.md",
+      "finding": "TrigosTeam/SPIAT README describes SPIAT (Spatial Image Analysis of Tissues), compatible with OPAL, CODEX, MIBI platforms, matching record B's description and confirming this is the current home of the project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and web fields",
+      "finding": "Record B lists TrigosTeam/SPIAT, Bioconductor, and trigosteam.github.io/SPIAT as locations, all consistent with the redirect target of record A's deprecated repo.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools metadata may be based on the older deprecated version (pre-Bioconductor) of SPIAT, but the explicit deprecation redirect and shared authorship establish shared identity rather than a fork or different entity."
+  ],
+  "seconds": 17.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cancer-evolution/SPIAT",
+      "loaded": true,
+      "final": "https://github.com/cancer-evolution/SPIAT",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/trigosteam/SPIAT/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/trigosteam/SPIAT/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cancer-evolution/SPIAT",
+      "final": "https://github.com/cancer-evolution/SPIAT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/trigosteam/SPIAT/blob/main/README.md",
+      "final": "https://github.com/trigosteam/SPIAT/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8833,
+    "output_tokens": 784
+  }
+}

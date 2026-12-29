@@ -1,0 +1,99 @@
+{
+  "pair_id": "matchminer/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the NCI MatchMiner gene-identifier conversion tool (discover.nci.nih.gov), while record B's own website and repository identify it as Dana-Farber's MatchMiner clinical-trial matching platform; they share a name but have different functionality, authors, and organizations.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/description fields",
+      "finding": "Record A points to http://discover.nci.nih.gov/matchminer/ and describes converting/comparing gene identifiers, with support contact at SRA (NCI contractor).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dfci/matchminer",
+      "finding": "The dfci/matchminer repository (linked from record B) describes MatchMiner as open-source software for clinical trial matching at Dana-Farber Cancer Institute, built on matchengine-V2, matchminer-api, matchminer-ui — no relation to gene identifier conversion.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.matchminer.org/",
+      "finding": "Record B's website describes a suite (MatchMiner Genomics, MatchMiner-AI, MatchMiner Dashboard) for clinical trial enrollment, developed by Dana-Farber since 2016 — distinct from NCI's identifier-matching tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B's repository (github.com/dfci/matchminer) and website (matchminer.org) exactly match the web content retrieved, confirming B is the Dana-Farber platform.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The NCI MatchMiner site (http://discover.nci.nih.gov/matchminer/) was inaccessible, so record A's identity relies on its own metadata; however the two records' documented functionality, organizations, authors, and websites are entirely disjoint, which is sufficient to distinguish them."
+  ],
+  "seconds": 19.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.matchminer.org/",
+      "loaded": true,
+      "final": "https://matchminer.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dfci/matchminer",
+      "loaded": true,
+      "final": "https://github.com/dfci/matchminer",
+      "status": 200
+    },
+    {
+      "requested": "http://discover.nci.nih.gov/matchminer/",
+      "loaded": true,
+      "final": "https://discover.nci.nih.gov/matchminer/",
+      "status": 404
+    },
+    {
+      "requested": "http://discover.nci.nih.gov/matchminer/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.matchminer.org/",
+      "final": "https://matchminer.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dfci/matchminer",
+      "final": "https://github.com/dfci/matchminer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://discover.nci.nih.gov/matchminer/",
+      "final": "https://discover.nci.nih.gov/matchminer/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15683,
+    "output_tokens": 715
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "pair_id": "probe/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the PROBE web server for protein-protein docking pose refinement/scoring from IISc (Pralay Mitra), while record B is the Richardson Lab (Duke) \"probe\" tool for evaluating protein interatomic packing, hosted on GitHub and packaged in Bioconda. They are unrelated tools that happen to share the name \"probe\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A describes PROBE, a web server for refining/scoring/ranking protein-protein docking poses, hosted at pallab.serc.iisc.ernet.in with author Pralay Mitra.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description and web links",
+      "finding": "B is a standalone tool for evaluating and visualizing protein interatomic packing, from kinemage.biochem.duke.edu and github.com/rlabduke/probe, with different authors (Russ Taylor et al.).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "A's homepage (pallab.serc.iisc.ernet.in/probe) shares no repository, homepage or authors with B.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 5.3,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 3024,
+    "output_tokens": 349
+  }
+}

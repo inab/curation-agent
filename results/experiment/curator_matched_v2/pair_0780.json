@@ -1,0 +1,62 @@
+{
+  "pair_id": "pyrocleaner/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A identifies PyroCleaner, an INRA tool for cleaning 454 pyrosequencing sff reads (v1.3), while record B is a Galaxy Tool Shed wrapper named pyrocleaner (v1.2) described only as \"454 sequence cleaning\"; the shared distinctive name and function suggest but do not confirm they are the same entity, and the mulcyber page that could establish the connection is inaccessible.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A describes PyroCleaner v1.3, a tool for filtering 454 sff reads by length, complexity, and undetermined bases, hosted on the mulcyber INRA wiki.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B describes a Galaxy toolshed entry named pyrocleaner, version 1.2, described as '454 sequence cleaning', consistent with A's purpose and naming.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Version numbers differ (1.3 vs 1.2) but version differences alone cannot distinguish entities, and a Galaxy wrapper distribution could plausibly correspond to the upstream tool.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://mulcyber.toulouse.inra.fr/plugin/mediawiki/wiki/pyrocleaner/index.php/Main_Page",
+      "finding": "The documentation link for record A could not be opened, so no cross-reference to the Galaxy wrapper could be confirmed.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The mulcyber wiki page referenced by record A is inaccessible, preventing confirmation of versions, authorship, or any mention of a Galaxy wrapper.",
+    "Record B contains no website, repository link, author, or publication that would connect it to record A beyond the shared name and general function of 454 sequence cleaning.",
+    "No search tool was available to inspect the Galaxy Tool Shed entry or other sources for pyrocleaner."
+  ],
+  "seconds": 17.4,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [
+    {
+      "url": "https://mulcyber.toulouse.inra.fr/plugin/mediawiki/wiki/pyrocleaner/index.php/Main_Page",
+      "offset": 0
+    },
+    {
+      "url": "https://mulcyber.toulouse.inra.fr/plugin/mediawiki/wiki/pyrocleaner/index.php/Main_Page",
+      "offset": 0
+    },
+    {
+      "url": "https://mulcyber.toulouse.inra.fr/plugin/mediawiki/wiki/pyrocleaner/index.php/Main_Page",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 6369,
+    "output_tokens": 1041
+  }
+}

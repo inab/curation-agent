@@ -1,0 +1,78 @@
+{
+  "pair_id": "genomicsupersignature/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools \"genomicsupersignature\") describes the same GenomicSuperSignature R package as Record B: identical name, license (Artistic-2.0), purpose (interpretation of RNA-seq experiments via comparison to public databases), and shared author Sean Davis. A's linked repository, GenomicSuperSignaturePaper, is a companion repo whose README explicitly describes it as \"use cases and benchmarking examples of GenomicSuperSignature R Package\" for the Bioconductor-distributed tool, tying both records to the same underlying software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and description",
+      "finding": "Name 'genomicsupersignature' with description of RNA-seq interpretation through comparison to public databases; license Artistic-2.0; author Sean Davis.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and description",
+      "finding": "Bioconductor/bioconda/Galaxy distributions of GenomicSuperSignature with matching description, license and authors including Sean Davis.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "finding": "The Paper repo README states it describes model building and validation for the GenomicSuperSignature package and links to github.com/shbrief/GenomicSuperSignature.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "finding": "Bioconductor record for GenomicSuperSignature, URL https://github.com/shbrief/GenomicSuperSignature, authors Sehyun Oh, Levi Waldron, Sean Davis.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web/repository fields point to the companion paper-analysis repository (GenomicSuperSignaturePaper) rather than the software's own repository, but that repository's content confirms the shared identity."
+  ],
+  "criterion": 2,
+  "seconds": 21.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "loaded": true,
+      "final": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "final": "https://github.com/shbrief/GenomicSuperSignaturePaper/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/GenomicSuperSignature.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11762,
+    "output_tokens": 1035
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "pair_id": "aarnetfilesender/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the AARNet FileSender service: record A is the bio.tools entry for AARNet's hosted FileSender web application, and record B is a Galaxy metadata record with the same name and label (\"AARNet FileSender\") and version 3.0.0+galaxy3, indicating a Galaxy wrapper around FileSender 3.x, the same underlying software AARNet hosts.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://filesender.aarnet.edu.au/",
+      "finding": "The AARNet FileSender service is a web application for securely sending large files, matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/labels",
+      "finding": "Record B's name 'aarnet_filesender' and label 'AARNet FileSender' exactly match record A's name and label.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Version 3.0.0+galaxy3 indicates a Galaxy packaging of FileSender version 3.x, the same codebase family as the AARNet-hosted service.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no description, homepage or repository links, so the exact relationship between the Galaxy wrapper and the AARNet-hosted FileSender 3.x instance cannot be verified directly.",
+    "No publication or author information is available in either record to corroborate the link."
+  ],
+  "criterion": 2,
+  "seconds": 41.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://filesender.aarnet.edu.au/",
+      "loaded": true,
+      "final": "https://filesender.aarnet.edu.au/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.aarnet.edu.au/filesender",
+      "loaded": true,
+      "final": "https://www.aarnet.edu.au/filesender",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://filesender.aarnet.edu.au/",
+      "final": "https://filesender.aarnet.edu.au/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.aarnet.edu.au/filesender",
+      "final": "https://www.aarnet.edu.au/filesender",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7197,
+    "output_tokens": 1131
+  }
+}

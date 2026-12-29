@@ -1,0 +1,84 @@
+{
+  "pair_id": "biotransformer/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same Wishart Lab BioTransformer tool: they share the same name, the same underlying Bitbucket repository (wishartlab/biotransformer3.0jar), the same base version 3.0.20230403, and the same metabolism-prediction functionality. B's Galaxy wrapper versions and the biotransformer.ca web server are distribution channels of the same underlying tool (biotransformer.ca itself points back to the same Bitbucket repository).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A Repository field",
+      "finding": "A's repository is https://bitbucket.org/wishartlab/biotransformer3.0jar, identical to B's repository link https://bitbucket.org/wishartlab/biotransformer3.0jar/src/master/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B Version fields",
+      "finding": "B's Galaxy wrapper version 3.0.20230403+galaxy5 is based on the same upstream release 3.0.20230403 that A distributes via Bioconda.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://biotransformer.ca/",
+      "finding": "The BioTransformer web server page (record B's website) states 'BioTransformer 3.0 is a software tool that predicts small molecule metabolism...' and links its library to the same Bitbucket page https://bitbucket.org/wishartlab/biotransformer3.0jar/src/master/, and cites the Wishart Lab publications matching B's authors (Wishart, Metz).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/biotransformer/README.html",
+      "finding": "Bioconda's recipe page for A's package confirms the tool's identity as the Wishart Lab BioTransformer with homepage at the same Bitbucket repository and related DOIs (10.1186/s13321-018-0324-5), matching the citations on biotransformer.ca.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B Description fields",
+      "finding": "Both records describe the same functionality: prediction of small-molecule metabolism in mammals, gut microbiota, and environmental microbiota.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Minor discrepancy in reported licenses (GPL3 in A vs LGPL-3.0 in B), which does not affect identity since both resolve to the same upstream project.",
+    "B mixes the command-line/web tool with Galaxy wrapper versions, but these are distribution channels of the same software."
+  ],
+  "seconds": 22.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://biotransformer.ca/",
+      "loaded": true,
+      "final": "https://biotransformer.ca/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/biotransformer/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/biotransformer/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://biotransformer.ca/",
+      "final": "https://biotransformer.ca/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/biotransformer/README.html",
+      "final": "https://bioconda.github.io/recipes/biotransformer/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7088,
+    "output_tokens": 953
+  }
+}

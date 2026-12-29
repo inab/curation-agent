@@ -1,0 +1,63 @@
+{
+  "pair_id": "proteomiqonpsmbasedquantification/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same ProteomIQon.PSMBasedQuantification tool: record B's description is a verbatim excerpt of record A's tool description, and the names match (hyphens vs. underscores are just packaging conventions). The version difference (0.0.8 vs 0.0.9) reflects different packaging channels, not distinct software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Detailed description of MS/MS scan-time-based peptide-ion quantification ending with 'allows label-free quantification as well as quantifications of full metabolic labeled samples'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description is a verbatim excerpt of A's tool description, identifying the same functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://csbiology.github.io/ProteomIQon/",
+      "finding": "The ProteomIQon project site confirms it is a suite of command-line proteomics tools including quantification tools, matching both records' upstream project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Repository field",
+      "finding": "Repository https://github.com/CSBiology/ProteomIQon and NuGet package ProteomIQon.PSMBasedQuantification identify the upstream tool that both records package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks explicit version-specific URLs or repository links, but the shared distinctive description and matching name are sufficient to establish identity."
+  ],
+  "seconds": 11.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/",
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4666,
+    "output_tokens": 633
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "pair_id": "unfold/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a bioinformatics tool for predicting protein (un)folding events via min-cut on secondary structure graphs (RPI/Zaki software page), while record B is the Unfold EEG deconvolution toolbox (unfoldtoolbox.org, MATLAB toolbox for overlap correction and regression-based EEG analysis). The two are entirely different software entities despite the shared short name \"unfold\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is about protein folding/unfolding event prediction using recursive min-cut on secondary structure element graphs, linked to an RPI computer science software page.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and web field",
+      "finding": "B is an EEG deconvolution MATLAB toolbox by Ehinger & Dimigen with repository github.com/unfoldtoolbox/unfold and website unfoldtoolbox.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.unfoldtoolbox.org/",
+      "finding": "The B website confirms Unfold is an EEG deconvolution toolbox for EEG/Pupil/LFP signals, unrelated to protein folding.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The RPI software page for record A (cs.rpi.edu/~zaki) was inaccessible, but the record A description alone clearly identifies a protein-folding prediction tool, distinct from the EEG toolbox of record B."
+  ],
+  "seconds": 71.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.unfoldtoolbox.org/",
+      "loaded": true,
+      "final": "https://www.unfoldtoolbox.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.cs.rpi.edu/~zaki/www-new/pmwiki.php/Software/Software#toc34",
+      "loaded": true,
+      "final": "https://cs.rpi.edu/~zaki/www-new/pmwiki.php/Software/Software#toc34",
+      "status": 404
+    },
+    {
+      "requested": "http://www.cs.rpi.edu/~zaki/www-new/pmwiki.php/Software/Software#toc34",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.unfoldtoolbox.org/",
+      "final": "https://www.unfoldtoolbox.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.cs.rpi.edu/~zaki/www-new/pmwiki.php/Software/Software#toc34",
+      "final": "https://cs.rpi.edu/~zaki/www-new/pmwiki.php/Software/Software#toc34",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "http://www.cs.rpi.edu/~zaki/www-new/pmcki.php/Software/Software#toc34",
+      "offset": 0
+    },
+    {
+      "url": "http://www.cs.rpi.edu/~zaki/www-new/pmwiki.php/Software/Software",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 11591,
+    "output_tokens": 657
+  }
+}

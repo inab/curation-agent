@@ -1,0 +1,99 @@
+{
+  "pair_id": "omssa/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify OMSSA, the Open Mass Spectrometry Search Engine developed at NCBI. Record B's bioconda recipe packages the NCBI OMSSA tool directly, with its homepage and source tarballs hosted at ftp.ncbi.nlm.nih.gov/pub/lewisg/omssa/, corroborating record A's statement that OMSSA is developed at NCBI. The bioconda record is a distribution channel for the same software entity described in A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and label",
+      "finding": "A describes OMSSA as an MS/MS peptide spectra search engine developed at the National Center for Biotechnology Information (NCBI).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, version 2.1.9",
+      "finding": "B describes 'Open Mass Spectrometry Search Algorithm (OMSSA)', matching A's full name and expansion.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/omssa/README.html",
+      "finding": "The bioconda omssa recipe lists its homepage as ftp://ftp.ncbi.nlm.nih.gov/pub/lewisg/omssa/, an NCBI FTP location, tying the bioconda package to the NCBI-developed OMSSA described in A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/omssa/meta.yaml",
+      "finding": "The bioconda omssa package sources its 2.1.9 tarballs directly from ftp.ncbi.nlm.nih.gov/pub/lewisg/omssa/2.1.9/ and provides OMSSA command-line tools (omssacl, omssamerge, omssa2pepXML).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The PubChem registry URL for record A (https://pubchem.ncbi.nlm.nih.gov/omssa/) returned no page content, but this does not affect the match since the bioconda recipe independently confirm the NCBI OMSSA identity."
+  ],
+  "seconds": 30.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pubchem.ncbi.nlm.nih.gov/omssa/",
+      "loaded": true,
+      "final": "https://pubchem.ncbi.nlm.nih.gov/omssa/",
+      "status": 404
+    },
+    {
+      "requested": "https://pubchem.ncbi.nlm.nih.gov/omssa/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/omssa/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/omssa/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/omssa/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/omssa/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/omssa/",
+      "final": "https://pubchem.ncbi.nlm.nih.gov/omssa/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/omssa/README.html",
+      "final": "https://bioconda.github.io/recipes/omssa/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/omssa/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/omssa/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8852,
+    "output_tokens": 879
+  }
+}

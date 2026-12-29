@@ -1,0 +1,100 @@
+{
+  "pair_id": "diva/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies SourceForge's \"diva\", a command-line C tool for dispersal-vicariance analysis in historical biogeography maintained by \"ronquist\" (Fredrik Ronquist), while record B identifies DIVA at Institut Pasteur, a tool by Jean-Baptiste Masson for navigating 3D images in virtual reality. The two share only the name \"diva\"; their functionality, authors, and homes are entirely distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/diva (via https://diva.sourceforge.io/)",
+      "finding": "The SourceForge project 'diva' (record A) is a GPL command-line C tool for dispersal-vicariance analysis based on Ronquist 1997, maintained by sourceforge users maxkth and ronquist.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and authors",
+      "finding": "Record B's DIVA is 'a tool for natural navigation inside 3D images using virtual reality', authored by Jean-Baptiste Masson at Institut Pasteur (diva.pasteur.fr) — unrelated function, author, and hosting to the biogeography CLI tool of record A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://diva.pasteur.fr/",
+      "finding": "The DIVA page at diva.pasteur.fr was unreachable (page content unavailable), so no direct confirmation of B's site content was possible.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The B web page https://diva.pasteur.fr/ could not be retrieved; the distinction rests on B's registered metadata, which is unambiguous (VR 3D-image navigation vs. biogeographic vicariance analysis)."
+  ],
+  "seconds": 14.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://diva.sourceforge.io/",
+      "loaded": true,
+      "final": "https://diva.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://diva.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/diva/",
+      "status": 200
+    },
+    {
+      "requested": "https://diva.pasteur.fr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://diva.pasteur.fr/"
+    },
+    {
+      "requested": "https://diva.pasteur.fr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://diva.pasteur.fr/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://diva.pasteur.fr/"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://diva.sourceforge.io/",
+      "final": "https://diva.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://diva.pasteur.fr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_EMPTY_RESPONSE at https://diva.pasteur.fr/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://diva.pasteur.fr/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_EMPTY_RESPONSE at https://diva.pasteur.fr/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9178,
+    "output_tokens": 776
+  }
+}

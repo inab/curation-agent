@@ -1,0 +1,69 @@
+{
+  "pair_id": "rdeval/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "A's documentation site (rdeval-documentation.readthedocs.io) links its source code to https://github.com/vgl-hub/rdeval, the exact repository identified in B, and A's description matches B's GitHub README verbatim. Both records describe the same rdeval tool by the same authors (Formenti, Koo, Sollitto).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "finding": "A's linked documentation says rdeval's source code is available at https://github.com/vgl-hub/rdeval, the same repository and documentation suite B identifies.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "finding": "The GitHub README in B contains A's exact description ('single, fast and exhaustive tool for summary statistics and simultaneous manipulation of sequence read files in fa*[.gz], bam, and cram formats... seamless file conversion') and links to the same readthedocs documentation.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version field; Record B version list",
+      "finding": "Version 0.0.7 appears in both records, and both carry the MIT license.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "loaded": true,
+      "final": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "final": "https://rdeval-documentation.readthedocs.io/en/latest/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "final": "https://github.com/vgl-hub/rdeval/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8129,
+    "output_tokens": 535
+  }
+}

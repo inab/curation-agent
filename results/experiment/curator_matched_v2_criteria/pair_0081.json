@@ -1,0 +1,42 @@
+{
+  "pair_id": "bioc/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes \"Bio C#\", a C# library for bioinformatics (fasta IO, alignments, SNP-identification), while record B is \"bioc\", a Python package for reading/writing BioC XML/JSON. They have different purposes, languages, authors and repositories, so they are distinct software projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is a C# library covering fasta IO, blast search, alignments, SNP-identification and sequence statistics.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B handles BioC XML and Json data structures in Python, hosted at github.com/bionlplab/bioc.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors",
+      "finding": "B's authors (Yifan Peng, Jake Lever, Robert Martin) do not match A's unknown author; A's homepage is a personal kofler.or.at site.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's homepage (kofler.or.at) could not be checked for current content, but the description and metadata differences are decisive."
+  ],
+  "criterion": 1,
+  "seconds": 5.8,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2394,
+    "output_tokens": 378
+  }
+}

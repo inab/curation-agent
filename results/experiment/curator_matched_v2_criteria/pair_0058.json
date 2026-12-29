@@ -1,0 +1,42 @@
+{
+  "pair_id": "audocker/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same AUDocker GUI for AutoDock Vina virtual screening with near-identical descriptions, and the bio.tools record links directly to the SourceForge project's manual file, showing both metadata records refer to the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Descriptions are essentially identical: a GUI for AutoDock Vina for virtual screening of large ligand sets with resumption after accidental shutdowns.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B documentation link",
+      "finding": "The bio.tools documentation link points to the manual hosted on the same SourceForge project (https://sourceforge.net/projects/audocker/files/Manual for AU DOCKER.pdf/download), which is the same SourceForge project as record A's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A repository / B name",
+      "finding": "Both records use the name 'audocker' and the underlying SourceForge project is the distribution point for both.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The blog post referenced in B could not be reviewed, but it is not needed since the descriptions and shared SourceForge project already establish the match."
+  ],
+  "criterion": 2,
+  "seconds": 7.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1948,
+    "output_tokens": 423
+  }
+}

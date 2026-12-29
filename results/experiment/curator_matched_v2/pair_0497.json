@@ -1,0 +1,81 @@
+{
+  "pair_id": "locater/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The records describe unrelated software with similar-sounding names: A is \"locater,\" an R package for testing tree structures/clades for trait association in GWAS, while B is \"Locate-R,\" an ASP.NET web server that predicts the subcellular localization of lncRNAs from nucleotide composition. The two websites confirmed completely distinct functionality, platforms, and purposes, with no documented connection between the projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ryanchrist.github.io/locater/",
+      "finding": "Record A's website describes locater as an R package (v1.0.0) for testing tree structures (clades/relatedness matrices) for association with traits, developed by Ryan Christ with kalis integration for GWAS.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://locate-r.azurewebsites.net/",
+      "finding": "Record B's website describes Locate-R as a web application for predicting the subcellular location of lncRNAs using nucleotide compositions, outputting probabilities for cytoplasm, exosome, nucleus, and ribosome classes.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description (R package, genealogy-based trait association, allelic heterogeneity) matches the confirmed locater website content.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B's description (subcellular localization of long non-coding RNAs via nucleotide compositions, one RNA sequence at a time) matches the confirmed Locate-R website content.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "Comparison of both retrieved websites",
+      "finding": "The two websites share no functionality, authors, repositories, or platform: A is an R/CRAN/GitHub package for statistical genetics; B is an ASP.NET web service for RNA localization prediction.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ryanchrist.github.io/locater/",
+      "loaded": true,
+      "final": "https://ryanchrist.github.io/locater/",
+      "status": 200
+    },
+    {
+      "requested": "http://locate-r.azurewebsites.net/",
+      "loaded": true,
+      "final": "http://locate-r.azurewebsites.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ryanchrist.github.io/locater/",
+      "final": "https://ryanchrist.github.io/locater/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://locate-r.azurewebsites.net/",
+      "final": "http://locate-r.azurewebsites.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5340,
+    "output_tokens": 595
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "pair_id": "multimir/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the multiMiR R package: A's website (multimir.ucdenver.edu, also the multimir.org web server) explicitly directs users to install via Bioconductor and links to the same KechrisLab GitHub repository and Bioconductor package pages that B lists, and both share the multiMiR name/label, matching description of miRNA-target interaction databases, and overlapping authors (Kechris, Mahaffey, Ru). This is a directly documented connection, not just inference.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://multimir.ucdenver.edu/ (A's Web field)",
+      "finding": "The multiMiR project website states the package is installed via Bioconductor, links to bioconductor.org/packages/release/bioc/html/multiMiR.html and the KechrisLab GitHub repository, and lists contributors including Yuanbin Ru, Spencer Mahaffey, and Katerina Kechris — all listed in B's author field.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Documentation field vs. B Repository field",
+      "finding": "A's documentation link and B's repository/web links both point to https://github.com/KechrisLab/multiMiR, the development repository for the multiMiR R package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/KechrisLab/multiMiR",
+      "finding": "The GitHub repository README describes the multiMiR R package, its Bioconductor distribution (available via BiocManager::install(\"multiMiR\")), and the multiMiR web server, connecting the GitHub/Bioconductor package (B) to the multimir.ucdenver.edu web resource (A).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Description vs. B Description",
+      "finding": "Both descriptions match: A describes a collection of predicted and validated miRNA-target interactions with disease/drug associations; B lists the same external databases (miRecords, miRTarBase, TarBase, DIANA-microT, elMMo, MicroCosm, miRanda, miRDB, PicTar, PITA, TargetScan, miR2Disease, Pharmaco-miR, PhenomiR) catalogued on the multiMiR web server.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Authors field",
+      "finding": "A's listed author Dan Theodorescu is the senior author of the multiMiR Nucleic Acids Research 2014 paper (gku631), which is the foundational publication for both the website (A) and the package (B).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/KechrisLab/multiMiR",
+      "loaded": true,
+      "final": "https://github.com/KechrisLab/multiMiR",
+      "status": 200
+    },
+    {
+      "requested": "http://multimir.ucdenver.edu/",
+      "loaded": true,
+      "final": "http://multimir.ucdenver.edu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/KechrisLab/multiMiR",
+      "final": "https://github.com/KechrisLab/multiMiR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://multimir.ucdenver.edu/",
+      "final": "http://multimir.ucdenver.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10585,
+    "output_tokens": 797
+  }
+}

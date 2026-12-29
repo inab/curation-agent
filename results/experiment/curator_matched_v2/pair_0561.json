@@ -1,0 +1,78 @@
+{
+  "pair_id": "mia/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes MAIA, a microarray (MIAME-compliant) analysis platform at maia.genouest.org hosted by GenOuest, while record B describes the Bioconductor R package \"mia\" for microbiome analysis maintained by Tuomas Borman et al. The two records share only superficially similar names strings (\"m_ia\"/\"M IA\" vs \"mia\"); their functionality, authors, and web presences are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web fields",
+      "finding": "A describes an interactive multi-user microarray study environment (MIAME-compliant storage, differentially regulated gene analysis) hosted at maia.genouest.org with contact maia@genouest.org.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/authors/web fields",
+      "finding": "B describes the Bioconductor package mia for microbiome analysis (SummarizedExperiment/TreeSummarizedExperiment infrastructure) with a distinct author list led by Tuomas Borman and repositories at git.bioconductor.org and github.com/microbiome/mia.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/mia.html",
+      "finding": "The Bioconductor 3.20 page confirms mia is 'Microbiome analysis', maintainer Tuomas Borman, DOI 10.18129/B9.bioc.mia, with no relationship to microarray analysis or genouest.org.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A website http://maia.genouest.org/ was inaccessible (page content unavailable), so A's identity rests on its own record metadata (description, domain, contact) rather than an independent live source; however, that metadata unambiguously identifies a microarray tool with no overlap with B."
+  ],
+  "seconds": 15.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://maia.genouest.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://maia.genouest.org/"
+    },
+    {
+      "requested": "http://maia.genouest.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/mia.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/mia.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://maia.genouest.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://maia.genouest.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/mia.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/mia.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10527,
+    "output_tokens": 732
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pair_id": "a5/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same SourceForge project \"ngopt\", which explicitly states it includes \"the A5 pipeline, A5-miseq\" — so a5-miseq (Bioconda) and A5 (bio.tools) are the same underlying tool from the same project, just different distributions/versions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ngopt/",
+      "finding": "The ngopt project hosts both A5 and A5-miseq: 'de novo assembly & analysis of Illumina sequence data, including the A5 pipeline, A5-miseq, tools to evaluate assembly quality...'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/download fields",
+      "finding": "Record A (bioconda a5-miseq) points to sourceforge.net/projects/ngopt and downloads a5_miseq_linux_20160825.tar.gz from that project",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels field",
+      "finding": "Record B (bio.tools A5) lists labels 'A5, A5-miseq', directly linking the A5 tool to the A5-miseq name",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B description fields",
+      "finding": "Both describe an Illumina genome-assembly pipeline (A5-miseq: assembling Illumina data; A5: integrative pipeline automating assembly) under the same GPLv3/GPL-3.0 license",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A5-miseq is specifically the MiSeq-oriented build within the ngopt project, so version-level lineage details between A5 and A5-miseq are not fully documented in the consulted pages"
+  ],
+  "criterion": 2,
+  "seconds": 14.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/ngopt/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ngopt/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ngopt/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ngopt/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/ngopt/",
+      "final": "https://sourceforge.net/projects/ngopt/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6036,
+    "output_tokens": 709
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "spatialproteomics/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to sagar87/spatialproteomics, a Python/xarray package for multiplexed fluorescence image analysis (Meyer-Bender et al., EMBL/Heidelberg group), while record B points to BioDepot/SpatialProteomics, a distinct QuPath-integrated BioDepot workflow from Hung, Yeung and Fukuda (University of Washington). Different repositories, authors, publications, and implementations establish distinct entities despite the similar names.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A field Web",
+      "finding": "Record A's repository sagar87/spatialproteomics is confirmed as a Python package wrapping xarray for analyzing highly multiplexed fluorescence images, matching A's description; authors/contributors are Meyer-Bender, sagar87, Huber-group members, with a Nature Methods publication.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sagar87/spatialproteomics",
+      "finding": "sagar87/spatialproteomics is a pip-installable Python package (v0.9.0, 46 releases, 881 commits) with citation Meyer-Bender et al., Nature Methods 2026; contributor list contains no overlap with B's authors.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BioDepot/SpatialProteomics",
+      "finding": "BioDepot/SpatialProteomics is a graphical, interactive workflow built on the BioDepot/Bwb platform with QuPath integration (Singh et al., Gigabyte 2026, doi:10.46471/gigabyte.186), contributed by kayeeyeung and BryceNoFu — a different codebase, publication, and author group than record A's software.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B field Web / Authors",
+      "finding": "Record B explicitly lists BioDepot/SpatialProteomics as its web resource with authors Ling-Hong Hung, Ka Yee Yeung and Bryce Fukuda, none of whom appear among the contributors to sagar87/spatialproteomics.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sagar87/spatialproteomics",
+      "loaded": true,
+      "final": "https://github.com/sagar87/spatialproteomics",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BioDepot/SpatialProteomics",
+      "loaded": true,
+      "final": "https://github.com/BioDepot/SpatialProteomics",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sagar87/spatialproteomics",
+      "final": "https://github.com/sagar87/spatialproteomics",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BioDepot/SpatialProteomics",
+      "final": "https://github.com/BioDepot/SpatialProteomics",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13401,
+    "output_tokens": 695
+  }
+}

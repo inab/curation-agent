@@ -1,0 +1,97 @@
+{
+  "pair_id": "macpepdb/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify MaCPepDB, the tryptic peptide database of UniProtKB from Ruhr-University Bochum: they share the identical name, description, and MaCPepDB label, and record A's web URL (macpepdb.mpc.rub.de) serves exactly the same MaCPepDB site as record B's URL (macpepdb.cubimed.rub.de), which in turn is the deployment of the medbioinf/macpepdb repository listed in B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://macpepdb.mpc.rub.de/",
+      "finding": "Record A's web URL serves the MaCPepDB site titled 'Welcome to MaCPepDB - Mass Centric Peptide Database', hosted by Medical Bioinformatics / MPC at Ruhr-University Bochum, identical to record B's web URL",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://macpepdb.cubimed.rub.de/",
+      "finding": "Record B's web URL serves the same MaCPepDB front end, with links to medbioinf (Medical Bioinformatics, Ruhr-University Bochum), matching B's GitHub repositories",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "finding": "B's repository README is for 'MaCPepDB - Mass Centric Peptide Database', citing the same publication 'MaCPepDB: A Database to Quickly Access All Tryptic Peptides of the UniProtKB' (DOI 10.1021/acs.jproteome.0c00967) and authors (Uszkoreit, Winkelhardt, Barkovits, Wulf, Roocke, Marcus, Eisenacher) matching record B's author list",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description/labels",
+      "finding": "Record A's description 'A Database to Quickly Access All Tryptic Peptides of the UniProtKB' and label 'MaCPepDB' are identical to record B's description and labels",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "finding": "The README notes this Rust repository is the 'next iteration of MaCPepDB' following a previous Python implementation (mpc-bioinformatics/macpepdb), which could suggest B's repository is a newer iteration of the software behind record A's older mpc.rub.de URL",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The exact relationship between the previous Python implementation (mpc-bioinformatics/macpepdb) and the current Rust repository could imply version-lineage differences, but both records describe the same MaCPepDB database service and the same live web deployment."
+  ],
+  "seconds": 29.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://macpepdb.mpc.rub.de/",
+      "loaded": true,
+      "final": "https://macpepdb.cubimed.rub.de/",
+      "status": 200
+    },
+    {
+      "requested": "https://macpepdb.cubimed.rub.de/",
+      "loaded": true,
+      "final": "https://macpepdb.cubimed.rub.de/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://macpepdb.mpc.rub.de/",
+      "final": "https://macpepdb.cubimed.rub.de/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://macpepdb.cubimed.rub.de/",
+      "final": "https://macpepdb.cubimed.rub.de/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "final": "https://github.com/medbioinf/macpepdb/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11804,
+    "output_tokens": 1248
+  }
+}

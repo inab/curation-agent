@@ -1,0 +1,63 @@
+{
+  "pair_id": "antarna/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe AntaRNA, the ant-colony-optimization RNA inverse folding software by Robert Kleinkauf (with Rolf Backofen, University Freiburg). The GitHub repository referenced by record B confirms the same software, authors, and functionality that record A documents via the Freiburg website and its authors.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors/description",
+      "finding": "Record A lists authors Robert Kleinkauf and Rolf Backofen of University Freiburg with the AntaRNA name and RNA inverse-folding (multi-objective sequence design) functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/authors",
+      "finding": "Record B points to github.com/RobertKleinkauf/antarna, an MIT-licensed Python tool for ant-colony optimization RNA inverse folding, maintained by Robert Kleinkauf (with Björn Grüning).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/RobertKleinkauf/antarna (README)",
+      "finding": "The repository README describes antaRNA/antaRNAdp as RNA inverse folding using ant-colony optimization, cites the Kleinkauf/Backofen Bioinformatics 2015 and BMC Bioinformatics 2015 papers, and is authored by Robert Kleinkauf — matching record A's tool identity and authors, and record B's repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/RobertKleinkauf/antarna (version history)",
+      "finding": "Repository version history and release tags (v2.0.1.2, v2.0.6-era releases) correspond to the version strings listed in record B, confirming record B describes this GitHub software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's Freiburg website (rna.informatik.uni-freiburg.de) could not be accessed to confirm it points to the same codebase, but the matching authors, name, and inverse-folding functionality provide strong corroboration."
+  ],
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/RobertKleinkauf/antarna",
+      "loaded": true,
+      "final": "https://github.com/RobertKleinkauf/antarna",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/RobertKleinkauf/antarna",
+      "final": "https://github.com/RobertKleinkauf/antarna",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7233,
+    "output_tokens": 695
+  }
+}

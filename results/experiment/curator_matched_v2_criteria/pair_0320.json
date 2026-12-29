@@ -1,0 +1,58 @@
+{
+  "pair_id": "flexynesis/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the bio.tools entry for flexynesis, whose PyPI page describes the same deep-learning multi-omics integration suite; record B is the Galaxy toolshed metadata for \"flexynesis\" version 1.1.3+galaxy0, whose \"+galaxy0\" suffix denotes a Galaxy wrapper around the underlying PyPI package. The PyPI page for flexynesis explicitly documents \"Running Flexynesis on Galaxy\" and links to Galaxy Training Network tutorials, confirming the Galaxy wrapper packages the same tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "bio.tools entry named 'flexynesis' with web link https://pypi.org/project/flexynesis/ and description as a deep learning framework for multi-omics integration",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/flexynesis/",
+      "finding": "PyPI page for flexynesis describes the same deep-learning multi-omics integration tool and includes a section 'Running Flexynesis on Galaxy' with Galaxy Training Network tutorials",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "Galaxy metadata record named 'flexynesis' with version 1.1.3+galaxy0, the standard version convention for a Galaxy wrapper of an underlying package release",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct link was available for the Galaxy toolshed record B to verify its wrapped package name, but the matching name, domain and the PyPI page's explicit Galaxy integration documentation make the identification highly reliable."
+  ],
+  "criterion": 2,
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/flexynesis/",
+      "loaded": true,
+      "final": "https://pypi.org/project/flexynesis/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/flexynesis/",
+      "final": "https://pypi.org/project/flexynesis/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6339,
+    "output_tokens": 693
+  }
+}

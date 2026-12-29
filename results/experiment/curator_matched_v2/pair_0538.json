@@ -1,0 +1,84 @@
+{
+  "pair_id": "mendelscan/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same tool: the SourceForge project and the GitHub repository share the name MendelScan, the same lead author dkoboldt (Dan Koboldt, Washington University genome center), the same Java implementation for prioritizing variants in family-based Mendelian exome studies, and the GitHub source path src/net/sf/mendelscan indicates a SourceForge origin.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://mendelscan.sourceforge.io/",
+      "finding": "Record A's SourceForge project 'MendelScan' is a Java bioinformatics tool for prioritizing candidate variants in family-based inherited-disease studies, 'Brought to you by: dkoboldt'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/genome/mendelscan",
+      "finding": "Record B's GitHub repository is the same Java tool 'MendelScan' (98% Java) for analyzing exome data for Mendelian disorders, with contributors dkoboldt (Dan Koboldt), nnutter, and jtobin.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/genome/mendelscan",
+      "finding": "The GitHub repository's source code lives in the package path 'src/net/sf/mendelscan' — the 'net.sf' namespace convention indicates a SourceForge-originated project, tying the GitHub code to Record A's SourceForge distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://mendelscan.sourceforge.io/ and https://github.com/genome/mendelscan",
+      "finding": "Both descriptions match: 'prioritizing candidate variants in family-based studies of inherited disease' (A) vs 'Analyze exome data for Mendelian disorders' (B), both Java command-line tools by the same author domain (genome.wustl.edu).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge page and GitHub README do not explicitly cross-reference each other; the official site listed in both (gmt.genome.wustl.edu/mendelscan/) was not verified as reachable.",
+    "The SourceForge project was last updated 2013 while GitHub releases reach v1.2.2, so the channels may reflect different snapshots of the same evolving project."
+  ],
+  "seconds": 18.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://mendelscan.sourceforge.io/",
+      "loaded": true,
+      "final": "https://mendelscan.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://mendelscan.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mendelscan/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/genome/mendelscan",
+      "loaded": true,
+      "final": "https://github.com/genome/mendelscan",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://mendelscan.sourceforge.io/",
+      "final": "https://mendelscan.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/genome/mendelscan",
+      "final": "https://github.com/genome/mendelscan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8550,
+    "output_tokens": 962
+  }
+}

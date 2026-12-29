@@ -1,0 +1,94 @@
+{
+  "pair_id": "hmmratac/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A explicitly states it is an R implementation of \"the original java package\" meant to function within Bioconductor, while record B is the original Java HMMRATAC (LiuLabUB GitHub, jar distribution, Java codebase). They are separate codebases in different languages by different maintainers, so they are independent implementations of the same method.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's description states 'This package is an R implementation of the original java package meant to function within Bioconductor', identifying A as a reimplementation of B's Java tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LiuLabUB/HMMRATAC",
+      "finding": "B's repository is a Java project (99.4% Java) distributed as executable jar files, the original HMMRATAC by Tarbell and Liu (NAR 2019, doi:10.1093/nar/gkz533).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B license and authors",
+      "finding": "A is licensed Artistic-2.0 with a Bioconductor maintainer; B is GPL-3.0 with authors Evan Tarbell and Tao Liu, consistent with two distinct codebases.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package page for HMMRATAC is no longer available (redirects to a removed-packages page), so the R package's current status could not be verified directly; however, the metadata description in record A is explicit about the relationship."
+  ],
+  "criterion": 6,
+  "seconds": 20.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/HMMRATAC",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/LiuLabUB/HMMRATAC/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/LiuLabUB/HMMRATAC/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/LiuLabUB/HMMRATAC/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/LiuLabUB/HMMRATAC",
+      "loaded": true,
+      "final": "https://github.com/LiuLabUB/HMMRATAC",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/HMMRATAC",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/LiuLabUB/HMMRATAC/blob/main/README.md",
+      "final": "https://github.com/LiuLabUB/HMMRATAC/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/LiuLabUB/HMMRATAC",
+      "final": "https://github.com/LiuLabUB/HMMRATAC",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 27792,
+    "output_tokens": 743
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "pair_id": "ucscgenomebrowser/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both biotools records describe the UCSC Genome Browser project at UCSC. Record A links to the project's official downloads site (hgdownload.soe.ucsc.edu) and record B links to the project's main site (genome.ucsc.edu) and browser user guide, and the retrieved pages confirm all these URLs belong to the same UCSC Genome Browser project. The descriptions in A (the database/sequence and annotation downloads behind the browser) and in B (the browser and database of sequence and annotations) are two aspects of the same software entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name, description and labels",
+      "finding": "A is described as 'ucsc-genome-browser', the UCSC Genome Browser database, providing sequence and annotation downloads, JSON API and Table Browser access.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name, description, labels and documentation",
+      "finding": "B is described as 'ucsc_genome_browser', a large database of publicly available sequence and annotations with an integrated tool set, with documentation at https://genome.ucsc.edu/goldenPath/help/hgTracksHelp.html.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "finding": "The A-linked page is the official UCSC Genome Browser downloads site, offering genome, annotations, Genome Browser source code, utilities (BLAT, liftOver, bigBed tools) and JSON/MySQL API for the Genome Browser.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://genome.ucsc.edu/",
+      "finding": "The B-linked page is the UCSC Genome Browser home page, with the same tools (Genome Browser, BLAT, Table Browser, LiftOver, REST API) described in B's metadata.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://genome.ucsc.edu/goldenPath/help/hgTracksHelp.html",
+      "finding": "B's documentation link resolves to the official UCSC Genome Browser User Guide describing the same browser and database as in B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "finding": "The A downloads page cross-references the main browser and tools (e.g., links to genome.ucsc.edu pages and mirroring instructions for the Genome Browser), confirming both record's URLs belong to the same project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The biotools IDs for the two records were not directly examined, so it is not confirmed whether they are duplicates entries in biotools rather than curated separate records for the same entity."
+  ],
+  "seconds": 188.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://genome.ucsc.edu/",
+      "loaded": true,
+      "final": "https://genome.ucsc.edu/",
+      "status": 200
+    },
+    {
+      "requested": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "loaded": true,
+      "final": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "status": 200
+    },
+    {
+      "requested": "https://genome.ucsc.edu/goldenPath/help/hgTracksHelp.html",
+      "loaded": true,
+      "final": "https://genome.ucsc.edu/goldenPath/help/hgTracksHelp.html",
+      "status": 200
+    },
+    {
+      "requested": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "loaded": true,
+      "final": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://genome.ucsc.edu/",
+      "final": "https://genome.ucsc.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "final": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://genome.ucsc.edu/goldenPath/help/hgTracksHelp.html",
+      "final": "https://genome.ucsc.edu/goldenPath/help/hgTracksHelp.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "final": "https://hgdownload.soe.ucsc.edu/downloads.html#gbdb",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 53235,
+    "output_tokens": 1470
+  }
+}

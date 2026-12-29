@@ -1,0 +1,52 @@
+{
+  "pair_id": "ucscmaffilter/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records package the same UCSC kent-source command-line utility mafFilter (\"Filter out maf files\"); A is the Bioconda recipe (userApps v377) and B is the Galaxy tool (kent v482), differing only in the version of the same codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B names and descriptions",
+      "finding": "Both records are named mafFilter/ucsc-maffilter with the description 'Filter out maf files'; Galaxy's 'ucsc_maffilter' and Bioconda's 'ucsc-maffilter' both wrap the UCSC mafFilter executable",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "finding": "Bioconda recipe homepage and source point to UCSC kent source (https://github.com/ucscGenomeBrowser/kent), with versions 366 through 502 — version 482 (as in record B, 482+galaxy0) is simply a later build of the same codebase as A's version 377",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's Galaxy-side metadata is minimal (name, version, label only); no direct link to a Galaxy toolshed record was available to inspect, so the version lineage was inferred from the shared UCSC kent tool naming and versioning scheme."
+  ],
+  "criterion": 3,
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-maffilter/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5904,
+    "output_tokens": 758
+  }
+}

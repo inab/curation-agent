@@ -1,0 +1,87 @@
+{
+  "pair_id": "dimont/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the same tool, Dimont, \"a universal tool for de-novo motif discovery\" — record A via the Jstacs project page and record B as a Galaxy toolshed wrapper of the same tool. The identical name and description indicate record B is a Galaxy wrapper of the Dimont tool (criterion 2: same software distributed in different places).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A describes Dimont as 'a universal tool for de-novo motif discovery', hosted via the Jstacs project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a Galaxy toolshed record named 'dimont' with the identical description 'a universal tool for de-novo motif discovery'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B labels",
+      "finding": "Both records carry the label 'Dimont'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Jstacs homepage and API documentation links could not be opened, so the tool's original web pages could not be directly confirmed.",
+    "The Galaxy record contains no explicit link back to the Jstacs Dimont page or repository."
+  ],
+  "criterion": 2,
+  "seconds": 32.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.jstacs.de/index.php/Dimont",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.jstacs.de/index.php/Dimont"
+    },
+    {
+      "requested": "http://www.jstacs.de/index.php/Dimont",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.jstacs.de/api/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.jstacs.de/api/index.html"
+    },
+    {
+      "requested": "http://www.jstacs.de/api/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.jstacs.de/index.php/Dimont",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.jstacs.de/index.php/Dimont",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.jstacs.de/api/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.jstacs.de/api/index.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 3585,
+    "output_tokens": 493
+  }
+}

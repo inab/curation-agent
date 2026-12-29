@@ -1,0 +1,77 @@
+{
+  "pair_id": "canet/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to xmengli's CANet (cross-disease attention network for joint DR/DME grading, TMI 2019), while record B points to HiLab-git's CA-Net (comprehensive attention CNN for explainable medical image segmentation, TMI 2020) — different papers, authors, tasks, and repositories.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/xmengli/CANet",
+      "finding": "CANet: Cross-disease Attention Network for Joint Diabetic Retinopathy and Diabetic Macular Edema Grading (Li et al., IEEE TMI 2019), by Xiaomeng Li (xmengli).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HiLab-git/CA-Net",
+      "finding": "CA-Net: Comprehensive Attention Convolutional Neural Networks for Explainable Medical Image Segmentation (Gu et al., IEEE TMI 2020), maintained by Ran Gu (JoeGue) under HiLab-git.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes a joint DR/DME grading network with image-level supervision only.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes an explainable medical image segmentation network.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The similar names (CANet vs. CA-Net) are coincidental; both are medical imaging attention networks from different groups, so name similarity does not indicate shared identity."
+  ],
+  "seconds": 13.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/xmengli999/CANet",
+      "loaded": true,
+      "final": "https://github.com/xmengli/CANet",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/HiLab-git/CA-Net",
+      "loaded": true,
+      "final": "https://github.com/HiLab-git/CA-Net",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/xmengli999/CANet",
+      "final": "https://github.com/xmengli/CANet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/HiLab-git/CA-Net",
+      "final": "https://github.com/HiLab-git/CA-Net",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9189,
+    "output_tokens": 502
+  }
+}

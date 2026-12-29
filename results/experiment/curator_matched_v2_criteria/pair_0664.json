@@ -1,0 +1,78 @@
+{
+  "pair_id": "panorama/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Panorama (panoramaweb.org), a web application for storing and analyzing targeted proteomics assays with Skyline, authored by Brendan MacLean (UW). Record B is PANORAMA from LABGeM, a Python software suite for analyzing and comparing bacterial pangenomes graphs built on PPanGGOLiN, authored by Jérôme Arnoux. They share only the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is a web application for storing, sharing, analyzing and reusing targeted proteomics assays created with Skyline; author Brendan MacLean; homepage panoramaweb.org",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/labgem/panorama (README)",
+      "finding": "B is 'PANORAMA: A robust pangenome-based method for predicting and comparing biological systems across species', a Python software suite built on PPanGGOLiN for pangenome comparison, published in PLoS Comput Biol (Arnoux et al. 2026)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository field",
+      "finding": "B's repositories are github.com/labgem/panorama and github.com/labgem/PANORAMA, with no link to panoramaweb.org or the MacLean/Skyline project",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://panorama.readthedocs.io/latest/",
+      "finding": "B's documentation describes pangenome comparison, gene family alignment/clustering and biological systems detection, a completely different purpose from targeted proteomics assay management",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The two records only share the name 'panorama'; there is no shared repository, publication or author, so no further verification is needed"
+  ],
+  "criterion": 1,
+  "seconds": 14.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/labgem/panorama",
+      "loaded": true,
+      "final": "https://github.com/labgem/panorama",
+      "status": 200
+    },
+    {
+      "requested": "https://panorama.readthedocs.io/latest/",
+      "loaded": true,
+      "final": "https://panorama.readthedocs.io/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/labgem/panorama",
+      "final": "https://github.com/labgem/panorama",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://panorama.readthedocs.io/latest/",
+      "final": "https://panorama.readthedocs.io/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12054,
+    "output_tokens": 602
+  }
+}

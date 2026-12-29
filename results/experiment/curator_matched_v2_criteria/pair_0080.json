@@ -1,0 +1,78 @@
+{
+  "pair_id": "biobase/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a small GPL-licensed SourceForge project \"BioBase\" (a biological sample supervisor for plant material, last updated 2013), while record B is the Bioconductor Biobase R package (base functions for Bioconductor under Artistic-2.0, maintained by Huber, Gentleman, Morgan et al.). They share only the name and are unrelated projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/biobase",
+      "finding": "Project A is 'BioBase', a GPLv2 biological sample supervisor hosted on SourceForge, registered 2006, last update 2013, intended audience end users/desktop.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/Biobase.html",
+      "finding": "Project B is Bioconductor's Biobase R package providing functions needed by many other Bioconductor packages, with a different purpose, license and author base than A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Repository fields",
+      "finding": "A's repository is SourceForge (sourceforge.net/projects/biobase); B's repositories are git.bioconductor.org/packages/Biobase and github.com/Bioconductor/Biobase. No shared repositories, authors, or links.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The old BioBase project homepage (dageou.free.fr) no longer renders content, but the SourceForge page sufficiently characterises project A."
+  ],
+  "criterion": 1,
+  "seconds": 16.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/biobase",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/biobase",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/biobase",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/biobase/",
+      "status": 200
+    },
+    {
+      "requested": "http://dageou.free.fr/?biobase",
+      "loaded": true,
+      "final": "http://dageou.free.fr/doku.php",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/biobase",
+      "final": "https://sourceforge.net/projects/biobase",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://dageou.free.fr/?biobase",
+      "final": "http://dageou.free.fr/doku.php",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9430,
+    "output_tokens": 544
+  }
+}

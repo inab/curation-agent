@@ -1,0 +1,153 @@
+{
+  "pair_id": "gsasnp/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe a tool named GSA-SNP for gene set analysis of SNP/genome-wide association data with compatible descriptions; the SourceForge project is the same software developed by Jin Kim, and the bio.tools record lists Sangsoo Kim with the project's web home gsa.muldas.org, matching a project distributed via both a code host and a project homepage (Criterion 2).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description vs B name/description",
+      "finding": "Both records are named GSA-SNP and describe gene set analysis software operating on SNP/genome-wide association data; the descriptions (SNP, gene and haplotype data vs GWAS data with 3 GSA methods) are consistent.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/gsa-snp",
+      "finding": "The SourceForge project GSA-SNP is a Java (Java Swing GUI) tool for gene set analysis of SNP data, registered 2011, maintained by user 'singleheart'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/u/singleheart/profile/",
+      "finding": "The SourceForge maintainer of GSA-SNP is Jin Kim; record B lists Prof. Sangsoo Kim (sskimb@ssu.ac.kr) as author, consistent with the same Korean research group producing the tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://gsa.muldas.org/",
+      "finding": "The bio.tools homepage gsa.muldas.org is currently unavailable, so direct verification of the record-B site against record A was not possible.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The bio.tools homepage (http://gsa.muldas.org/) and its documentation link are dead, so no direct cross-link between the SourceForge project and the muldas.org site could be confirmed.",
+    "The two records list different given names for authors (Jin Kim on SourceForge, Sangsoo Kim on bio.tools); they are compatible with a single research group but cannot be fully confirmed."
+  ],
+  "criterion": 2,
+  "seconds": 58.7,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://gsa-snp.sourceforge.io/",
+      "loaded": true,
+      "final": "https://gsa-snp.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://gsa-snp.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gsa-snp/",
+      "status": 200
+    },
+    {
+      "requested": "http://gsa.muldas.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://gsa.muldas.org/"
+    },
+    {
+      "requested": "http://gsa.muldas.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gsa-snp",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/gsa-snp",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/gsa-snp",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/gsa-snp/",
+      "status": 200
+    },
+    {
+      "requested": "http://gsa.muldas.org/side.cgi?FILENAME=benchmark.results.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://gsa.muldas.org/side.cgi?FILENAME=benchmark.results.html"
+    },
+    {
+      "requested": "http://gsa.muldas.org/side.cgi?FILENAME=benchmark.results.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/u/singleheart/profile/",
+      "loaded": true,
+      "final": "https://sourceforge.net/u/singleheart/profile/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/u/singleheart/profile/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/u/singleheart/profile/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gsa-snp.sourceforge.io/",
+      "final": "https://gsa-snp.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://gsa.muldas.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://gsa.muldas.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/gsa-snp",
+      "final": "https://sourceforge.net/projects/gsa-snp",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://gsa.muldas.org/side.cgi?FILENAME=benchmark.results.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://gsa.muldas.org/side.cgi?FILENAME=benchmark.results.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/u/singleheart/profile/",
+      "final": "https://sourceforge.net/u/singleheart/profile/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 30093,
+    "output_tokens": 2741
+  }
+}

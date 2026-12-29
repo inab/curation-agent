@@ -1,0 +1,106 @@
+{
+  "pair_id": "scone/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the Harvard \"scone\" tool that reports position-specific sequence conservation measures (hosted at genetics.bwh.harvard.edu/scone, author sasthana@fas.harvard.edu), while record B is the Bioconductor R package \"scone\" (Single Cell Overview of Normalized Expression) for single-cell RNA-seq normalization by Cole, Risso, et al. The only shared attribute is the name \"scone\"; functionality, authors, and distribution channels are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web field",
+      "finding": "A reports position-specific measures of conservation, hosted at http://genetics.bwh.harvard.edu/scone/ with author sasthana@fas.harvard.edu.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/scone.html",
+      "finding": "B's Bioconductor page describes 'Single Cell Overview of Normalized Expression', an R package for normalization of single-cell RNA-seq by Michael Cole, Davide Risso, et al., version 1.26.0, license Artistic-2.0.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B description/authors",
+      "finding": "A's functionality (sequence conservation) has no overlap with B's functionality (scRNA-seq normalization), and the author lists share no overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Harvard scone website (http://genetics.bwh.harvard.edu/scone/) is inaccessible, so A's identity could only be established from the record's own description and web link; however, the description of sequence conservation is clearly incompatible with B's scRNA-seq normalization package."
+  ],
+  "seconds": 19.0,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://genetics.bwh.harvard.edu/scone/",
+      "loaded": true,
+      "final": "https://genetics.bwh.harvard.edu/scone/",
+      "status": 404
+    },
+    {
+      "requested": "http://genetics.bwh.harvard.edu/scone/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/YosefLab/scone/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/YosefLab/scone/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/YosefLab/scone/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/scone.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/scone.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://genetics.bwh.harvard.edu/scone/",
+      "final": "https://genetics.bwh.harvard.edu/scone/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/YosefLab/scone/blob/main/README.md",
+      "final": "https://github.com/YosefLab/scone/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/scone.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/scone.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/scone.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 4,
+    "input_tokens": 16351,
+    "output_tokens": 827
+  }
+}

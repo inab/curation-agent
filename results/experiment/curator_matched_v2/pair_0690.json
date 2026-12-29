@@ -1,0 +1,71 @@
+{
+  "pair_id": "percolator/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Percolator, the semi-supervised peptide-identification tool for shotgun proteomics: A's project page (noble.gs.washington.edu) links directly to percolator.ms, which is the GitHub Pages site of the github.com/percolator/percolator repository featured in record B. The shared function and description (\"semi-supervised learning for peptide identification\") and version continuity confirm the match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://noble.gs.washington.edu/proj/percolator/ (A's web field)",
+      "finding": "A's project page for Percolator contains a link to http://percolator.ms/, tying A's project site to Percolator's current home.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://percolator.ms/ (B's web field)",
+      "finding": "Percolator.ms is the GitHub Pages site for github.com/percolator/percolator, B's repository, describing 'semi-supervised learning for peptide identification from shotgun proteomics datasets' — matching A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/percolator/percolator/wiki (percolator.ms documentation link)",
+      "finding": "Percolator.ms points to the GitHub wiki of percolator/percolator as documentation, corresponding to A's documentation field (github.com/percolator/percolator/wiki/example).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks version and author information, so the match rests on the website linkage and shared function rather than shared versions or maintainers."
+  ],
+  "seconds": 18.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://noble.gs.washington.edu/proj/percolator/",
+      "loaded": true,
+      "final": "https://noble.gs.washington.edu/proj/percolator/",
+      "status": 200
+    },
+    {
+      "requested": "http://percolator.ms/",
+      "loaded": true,
+      "final": "http://percolator.ms/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://noble.gs.washington.edu/proj/percolator/",
+      "final": "https://noble.gs.washington.edu/proj/percolator/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://percolator.ms/",
+      "final": "http://percolator.ms/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8112,
+    "output_tokens": 617
+  }
+}

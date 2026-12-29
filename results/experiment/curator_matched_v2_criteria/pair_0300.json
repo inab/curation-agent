@@ -1,0 +1,86 @@
+{
+  "pair_id": "facets/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools FACETS) describes the MSKCC allele-specific copy number tool by Venkatraman Seshan, and record B (r-facets Bioconda recipe) packages the same project from the mskcc/facets GitHub repository, whose README describes \"Algorithm to implement Fraction and Allele specific Copy number Estimate from Tumor/normal Sequencing\" with Seshan and Shen as authors. Both records share the same purpose, lead author, and underlying codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A's author is Venkatraman E. Seshan (seshanv@mskcc.org), matching B's author veseshan.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mskcc/facets",
+      "finding": "GitHub README describes FACETS as 'Algorithm to implement Fraction and Allele specific Copy number Estimate from Tumor/normal Sequencing', the same ASCN tool described in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mskcc/facets",
+      "finding": "Repository contributors include veseshan, shenmskcc, ckandoth, raylim, corresponding to the authors listed in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/download",
+      "finding": "Bioconda recipe r-facets builds the R package directly from https://github.com/mskcc/facets, showing B distributes the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's description focuses on snp-pileup, the companion preprocessing tool that generates input for the R package facets, which could cause confusion but does not change the underlying project identity."
+  ],
+  "criterion": 2,
+  "seconds": 16.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/mskcc/facets/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/mskcc/facets/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/mskcc/facets/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/mskcc/facets",
+      "loaded": true,
+      "final": "https://github.com/mskcc/facets",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mskcc/facets/blob/main/README.md",
+      "final": "https://github.com/mskcc/facets/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/mskcc/facets",
+      "final": "https://github.com/mskcc/facets",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8883,
+    "output_tokens": 808
+  }
+}

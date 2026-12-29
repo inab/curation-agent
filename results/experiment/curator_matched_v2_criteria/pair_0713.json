@@ -1,0 +1,85 @@
+{
+  "pair_id": "piranha/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes PiRaNhA, a University of Sussex SVM tool for predicting RNA-binding residues in protein, while record B (polio-nanopore/piranha, developed by the Rambaut group in Edinburgh) is a poliovirus nanopore haplotype analysis workflow — entirely different purposes, authors and codebases sharing only the name \"piranha\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A predicts RNA binding residues in protein sequences using an SVM (PiRaNhA, Sussex).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is 'Poliovirus Investigation Resource Automating Nanopore Haplotype Analysis'.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/polio-nanopore/piranha README",
+      "finding": "B's repository README confirms it is a poliovirus nanopore sequencing analysis tool developed by the Rambaut group at the University of Edinburgh, with no connection to RNA-binding residue prediction.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B authors",
+      "finding": "B's authors (O'Toole, Colquhoun, et al., Edinburgh) are unrelated to A's Sussex project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's Sussex web page is no longer accessible, but the description in the record clearly identifies it as a distinct RNA-binding-residue prediction tool."
+  ],
+  "criterion": 1,
+  "seconds": 11.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.bioinformatics.sussex.ac.uk/PIRANHA",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.bioinformatics.sussex.ac.uk/PIRANHA"
+    },
+    {
+      "requested": "http://www.bioinformatics.sussex.ac.uk/PIRANHA",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/polio-nanopore/piranha",
+      "loaded": true,
+      "final": "https://github.com/polio-nanopore/piranha",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinformatics.sussex.ac.uk/PIRANHA",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.bioinformatics.sussex.ac.uk/PIRANHA",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/polio-nanopore/piranha",
+      "final": "https://github.com/polio-nanopore/piranha",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11411,
+    "output_tokens": 540
+  }
+}

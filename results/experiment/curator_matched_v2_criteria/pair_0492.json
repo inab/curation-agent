@@ -1,0 +1,78 @@
+{
+  "pair_id": "lipidxplorer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe LipidXplorer, a tool for identifying lipids from shotgun mass spectra. The SourceForge project (maintained by \"ronohm\", i.e., Ronny Herzog) links to the original MPI-CBG wiki, while the bio.tools record points to the current LIFS Tools hosting of the same tool, whose page cites the same LipidXplorer publications (Herzog et al.) and maintains release history back to version 1.2.x. This is the same software distributed through different hosting sites.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/lipidxplorer",
+      "finding": "SourceForge project 'LipidXplorer' maintained by 'ronohm' (Ronny Herzog), described as software to identify lipids from high to low resolution mass spectra, with external website pointing to the MPI-CBG LipidXplorer wiki.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://lifs-tools.org/lipidxplorer",
+      "finding": "LIFS Tools hosts LipidXplorer, describing it as software for untargeted shotgun lipidomics/shotgun MS data, citing Herzog et al. (2012) LipidXplorer publications and release history including 1.2.8+ versions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B name/description fields",
+      "finding": "Both records are named 'lipidxplorer' and describe lipid identification software for mass spectrometry; descriptions are consistent (identifying lipids from mass spectra / characterizing lipidomes from shotgun mass spectra).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original MPI-CBG wiki linked in record A could not be verified directly, but the shared name, purpose, authors (Herzog), publications, and release lineage provide sufficient evidence."
+  ],
+  "criterion": 2,
+  "seconds": 19.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://lifs-tools.org/lipidxplorer",
+      "loaded": true,
+      "final": "https://lifs-tools.org/tools/lipidxplorer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lipidxplorer",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/lipidxplorer",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lipidxplorer",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/lipidxplorer/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://lifs-tools.org/lipidxplorer",
+      "final": "https://lifs-tools.org/tools/lipidxplorer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/lipidxplorer",
+      "final": "https://sourceforge.net/projects/lipidxplorer",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 14423,
+    "output_tokens": 814
+  }
+}

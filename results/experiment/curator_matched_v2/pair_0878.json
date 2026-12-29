@@ -1,0 +1,67 @@
+{
+  "pair_id": "scrnaseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a GitHub repository of scripts for running and benchmarking scRNA-seq cell cluster labeling methods (companion to a Diaz-Mejia et al. 2019 paper), while record B identifies the Bioconductor experiment data package 'scRNAseq' that distributes gene-level counts for public scRNA-seq datasets. They are distinct software entities with no shared repositories, authors, or distribution channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A is 'scrna-seq' from biotools: a GitHub repository of scripts to run and benchmark scRNA-seq cell cluster labeling methods, companion to a Diaz-Mejia et al. 2019 paper.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jdime/scRNAseq_cell_cluster_labeling",
+      "finding": "The repo confirms A's identity: Perl/R benchmark scripts for cell cluster labeling methods, sole author jdime (Javier Diaz-Mejia), MIT license, no relationship to any Bioconductor package.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B is the Bioconductor data package scRNAseq (bioconductor-scrnaseq from Bioconda) providing gene-level counts for public scRNA-seq datasets as SingleCellExperiment objects, maintained by Risso, Lun, Cole, et al.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A's authors are Diaz-Mejia and Morris; B's authors are Risso, Cole, Lun, O'Callaghan, Preussner, Soneson, Orjuela, Bunis, Malfait — completely disjoint sets.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license vs Record B license",
+      "finding": "A is MIT-licensed; B is CC0-licensed.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jdime/scRNAseq_cell_cluster_labeling",
+      "loaded": true,
+      "final": "https://github.com/jdime/scRNAseq_cell_cluster_labeling",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jdime/scRNAseq_cell_cluster_labeling",
+      "final": "https://github.com/jdime/scRNAseq_cell_cluster_labeling",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8911,
+    "output_tokens": 706
+  }
+}

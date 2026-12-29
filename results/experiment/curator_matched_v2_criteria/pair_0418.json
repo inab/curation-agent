@@ -1,0 +1,85 @@
+{
+  "pair_id": "homsi/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to HomSI, the \"Homozygous Stretch Identifier\" from next-generation sequencing data developed at İGBAM (TÜBİTAK). Record A's SourceForge project page links to the same İGBAM homepage URL (igbam.bilzem.tubitak.gov.tr/softwares/HomSI/) that record B lists as its web site, and the two descriptions match (the long description in A is the tool's full background, while B's is the tagline).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/homsi",
+      "finding": "The SourceForge project HomSI is subtitled 'Homozygous Stretch Identifier from next-generation sequencing data', matching record B's description, and its external site link points to the İGBAM HomSI homepage, the same URL given in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field and Record B web field",
+      "finding": "Both records point to the same İGBAM TÜBİTAK HomSI web pages (igbam.bilzem.tubitak.gov.tr/softwares/HomSI/).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and SourceForge summary",
+      "finding": "Record A's long description about identifying homozygous regions from deep sequence data using *.vcf files appears verbatim as the SourceForge summary for HomSI, confirming A is the SourceForge HomSI project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original İGBAM web pages are no longer accessible, so the homepage links could not be verified directly."
+  ],
+  "criterion": 2,
+  "seconds": 13.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.igbam.bilgem.tubitak.gov.tr/softwares/HomSI/index.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.igbam.bilgem.tubitak.gov.tr/softwares/HomSI/index.html"
+    },
+    {
+      "requested": "http://www.igbam.bilgem.tubitak.gov.tr/softwares/HomSI/index.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/homsi",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/homsi",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/homsi",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/homsi/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.igbam.bilgem.tubitak.gov.tr/softwares/HomSI/index.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.igbam.bilgem.tubitak.gov.tr/softwares/HomSI/index.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/homsi",
+      "final": "https://sourceforge.net/projects/homsi",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7075,
+    "output_tokens": 568
+  }
+}

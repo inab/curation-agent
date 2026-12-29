@@ -1,0 +1,78 @@
+{
+  "pair_id": "repeatexplorer2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RepeatExplorer2: record A is the bio.tools entry for the graph-based repeatExplorer2 clustering software (version 2.3.8, repository petrnovak/repex_tarean), and record B is the Galaxy tool Shed distribution of that same tool (versions including 2.3.8), with the upstream repository README explicitly stating \"RepeatExplorer can be installed on Galaxy server from toolshed repository https://toolshed.g2.bx.psu.edu/view/petr-novak/repeatexplorer2.\" The identity is corroborated by matching name, version, and function.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/petrnovak/repex_tarean/src/devel/",
+      "finding": "The RepeatExplorer2 repository README states the tool can be installed on Galaxy from toolshed repository https://toolshed.g2.bx.psu.edu/view/petr-novak/repeatexplorer2, directly connecting the upstream software (record A) with the Galaxy Tool Shed distribution (record B).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version / Record B version",
+      "finding": "Both records list version 2.3.8 among their versions (B additionally lists 2.3.8.1 and 2.3.8.2 patch releases), consistent with the same underlying software at different distribution points.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both descriptions describe graph-based clustering for repeat discovery and characterization from NGS data, matching the functionality documented on the official RepeatExplorer2 page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://repeatexplorer.org/?page_id=818 (now https://repeatexplorer.org/tools/repeatexplorer2/)",
+      "finding": "The official project page describes graph-based identification and quantification of repeats from unassembled sequencing reads, run via Galaxy or command line, confirming the shared functionality of both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks repository, web, and author fields, so the link rests on the name, versions, description, and the upstream repository's documented Galaxy Tool Shed distribution rather than on direct metadata cross-references.",
+    "The bitbucket repository has been moved to GitHub (github.com/kavonrtep/repex_tarean), but the Tool Shed entry was not directly inspected in this run."
+  ],
+  "seconds": 22.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://repeatexplorer.org/?page_id=818",
+      "loaded": true,
+      "final": "https://repeatexplorer.org/tools/repeatexplorer2/",
+      "status": 200
+    },
+    {
+      "requested": "https://bitbucket.org/petrnovak/repex_tarean/src/devel/",
+      "loaded": true,
+      "final": "https://bitbucket.org/petrnovak/repex_tarean/src/devel/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://repeatexplorer.org/?page_id=818",
+      "final": "https://repeatexplorer.org/tools/repeatexplorer2/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bitbucket.org/petrnovak/repex_tarean/src/devel/",
+      "final": "https://bitbucket.org/petrnovak/repex_tarean/src/devel/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10477,
+    "output_tokens": 1132
+  }
+}

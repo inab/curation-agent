@@ -1,0 +1,111 @@
+{
+  "pair_id": "intenz/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website (intenz.sourceforge.net, copyright EMBL-EBI and linked from its SourceForge repository) explicitly presents the IntEnz database project and links to http://www.ebi.ac.uk/intenz, which is exactly the web address of record B. Both records describe the same Integrated relational Enzyme database curated under NC-IUBMB.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://intenz.sourceforge.net/",
+      "finding": "The site linked from record A's website/repository is 'Copyright © 2013 EMBL-EBI' and its navigation/sidebar lists 'IntEnz — http://www.ebi.ac.uk/intenz', which is record B's website; it describes the same Integrated relational Enzyme database with NC-IUBMB curated data.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/intenz",
+      "finding": "The SourceForge project 'IntEnz - Integrated Enzyme Database' (record A's repository) is maintained by EBI accounts (chebi-developer, mtbl-ebi) and carries the same description as record A, tying A to the EMBL-EBI/EBI IntEnz project that record B credits as author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both records describe IntEnz, the Integrated relational Enzyme database containing data curated and approved by the NC-IUBMB, with matching names ('intenz'/'IntEnz').",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "Record B's website is http://www.ebi.ac.uk/intenz, the same URL that record A's project site links to as the IntEnz service.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "http://www.ebi.ac.uk/intenz could not be retrieved directly, so B's page content was not independently verified."
+  ],
+  "seconds": 20.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://intenz.sourceforge.net/",
+      "loaded": true,
+      "final": "http://intenz.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://intenz.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://intenz.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/intenz",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/intenz",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/intenz",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/intenz/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/intenz",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/intenz",
+      "status": 404
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/intenz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://intenz.sourceforge.net/",
+      "final": "http://intenz.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/intenz",
+      "final": "https://sourceforge.net/projects/intenz",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/intenz",
+      "final": "https://www.ebi.ac.uk/intenz",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13385,
+    "output_tokens": 1021
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "pair_id": "tcoffee/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe T-Coffee, the multiple sequence alignment package by Cedric Notredame (Notredame's Lab, CRG): record A points to tcoffee.org and version 13.45.0.4846264, and record B — from Galaxy/bioconda/biotools — includes that exact version string and the same tcoffee.org website, plus the official GitHub repository cbcrg/tcoffee whose README describes the same package and links back to tcoffee.org downloads. The overlapping distinctive version identifier and shared official website/repository connect both records directly.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A version field; Record B version field",
+      "finding": "Both records list version 13.45.0.4846264, a distinctive shared version string.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Web field; Record B Web field",
+      "finding": "Both records reference the official T-Coffee site (http://www.tcoffee.org/ / http://tcoffee.org/).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://tcoffee.org/",
+      "finding": "The official site describes T-Coffee/M-Coffee/R-Coffee/Expresso tools for multiple alignments of DNA, RNA, protein, matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbcrg/tcoffee",
+      "finding": "The GitHub repository cbcrg/tcoffee (record B's repository) is the official T-Coffee source; its README describes the same package as record A and points to tcoffee.org downloads; tags include version 13.46.2.7c9e9b12d/7c9e712d matching record B's versions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cbcrg/tcoffee",
+      "finding": "Contributors include Cedric Notredame (cnotred) and JoseEspinosa, matching record B's authors; Notredame's Lab maintains tcoffee.org.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists 'Freeware' license while record B lists GPL-2.0-only/GPL-3.0; this is a metadata inconsistency but not identity-relevant, and license fields across distributions commonly diverge."
+  ],
+  "seconds": 108.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.tcoffee.org/",
+      "loaded": true,
+      "final": "https://tcoffee.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/cbcrg/tcoffee",
+      "loaded": true,
+      "final": "https://github.com/cbcrg/tcoffee",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.tcoffee.org/",
+      "final": "https://tcoffee.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/cbcrg/tcoffee",
+      "final": "https://github.com/cbcrg/tcoffee",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9171,
+    "output_tokens": 939
+  }
+}

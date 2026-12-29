@@ -1,0 +1,81 @@
+{
+  "pair_id": "mzdock/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository in record A (Muzatheking12/MzDOCK) explicitly directs users to download the software from the SourceForge project mzdock — the exact web/distribution channel in record B — and both share the same author (Muzammil Kabier, kabeermuzammil614@gmail.com), the same publication (DOI 10.1002/jcc.27390), and matching functionality. The two records are alternative distribution/code channels for one software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Muzatheking12/MzDOCK (README)",
+      "finding": "The GitHub repository linked in record A says 'Download the installer from Sourceforge' and links to https://sourceforge.net/projects/mzdock, the exact repository/web site given in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Muzatheking12/MzDOCK and https://sourceforge.net/projects/mzdock",
+      "finding": "Both identify Muzammil Kabier (kabeermuzammil614@gmail.com) as the author and cite the same J. Comput. Chem. paper, DOI 10.1002/jcc.27390.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/mzdock vs https://github.com/Muzatheking12/MzDOCK",
+      "finding": "Feature lists match (multiple ligand docking, JSME editor, PyMOL integration, Vina/Smina/Vinardo/AD4 scoring, PLIP analysis, Windows/Linux support, Python + Batch/Bash scripts).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records use the name/label 'MzDOCK' and describe a free, ready-to-use GUI-based pipeline for molecular docking.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 18.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Muzatheking12/MzDOCK",
+      "loaded": true,
+      "final": "https://github.com/Muzatheking12/MzDOCK",
+      "status": 200
+    },
+    {
+      "requested": "https://mzdock.sourceforge.io/",
+      "loaded": true,
+      "final": "https://mzdock.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://mzdock.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/mzdock/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Muzatheking12/MzDOCK",
+      "final": "https://github.com/Muzatheking12/MzDOCK",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://mzdock.sourceforge.io/",
+      "final": "https://mzdock.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10104,
+    "output_tokens": 669
+  }
+}

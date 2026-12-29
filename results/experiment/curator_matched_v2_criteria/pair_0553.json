@@ -1,0 +1,81 @@
+{
+  "pair_id": "metfrag/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconda package for MetFrag 2.4.5 and record B is a Galaxy Tool Shed wrapper of the same tool: the Galaxy version \"2.4.5+galaxy3\" follows the standard convention of underlying-tool version plus Galaxy wrapper revision, and B's description (\"in silico fragmentor for compound annotation of mass spectrometry fragmentation spectra\") matches MetFrag's purpose as documented in the Bioconda recipe.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B version fields",
+      "finding": "Both records carry the same underlying version 2.4.5; B's '+galaxy3' suffix denotes a Galaxy wrapper revision of the same tool version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description and B description",
+      "finding": "Both describe in-silico fragmentation of candidate compounds to annotate tandem mass spectra of metabolites, matching MetFrag's documented purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metfrag/README.html",
+      "finding": "Bioconda recipe page confirms MetFrag is software for annotation of high-precision tandem mass spectra by in-silico fragmentation, matching both records' descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy Tool Shed record has minimal metadata (no homepage or repository link), so the link between the two records rests on matching name, version and functional description.",
+    "The MetFrag homepage (c-ruttkies.github.io/MetFrag/) could not be retrieved, but this does not affect the decision."
+  ],
+  "criterion": 2,
+  "seconds": 18.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://c-ruttkies.github.io/MetFrag/",
+      "loaded": true,
+      "final": "http://c-ruttkies.github.io/MetFrag/",
+      "status": 404
+    },
+    {
+      "requested": "http://c-ruttkies.github.io/MetFrag/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/metfrag/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/metfrag/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://c-ruttkies.github.io/MetFrag/",
+      "final": "http://c-ruttkies.github.io/MetFrag/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/metfrag/README.html",
+      "final": "https://bioconda.github.io/recipes/metfrag/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8026,
+    "output_tokens": 802
+  }
+}

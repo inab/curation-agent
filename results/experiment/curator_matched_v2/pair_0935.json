@@ -1,0 +1,85 @@
+{
+  "pair_id": "soapaligner/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify SOAPaligner/soap2, an updated version of SOAP for short oligonucleotide alignment, with GPL licensing and the same project website domain (soap.genomics.org.cn). The Bioconda README confirms the soapaligner recipe's homepage is exactly the soapaligner.html page cited by record B, and both descriptions match verbatim in referring to SOAPaligner/soap2.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description field",
+      "finding": "A describes SOAPaligner/soap2, an updated version of SOAP for short oligonucleotide alignment, version 2.21, GPL.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description field",
+      "finding": "B describes SOAPaligner/soap2 for faster and efficient alignment of short oligonucleotides onto reference sequences.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web/download and Record B web/documentation fields",
+      "finding": "Both records link to the same project domain soap.genomics.org.cn; A's web URL soapaligner.html matches B's documentation URL and homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapaligner/README.html",
+      "finding": "The Bioconda recipe page confirms the package 'soapaligner' (version 2.21) with homepage http://soap.genomics.org.cn/soapaligner.html, the same URL cited in record B's documentation field.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The official project site http://soap.genomics.org.cn/soapaligner.html is inaccessible, so the upstream homepage could not be directly verified.",
+    "Record B has no version, so version equivalence beyond the shared name and website could not be confirmed."
+  ],
+  "seconds": 26.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/soapaligner/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/soapaligner/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://soap.genomics.org.cn/soapaligner.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://soap.genomics.org.cn/soapaligner.html"
+    },
+    {
+      "requested": "http://soap.genomics.org.cn/soapaligner.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/soapaligner/README.html",
+      "final": "https://bioconda.github.io/recipes/soapaligner/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://soap.genomics.org.cn/soapaligner.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://soap.genomics.org.cn/soapaligner.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4720,
+    "output_tokens": 642
+  }
+}

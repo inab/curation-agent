@@ -1,0 +1,83 @@
+{
+  "pair_id": "dune/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's GitHub URL (HectorRDB/Dune) hosts the source that the Bioconductor package \"Dune\" (record B) is built from — the repo's README explicitly instructs installation via BiocManager::install(\"Dune\") and the package owner/contributor Hector Roux de Bezieux matches the Bioconductor package author and maintainer, with identical descriptions of the merging-clusters-to-maximize-concordance functionality.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "Record A points to https://github.com/HectorRDB/Dune, an R package for optimizing cluster resolution vs. replicability by iteratively merging clusters.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HectorRDB/Dune (README)",
+      "finding": "The GitHub repo is an R package whose README says to install it via BiocManager::install(\"Dune\") from Bioconductor, directly linking the repo to the Bioconductor Dune package described in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/Dune",
+      "finding": "The Bioconductor package Dune's author/maintainer is Hector Roux de Bezieux (also the GitHub repo owner HectorRDB), and its description matches record A's: merging pairs of clusters to increase mean ARI/improve replicability.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HectorRDB/Dune (contributors)",
+      "finding": "Repo contributors include Hector Roux de Bezieux (HectorRDB) and Nitesh Turaga, consistent with the Bioconductor development workflow.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Authors field",
+      "finding": "Record A lists Sandrine Dudoit as author; she is a co-author on the Dune paper (de Bezieux et al. 2020), while the package author/maintainer is Hector Roux de Bezieux — a minor discrepancy but the GitHub URL and functionality tie the records together.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists only Sandrine Dudoit as author while the package's creator/maintainer is Hector Roux de Bezieux (Dudoit is a paper co-author); this does not affect identity since both records' URLs point to the same codebase."
+  ],
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/HectorRDB/Dune",
+      "loaded": true,
+      "final": "https://github.com/HectorRDB/Dune",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/Dune",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/Dune.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/HectorRDB/Dune",
+      "final": "https://github.com/HectorRDB/Dune",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/Dune",
+      "final": "https://bioconductor.org/packages/release/bioc/html/Dune.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10360,
+    "output_tokens": 819
+  }
+}

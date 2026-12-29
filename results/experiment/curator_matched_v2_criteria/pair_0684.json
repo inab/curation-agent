@@ -1,0 +1,64 @@
+{
+  "pair_id": "pepdistiller/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool, PepDistiller, for validating MASCOT peptide identification results; record B's description is a shortened form of the same text shown on the SourceForge project page, and the SourceForge page links to the same bprc.ac.cn homepage cited by the bio.tools record.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pepdistiller.sourceforge.io/",
+      "finding": "SourceForge project page for PepDistiller, 'A software to validate the peptide identifications of Mascot results', whose summary text is identical to record A's description and which links to the external site http://www.bprc.ac.cn/pepdistiller.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "Record B lists http://www.bprc.ac.cn/PepDistiller/ as its homepage, the same domain the SourceForge project points to as its web site, and describes validating peptide identifications from MASCOT results.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions concern a quality-control tool for validating peptide identifications from MASCOT search results, matching the purpose and wording of the tool's publication abstract.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bprc.ac.cn links may be dead or inaccessible, so the connection relies on matching names, descriptions and the cross-linked homepage domain rather than direct verification of the site content."
+  ],
+  "criterion": 2,
+  "seconds": 13.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pepdistiller.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pepdistiller.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pepdistiller.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pepdistiller/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pepdistiller.sourceforge.io/",
+      "final": "https://pepdistiller.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6771,
+    "output_tokens": 640
+  }
+}

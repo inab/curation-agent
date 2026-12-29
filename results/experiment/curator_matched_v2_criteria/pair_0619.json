@@ -1,0 +1,94 @@
+{
+  "pair_id": "nanonet/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (dina-lab3D/NanoNet) is a nanobody structure modeling tool using deep learning, while record B (nanoporetech/nanonet, v2.0.0) is a recurrent neural network basecaller for Oxford Nanopore MinION data — two unrelated projects that happen to share the name \"nanonet\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dina-lab3D/NanoNet",
+      "finding": "Repo README describes NanoNet as 'a rapid nanobody modeling tool' predicting antibody/TCR structures from fasta sequences, cited in Frontiers in Immunology 2022.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/nanonet/README.html",
+      "finding": "Bioconda recipe describes nanonet as 'recurrent neural network basecalling for Oxford Nanopore MinION data', MPL-2.0, version 2.0.0, from nanoporetech.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B records",
+      "finding": "Different authors (Hebrew University dina-lab vs nanoporetech), different licenses (Other vs MPL-2.0), and different domains (nanobody modeling vs nanopore basecalling).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The nanoporetech/nanonet GitHub page itself could not be opened, but the Bioconda recipe page clearly documents its purpose and origin."
+  ],
+  "criterion": 1,
+  "seconds": 17.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/dina-lab3D/NanoNet",
+      "loaded": true,
+      "final": "https://github.com/dina-lab3D/NanoNet",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/nanoporetech/nanonet",
+      "loaded": true,
+      "final": "https://github.com/nanoporetech/nanonet",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/nanoporetech/nanonet",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/nanonet/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/nanonet/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dina-lab3D/NanoNet",
+      "final": "https://github.com/dina-lab3D/NanoNet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/nanoporetech/nanonet",
+      "final": "https://github.com/nanoporetech/nanonet",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/nanonet/README.html",
+      "final": "https://bioconda.github.io/recipes/nanonet/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13981,
+    "output_tokens": 618
+  }
+}

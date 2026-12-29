@@ -1,0 +1,80 @@
+{
+  "pair_id": "eupathdb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the EuPathDB database portal itself (a web-based integrated database for eukaryotic pathogen resources, by Omar S. Harb), whereas record B is a Bioconductor R annotation package (by Keith Hughitt) that programmatically accesses annotation resources from those EuPathDB databases. These are distinct projects with different purposes, authors, and codebases despite the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A is the EuPathDB database portal (eupathdb.org), an integrated database of eukaryotic pathogens, authored by Omar S. Harb",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B is an R/Bioconductor package that brings EuPathDB annotation resources into R via AnnotationHub, authored by Keith Hughitt and Ashton Trey Belew",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/data/annotation/html/EuPathDB.html",
+      "finding": "The Bioconductor page confirms the package 'Provides access to pathogen annotation resources available on EuPathDB databases', i.e., a client accessing a separate resource, with its own repository (github.com/khughitt/EuPathDB) and version 1.0.1",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The GitHub README for khughitt/EuPathDB was inaccessible, but the Bioconductor page and both records' descriptions provide sufficient evidence of distinct entities"
+  ],
+  "criterion": 1,
+  "seconds": 17.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/khughitt/EuPathDB/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/khughitt/EuPathDB/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/khughitt/EuPathDB/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/data/annotation/html/EuPathDB.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/data/annotation/html/EuPathDB.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/khughitt/EuPathDB/blob/main/README.md",
+      "final": "https://github.com/khughitt/EuPathDB/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/data/annotation/html/EuPathDB.html",
+      "final": "https://bioconductor.org/packages/3.20/data/annotation/html/EuPathDB.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8000,
+    "output_tokens": 826
+  }
+}

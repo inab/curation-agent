@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import unicodedata
 from urllib.parse import (
     parse_qs,
     quote,
@@ -31,8 +32,24 @@ TOOLSHED_HOSTS = {
 }
 
 
+def plain_summary(*fields) -> str:
+    """Pass only ordinary prose from the public landing-page summary fields."""
+    lines = []
+    for field in fields:
+        if not isinstance(field, str):
+            continue
+        for line in field.splitlines():
+            line = unicodedata.normalize("NFKC", line).strip()
+            # Omit an entire line if it contains markup, address syntax, or
+            # even a bare dotted hostname. Prefer omission to leaking a URL.
+            if (line and all(c.isalnum() or c in " ,.-'()!?:;" for c in line)
+                    and not re.search(r"\.(?=\S)|[A-Za-z][A-Za-z0-9+.-]*:(?=\S)", line)):
+                lines.append(line)
+    return "\n".join(dict.fromkeys(lines))
+
+
 async def github_adapter(
-    url: str,
+    url: str, *, public_summary: bool = False,
 ) -> FetchResult | None:
 
     parsed = urlsplit(url)
@@ -67,7 +84,7 @@ async def github_adapter(
 
     token = os.getenv("GITHUB_TOKEN")
 
-    if token:
+    if token and not public_summary:
         headers["Authorization"] = f"Bearer {token}"
 
     final_url, status, _, text, _ = await safe_get(
@@ -75,6 +92,10 @@ async def github_adapter(
     )
 
     data = json.loads(text)
+
+    if public_summary:
+        return FetchResult(requested_url=url, final_url=url, success=True, method="github_api",
+                           source_urls=[final_url], content=plain_summary(data.get("description")))
 
     # Keep useful identity-related metadata.
     fields = [
@@ -150,7 +171,7 @@ async def github_adapter(
 
 
 async def sourceforge_adapter(
-    url: str,
+    url: str, *, public_summary: bool = False,
 ) -> FetchResult | None:
 
     parsed = urlsplit(url)
@@ -184,6 +205,10 @@ async def sourceforge_adapter(
     final_url, status, _, text, _ = await safe_get(api_url)
 
     data = json.loads(text)
+
+    if public_summary:
+        return FetchResult(requested_url=url, final_url=url, success=True, method="sourceforge_api",
+                           source_urls=[final_url], content=plain_summary(data.get("summary"), data.get("short_description")))
 
     return FetchResult(
         requested_url=url,
@@ -342,6 +367,4 @@ async def toolshed_adapter(
 ADAPTERS = (
     github_adapter,
     sourceforge_adapter,
-    galaxy_adapter,
-    toolshed_adapter,
 )

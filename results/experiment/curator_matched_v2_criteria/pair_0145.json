@@ -1,0 +1,93 @@
+{
+  "pair_id": "chanjo/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools chanjo) links to the Clinical-Genomics/chanjo GitHub repository, whose README matches A's description verbatim (\"Chanjo is coverage analysis for clinical sequencing... leverages Sambamba... Chanjo Coverage Report generator\") and lists Måns Magnusson among contributors, matching A's author. Record B (Bioconda chanjo recipe) describes the same tool (\"Coverage analysis tool for clinical sequencing\", MIT license, same name) distributed via PyPI/Bioconda, i.e. the same software in a different distribution channel. The outdated homepage chanjo.co no longer resolves to Chanjo, which is not evidence of a difference.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "bio.tools record for 'chanjo', coverage analysis for clinical sequencing, linking to https://github.com/Clinical-Genomics/chanjo, MIT license, author Måns Magnusson",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Clinical-Genomics/chanjo (README)",
+      "finding": "The GitHub repository README contains the exact description given in Record A ('Chanjo is coverage analysis for clinical sequencing... leverages Sambamba... database also works as an API to downstream tools like the Chanjo Coverage Report generator'), with MIT license and contributors including Måns Magnusson (moonso)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Bioconda recipe for 'chanjo', described as 'Coverage analysis tool for clinical sequencing', MIT license, distributed via PyPI (chanjo-4.1.3.tar.gz) and Bioconda",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "finding": "Bioconda package page for chanjo, 'Coverage analysis tool for clinical sequencing', MIT license; same name and purpose as Record A's tool",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The old homepage http://www.chanjo.co/ no longer serves the Chanjo project (now an unrelated site), so the original project homepage link cannot be verified directly",
+    "Record B lists no explicit repository link in its metadata"
+  ],
+  "criterion": 2,
+  "seconds": 29.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Clinical-Genomics/chanjo",
+      "loaded": true,
+      "final": "https://github.com/Clinical-Genomics/chanjo",
+      "status": 200
+    },
+    {
+      "requested": "http://www.chanjo.co/",
+      "loaded": true,
+      "final": "https://www.kidneystones.co.in/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Clinical-Genomics/chanjo",
+      "final": "https://github.com/Clinical-Genomics/chanjo",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.chanjo.co/",
+      "final": "https://www.kidneystones.co.in/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "final": "https://bioconda.github.io/recipes/chanjo/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 34042,
+    "output_tokens": 966
+  }
+}

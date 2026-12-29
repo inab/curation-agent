@@ -1,0 +1,99 @@
+{
+  "pair_id": "markermag/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MarkerMAG, and the GitHub repository (A) explicitly documents distribution via both Bioconda and PyPI, which are B's distribution channels. The Bioconda recipe (B) in turn links back to the same project (homepage pypi.org/project/MarkerMAG/, matching version 1.1.28 lineage from the same codebase). A and B are the same software, merely cataloged through different distribution channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field / Record B Web field",
+      "finding": "Both records name the software 'markermag/MarkerMAG' with matching descriptions ('Linking metagenome-assembled genomes (MAGs) with 16S rRNA marker genes') and AGPL-3.0 license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/songweizhi/MarkerMAG",
+      "finding": "The MarkerMAG README states it is installable via Bioconda ('MarkerMAG is now available on Bioconda', conda install command shown) and via pip ('pip3 install MarkerMAG'), covering both distribution channels referenced by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/markermag/README.html",
+      "finding": "The Bioconda recipe for markermag lists homepage https://pypi.org/project/MarkerMAG/ and versions including 1.1.28, describing 'linking MAGs with 16S rRNA marker genes'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/songweizhi/MarkerMAG",
+      "finding": "The repository README links to PyPI (pypi.python.org/pypi/MarkerMAG) and Bioconda (anaconda.org/bioconda/markermag) as distribution points for the same package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The PyPI page https://pypi.org/project/MarkerMAG/ was not retrievable ('Page content unavailable'), so the direct PyPI metadata could not be independently confirmed."
+  ],
+  "seconds": 17.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/songweizhi/MarkerMAG",
+      "loaded": true,
+      "final": "https://github.com/songweizhi/MarkerMAG",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/MarkerMAG/",
+      "loaded": true,
+      "final": "https://pypi.org/project/MarkerMAG/",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/MarkerMAG/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/markermag/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/markermag/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/songweizhi/MarkerMAG",
+      "final": "https://github.com/songweizhi/MarkerMAG",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pypi.org/project/MarkerMAG/",
+      "final": "https://pypi.org/project/MarkerMAG/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/markermag/README.html",
+      "final": "https://bioconda.github.io/recipes/markermag/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14837,
+    "output_tokens": 714
+  }
+}

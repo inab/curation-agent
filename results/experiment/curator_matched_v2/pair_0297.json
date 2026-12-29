@@ -1,0 +1,78 @@
+{
+  "pair_id": "expressionview/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the ExpressionView R/Bioconductor package by Gabor Csardi for visualizing biclusters in gene expression data: record B's documentation link points directly to the Bioconductor ExpressionView page that record A describes, and both share the same name, author, license (GPL-2), and function. The version difference (1.45.0 vs 1.26.0) reflects different release snapshots of the same package, which does not distinguish entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B Documentation field",
+      "finding": "B's documentation link (http://bioconductor.org/packages/release/bioc/html/ExpressionView.html) points to the Bioconductor ExpressionView package, which is exactly what record A identifies (bioconductor source, bioconductor.org web/repository).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B Authors fields",
+      "finding": "Both records list the same author, Gabor Csardi (csardi.gabor@gmail.com).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B Description/Name/License fields",
+      "finding": "Both describe an R package named ExpressionView for exploring/visualizing biclusters in gene expression matrices, licensed GPL-2.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/ExpressionView",
+      "finding": "The Bioconductor site shows ExpressionView was a Bioconductor software package, removed with the Bioconductor 3.14 release, consistent with both records representing archived/historical versions of one package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The UNIL/CBG web page (https://www2.unil.ch/cbg/index.php?title=ExpressionView) listed in record B no longer contains ExpressionView-specific content; it redirected to the group's generic homepage.",
+    "The two records list different versions (1.45.0 vs 1.26.0), consistent with different snapshots but not independently verifiable against the live Bioconductor pages since the package was removed."
+  ],
+  "seconds": 25.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/ExpressionView",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://www2.unil.ch/cbg/index.php?title=ExpressionView",
+      "loaded": true,
+      "final": "https://wp.unil.ch/cbg/?title=ExpressionView",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/ExpressionView",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www2.unil.ch/cbg/index.php?title=ExpressionView",
+      "final": "https://wp.unil.ch/cbg/?title=ExpressionView",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 21740,
+    "output_tokens": 1044
+  }
+}

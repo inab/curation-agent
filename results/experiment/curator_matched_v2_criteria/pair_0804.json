@@ -1,0 +1,76 @@
+{
+  "pair_id": "rdml/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project developing the RDML file format itself (the XML schema standard, maintained by jvdesomp and untergasser), while record B is the R package 'RDML' on CRAN by Blagodatskikh et al., a tool that imports and edits RDML files for qPCR analysis workflows. One is the data format specification; the other is a consumer/parser of that format, with distinct authors, repositories and purposes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description (SourceForge)",
+      "finding": "A focuses on development, implementation and enhancement of the RDML file format and its XML schema description.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "finding": "B is an R package that imports qPCR data from RDML files and transforms them for the qpcR and chipPCR packages; its authors are Blagodatskikh, Roediger, Burdukiewicz and Spiess, with repository github.com/PCRuniversum/RDML, not linked to the SourceForge RDML project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://rdml.sourceforge.net/",
+      "finding": "The SourceForge RDML project is a data format project maintained by jvdesomp and untergasser, last updated 2017, with no link to the CRAN R package.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "status": 200
+    },
+    {
+      "requested": "http://rdml.sourceforge.net/",
+      "loaded": true,
+      "final": "http://rdml.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://rdml.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rdml/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "final": "https://cran.r-project.org/web/packages/RDML/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://rdml.sourceforge.net/",
+      "final": "http://rdml.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8162,
+    "output_tokens": 775
+  }
+}

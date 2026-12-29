@@ -1,0 +1,79 @@
+{
+  "pair_id": "mia/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (\"m_ia\"/maia) is a microarray analysis web platform hosted at maia.genouest.org, while record B is the Bioconductor \"mia\" R package for microbiome data analysis based on TreeSummarizedExperiment. Their purposes, domains (microarrays vs microbiome), authors and hosting are entirely unrelated, so they are distinct software projects despite the similar names.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/web",
+      "finding": "A is an interactive multi-user microarray analysis environment (MIAME-compliant) hosted at maia.genouest.org, with unknown authors.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/web",
+      "finding": "B is the mia R package for microbiome analysis based on SummarizedExperiment/TreeSummarizedExperiment infrastructure, hosted on Bioconductor and github.com/microbiome/mia with a large contributor list.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/microbiome/mia",
+      "finding": "GitHub page confirms B is 'mia - Microbiome analysis', an R package installed via BiocManager for microbiome data, unrelated to microarray analysis.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage maia.genouest.org could not be reached, but its description in the metadata is sufficient to distinguish the two tools."
+  ],
+  "criterion": 1,
+  "seconds": 12.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://maia.genouest.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://maia.genouest.org/"
+    },
+    {
+      "requested": "http://maia.genouest.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/microbiome/mia",
+      "loaded": true,
+      "final": "https://github.com/microbiome/mia",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://maia.genouest.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://maia.genouest.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/microbiome/mia",
+      "final": "https://github.com/microbiome/mia",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12524,
+    "output_tokens": 584
+  }
+}

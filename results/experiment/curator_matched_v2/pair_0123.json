@@ -1,0 +1,87 @@
+{
+  "pair_id": "cap3/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A is well-identified as the CAP3 DNA sequence assembly program (Xiaoqiu Huang, version 10.2011, homepage seq.cs.iastate.edu) packaged in bioconda, while record B is a Galaxy toolshed entry named \"cap3\" with only a broad \"Sequence Assembly tool\" description, no homepage, authors, or documentation linking it to the CAP3 program. The name and general function are consistent with the same underlying tool, but B's version numbers (1.0, 2.0.1) do not match CAP3's own versioning, and B may simply describe a Galaxy wrapper or a different tool coincidentally named cap3, so shared identity cannot be established.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A is a bioconda package 'cap3', a DNA sequence assembly program, version 10.2011, license Michigan Tech, authored by Xiaoqiu Huang and Anup Madan, homepage http://seq.cs.iastate.edu/",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/cap3/README.html",
+      "finding": "Bioconda recipe confirms cap3 is a DNA sequence assembly package with versions 10.2011-0 through 10.2011-3 and homepage seq.cs.iastate.edu, corroborating record A's identification",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B is a Galaxy toolshed/metadata entry named 'cap3' described only as 'Sequence Assembly tool' with versions 1.0 and 2.0.1 and no homepage, author, or documentation fields populated",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B version fields",
+      "finding": "A's version (10.2011) and B's versions (1.0, 2.0.1) do not correspond, and B's versioning pattern is consistent with a Galaxy wrapper revision rather than the CAP3 program's own versioning",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "B contains no homepage, author, documentation, or repository URL that would allow connecting it to the CAP3 program identified in A",
+    "B's version numbers (1.0, 2.0.1) cannot be reconciled with A's 10.2011 without knowing whether they are wrapper revisions or program versions",
+    "The CAP3 homepage http://seq.cs.iastate.edu/ was inaccessible, so it could not be used to confirm details of either record",
+    "No toolshed repository URL is supplied for B, so its relationship to the CAP3 upstream cannot be verified"
+  ],
+  "seconds": 39.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/cap3/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/cap3/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://seq.cs.iastate.edu/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://seq.cs.iastate.edu/"
+    },
+    {
+      "requested": "http://seq.cs.iastate.edu/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/cap3/README.html",
+      "final": "https://bioconda.github.io/recipes/cap3/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://seq.cs.iastate.edu/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://seq.cs.iastate.edu/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4199,
+    "output_tokens": 1553
+  }
+}

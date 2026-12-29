@@ -1,0 +1,85 @@
+{
+  "pair_id": "scar/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes \"SCAR\", a single-cell and spatially-resolved cancer resource database (CC-BY-4.0, authors Xiangdong Wang/Li Huang/Dongsheng Chen, hosted at a standalone IP web address), while record B is Novartis' scAR (single-cell Ambient Remover), a Python denoising package (MIT, author Caibin Sheng, distributed via bioconda). They share only the name \"scar\" and differ in functionality, authors, license, and distribution channel.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, authors, license, web",
+      "finding": "A identifies 'SCAR' as 'single-cell and spatially-resolved cancer resources' with CC-BY-4.0 license, authors Xiangdong Wang, Li Huang, Dongsheng Chen, and a standalone web host (http://8.142.154.29/SCAR2023)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository, license",
+      "finding": "B identifies scAR as a bioconda/GitHub Python package 'ScAR (single cell Ambient Remover) ... denoising multiple single cell omics data' from Novartis, MIT license, author Caibin Sheng",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Novartis/scar",
+      "finding": "The Novartis scAR repository confirms B's identity: a deep-learning ambient-signal removal tool for droplet-based single-cell omics, citing Sheng et al. bioRxiv 2022.01.14.476312, copyright Novartis",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://8.142.154.29/SCAR2023",
+      "finding": "A's website content was unavailable, so A's entity could only be characterized from its metadata",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "A's website (http://8.142.154.29/SCAR2023) is inaccessible, so A could not be verified against a live source",
+    "No common authors, publications, or cross-references between A and B were found"
+  ],
+  "seconds": 46.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://8.142.154.29/SCAR2023",
+      "loaded": false,
+      "error": "Page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "requested": "http://8.142.154.29/SCAR2023",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/Novartis/scar",
+      "loaded": true,
+      "final": "https://github.com/Novartis/scar",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://8.142.154.29/SCAR2023",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: Timeout 30000ms exceeded.",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/Novartis/scar",
+      "final": "https://github.com/Novartis/scar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7700,
+    "output_tokens": 919
+  }
+}

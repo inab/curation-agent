@@ -1,0 +1,78 @@
+{
+  "pair_id": "signal/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The niaid/SIGNAL GitHub repository README describes the SIGNAL (Selection by Iterative pathway Group and Network Analysis Looping) platform, links to the production site signal.niaid.nih.gov, and lists authors including Jian Song, Kyle Webb and Iain Fraser — matching the bio.tools SIGNAL web platform record (Iain D.C. Fraser) and its description. The stale \"TRIAGE\" description in record A is just outdated metadata; the repo is clearly the same underlying software as the B record's website.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/niaid/SIGNAL (README)",
+      "finding": "Repository README describes SIGNAL (Selection by Iterative pathway Group and Network Analysis Looping), available as a public website, R shiny app and standalone R function, and points to the production site signal.niaid.nih.gov.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://signal.niaid.nih.gov/",
+      "finding": "The website is the SIGNAL web platform 'Selection by Iterative pathway Group and Networks Analysis Looping', matching record B's name and description exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/niaid/SIGNAL (README authors)",
+      "finding": "GitHub authors Sam Katz, Jian Song, Kyle Webb, Nicolas Lounsbury, Iain Fraser overlap with B's author Iain D.C. Fraser and A's author list (Jian Song, Kyle Webb).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/niaid/SIGNAL (repository About)",
+      "finding": "Repository About text still says 'TRIAGE (Throughput Ranking by Iterative Analysis of Genomic Enrichment)', indicating SIGNAL was renamed from TRIAGE — an older name of the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's description ('TRIAGE') is stale/outdated metadata; the repository itself confirms SIGNAL is the current name of the same platform."
+  ],
+  "criterion": 2,
+  "seconds": 17.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/niaid/SIGNAL",
+      "loaded": true,
+      "final": "https://github.com/niaid/SIGNAL",
+      "status": 200
+    },
+    {
+      "requested": "https://signal.niaid.nih.gov/",
+      "loaded": true,
+      "final": "https://signal.niaid.nih.gov/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/niaid/SIGNAL",
+      "final": "https://github.com/niaid/SIGNAL",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://signal.niaid.nih.gov/",
+      "final": "https://signal.niaid.nih.gov/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8889,
+    "output_tokens": 695
+  }
+}

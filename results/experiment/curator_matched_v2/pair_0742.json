@@ -1,0 +1,84 @@
+{
+  "pair_id": "primer3/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Primer3, the PCR primer design software. A's website (primer3.ut.ee) explicitly states \"Source code available at https://github.com/primer3-org\", which is B's repository, directly connecting the two records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://primer3.ut.ee/",
+      "finding": "The Primer3web site at primer3.ut.ee (A's web link) states 'Source code available at https://github.com/primer3-org', which is exactly the repository identified in B. This documents a direct connection between A's website and B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://primer3.ut.ee/",
+      "finding": "A's site lists Triinu Koressaar among copyright holders and the Primer3 publications (Untergasser 2012, Koressaar & Remm), matching A's author field (Triinu Kõressaar) and the Primer3 lineage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/primer3-org/primer3",
+      "finding": "The GitHub repository named in B (primer3-org/primer3) is 'a command line tool to select primers for polymerase chain reaction (PCR)', GPL-2.0 license, with contributors including untergasser, steverozen, triinukoressaar — the same Primer3 project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/web fields",
+      "finding": "B points to https://github.com/primer3-org/primer3 and primer3.sourceforge.net, the canonical Primer3 home, confirming both records concern the same project lineage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions describe PCR primer design from DNA sequences (A: 'PCR primer design... lowercase masked template sequences'; B: 'Design PCR primers from DNA sequence'), overlapping functionality and identical lowercase-masking feature set.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A's website hosts the Primer3web web interface while B is the command-line source distribution; both are presented as parts of the primer3 suite by the same project, so this does not change the verdict.",
+    "Record A lists only 'Version: 1' and its linked documentation points to an older site version, but both records refer to the evolving Primer3 project rather than distinct entities."
+  ],
+  "seconds": 24.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://primer3.ut.ee/",
+      "loaded": true,
+      "final": "https://primer3.ut.ee/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/primer3-org/primer3",
+      "loaded": true,
+      "final": "https://github.com/primer3-org/primer3",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://primer3.ut.ee/",
+      "final": "https://primer3.ut.ee/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/primer3-org/primer3",
+      "final": "https://github.com/primer3-org/primer3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14294,
+    "output_tokens": 947
+  }
+}

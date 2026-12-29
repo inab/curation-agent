@@ -1,0 +1,58 @@
+{
+  "pair_id": "proteomiqonproteininference/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the Bioconda package recipe for the ProteomIQon ProteinInference tool, and record B is a Galaxy Tool Shed wrapper named proteomiqon_proteininferences with the label \"ProteomIQon ProteinInference\"; both records carry the identical version 0.0.7 and describe the same protein-inference function, indicating the Galaxy wrapper distributes the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A version and description",
+      "finding": "Record A packages the ProteomIQon.ProteinInference tool at version 0.0.7 (MIT, NuGet download link), described as mapping identified peptides to proteins via protein groups and peptide evidence classes.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B name, version and label",
+      "finding": "Record B is the Galaxy wrapper proteomiqon_proteininferences, version 0.0.7, labeled 'ProteomIQon ProteinInference', with a matching description ('uses identified peptides to infer proteins').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/proteomiqon-proteininference/README.html",
+      "finding": "The Bioconda recipe homepage and documentation link to the ProteomIQon project (https://csbiology.github.io/ProteomIQon/ and CSBiology/ProteomIQon), confirming the packaged tool is ProteomIQon's ProteinInference.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no repository or homepage URL, so the link between the Galaxy wrapper and the ProteomIQon project rests on the matching tool name, version (both 0.0.7), label, and function rather than an explicit URL."
+  ],
+  "criterion": 2,
+  "seconds": 21.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/proteomiqon-proteininference/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/proteomiqon-proteininference/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/proteomiqon-proteininference/README.html",
+      "final": "https://bioconda.github.io/recipes/proteomiqon-proteininference/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6591,
+    "output_tokens": 1041
+  }
+}

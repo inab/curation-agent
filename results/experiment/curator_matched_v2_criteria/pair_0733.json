@@ -1,0 +1,82 @@
+{
+  "pair_id": "posa/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Both records named \"posa\" describe entirely different tools: record A is a Perl package for DNA sequencing trace data analysis (Wageningen University, BMC Genomics 2004), while record B is the Godzik Lab protein structure alignment server (Partial Order Structure Alignment, NAR 2014). They share only the coincidental acronym.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://posa.sourceforge.net/",
+      "finding": "POSA (Perl Objects for Sequencing Data Analysis) by Jan Aerts and Bart Jungerius, Wageningen University; reference Aerts et al., BMC Genomics 5:60 (2004)",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://posa.godziklab.org/",
+      "finding": "POSA (Partial Order Structure Alignment), a flexible multiple protein structure alignment server by the Godzik Lab, reference Li et al., Nucleic Acids Res. (2014)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "Perl interface for handling ABI sequence trace files, building contigs, SNP and SBE primer generation",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description",
+      "finding": "Multiple flexible protein structure alignment server using partial order graph representation",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 11.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://posa.godziklab.org/",
+      "loaded": true,
+      "final": "https://posa.godziklab.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://posa.sourceforge.net/",
+      "loaded": true,
+      "final": "http://posa.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://posa.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://posa.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://posa.godziklab.org/",
+      "final": "https://posa.godziklab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://posa.sourceforge.net/",
+      "final": "http://posa.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5516,
+    "output_tokens": 452
+  }
+}

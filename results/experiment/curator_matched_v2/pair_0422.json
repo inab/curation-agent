@@ -1,0 +1,78 @@
+{
+  "pair_id": "hsdfinder/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe HSDFinder, a tool for predicting highly similar duplicates in eukaryotic genomes. The GitHub repository in record B (zx0223winner/HSDFinder) is directly linked as the download location from the record A website hsdfinder.com, and the repository's description, authorship (Xi Zhang et al.), and cited publications match record A's description and authors. The connection is directly documented.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://hsdfinder.com/",
+      "finding": "The HSDFinder website (record A's Web field) lists its download location as the GitHub repository https://github.com/zx0223winner/HSDFinder, which is record B's Repository field.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zx0223winner/HSDFinder (README)",
+      "finding": "The GitHub README describes 'an integrated tool to predict highly similar duplicates (HSDs) in eukaryotic genomes' — matching record A's description verbatim — and cites the same authors (Xi Zhang, Yining Hu, David Roy Smith) and HSDFinder publications.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, description fields",
+      "finding": "Both records describe the same functionality: predicting highly similar duplicates (HSDs) in eukaryotic genomes, with identical descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zx0223winner/HSDFinder (README, INSTALLATION)",
+      "finding": "The repository provides the conda installation 'conda install bioconda::hsdfinder', connecting the GitHub repository to record B's bioconda_recipes source.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version and record B lists versions 1.1.1/v1.0; version differences alone do not distinguish the entities.",
+    "The author email addresses differ between records (xzha25@uwo.ca in A vs 13602037587@163.com in B), but both refer to Xi Zhang, the same lead author of the HSDFinder publications cited on both the website and the repository."
+  ],
+  "seconds": 16.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zx0223winner/HSDFinder",
+      "loaded": true,
+      "final": "https://github.com/zx0223winner/HSDFinder",
+      "status": 200
+    },
+    {
+      "requested": "http://hsdfinder.com/",
+      "loaded": true,
+      "final": "http://hsdfinder.com/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zx0223winner/HSDFinder",
+      "final": "https://github.com/zx0223winner/HSDFinder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://hsdfinder.com/",
+      "final": "http://hsdfinder.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15221,
+    "output_tokens": 686
+  }
+}

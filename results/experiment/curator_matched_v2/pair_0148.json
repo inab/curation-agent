@@ -1,0 +1,58 @@
+{
+  "pair_id": "chimerascan/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify software named \"chimerascan\" with the same distinctive function—identifying chimeric transcripts/fusions in RNA-Seq data—and record A's project page (Google Code archive, authored by Christopher A. Maher) confirms this exact tool, including its GPL v3 license and Python implementation. Record B (Galaxy toolshed) provides no contradicting details and its name, description, and ChimeraScan label match the same tool; it is most plausibly a Galaxy distribution/wrapper of Maher's chimerascan rather than a distinct entity. The match is inferred from corroborating, distinctive details rather than a directly documented link, since B lacks authors or URLs.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "A identifies chimerascan, a tool for identifying chimaeric transcripts in RNA-Seq, GPL-3.0, author Christopher A. Maher, with the Google Code project website",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "B identifies chimerascan, 'a tool for identifying chimeric transcription in sequencing data', with version 1.0.0 and label ChimeraScan",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/chimerascan/",
+      "finding": "The Google Code archive page confirms chimerascan detects gene fusions/chimeric transcripts in paired-end RNA-Seq, is GNU GPL v3, authored by Maher (cited papers), matching both records' descriptions",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks authors, website, or license fields, so the link to A's chimerascan rests on the shared distinctive name and function plus the Galaxy distribution context rather than an explicit cross-reference",
+    "No direct documentation connecting the Galaxy toolshed chimerascan package to the Google Code project was retrieved"
+  ],
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://code.google.com/archive/p/chimerascan/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/chimerascan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://code.google.com/archive/p/chimerascan/",
+      "final": "https://code.google.com/archive/p/chimerascan/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3729,
+    "output_tokens": 773
+  }
+}

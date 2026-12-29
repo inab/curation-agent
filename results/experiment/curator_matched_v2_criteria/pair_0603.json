@@ -1,0 +1,70 @@
+{
+  "pair_id": "mstmap/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MSTmap, the genetic linkage map construction tool based on minimum spanning trees. The Bioconda recipe explicitly cross-links the bio.tools mstmap record, and its homepage mstmap.org carries the identical tool description as record A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "finding": "Bioconda mstmap recipe links directly to biotools:mstmap and DOI 10.1371/journal.pgen.1000212, indicating the recipe packages the bio.tools-registered MSTmap.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://mstmap.org/",
+      "finding": "The mstmap.org homepage (record B's web link) describes MSTmap with the same description as record A: constructing genetic linkage maps via Minimum Spanning Tree, handling BC1, DH, Hap, RIL populations and ultra-dense maps of up to ~100,000 markers.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B name fields",
+      "finding": "Both records use the name 'mstmap' and describe the same purpose (genetic linkage map construction), with the Bioconda download hosted at UCR (cs.ucr.edu/~stelo), matching A's UCR homepage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://mstmap.org/",
+      "loaded": true,
+      "final": "http://mstmap.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "final": "https://bioconda.github.io/recipes/mstmap/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://mstmap.org/",
+      "final": "http://mstmap.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6200,
+    "output_tokens": 566
+  }
+}

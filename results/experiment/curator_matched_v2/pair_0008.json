@@ -1,0 +1,96 @@
+{
+  "pair_id": "acms/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the BiBiServ (Bielefeld) \"acms\" tool for Ambivalent Covariance Models: the Bioconda recipe page for acms (record A's documentation) confirms the identical name and matching description (\"Ambivalent Covariance Models... extend CMs with more than one consensus structure\") and lists the same BiBiServ Bielefeld homepage that record B points to, just on the current host (bibiserv.cebitec.uni-bielefeld.de vs the legacy bibiserv2 host). The connection is directly documented via the shared homepage and the converging descriptions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/acms/README.html",
+      "finding": "The Bioconda acms recipe page (record A's documentation) states the package homepage is https://bibiserv.cebitec.uni-bielefeld.de/acms, the same Bielefeld CeBiTec BiBiServ service that record B identifies as its web page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/acms/README.html",
+      "finding": "The recipe's description ('Ambivalent Covariance Models (aCMs)... extend cm with more than one consensus structure') matches record A and B's shared description of aCMs supporting multiple consensus RNA secondary structures.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A field 'Name: acms' and B field 'Name: acms'",
+      "finding": "Both records share the exact name 'acms' and near-identical descriptions of Ambivalent Covariance Models for homology search with multiple consensus structures.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "finding": "The BiBiServ site confirms it is the Bielefeld University Bioinformatics Server at CeBiTec, establishing that bibiserv.cebitec.uni-bielefeld.de and the biotools record's bibiserv2.cebitec.uni-bielefeld.de are the same service (current vs legacy host).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 35.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/acms/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/acms/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bibiserv.cebitec.uni-bielefeld.de/acms",
+      "loaded": true,
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200
+    },
+    {
+      "requested": "http://bibiserv2.cebitec.uni-bielefeld.de/acms",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bibiserv2.cebitec.uni-bielefeld.de/acms"
+    },
+    {
+      "requested": "http://bibiserv2.cebitec.uni-bielefeld.de/acms",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/acms/README.html",
+      "final": "https://bioconda.github.io/recipes/acms/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bibiserv.cebitec.uni-bielefeld.de/acms",
+      "final": "https://wwww.cebitec.uni-bielefeld.de/bibiserv.cebitec.uni-bielefeld.de/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bibiserv2.cebitec.uni-bielefeld.de/acms",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bibiserv2.cebitec.uni-bielefeld.de/acms",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9765,
+    "output_tokens": 1017
+  }
+}

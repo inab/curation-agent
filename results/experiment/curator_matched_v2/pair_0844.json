@@ -1,0 +1,103 @@
+{
+  "pair_id": "rodice/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RoDiCE, an R package by Yusuke Matsui performing empirical copula-based two-sample differential co-expression testing, and the GitHub repository named in record B is the upstream of the same package described in record A (matching author email mail.to.matsui@gmail.com, GPL-3 license, and functionality). This is a corroborated match across distinctive details rather than a directly documented link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A author field",
+      "finding": "Author Yusuke MATSUI with email mail.to.matsui@gmail.com",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ymatts/RoDiCE (README)",
+      "finding": "README lists author 'Yusuke MATSUI (mail.to.matsui@gmail.com)' — same author and email as record A",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ymatts/RoDiCE (README)",
+      "finding": "RoDiCE is described as an R package providing empirical copula-based two-sample testing for differential co-expression analysis, matching record A's description",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web field",
+      "finding": "Record B's installation instructions devtools::install_github(\"ymatts/RoDiCE\") point to the inspected repository",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ymatts/RoDiCE (README)",
+      "finding": "README links the tutorial at https://rpubs.com/ymatts/RoDiCE, which is record B's documentation link, tying record B to this repository",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license field / GitHub README License",
+      "finding": "Both records indicate GPL-3 license",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor landing page (https://bioconductor.org/packages/RoDiCE) redirected to a removed-packages list, and the git.bioconductor.org repository was not accessible, so the Bioconductor-GitHub link could not be confirmed directly from record A's sources."
+  ],
+  "seconds": 23.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ymatts/RoDiCE",
+      "loaded": true,
+      "final": "https://github.com/ymatts/RoDiCE",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/RoDiCE",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/RoDiCE",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/RoDiCE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ymatts/RoDiCE",
+      "final": "https://github.com/ymatts/RoDiCE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/RoDiCE",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/RoDiCE",
+      "final": "https://git.bioconductor.org/packages/RoDiCE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 28083,
+    "output_tokens": 1061
+  }
+}

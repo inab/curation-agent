@@ -1,0 +1,75 @@
+{
+  "pair_id": "asap7260/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Automated Sequence Annotation Pipeline (EST annotation, Perl, on SourceForge), while record B is the Automated Single-cell Analysis Pipeline (single-cell RNA-seq analysis, DeplanckeLab, GitHub). They share only the ASAP acronym, not the underlying software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://asappipeline.sourceforge.io/",
+      "finding": "Record A's project is 'Automated Sequence Annotation Pipeline (ASAP)' for investigating functional annotations on unknown sequences such as ESTs, written in Perl, registered 2011 on SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/DeplanckeLab/ASAP",
+      "finding": "Record B's project is 'ASAP: Automated Single-cell Analysis Pipeline', a single-cell RNA-seq analysis web tool from DeplanckeLab/EPFL, entirely different functionality, authors and language from record A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository vs Record B repository",
+      "finding": "Record A points to sourceforge.net/projects/asappipeline and Record B to github.com/DeplanckeLab/ASAP; no shared maintainers, publications, or cross-references.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/DeplanckeLab/ASAP",
+      "loaded": true,
+      "final": "https://github.com/DeplanckeLab/ASAP",
+      "status": 200
+    },
+    {
+      "requested": "https://asappipeline.sourceforge.io/",
+      "loaded": true,
+      "final": "https://asappipeline.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://asappipeline.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/asappipeline/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/DeplanckeLab/ASAP",
+      "final": "https://github.com/DeplanckeLab/ASAP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://asappipeline.sourceforge.io/",
+      "final": "https://asappipeline.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7452,
+    "output_tokens": 444
+  }
+}

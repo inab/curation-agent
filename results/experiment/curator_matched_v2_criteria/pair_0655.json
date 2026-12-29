@@ -1,0 +1,81 @@
+{
+  "pair_id": "orientationpy/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy wrapper for the same OrientationPy package: its version string 0.2.0.4+galaxy2 follows the Galaxy convention of building on the upstream package version 0.2.0.4, matching record A's version, and its label \"Compute images orientation\" matches the tool's purpose of computing greylevel orientations.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B version fields",
+      "finding": "B's version 0.2.0.4+galaxy2 wraps the same upstream release 0.2.0.4 that A packages (bioconda recipe version 0.2.0.4-0), and both records share the name orientationpy.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B label 'Compute images orientation'",
+      "finding": "B's functional label matches A's description that OrientationPy computes the orientation of greylevels in 2D images or 3D volumes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/orientationpy/README.html",
+      "finding": "Bioconda README confirms orientationpy is the OrientationJ successor library for computing image orientation, with homepage pypi.org/project/orientationpy and repo epfl-center-for-imaging/orientationpy, consistent across distributions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains minimal metadata (name, version, label) with no repository or homepage links, so the link to the upstream project is inferred from the version string and purpose rather than a direct reference.",
+    "The PyPI page could not be retrieved, so no additional confirmation from that source was obtained."
+  ],
+  "criterion": 2,
+  "seconds": 17.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/orientationpy",
+      "loaded": true,
+      "final": "https://pypi.org/project/orientationpy",
+      "status": 200
+    },
+    {
+      "requested": "https://pypi.org/project/orientationpy",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/orientationpy/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/orientationpy/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/orientationpy",
+      "final": "https://pypi.org/project/orientationpy",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/orientationpy/README.html",
+      "final": "https://bioconda.github.io/recipes/orientationpy/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6092,
+    "output_tokens": 862
+  }
+}

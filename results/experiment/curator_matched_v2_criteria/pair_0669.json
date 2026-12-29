@@ -1,0 +1,59 @@
+{
+  "pair_id": "pash/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe explicitly links to bio.tools/pash, its package name \"pash\" and label match, its description matches the Pash 3.0 publication abstract (\"read mapping and integrative analysis of genomic and epigenomic variation\"), and its version 3.0.6.2 corresponds to the Pash 3.0 codebase described in record A. This is the same tool distributed through different channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pash/README.html",
+      "finding": "The Bioconda recipe page lists 'biotools: pash' as a link, directly connecting the Bioconda package to the bio.tools record.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pash/README.html",
+      "finding": "Bioconda package version 3.0.6.2 and description about read mapping and epigenomic variation, consistent with Pash 3.0 (record A describes Pash 3.0 read mapping including methylome/ChIP-seq pipelines).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download link",
+      "finding": "Download URL https://genboree.org/pash-supp/pash-3.0.6.2.tar.gz hosts Pash 3.0.6.2; genboree is a Baylor/BCM platform consistent with the BCM authors in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream URLs in both records (brl.bcm.tmc.edu and bioinformatics.bbsrc.ac.uk) appear stale and could not be used for direct confirmation.",
+    "Record B's 'Web' field points to an unrelated Bismark project page, likely a metadata error, but not affecting identity."
+  ],
+  "criterion": 2,
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/pash/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pash/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/pash/README.html",
+      "final": "https://bioconda.github.io/recipes/pash/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5626,
+    "output_tokens": 846
+  }
+}

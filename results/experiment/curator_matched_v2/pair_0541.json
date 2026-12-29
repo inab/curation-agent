@@ -1,0 +1,85 @@
+{
+  "pair_id": "metabase/db",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes MetaBase (metadatabase.org), a community-curated database of biological databases maintained by Dan M. Bolser, while record B describes META-BASE, a Politecnico di Milano genomic dataset repository (Encode, TCGA, Roadmap, 1000 Genomes) linked to the GeCo/GMQL Metadata-Manager toolchain. They share only a similar lowercase name; authors, scope, and infrastructure are entirely distinct.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, web, authors",
+      "finding": "A is 'the database of biological databases' with 2000+ entries, website metadatabase.org, authored by Dan M. Bolser.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web, repository, authors",
+      "finding": "B is a repository of homogenized genomic datasets (Encode, TCGA, Roadmap Epigenomics, 1000 Genomes) maintained by ELIXIR-Italia / Politecnico di Milano (Bernasconi, Masseroli, Ceri, Canakoglu), pointing to DEIB-GECO/Metadata-Manager on GitHub and geco.deib.polimi.it.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "finding": "The GitHub repository (Metadata-Manager) is a Scala tool for integrating heterogeneous biological/clinical data sources within GeCo (Data Driven Genomic Computing) projects, with contributors from Politecnico di Milano; it has no connection to Dan Bolser's MetaBase database of databases.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://metadatabase.org/wiki/Main_Page",
+      "finding": "A's website was inaccessible, but its recorded identity as Bolser's database of biological databases is unambiguous from the record metadata.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's website http://metadatabase.org/wiki/Main_Page could not be retrieved, but the verdict does not depend on it since B's identity is fully documented and clearly distinct."
+  ],
+  "seconds": 15.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "loaded": true,
+      "final": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "status": 200
+    },
+    {
+      "requested": "http://metadatabase.org/wiki/Main_Page",
+      "loaded": true,
+      "final": "http://metadatabase.org/wiki/Main_Page",
+      "status": 404
+    },
+    {
+      "requested": "http://metadatabase.org/wiki/Main_Page",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "final": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://metadatabase.org/wiki/Main_Page",
+      "final": "http://metadatabase.org/wiki/Main_Page",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6208,
+    "output_tokens": 760
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "canet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two repositories are distinct projects despite similar names: A is CANet, a cross-disease attention network for joint diabetic retinopathy and diabetic macular edema grading (Li et al., TMI 2019), while B is CA-Net, a comprehensive attention CNN for explainable medical image segmentation (Gu et al., TMI 2020), with different authors, codebases and purposes.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/xmengli999/CANet",
+      "finding": "CANet: Cross-disease Attention Network for Joint Diabetic Retinopathy and Diabetic Macular Edema Grading; authors Li, Hu, Yu, Zhu, Fu, Heng; TMI 2019; PyTorch code for grading DR/DME on the Messidor dataset.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HiLab-git/CA-Net",
+      "finding": "CA-Net: Comprehensive Attention Convolutional Neural Networks for Explainable Medical Image Segmentation; authors Gu, Wang, Song et al.; TMI 2020; segmentation code tested on ISIC 2018 skin lesion data.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/xmengli999/CANet",
+      "loaded": true,
+      "final": "https://github.com/xmengli/CANet",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/HiLab-git/CA-Net",
+      "loaded": true,
+      "final": "https://github.com/HiLab-git/CA-Net",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/xmengli999/CANet",
+      "final": "https://github.com/xmengli/CANet",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/HiLab-git/CA-Net",
+      "final": "https://github.com/HiLab-git/CA-Net",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9989,
+    "output_tokens": 470
+  }
+}

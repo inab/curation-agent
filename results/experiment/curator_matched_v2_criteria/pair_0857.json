@@ -1,0 +1,78 @@
+{
+  "pair_id": "sambamba/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) documents sambamba for SAM/BAM/CRAM with links to lomereiter's repository and manual pages, while record B is the Bioconda/GitHub distribution of the same tool at biod/sambamba. The biod/sambamba README explicitly carries the same sambamba project (same name, purpose, D language, SAM/BAM processing, GPL v2+), credits Artem Tarasov (lomereiter) and Pjotr Prins, cites the same Bioinformatics 2015 publication, and even links to the lomereiter.github.io manual that record A references. The lomereiter repository URL also resolves to biod/sambamba, showing the project was moved/re-hosted there.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and links",
+      "finding": "A describes sambamba, a D-language tool for SAM/BAM/CRAM, pointing to github.com/lomereiter/sambamba and lomereiter.github.io documentation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/biod/sambamba (README)",
+      "finding": "The biod/sambamba README describes Sambamba as a high-performance D-language tool for SAM/BAM files, cites Tarasov et al. Bioinformatics 2015, credits 'Artem Tarasov and Pjotr Prins (C) 2012-2023', and links to the manual at lomereiter.github.io/sambamba.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/lomereiter/sambamba",
+      "finding": "The lomereiter/sambamba URL resolves to the biod/sambamba repository, indicating the project was moved/re-hosted under the biod organization.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors and license",
+      "finding": "Record B lists Pjotr Prins among the maintainers and GPL-2.0 license, consistent with the biod/sambamba repository contents.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or authors, so the link between A's lomereiter-era metadata and B's newer biod/sambamba releases rests mainly on the redirect and README continuity."
+  ],
+  "criterion": 2,
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/lomereiter/sambamba",
+      "loaded": true,
+      "final": "https://github.com/biod/sambamba",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/biod/sambamba",
+      "loaded": true,
+      "final": "https://github.com/biod/sambamba",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/lomereiter/sambamba",
+      "final": "https://github.com/biod/sambamba",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/biod/sambamba",
+      "final": "https://github.com/biod/sambamba",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 21546,
+    "output_tokens": 863
+  }
+}

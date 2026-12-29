@@ -1,0 +1,53 @@
+{
+  "pair_id": "star/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the STAR RNA-seq aligner: record A's documentation/release links point to github.com/alexdobin/STAR, which is exactly the repository record B is built from (bioconda recipe for the same GitHub project), with the same author Alexander Dobin (dobin@cshl.edu), matching functionality, and overlapping versions (e.g., 2.7.11 in A vs. 2.7.11a/2.7.11b in B).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, Documentation: https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf and https://github.com/alexdobin/STAR/releases",
+      "finding": "Record A's manual and release notes are hosted in the alexdobin/STAR GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, Repository: https://github.com/alexdobin/STAR",
+      "finding": "Record B's primary repository and documentation all point to the same alexdobin/STAR GitHub project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors; Record B authors",
+      "finding": "Both records list Alexander Dobin with email dobin@cshl.edu as author/maintainer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version 2.7.11; Record B versions list",
+      "finding": "Record A's version (e.g., 2.7.11) fall within record B's version range (which includes 2.7.11a and 2.7.11b), and both describe GPL-licensed RNA-seq aligners producing BAM/SAM alignments.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/description (biotools); Record B name/description (bioconda_recipes, github)",
+      "finding": "Both describe 'star' as an RNA-seq read aligner (A: 'Ultrafast universal RNA-seq data aligner'; B: 'An RNA-seq read aligner').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's older Google Code URL (http://code.google.com/p/rna-star/) was not retrieved, but the shared GitHub repository and author details are decisive."
+  ],
+  "seconds": 12.9,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 3505,
+    "output_tokens": 718
+  }
+}

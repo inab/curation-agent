@@ -1,0 +1,78 @@
+{
+  "pair_id": "planttribesgenefamilyaligner/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the GeneFamilyAligner pipeline from the PlantTribes project: record A's bioconda recipe points to dePamphilis/PlantTribes, whose repository contains a \"GeneFamilyAligner\" pipeline, and record B's version 1.0.2 is among the bioconda package's published versions (1.0.0–1.0.4) with a matching label and function. The identity is inferred from corroboring distinctive details (exact package name, matching version in the same version lineage, and pipeline name).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "The PlantTribes repository contains a 'GeneFamilyAligner' pipeline, matching record B's label 'GeneFamilyAligner' and both records' function of aligning gene families.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/plant_tribes_gene_family_aligner/README.html",
+      "finding": "The bioconda package plant_tribes_gene_family_aligner lists versions 1.0.0 through 1.0.4, including 1.0.2, the version in record B; record A's version 1.0.4 is the latest release in the same lineage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "The PlantTribes README describes conda/bioconda installation of modules including plant_tribes_gene_family_aligner and the GeneFamilyAligner pipeline using MAFFT, PASTA, and trimAl — matching record A's dependency set (mafft, pasta, trimal).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "Record A is the bioconda recipe named plant_tribes_gene_family_aligner, described as 'Gene family aligner pipeline', identical to record B's name and consistent with its description and label.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (galaxy_metadata/toolshed) provides no project URL, homepage, or author fields, so the link to the PlantTribes repository is corroborative rather than directly documented.",
+    "The Galaxy ToolShed wrapper repository itself was not accessible via the displayed links, so its exact packaging of the tool could not be inspected."
+  ],
+  "seconds": 29.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/plant_tribes_gene_family_aligner/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/plant_tribes_gene_family_aligner/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/plant_tribes_gene_family_aligner/README.html",
+      "final": "https://bioconda.github.io/recipes/plant_tribes_gene_family_aligner/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10297,
+    "output_tokens": 1509
+  }
+}

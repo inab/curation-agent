@@ -1,0 +1,59 @@
+{
+  "pair_id": "anglerfish/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a structural-biology tool for determining α-helix orientation in membrane proteins by B. Wallace (Birkbeck), while record B is an Illumina library demultiplexing tool for ONT data by Olsen/Kedhammar. They share the name \"anglerfish\" but have unrelated purposes, authors and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and authors",
+      "finding": "Tool for α-helix orientation relative to a defined axis in rotationally symmetric protein structures, authored by B. Wallace at Birkbeck (anglerfish.cryst.bbk.ac.uk)",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository and authors",
+      "finding": "Anglerfish demultiplexes Illumina libraries from ONT data, hosted at github.com/remiolsen/anglerfish with MIT license and different authors (Olsen, Kedhammar)",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (http://anglerfish.cryst.bbk.ac.uk/) is unavailable, so its content could not be inspected directly"
+  ],
+  "criterion": 1,
+  "seconds": 22.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://anglerfish.cryst.bbk.ac.uk/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://anglerfish.cryst.bbk.ac.uk/"
+    },
+    {
+      "requested": "http://anglerfish.cryst.bbk.ac.uk/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://anglerfish.cryst.bbk.ac.uk/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://anglerfish.cryst.bbk.ac.uk/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4674,
+    "output_tokens": 404
+  }
+}

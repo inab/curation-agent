@@ -1,0 +1,119 @@
+{
+  "pair_id": "megapath/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe MegaPath, a tool for sensitive and rapid pathogen detection using metagenomic NGS data, and both are associated with HKU-based authors (A: Chi-Ming Leung, cs.hku.hk; B: Henry Wai-Lun Lui, cs.hku.hk), with the biotools description matching the GitHub/Bioconda project's stated purpose exactly.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A's description describes MegaPath for 'sensitive and rapid pathogen detection using metagenomic NGS data', matching B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description/bioconda README",
+      "finding": "Bioconda recipe 'megapath' is linked to the HKU-BAL/MegaPath GitHub repository, describing the same pathogen-detection tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors / B authors",
+      "finding": "A lists Chi-Ming Leung (cmleung2@cs.hku.hk); B lists Edward (Henry's) (wwlui@cs.hku.hk) — both HKU CS affiliates, consistent with the same research group's tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/megapath",
+      "finding": "The SourceForge 'megapath' project exists but has no description, files, or reviews (0 downloads, last update 2020-01-21), so it cannot directly confirm or deny identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page has no description or content confirming it hosts the same MegaPath codebase as the GitHub repository.",
+    "The GitHub README is essentially empty (one line), so it provides no explicit cross-reference to the SourceForge or biotools records."
+  ],
+  "criterion": 2,
+  "seconds": 30.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/megapath",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/megapath",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/megapath",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/megapath/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/HKU-BAL/MegaPath/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/HKU-BAL/MegaPath/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://megapath.sourceforge.io/",
+      "loaded": true,
+      "final": "https://megapath.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://megapath.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/megapath/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/megapath/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/megapath/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/megapath",
+      "final": "https://sourceforge.net/projects/megapath",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/HKU-BAL/MegaPath/blob/main/README.md",
+      "final": "https://github.com/HKU-BAL/MegaPath/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://megapath.sourceforge.io/",
+      "final": "https://megapath.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/megapath/README.html",
+      "final": "https://bioconda.github.io/recipes/megapath/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 14615,
+    "output_tokens": 1249
+  }
+}

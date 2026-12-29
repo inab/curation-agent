@@ -1,0 +1,78 @@
+{
+  "pair_id": "evidencemodeler/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe EVidenceModeler (EVM), Brian Haas's tool for combining evidence into weighted consensus gene structures. Record A's linked repository (EVidenceModeler.github.io) is the web documentation for EVM and explicitly directs users to the main EVidenceModeler repository (https://github.com/EVidenceModeler/EVidenceModeler) that record B points to.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description",
+      "finding": "A describes EVM, which combines ab initio gene predictions and protein/transcript alignments into weighted consensus gene structures.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B description",
+      "finding": "B describes Evidence Modeler combining gene predictions, protein and transcript alignments into weighted consensus gene structures — same tool and purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "finding": "The repo linked by A is titled 'web documentation for EVM' and its README states documentation has moved to the wiki of https://github.com/EVidenceModeler/EVidenceModeler, the repo linked by B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "finding": "The main EVM repository (linked by B) is the source code repository with releases up to v2.1.0, authored by brianjohnhaas (Brian Haas) and starskyzheng, matching B's authors.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version, author, or repository field, so the link had to be followed to confirm it belongs to the same project as record B's repository."
+  ],
+  "criterion": 2,
+  "seconds": 13.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "loaded": true,
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "loaded": true,
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler.github.io",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "final": "https://github.com/EVidenceModeler/EVidenceModeler",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10155,
+    "output_tokens": 604
+  }
+}

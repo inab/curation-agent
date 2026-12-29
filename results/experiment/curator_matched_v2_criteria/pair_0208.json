@@ -1,0 +1,76 @@
+{
+  "pair_id": "ctdquerier/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's biotools entry points to the GitHub repo isglobal-brge/CTDquerier and Bioconductor documentation, while record B is the Bioconductor/Bioconda package; both describe the same R package with the same authors (Hernandez-Ferrer, Escribà-Montagut, Gonzalez) and the same purpose of querying the Comparative Toxicogenomics Database. Same software distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "Record A lists Bioconductor documentation (https://bioconductor.org/packages/release/bioc/html/CTDquerier.html), the same package page given in Record B",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/CTDquerier",
+      "finding": "Bioconductor package CTDquerier with authors Carles Hernandez-Ferrer, Juan R. Gonzalez, Xavier Escribà-Montagut, matching both records",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/isglobal-brge/CTDquerier",
+      "finding": "GitHub repo described as 'R package to make queries to Comparative Toxicogenomics Database and download the obtained results', i.e. the same CTDquerier package",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list the same three authors from ISGlobal",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/CTDquerier",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/CTDquerier.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/isglobal-brge/CTDquerier",
+      "loaded": true,
+      "final": "https://github.com/isglobal-brge/CTDquerier",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/CTDquerier",
+      "final": "https://bioconductor.org/packages/release/bioc/html/CTDquerier.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/isglobal-brge/CTDquerier",
+      "final": "https://github.com/isglobal-brge/CTDquerier",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10757,
+    "output_tokens": 582
+  }
+}

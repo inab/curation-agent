@@ -1,0 +1,94 @@
+{
+  "pair_id": "gffutils/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe gffutils, the Python package for working with GFF/GTF files by Ryan Dale: A's documentation link https://daler.github.io/gffutils/ hosts the official docs of the GitHub repository daler/gffutils listed in B, and the same name, functionality (sqlite3 database for hierarchical GFF/GTF features), and MIT license align across records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://daler.github.io/gffutils/",
+      "finding": "A's documentation URL hosts the official gffutils docs, describing 'gffutils is a Python package for working with GFF and GTF files', copyright Ryan Dale 2013-2022 — matching both records' descriptions and B's author list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/daler/gffutils",
+      "finding": "The GitHub repository daler/gffutils (linked in B as web/repository) is gffutils, a Python package for GFF/GTF manipulation that loads files into a sqlite3 database, with latest release v0.13, matching B's versions, and its README points to https://daler.github.io/gffutils, the same docs URL used in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name/license/functionality",
+      "finding": "Both records use the name gffutils, MIT license, and describe a Python package for GFF/GTF file operations; B additionally ties the package to the daler/gffutils repository and PyPI tarballs of the same package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The PyPI-hosted page https://pythonhosted.org/gffutils/ (record A's web link) was inaccessible, so A's PyPI identity was confirmed via the shared docs URL and package details rather than that page directly.",
+    "Record A lists 'Unknown' as author and no version, so author/version-based corroboration from A itself was unavailable."
+  ],
+  "seconds": 18.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://daler.github.io/gffutils/",
+      "loaded": true,
+      "final": "https://daler.github.io/gffutils/",
+      "status": 200
+    },
+    {
+      "requested": "https://pythonhosted.org/gffutils/",
+      "loaded": true,
+      "final": "https://pythonhosted.org/gffutils/",
+      "status": 404
+    },
+    {
+      "requested": "https://pythonhosted.org/gffutils/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/daler/gffutils",
+      "loaded": true,
+      "final": "https://github.com/daler/gffutils",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://daler.github.io/gffutils/",
+      "final": "https://daler.github.io/gffutils/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://pythonhosted.org/gffutils/",
+      "final": "https://pythonhosted.org/gffutils/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/daler/gffutils",
+      "final": "https://github.com/daler/gffutils",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 22497,
+    "output_tokens": 782
+  }
+}

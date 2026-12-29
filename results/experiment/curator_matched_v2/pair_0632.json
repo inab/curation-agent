@@ -1,0 +1,75 @@
+{
+  "pair_id": "oases/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe (record A) explicitly lists the GitHub repository dzerbino/oases as its homepage/documentation, which is exactly record B's repository, and the repo's README in turn documents conda installation via bioconda (\"conda install bioconda::oases\"), closing the loop. Both records identify Oases, the de novo transcriptome assembler by Daniel Zerbino, with matching name, version 0.2.09, GPL-3.0 license, and matching upstream website (www.ebi.ac.uk/~zerbino/oases).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/oases/README.html",
+      "finding": "Bioconda oases recipe's homepage and documentation link to github.com/dzerbino/oases, tying record A's package to record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dzerbino/oases",
+      "finding": "The GitHub repo's README recommends 'conda install bioconda::oases' and 'brew install' as installation methods, linking record B's software to record A's bioconda distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dzerbino/oases",
+      "finding": "Repo is at version 0.2.09 (matching both records' version) under GPL-3.0, and lists www.ebi.ac.uk/~zerbino/oases/ as homepage, matching record A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records describe Oases as a de novo transcriptome assembler for short reads with GPL-3.0-family licensing and version 0.2.09.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dzerbino/oases",
+      "loaded": true,
+      "final": "https://github.com/dzerbino/oases",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/oases/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/oases/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dzerbino/oases",
+      "final": "https://github.com/dzerbino/oases",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/oases/README.html",
+      "final": "https://bioconda.github.io/recipes/oases/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11110,
+    "output_tokens": 627
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "pair_id": "comparems2/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the original C command-line tool compareMS2 distributed from ms-utils.org (GPL-licensed, version 1, compiled from compareMS2.c), whereas record B points to github.com/524D/compareMS2, an Electron/NodeJS application (MIT) that is a complete rewrite — \"compareMS2 2.0: An Improved Software\" — released as a separate tool in its own repository. Under Criterion 6, an author rewrite with new code released as a separate tool counts as a distinct project, even though the name and original author overlap.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://www.ms-utils.org/compareMS2.html",
+      "finding": "Original compareMS2 is a single C program (compareMS2.c) by Magnus Palmblad, GPL-licensed, compiled with gcc; Bioconda record A packages this C tool (GPL3, version 1).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/524D/compareMS2/blob/main/README.md",
+      "finding": "Record B's tool is a NodeJS/Electron GUI application (install via NodeJS/yarn, built with electron-forge, MIT license, versions v0.0.3 to v2.2.0-beta) — a different codebase and license from the original C tool.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/524D/compareMS2/blob/main/README.md",
+      "finding": "The README cites 'compareMS2 2.0: An Improved Software for Comparing Tandem Mass Spectrometry Datasets' (J. Proteome Res. 2023) and acknowledges the 2012 paper as the original use, showing B is the v2 rewrite of the same tool lineage.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "finding": "The Bioconda recipe corresponds to the ms-utils.org C original (GPL3), not the GitHub rewrite, so the two records point to different codebases.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The v2 GitHub tool is a successor of the same-named original by the same author lineage (Palmblad), so a curator following 'successor/same-name' reasoning could classify this pair as 'same'; the evidence of a separate repository and rewritten code is decisive for Criterion 6 but the authors do not explicitly label the two as separate projects.",
+    "The ms-utils.org page was accessed and confirms the original tool; the relationship between the original could be further clarified by the 2023 J. Proteome Res. paper, which was not directly accessible."
+  ],
+  "criterion": 6,
+  "seconds": 47.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/524D/compareMS2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/524D/compareMS2/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ms-utils.org/compareMS2.html",
+      "loaded": true,
+      "final": "http://www.ms-utils.org/compareMS2.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/524D/compareMS2/blob/main/README.md",
+      "final": "https://github.com/524D/compareMS2/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.ms-utils.org/compareMS2.html",
+      "final": "http://www.ms-utils.org/compareMS2.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "final": "https://bioconda.github.io/recipes/comparems2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 28326,
+    "output_tokens": 2549
+  }
+}

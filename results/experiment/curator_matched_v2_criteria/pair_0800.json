@@ -1,0 +1,62 @@
+{
+  "pair_id": "ray/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Ray, the parallel de novo genome assembler, at the same version 2.3.1 and GPL-3 license. The bioconda package is built from the denovoassembler SourceForge tarball, and the GitHub repository README confirms it is the same tool distributed via SourceForge (denovoassembler) and GitHub.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description / B description",
+      "finding": "Both records have essentially identical descriptions: 'Parallel genome assemblies for parallel DNA sequencing' and version 2.3.1 with GPL-3 license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A download URL",
+      "finding": "A's download comes from the Ray-2.3.1.tar.bz2 tarball hosted at sourceforge.net/projects/denovoassembler.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sebhtml/ray",
+      "finding": "The sebhtml/ray GitHub repository is the Ray parallel de novo genome assembler under GPLv3, and its README lists both the SourceForge distribution (denovoassembler) and the GitHub repo as distributors of the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sebhtml/ray README",
+      "finding": "Repository owner is Sébastien Boisvert (sebhtml), matching the author list in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sebhtml/ray",
+      "loaded": true,
+      "final": "https://github.com/sebhtml/ray",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sebhtml/ray",
+      "final": "https://github.com/sebhtml/ray",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 10462,
+    "output_tokens": 530
+  }
+}

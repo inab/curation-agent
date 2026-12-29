@@ -1,0 +1,62 @@
+{
+  "pair_id": "vcell/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge record (A) is the former home of the Virtual Cell (VCell) project and explicitly states that the project and all source code moved to GitHub at https://github.com/virtualcell, which is the organization hosting B's repository (https://github.com/virtualcell/vcell). B likewise describes the Virtual Cell platform with homepage vcell.org.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/vcell",
+      "finding": "SourceForge page states 'This project and all source code has moved to GitHub, see https://github.com/virtualcell' and is titled 'Former home of the Virtual Cell platform (VCell)'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Repository field",
+      "finding": "A's repository is https://sourceforge.net/projects/vcell, whose page points to the GitHub organization virtualcell.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Repository field",
+      "finding": "B's repository is https://github.com/virtualcell/vcell, within the same GitHub organization the SourceForge project points to; both records describe the Virtual Cell (VCell) platform.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/vcell",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/vcell",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/vcell",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/vcell/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/vcell",
+      "final": "https://sourceforge.net/projects/vcell",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11023,
+    "output_tokens": 450
+  }
+}

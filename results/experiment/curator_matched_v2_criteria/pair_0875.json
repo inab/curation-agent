@@ -1,0 +1,60 @@
+{
+  "pair_id": "scone/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's scone reports position-specific sequence conservation (hosted at Harvard genetics), while record B's scone is a Bioconductor package for comparing normalization schemes for single-cell RNA-seq. They share the name but have entirely different purposes, authors and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A reports position-specific measures of conservation, hosted at genetics.bwh.harvard.edu/scone, with an unknown author (sasthana@fas.harvard.edu).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a Bioconductor package for comparing and ranking normalization schemes for single-cell RNA-seq, developed by Cole, Risso et al. and hosted at bioconductor.org / YosefLab GitHub.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (http://genetics.bwh.harvard.edu/scone/) is unavailable, so its full details could not be confirmed; however, the recorded description and authorship are sufficient to distinguish the two tools."
+  ],
+  "criterion": 1,
+  "seconds": 9.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://genetics.bwh.harvard.edu/scone/",
+      "loaded": true,
+      "final": "https://genetics.bwh.harvard.edu/scone/",
+      "status": 404
+    },
+    {
+      "requested": "http://genetics.bwh.harvard.edu/scone/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://genetics.bwh.harvard.edu/scone/",
+      "final": "https://genetics.bwh.harvard.edu/scone/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5918,
+    "output_tokens": 378
+  }
+}

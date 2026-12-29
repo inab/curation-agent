@@ -1,0 +1,115 @@
+{
+  "pair_id": "suitor/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SUITOR, the same R package for selecting the number of mutational signatures through unsupervised cross-validation. The binzhulab/SUITOR repository (record A) and the Bioconductor package with its GitHub mirror wheelerb/SUITOR (record B) present identical functionality (suitor(), suitor_extract_WH) and share the author Bin Zhu; the wheelerb/SUITOR README is essentially the same document, just with Bioconductor installation instructions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/binzhulab/SUITOR",
+      "finding": "README describes SUITOR: 'selecting the number of mutational signatures through cross-validation', an R package with functions suitor() and suitor_extract_WH(), by Bin Zhu's lab.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wheelerb/SUITOR",
+      "finding": "README describes the same SUITOR R package with the same title and main functions, installable from Bioconductor.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/SUITOR",
+      "finding": "Bioconductor SUITOR has identical description ('selecting the number of mutational signatures through cross-validation') and lists Bin Zhu as author, overlapping with record A's author list.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B descriptions",
+      "finding": "Both records' descriptions match: selecting number of mutational signatures via cross-validation; record B adds detail consistent with the same package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A has no version or direct Bioconductor link, so the connection rests on matching name, description, shared authors and matching repository READMEs.",
+    "The exact commit history relationship between binzhulab/SUITOR and wheelerb/SUITOR (e.g., whether one is a direct copy/fork) was not verified beyond the READMEs."
+  ],
+  "criterion": 2,
+  "seconds": 27.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/binzhulab/SUITOR",
+      "loaded": true,
+      "final": "https://github.com/binzhulab/SUITOR",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/SUITOR",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/SUITOR.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/wheelerb/SUITOR/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/wheelerb/SUITOR/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/wheelerb/SUITOR/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/wheelerb/SUITOR",
+      "loaded": true,
+      "final": "https://github.com/wheelerb/SUITOR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/binzhulab/SUITOR",
+      "final": "https://github.com/binzhulab/SUITOR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/SUITOR",
+      "final": "https://bioconductor.org/packages/release/bioc/html/SUITOR.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/wheelerb/SUITOR/blob/main/README.md",
+      "final": "https://github.com/wheelerb/SUITOR/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/wheelerb/SUITOR",
+      "final": "https://github.com/wheelerb/SUITOR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 35859,
+    "output_tokens": 1119
+  }
+}

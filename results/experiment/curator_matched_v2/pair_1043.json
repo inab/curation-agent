@@ -1,0 +1,81 @@
+{
+  "pair_id": "treq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records point to the same SourceForge project 'treq': record A's repository link and record B's web link resolve to the same project/treq page, and both describe the same indel-tolerant NGS read mapper with nearly identical descriptions. The descriptions in B matches the summary on the SourceForge project page that A links to.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/treq",
+      "finding": "The SourceForge project 'treq' is 'TreQ, Indel-tolerant Read Mapper', with description matching record A verbatim: 'TreQ aims at mapping reads from next generation sequencing (NGS) data to a reference genome, with emphasis on accuracy in the presence of structural variations like insertions and deletions.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/p/treq/home/Home/",
+      "finding": "The project home page describes 'TreQ is a read mapper for high-throughput DNA sequencing reads... large edit distance between sequencing read and match in the reference genome', matching record B's description, with authors muraved (John Wiedenhoeft) and schliep (Rutgers, matching B's schliep@cs.rutgers.edu author).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/treq",
+      "finding": "The project maintainers are muraved, pavelmahmud, schliep — consistent with B's author 'schliep@cs.rutgers.edu' and TreQ being developed at Rutgers.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 61.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/treq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/treq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/treq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/treq/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/p/treq/home/Home/",
+      "loaded": true,
+      "final": "http://sourceforge.net/p/treq/home/Home/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/p/treq/home/Home/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/treq/home/Home/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/treq",
+      "final": "https://sourceforge.net/projects/treq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://sourceforge.net/p/treq/home/Home/",
+      "final": "http://sourceforge.net/p/treq/home/Home/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6418,
+    "output_tokens": 590
+  }
+}

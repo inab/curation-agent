@@ -1,0 +1,97 @@
+{
+  "pair_id": "lookseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records resolve to the same LookSeq project: A's SourceForge project page states the project has moved to GitHub and links to github.com/magnusmanske/lookseq, which is exactly the repository B lists as its documentation link. Both are authored by Magnus Manske and the Sanger tool page confirms LookSeq's code is on that same GitHub repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/lookseq",
+      "finding": "The SourceForge LookSeq project (by magnus_manske) states 'THIS PROJECT HAS MOVED TO GITHUB' and its external web site link points to github.com/magnusmanske/lookseq.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Record B lists github.com/magnusmanske/lookseq as its documentation repository, the same URL SourceForge points to for the moved project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/magnusmanske/lookseq",
+      "finding": "The repository README states 'LookSeq is (c) 2008 by Magnus Manske and released under the GPL', confirming the project identity and author shared by both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.sanger.ac.uk/tool/lookseq/",
+      "finding": "The Sanger page (record B's web link) describes LookSeq as a web-based alignment visualization tool and states 'The code is on GitHub', linking to github.com/magnusmanske/lookseq.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Minor license differences across sources (GPLv2 on SourceForge, GPL-3.0 in bio.tools, GPL V3 on Sanger) and the GitHub README license file (gpl-3.0.txt) are inconsistent but do not affect the identity match."
+  ],
+  "seconds": 21.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/magnusmanske/lookseq",
+      "loaded": true,
+      "final": "https://github.com/magnusmanske/lookseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lookseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/lookseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lookseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/lookseq/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.sanger.ac.uk/science/tools/lookseq",
+      "loaded": true,
+      "final": "https://www.sanger.ac.uk/tool/lookseq/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/magnusmanske/lookseq",
+      "final": "https://github.com/magnusmanske/lookseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/lookseq",
+      "final": "https://sourceforge.net/projects/lookseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.sanger.ac.uk/science/tools/lookseq",
+      "final": "https://www.sanger.ac.uk/tool/lookseq/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18666,
+    "output_tokens": 820
+  }
+}

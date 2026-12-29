@@ -1,0 +1,72 @@
+{
+  "pair_id": "ribor/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (biotools \"ribor\") is the RiboR component of the Ribo Ecosystem, and record B is the Bioconductor ribor package, which is the same R interface for .ribo files. Both share the same authors (Geng, Ozadam, Cenik), the same purpose (R interface for reading .ribo HDF5 files), and the ecosystem homepage's RiboR GitHub repo (ribosomeprofiling/ribor) corresponds to the Bioconductor package.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ribosomeprofiling.github.io/",
+      "finding": "RiboR is described as 'an R interface to read ribo files' with source at github.com/ribosomeprofiling/ribor, part of the Ribo Ecosystem by Ozadam, Geng, Cenik.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/ribor",
+      "finding": "Bioconductor ribor provides 'An R Interface for Ribo Files', authored by Michael Geng, Hakan Ozadam, Can Cenik — same authors as the Ribo Ecosystem publication.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Authors Michael Geng, Hakan Ozadam, and Can Cenik match the Ribo Ecosystem authors cited on the homepage and in the Ozadam et al. 2020 Bioinformatics paper.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools description covers the whole Ribo Ecosystem rather than RiboR specifically, but its label (RiboR) and homepage link identify it as the RiboR/R package."
+  ],
+  "criterion": 2,
+  "seconds": 15.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ribosomeprofiling.github.io/",
+      "loaded": true,
+      "final": "https://ribosomeprofiling.github.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/ribor",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/ribor.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ribosomeprofiling.github.io/",
+      "final": "https://ribosomeprofiling.github.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/ribor",
+      "final": "https://bioconductor.org/packages/release/bioc/html/ribor.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9254,
+    "output_tokens": 713
+  }
+}

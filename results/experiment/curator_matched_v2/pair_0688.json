@@ -1,0 +1,112 @@
+{
+  "pair_id": "peptide/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe distinct projects: A (pept-ide / \"Protein Tool IDE\") is a protein sequence alignment and 3D visualization tool by SourceForge users jrgreen and km3141, while B (peptide) is a mass spectrometry peptide analysis project by Abhishek Tiwari. The similar names (\"pept-ide\" vs \"peptide\") are not evidence of shared identity given the differing functionality, developers, and project pages.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pept-ide",
+      "finding": "Project 'Protein Tool IDE' (pept--ide): a protein analysis tool for multiple sequence alignment, 3D visualization and protein contact maps, maintained by jrgreen and km3141, Java/Python, registered 2008, GPLv2. Confirms record A's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B is a 'project to develop an integrated software tool for Mass Spectroscopy analysis of peptides' with website by Abhishek Tiwari — a different function (mass spectrometry) and different author than A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/peptide",
+      "finding": "The SourceForge URL for project 'peptide' redirects to the Bio-Informatics software directory rather than a live project page, so no connection to the pept-ide project could be established from that link.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "http://abhishek-tiwari.com/softwares/",
+      "finding": "The external website listed for record B is unavailable, so it could not corroborate any link to the pept-ide project.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page for 'peptide' no longer resolves to a dedicated project (redirects to the directory listing), limiting direct confirmation of B's identity.",
+    "Record B's listed website (abhishek-tiwari.com/softwares/) is inaccessible, so its details could not be independently verified."
+  ],
+  "seconds": 18.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/pept-ide",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/pept-ide",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pept-ide",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pept-ide/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/peptide",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/peptide",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/peptide",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    },
+    {
+      "requested": "http://abhishek-tiwari.com/softwares/",
+      "loaded": true,
+      "final": "https://www.abhishek-tiwari.com/softwares/",
+      "status": 404
+    },
+    {
+      "requested": "http://abhishek-tiwari.com/softwares/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/pept-ide",
+      "final": "https://sourceforge.net/projects/pept-ide",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/peptide",
+      "final": "https://sourceforge.net/projects/peptide",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://abhishek-tiwari.com/softwares/",
+      "final": "https://www.abhishek-tiwari.com/softwares/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 21299,
+    "output_tokens": 807
+  }
+}

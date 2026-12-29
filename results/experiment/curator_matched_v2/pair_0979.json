@@ -1,0 +1,79 @@
+{
+  "pair_id": "stream/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (Bauer's STREAM at IMB/UQ, for modeling transcriptional regulation of a specific gene) and record B (pinellolab STREAM on GitHub/bioconda, for single-cell trajectory reconstruction) are distinct software sharing only the lowercase name \"stream\"; authors, websites, functionality, and distribution all differ.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field http://stream.imb.uq.edu.au/ and author Denis C. Bauer (d.bauer@imb.uq.edu.au)",
+      "finding": "A is a University of Queensland tool by Denis Bauer for modeling transcriptional regulation of a gene.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pinellolab/STREAM",
+      "finding": "B's repository confirms STREAM (Single-cell Trajectories Reconstruction, Exploration And Mapping) by Huidong Chen, Luca Pinello, Qian Zhang et al., published in Nature Communications 2019, distributed via bioconda and stream.pinellolab.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pinellolab/STREAM",
+      "finding": "B's functionality (scRNA-seq/scATAC-seq trajectory analysis) and distribution channels (bioconda, Docker, pinellolab web app) have no counterpart or mention of the Bauer transcriptional-regulation tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website http://stream.imb.uq.edu.au/ was inaccessible, so A's identity rests on its metadata (name, author, description); however, the author and description are distinctive enough to distinguish it from B.",
+    "The shared name 'stream' is the only overlap, likely the origin of the pair in the same record set."
+  ],
+  "seconds": 15.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://stream.imb.uq.edu.au/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://stream.imb.uq.edu.au/"
+    },
+    {
+      "requested": "http://stream.imb.uq.edu.au/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/pinellolab/STREAM",
+      "loaded": true,
+      "final": "https://github.com/pinellolab/STREAM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://stream.imb.uq.edu.au/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://stream.imb.uq.edu.au/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/pinellolab/STREAM",
+      "final": "https://github.com/pinellolab/STREAM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9012,
+    "output_tokens": 579
+  }
+}

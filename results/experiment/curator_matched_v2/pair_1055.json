@@ -1,0 +1,118 @@
+{
+  "pair_id": "uchime/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe UCHIME, the chimera detection software from drive5 (Robert Edgar). Record A is the Bioconda package for UCHIME 4.2.40, and Record B is a Galaxy ToolShed wrapper/distribution channel for the same UCHIME software. They share the distinctive name \"uchime\", the same specific function (detecting chimeric sequences with two or more segments), and are both distribution/wrappers channels for the same underlying drive5 UCHIME algorithm. Per the task guidance, different distribution channels or interfaces alone are insufficient to distinguish them as different software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A - name, description, download URL",
+      "finding": "Record A is the Bioconda package for UCHIME 4.2.40, sourced from drive5.com (uchime4.2.40_src.tar.gz), with description 'UCHIME2 is an algorithm for detecting chimeric sequences.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://drive5.com/uchime/uchime_download.html",
+      "finding": "The drive5 page confirms UCHIME is a public-domain standalone chimera detection tool, with source at uchime4.2.40_src.tar.gz, matching Record A's download.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B - name, description, version, sources",
+      "finding": "Record B is named 'uchime', description 'Detecting chimeric sequences with two or more segments.', version 1.0.0, from Galaxy metadata/ToolShed.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B vs Record A",
+      "finding": "Both records share the distinctive name 'uchime' and the function of detecting chimeric sequences, consistent with B being a Galaxy wrapper for the same underlying UCHIME software that A packages.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no URLs or links fields, so its exact upstream repository and underlying software version cannot be directly verified from the metadata provided.",
+    "The version 1.0.0 in Record B is likely the wrapper's version rather than the underlying UCHIME software version, but this cannot be confirmed without accessing the Galaxy ToolShed entry.",
+    "No search tool are available to look up the Galaxy ToolShed entry for 'uchime' to verify its wrapped software."
+  ],
+  "seconds": 814.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/uchime/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/uchime/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://drive5.com/uchime/uchime_download.html",
+      "loaded": true,
+      "final": "https://drive5.com/uchime/uchime_download.html",
+      "status": 200
+    },
+    {
+      "requested": "https://drive5.com/usearch/manual/uchime_algo.html",
+      "loaded": true,
+      "final": "https://drive5.com/usearch/manual/uchime_algo.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/uchime/README.html",
+      "final": "https://bioconda.github.io/recipes/uchime/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://drive5.com/uchime/uchime_download.html",
+      "final": "https://drive5.com/uchime/uchime_download.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://drive5.com/usearch/manual/uchime_algo.html",
+      "final": "https://drive5.com/usearch/manual/uchime_algo.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/",
+      "offset": 0
+    },
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/api/repositories?q=uchime",
+      "offset": 0
+    },
+    {
+      "url": "https://galaxy-metadata.github.io/galaxy-metadata",
+      "offset": 0
+    },
+    {
+      "url": "https://toolshed.g2.bx.psu.edu/browse/repositories?contains=uchime&sort=name",
+      "offset": 0
+    },
+    {
+      "url": "https://bio.tools/uchime",
+      "offset": 0
+    },
+    {
+      "url": "https://bio.tools/uchime",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 9,
+    "tool_calls": 9,
+    "input_tokens": 45431,
+    "output_tokens": 12164
+  }
+}

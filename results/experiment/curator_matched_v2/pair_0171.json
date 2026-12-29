@@ -1,0 +1,97 @@
+{
+  "pair_id": "cogent/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies PyCogent, a GPL-licensed comparative genomics toolkit hosted at pycogent.org, while record B identifies Magdoll/Cogent, a BSD-3-Clause-Clear tool for coding genome reconstruction from Iso-Seq data. The GitHub README for B confirms entirely different functionality, license, authors, and version history, so these are distinct software entities despite the shared \"cogent\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, web, license",
+      "finding": "A is 'COmparative GENomics Toolkit' version 1.9, GPL licensed, with homepage pycogent.org",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/cogent/README.html",
+      "finding": "The bioconda 'cogent' recipe corresponds to the Comparative Genomics Toolkit with homepage pycogent.org, confirming record A's identity",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and description",
+      "finding": "B is 'Coding Genome Reconstruction using Iso-Seq data' version 8.0.0, BSD-3-Clause-Clear, hosted at github.com/Magdoll/Cogent",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Magdoll/Cogent",
+      "finding": "The Magdoll/Cogent GitHub repo is a tool for reconstructing the coding genome from Iso-Seq full-length transcriptome sequences, with contributors from PacBio (Magdoll, Zuhayr-PacBio), matching record B",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Magdoll/Cogent (LICENSE.md, version history)",
+      "finding": "B's project is BSD-3-Clause-Clear with versions up to 8.0.0, whereas A's PyCogent is GPL v1.9 — no shared version line, license, or authorship",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The pycogent.org homepage link redirects to an unrelated site, so record A's upstream project page could not be inspected directly; identity of A was corroborated via the bioconda recipe page instead."
+  ],
+  "seconds": 24.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Magdoll/Cogent",
+      "loaded": true,
+      "final": "https://github.com/Magdoll/Cogent",
+      "status": 200
+    },
+    {
+      "requested": "http://www.pycogent.org/",
+      "loaded": true,
+      "final": "https://calchannel.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/cogent/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/cogent/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Magdoll/Cogent",
+      "final": "https://github.com/Magdoll/Cogent",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.pycogent.org/",
+      "final": "https://calchannel.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/cogent/README.html",
+      "final": "https://bioconda.github.io/recipes/cogent/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 20402,
+    "output_tokens": 883
+  }
+}

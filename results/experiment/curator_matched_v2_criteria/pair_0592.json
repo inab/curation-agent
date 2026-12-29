@@ -1,0 +1,80 @@
+{
+  "pair_id": "mpralib/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (mpralib.readthedocs.io) is MPRAlib's documentation and directly links to the GitHub repository github.com/kircherlab/MPRAlib, which is exactly record B's repository. Both describe the same MPRA analysis library.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://mpralib.readthedocs.io/",
+      "finding": "MPRAlib documentation site links to https://github.com/kircherlab/MPRAlib and describes MPRAlib as a Python library/CLI for MPRA data analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kircherlab/MPRAlib",
+      "finding": "Record B's repository, bioconda recipe and PyPI package mpralib all correspond to the same MPRAlib project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's web link is https://mpralib.readthedocs.io/, the MPRAlib documentation, with matching name and MPRA-analysis purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A has no explicit repository link, but its documented purpose, name and homepage match record B's project."
+  ],
+  "criterion": 2,
+  "seconds": 11.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://mpralib.readthedocs.io/",
+      "loaded": true,
+      "final": "https://mpralib.readthedocs.io/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/kircherlab/MPRAlib/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/kircherlab/MPRAlib/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/kircherlab/MPRAlib/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://mpralib.readthedocs.io/",
+      "final": "https://mpralib.readthedocs.io/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/kircherlab/MPRAlib/blob/main/README.md",
+      "final": "https://github.com/kircherlab/MPRAlib/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6765,
+    "output_tokens": 480
+  }
+}

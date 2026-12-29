@@ -1,0 +1,76 @@
+{
+  "pair_id": "pydstool/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's archived PyDSTool homepage (ni.gsu.edu/~rclewley/PyDSTool) points its downloads to the very SourceForge project in record A (sourceforge.net/projects/pydstool), and both records share the same name and nearly identical descriptions of the dynamical systems simulation environment.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://web.archive.org/web/20171201062820/http://www.ni.gsu.edu:80/~rclewley/PyDSTool/FrontPage.html",
+      "finding": "The archived PyDSTool homepage links to 'Download at sourceforge.net' for sourceforge.net/projects/pydstool, and reports latest version 0.90.2 matching record B's version.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pydstool",
+      "finding": "The SourceForge project PyDSTool describes the same simulation and analysis environment for dynamical systems (ODEs, DAEs, maps, hybrid systems), matching the descriptions in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B descriptions",
+      "finding": "Both descriptions match word-for-word: 'sophisticated & integrated simulation and analysis environment for dynamical systems models of physical systems (ODEs, DAEs, maps, and hybrid systems)'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 21.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://web.archive.org/web/20171201062820/http://www.ni.gsu.edu:80/~rclewley/PyDSTool/FrontPage.html",
+      "loaded": true,
+      "final": "https://web.archive.org/web/20171201062820/http://www.ni.gsu.edu:80/~rclewley/PyDSTool/FrontPage.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pydstool",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/pydstool",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pydstool",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pydstool/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://web.archive.org/web/20171201062820/http://www.ni.gsu.edu:80/~rclewley/PyDSTool/FrontPage.html",
+      "final": "https://web.archive.org/web/20171201062820/http://www.ni.gsu.edu:80/~rclewley/PyDSTool/FrontPage.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/pydstool",
+      "final": "https://sourceforge.net/projects/pydstool",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9942,
+    "output_tokens": 543
+  }
+}

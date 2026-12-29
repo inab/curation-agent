@@ -1,0 +1,75 @@
+{
+  "pair_id": "stse/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the STSE (Spatio-Temporal Simulation Environment) project: the project's own site (stse-software.org, reachable at both record URLs) documents its origin on the A-referenced SourceForge repository and its later migration to the B-referenced GitHub repository (github.com/sstoma/stse) by Szymon Stoma, matching B's author field.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://stse-software.org/ (Site.News)",
+      "finding": "Project history states STSE was created in 2009 with code hosted at sourceforge.net/projects/stse, later moving to its own domain — matching record A's SourceForge repository and website.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://stse-software.org/ (Site.News, 2015-01-04)",
+      "finding": "News entry 'STSE is switching to Github' points to git clone https://github.com/sstoma/stse.git, the same repository listed as documentation in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sstoma/stse",
+      "finding": "Repository owner is Szymon Stoma (sstoma), matching record B's author (szymon.stoma@gmail.com); repository describes 'Spatio-temporal simulation environment' in Python, consistent with both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://stse-software.org/ (Site.News)",
+      "finding": "Site refers to BMC Bioinformatics 2011 publication 'STSE: Spatio-Temporal Simulation Environment Dedicated to Biology', confirming a single continuous STSE project spanning SourceForge and GitHub.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 14.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://stse-software.org/",
+      "loaded": true,
+      "final": "https://www.stse-software.org/pmwiki.php?n=Site.News",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/sstoma/stse",
+      "loaded": true,
+      "final": "https://github.com/sstoma/stse",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://stse-software.org/",
+      "final": "https://www.stse-software.org/pmwiki.php?n=Site.News",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/sstoma/stse",
+      "final": "https://github.com/sstoma/stse",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8802,
+    "output_tokens": 606
+  }
+}

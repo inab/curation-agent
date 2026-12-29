@@ -1,0 +1,56 @@
+{
+  "pair_id": "virhunter/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the bio.tools entry for VirHunter (deep learning viral identification tool, repo github.com/cbib/virhunter), and record B is the Galaxy toolshed wrapper of the same tool — the GitHub README explicitly states \"Recently we uploaded VirHunter to Galaxy Europe\" and includes a virhunter_galaxy folder with scripts for the Galaxy version.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cbib/virhunter (README)",
+      "finding": "README states VirHunter was uploaded to Galaxy Europe so it can be run without installation, and the repo contains a 'virhunter_galaxy' folder with modified scripts for the Galaxy version of virhunter.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/iuc/virhunter/virhunter/1.0.0+galaxy1",
+      "finding": "The README links directly to the Galaxy toolshed virhunter wrapper, confirming the Galaxy tool wraps this repository's software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (bio.tools) and Record B (galaxy_metadata, toolshed)",
+      "finding": "Both records share the name virhunter, identical version base 1.0.0, and matching description of a deep learning method to identify viruses in sequencing datasets that classifies assembled contigs.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 10.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cbib/virhunter",
+      "loaded": true,
+      "final": "https://github.com/cbib/virhunter",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cbib/virhunter",
+      "final": "https://github.com/cbib/virhunter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7528,
+    "output_tokens": 540
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pair_id": "cancervaccine/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a 2012–2015 SourceForge Python simulation of immune-system dynamics and vaccination scheduling by the developer \"meetelbeet\", while record B is a peptide-based cancer vaccine library with clinical attributes from the Jiang & Chao group (Front. Immunol. 2022, https://peptidecancervaccine.weebly.com/). They share only the name and the broad cancer-vaccine topic, but are unrelated software projects by different authors.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cancervaccine.sourceforge.io/",
+      "finding": "SourceForge project 'CancerVaccine' is a Python simulation of immune system cells to determine best vaccination schedule, last updated 2015, maintained by user 'meetelbeet'.",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://peptidecancervaccine.weebly.com/",
+      "finding": "The biotools record's website describes 'CancerVaccine', a peptide-based cancer vaccines library by the Chongming Jiang & Cheng-Chi Chao group, associated with a Front. Immunol. 2022 publication.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project's own code/files were not examined, but the project description and author are sufficient to distinguish the two projects."
+  ],
+  "criterion": 1,
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://peptidecancervaccine.weebly.com/",
+      "loaded": true,
+      "final": "https://peptidecancervaccine.weebly.com/",
+      "status": 200
+    },
+    {
+      "requested": "https://cancervaccine.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cancervaccine.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cancervaccine.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cancervaccine/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://peptidecancervaccine.weebly.com/",
+      "final": "https://peptidecancervaccine.weebly.com/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cancervaccine.sourceforge.io/",
+      "final": "https://cancervaccine.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6515,
+    "output_tokens": 518
+  }
+}

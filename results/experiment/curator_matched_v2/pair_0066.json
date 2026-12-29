@@ -1,0 +1,55 @@
+{
+  "pair_id": "banner/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the biomedical named entity recognition system BANNER (conditional random fields engine) hosted on SourceForge, while record B identifies Will Rowe's HULK-sketch classifier tool on GitHub; the two have completely different functionality, authors, and repositories, sharing only the name \"banner\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository field",
+      "finding": "A's repository is SourceForge project banner, described as a biomedical named entity recognition system using conditional random fields.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/will-rowe/banner",
+      "finding": "Record B's GitHub repo confirms it trains a Random Forest Classifier on HULK sketches for microbiome classification, written in Python by Will Rowe — unrelated to biomedical NER or CRFs.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B's author is Will Rowe, and the repo activity shows him as sole committer; A has no stated author but a different project lineage.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 11.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/will-rowe/banner",
+      "loaded": true,
+      "final": "https://github.com/will-rowe/banner",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/will-rowe/banner",
+      "final": "https://github.com/will-rowe/banner",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6064,
+    "output_tokens": 419
+  }
+}

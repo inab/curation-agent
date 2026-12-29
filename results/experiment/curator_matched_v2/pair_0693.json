@@ -1,0 +1,70 @@
+{
+  "pair_id": "pgap/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A's SourceForge page (http://sourceforge.net/projects/pgap/) confirms PGAP as a pan-genome analysis pipeline whose five analytic functions exactly match A's description, and record B identifies \"pgap\" as the \"pan-Genome Analysis Pipeline,\" the same distinctive name and function. The version difference (1.12 vs 1.0) reflects different distribution channels (Galaxy toolshed typically wrap the underlying tool) and does not distinguish the entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/projects/pgap/",
+      "finding": "SourceForge project 'PGAP' is described as a pipeline for Pan-genome analysis performing the same five analytic functions listed in record A's description (cluster analysis of functional genes, pan-genome profile, genetic variation, species evolution, function enrichment), maintained by ybzhao.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and version",
+      "finding": "A's description exactly matches the SourceForge PGAP project text, tying A to that project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and description",
+      "finding": "B is named 'pgap' with description 'pan-Genome Analysis Pipeline,' matching the name and expanded purpose of the SourceForge PGAP project identified in A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels/sources",
+      "finding": "B comes from galaxy_metadata and toolshed, indicating a Galaxy toolshed wrapper distribution of the software; no conflicting functionality or alternate identity is indicated.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Could not directly inspect the Galaxy toolshed entry for record B to confirm it wraps the SourceForge PGAP; no toolshed link was supplied.",
+    "Version 1.0 in B vs 1.12 in A is unexplained but plausibly reflects different packaging/distribution points rather than distinct software."
+  ],
+  "seconds": 20.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sourceforge.net/projects/pgap/",
+      "loaded": true,
+      "final": "http://sourceforge.net/projects/pgap/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/projects/pgap/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pgap/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sourceforge.net/projects/pgap/",
+      "final": "http://sourceforge.net/projects/pgap/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4021,
+    "output_tokens": 1087
+  }
+}

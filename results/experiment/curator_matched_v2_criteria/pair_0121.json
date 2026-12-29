@@ -1,0 +1,74 @@
+{
+  "pair_id": "canopy/*__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a pharmacometric data-analysis platform (merging PsN, Census, Xpose and PopED) hosted on SourceForge, while record B's GitHub repository (hildebra/canopy2) is a C++ metagenomics tool for canopy clustering of gene catalogues (Nielsen et al. 2014). The two projects share only the name 'canopy'; their purposes, domains, authors and codebases are entirely unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Canopy is a platform for pharmacometric data analysis, merging PsN, Census, Xpose and PopED, hosted on SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/hildebra/canopy2/",
+      "finding": "canopy2 is a C++ tool that clusters abundance profiles into co-abundant gene groups using canopy clustering (metagenomics/MAGs), by Falk Hildebrand et al., a reimplementation of the Nielsen et al. Nat Biotech 2014 approach.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge page for record A was not opened, but its metadata description is clear enough to establish the pharmacometric purpose; no evidence links the two projects."
+  ],
+  "criterion": 1,
+  "seconds": 12.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/hildebra/canopy2/",
+      "loaded": true,
+      "final": "https://github.com/hildebra/canopy2/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "final": "https://github.com/hildebra/canopy2/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/hildebra/canopy2/",
+      "final": "https://github.com/hildebra/canopy2/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 13165,
+    "output_tokens": 574
+  }
+}

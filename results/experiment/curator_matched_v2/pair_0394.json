@@ -1,0 +1,83 @@
+{
+  "pair_id": "halx/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies HalX, a Perl/PHP laboratory information management system hosted on SourceForge, while record B identifies hal-x, a Python clustering package for high-dimensional data (Hierarchical Agglomerative Learning) on PyPI — completely different software despite the similar names.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/halx",
+      "finding": "HalX is a GPL-licensed LIMS written in Perl and PHP, last updated 2013, matching record A's description and repository.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://pypi.org/project/hal-x/",
+      "finding": "hal-x is a Python 3 package (MIT license) for Hierarchical Agglomerative Learning clustering, by maintainer Alexandre Day, matching record B's description, web link and license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. Record B description",
+      "finding": "A describes a laboratory information management system; B describes high-dimensional clustering with scikit-learn and t-SNE — distinct functionality with no overlap.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository vs. Record B web link",
+      "finding": "A's sources point to sourceforge.net/projects/halx; B's web is pypi.org/project/hal-x, with no cross-references between the two projects.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B's author list (Pankaj Mehta, James Anibal) does not match the PyPI maintainer (Alexandre Day), a minor inconsistency in B's metadata, but it does not affect the pair-level verdict."
+  ],
+  "seconds": 11.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pypi.org/project/hal-x/",
+      "loaded": true,
+      "final": "https://pypi.org/project/hal-x/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/halx",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/halx",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/halx",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/halx/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pypi.org/project/hal-x/",
+      "final": "https://pypi.org/project/hal-x/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/halx",
+      "final": "https://sourceforge.net/projects/halx",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7697,
+    "output_tokens": 528
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "pair_id": "omssa/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe OMSSA, the NCBI-developed Open Mass Spectrometry Search Algorithm: record A explicitly attributes it to NCBI, and record B's Bioconda recipe links its homepage to NCBI's FTP distribution (ftp.ncbi.nlm.nih.gov/pub/lewisg/omssa/). The Bioconda package is simply another distribution channel of the same NCBI tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A (biotools record)",
+      "finding": "A describes OMSSA, an MS/MS peptide search engine developed at the National Center for Biotechnology Information.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/omssa/README.html",
+      "finding": "The Bioconda omssa recipe homepage is ftp://ftp.ncbi.nlm.nih.gov/pub/lewisg/omssa/, the NCBI distribution of OMSSA, and describes it as 'Open Mass Spectrometry Search Algorithm (OMSSA)'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B (bioconda recipe)",
+      "finding": "B packages version 2.1.9 of OMSSA, matching the final NCBI release of the tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/omssa/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/omssa/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/omssa/README.html",
+      "final": "https://bioconda.github.io/recipes/omssa/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5072,
+    "output_tokens": 462
+  }
+}

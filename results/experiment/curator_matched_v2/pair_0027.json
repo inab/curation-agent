@@ -1,0 +1,78 @@
+{
+  "pair_id": "alphafold2/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe AlphaFold 2, DeepMind's AI system for predicting protein 3D structure from amino acid, with matching names and descriptions. A's web link (the EMBL-EBI AlphaFold page) explicitly describes this same DeepMind-developed system and links directly to B's repository (github.com/deepmind/alphafold), which contains the AlphaFold v2 inference code and Docker containers mentioned in A's description — so the connection is documented rather than merely inferred from the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B: name, description, labels",
+      "finding": "Both records are named alphafold2/alphafold_2 and describe the DeepMind AlphaFold 2 system that predicts protein structures from amino acid sequences using neural networks.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.alphafold.ebi.ac.uk/",
+      "finding": "The EMBL-EBI AlphaFold page (A's web link) states 'AlphaFold is an AI system developed by Google DeepMind' and links to the open source code at github.com/deepmind/alphafold, which is B's repository URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/google-deepmind/alphafold",
+      "finding": "The repository at B's web/documentation URL provides 'an implementation of the inference pipeline of AlphaFold v2' including Docker files and run_docker.py, matching A's description of an AI system from DeepMind with Docker containers.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B: version field",
+      "finding": "B lists versions 2.0.1–2.1.2 of AlphaFold 2, consistent with releases of the DeepMind repository; A lists no version, which does not contradict identity.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web link points to the EMBL-EBI AlphaFold Protein Structure Database, a prediction database related to but distinct from the inference source code; the match rests on the shared DeepMind AlphaFold 2 system and the documented link from that page to B's repository.",
+    "Record B's repository field points to a Galaxy toolshed wrapper of AlphaFold, which is a distribution channel difference rather than a distinct entity."
+  ],
+  "seconds": 51.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.alphafold.ebi.ac.uk/",
+      "loaded": true,
+      "final": "https://www.alphafold.ebi.ac.uk/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/deepmind/alphafold",
+      "loaded": true,
+      "final": "https://github.com/google-deepmind/alphafold",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.alphafold.ebi.ac.uk/",
+      "final": "https://www.alphafold.ebi.ac.uk/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/deepmind/alphafold",
+      "final": "https://github.com/google-deepmind/alphafold",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15927,
+    "output_tokens": 2802
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "proteomiqonlabelfreeproteinquantification/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the ProteomIQon LabelFreeProteinQuantification tool: A is the bioconda package for that tool (linking to the ProteomIQon project and NuGet package ProteomIQon.LabelFreeProteinQuantification), while B is a Galaxy toolshed wrapper whose name differs only by underscores and whose description (\"Estimates protein abundances using quantified peptide ions\") matches the tool's documented one-line description, with version 0.0.1 present in both histories. The match is inferred from corroborating, distinctive details rather than a direct cross-reference.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (name, description, version, web, repository, download)",
+      "finding": "A is the bioconda package proteomiqon-labelfreeproteinquantification v0.0.3 for the ProteomIQon LabelFreeProteinQuantification tool, with NuGet package ProteomIQon.LabelFreeProteinQuantification and the ProteomIQon GitHub repo as upstream.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (name, description, version)",
+      "finding": "B is a Galaxy/toolshed record named proteomiqon_labelfreeproteinquantification, version 0.0.1, described as estimating protein abundances using quantified peptide ions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/proteomiqon-labelfreeproteinquantification/README.html",
+      "finding": "The bioconda recipe page states 'The tools LabelFreeProteinQuantification estimates proteins abundances using quantified peptide ions', matching B's description verbatim in meaning, and lists versions including 0.0.1.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://csbiology.github.io/ProteomIQon/",
+      "finding": "ProteomIQon is a set of command line tools for mass spectrometry proteomics, confirming the upstream project both records point to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B provides no explicit upstream link or bioconda dependency declaration; the connection is inferred from matching name (hyphen/underscore convention), description, and version 0.0.1 present in both records.",
+    "No direct Galaxy toolshed page for B was accessible to confirm its underlying dependency on the bioconda/NuGet package."
+  ],
+  "seconds": 19.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/proteomiqon-labelfreeproteinquantification/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/proteomiqon-labelfreeproteinquantification/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/proteomiqon-labelfreeproteinquantification/README.html",
+      "final": "https://bioconda.github.io/recipes/proteomiqon-labelfreeproteinquantification/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/",
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6676,
+    "output_tokens": 948
+  }
+}

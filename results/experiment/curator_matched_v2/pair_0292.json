@@ -1,0 +1,63 @@
+{
+  "pair_id": "exonerate/cmd__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the Exonerate pairwise sequence comparison tool: record A is the Bioconda package for Exonerate 2.4.0 and record B is a Galaxy Tool Shed wrapper for the same tool, with version 2.4.0+galaxy2 following the Galaxy convention of \"upstream version + wrapper revision\". The matching name, upstream version 2.4.0, and identical function (\"pairwise sequence comparison / alignment\"), corroborated by the Bioconda recipe's link to the Galaxy tool (usegalaxy.eu tool_id=exonerate), directly connect the two records to the same underlying software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A version field",
+      "finding": "Record A gives version 2.4.0 of 'exonerate', a generic pairwise sequence comparison/alignment tool, distributed via Bioconda.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Record B gives version 2.4.0+galaxy2, the Galaxy Tool Shed convention where '+galaxyN' denotes a wrapper revision around upstream version 2.4.0 — the same upstream tool version as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/exonerate/README.html",
+      "finding": "The Bioconda recipe page for exonerate lists 'usegalaxy-eu: exonerate' among its links, showing the Bioconda exonerate package are what Galaxy tools install/use, connecting the Bioconda distribution to the Galaxy tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and Record B description",
+      "finding": "Both records describe exonerate with the same function: 'pairwise sequence comparison / alignment'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed record contains no explicit upstream URL or author information; the connection is inferred from the shared name, matching upstream version, the '+galaxy2' wrapper convention, and the Bioconda-Galaxy linkage rather than a direct documented statement in record B."
+  ],
+  "seconds": 621.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/exonerate/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/exonerate/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/exonerate/README.html",
+      "final": "https://bioconda.github.io/recipes/exonerate/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4695,
+    "output_tokens": 1022
+  }
+}

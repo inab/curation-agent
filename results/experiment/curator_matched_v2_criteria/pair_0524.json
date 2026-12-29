@@ -1,0 +1,87 @@
+{
+  "pair_id": "matchminer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the NCI-hosted MatchMiner for converting and comparing gene identifiers, while record B (matchminer_c) is Dana-Farber's MatchMiner, a clinical-trial/precision-medicine matching platform used at Dana-Farber since 2016. Different authors, homepages, and purposes indicate distinct software projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and homepage",
+      "finding": "MatchMiner is a tool to compare and convert gene identifiers, hosted at http://discover.nci.nih.gov/matchminer/ by NCI.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, authors and repository",
+      "finding": "matchminer_c is an open-source platform for cancer precision medicine developed by DFCI authors (Klein, Mazor, etc.) with repository github.com/dfci/matchminer.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://matchminer.org/",
+      "finding": "The B project's site describes MatchMiner as a suite of tools for clinical trial enrollment/matching at Dana-Farber, with genomic and AI trial matching—no relation to gene identifier conversion.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://discover.nci.nih.gov/matchminer/",
+      "finding": "A's homepage is no longer available, so it could not be inspected directly.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The A record's homepage (discover.nci.nih.gov) is unavailable, so its content could only be assessed from the record description.",
+    "No publication or author overlap could be checked between the two records beyond the metadata shown."
+  ],
+  "criterion": 1,
+  "seconds": 17.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://discover.nci.nih.gov/matchminer/",
+      "loaded": true,
+      "final": "https://discover.nci.nih.gov/matchminer/",
+      "status": 404
+    },
+    {
+      "requested": "http://discover.nci.nih.gov/matchminer/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://www.matchminer.org/",
+      "loaded": true,
+      "final": "https://matchminer.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://discover.nci.nih.gov/matchminer/",
+      "final": "https://discover.nci.nih.gov/matchminer/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://www.matchminer.org/",
+      "final": "https://matchminer.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6645,
+    "output_tokens": 734
+  }
+}

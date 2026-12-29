@@ -1,0 +1,61 @@
+{
+  "pair_id": "xtandem/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to X! Tandem: record A's homepage is thegpm.org/TANDEM, which the official project page confirms as X! Tandem, and record B's version 15.12.15.2 corresponds to the VENGEANCE (2015.12.15) release on that same page. Both records describe the same software entity, with A being the canonical biotools record and B a bioconda packaging of the same upstream tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.thegpm.org/TANDEM/",
+      "finding": "The canonical page for both records' website (http://www.thegpm.org/TANDEM/ and https://www.thegpm.org/TANDEM/index.html) is the X! Tandem project homepage, describing software matching tandem mass spectra to peptide sequences.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.thegpm.org/TANDEM/",
+      "finding": "The page lists 'VENGEANCE (2015.12.15)' release, matching record B's version 15.12.15.2, and both records use the same description text 'match tandem mass spectra with peptide sequences'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A field 'Web' and Record B field 'Web'",
+      "finding": "Both records point to thegpm.org TANDEM pages (http vs https variants of the same URL).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and Record B 'Description' fields",
+      "finding": "Both descriptions match the official X! Tandem description on thegpm.org: matching tandem mass spectra with peptide sequences (protein identification).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 60.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.thegpm.org/TANDEM/",
+      "loaded": true,
+      "final": "https://www.thegpm.org/TANDEM/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.thegpm.org/TANDEM/",
+      "final": "https://www.thegpm.org/TANDEM/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7193,
+    "output_tokens": 630
+  }
+}

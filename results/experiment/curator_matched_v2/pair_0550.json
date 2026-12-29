@@ -1,0 +1,75 @@
+{
+  "pair_id": "metaprism/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records point to distinct GitHub repositories hosting different software: A (jiwoongbio/MetaPrism) is a Perl toolkit for joint taxa/gene profiling of shotgun metagenomes, while B (HUST-NingKang-Lab/metaPrism) is a C++/CUDA GPU-based microbial community structure search tool, with no overlap in functionality, authors, or codebase despite the similar names.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "Record A points to https://github.com/jiwoongbio/MetaPrism, a Perl toolkit for joint taxonomic/functional profiling of shotgun metagenomic data.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web field",
+      "finding": "Record B points to https://github.com/HUST-NingKang-Lab/metaPrism, a GPU/CPU tool for searching microbial community structures in large metagenomic databases using dual indexing.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jiwoongbio/MetaPrism",
+      "finding": "MetaPrism by jiwoongbio is a Perl-based gene annotation and abundance quantification toolkit for metagenomic assemblies (confirmed by repository README).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/HUST-NingKang-Lab/metaPrism",
+      "finding": "metaPrism by HUST-NingKang-Lab is a C++/CUDA-based database search tool for querying microbial community structures, unrelated to jiwoongbio's MetaPrism.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jiwoongbio/MetaPrism",
+      "loaded": true,
+      "final": "https://github.com/jiwoongbio/MetaPrism",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/HUST-NingKang-Lab/metaPrism",
+      "loaded": true,
+      "final": "https://github.com/HUST-NingKang-Lab/metaPrism",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jiwoongbio/MetaPrism",
+      "final": "https://github.com/jiwoongbio/MetaPrism",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/HUST-NingKang-Lab/metaPrism",
+      "final": "https://github.com/HUST-NingKang-Lab/metaPrism",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12441,
+    "output_tokens": 524
+  }
+}

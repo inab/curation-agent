@@ -1,0 +1,79 @@
+{
+  "pair_id": "segemehl/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same Leipzig short-read mapper \"segemehl\": the Bioconda/Galaxy recipe links to bio.tools:segemehl, and both records point to the same tool hosted at bioinf.uni-leipzig.de (bio.tools via the Hoffmann lab page, the package recipe via the Software page), with matching descriptions of gap-aware short read mapping.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "finding": "The Bioconda segemehl recipe's Links section includes 'biotools: segemehl' and 'usegalaxy-eu: segemehl', its homepage is http://www.bioinf.uni-leipzig.de/Software/segemehl, and its description is 'Short read mapping with gaps.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field / Record B web field",
+      "finding": "Record A's homepage (hoffmann.bioinf.uni-leipzig.de/LIFE/segemehl.html) and Record B's homepage (www.bioinf.uni-leipzig.de/Software/segemehl) are both University of Leipzig bioinformatics pages for the tool named segemehl.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B descriptions",
+      "finding": "Both records describe segemehl as a short-read mapper that handles gaps/indels (A: 'detect not only mismatches but also insertions and deletions'; B: 'Short read mapping with gaps').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original Leipzig Software page (http://www.bioinf.uni-leipzig.de/Software/segemehl) could not be retrieved directly, but this does not affect the verdict."
+  ],
+  "criterion": 2,
+  "seconds": 15.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/segemehl",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/segemehl"
+    },
+    {
+      "requested": "http://www.bioinf.uni-leipzig.de/Software/segemehl",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "final": "https://bioconda.github.io/recipes/segemehl/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.bioinf.uni-leipzig.de/Software/segemehl",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.bioinf.uni-leipzig.de/Software/segemehl",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7107,
+    "output_tokens": 730
+  }
+}

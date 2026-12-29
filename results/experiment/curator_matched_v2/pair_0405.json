@@ -1,0 +1,134 @@
+{
+  "pair_id": "hemdag/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's only web link points to the bioconda r-hemdag package that record B documents, and the HEMDAG documentation referenced by B (hemdag.readthedocs.io) describes exactly the hierarchical ensemble methods for Gene Ontology / DAG-structured taxonomies from A's description, with Giorgio Valentini among the authors as A lists. This is an inferred match based on corroborating, distinctive details.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Web",
+      "finding": "A's sole web link is https://anaconda.org/bioconda/r-hemdag, the bioconda page of the r-hemdag package that record B describes.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hemdag.readthedocs.io/en/latest/",
+      "finding": "The HEMDAG documentation (linked from B's Web field) describes hierarchical ensemble methods for DAGs reconciling flat predictions with ontology topology, matching A's description of modular hierarchical ensemble methods for Gene Ontology term prediction.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://hemdag.readthedocs.io/en/latest/authors.html",
+      "finding": "Authors listed are Marco Notaro (maintainer), Max Schubach, and Giorgio Valentini; Giorgio Valentini is the author given in record A, and Marco Notaro is B's listed author.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Labels / B.Labels",
+      "finding": "Both records use the HEMDAG/hemdag name and label.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/package=HEMDAG",
+      "finding": "CRAN page confirms a package named HEMDAG exists (now archived), consistent with B's CRAN download links.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The anaconda.org page for r-hemdag did not render package details when accessed, so the bioconda-side confirmation of A's web link is based on the URL and its correspondence to B's bioconda_recipes source rather than page content.",
+    "A lists Giorgio Valentini as sole author while the HEMDAG documentation lists three authors; this is a coverage difference, not a contradiction."
+  ],
+  "seconds": 31.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://anaconda.org/bioconda/r-hemdag",
+      "loaded": true,
+      "final": "https://anaconda.org/channels/bioconda/packages/r-hemdag/overview",
+      "status": 200
+    },
+    {
+      "requested": "https://cran.r-project.org/package=HEMDAG",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/HEMDAG/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/marconotaro/hemdag/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/marconotaro/hemdag/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/marconotaro/hemdag/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://hemdag.readthedocs.io/",
+      "loaded": true,
+      "final": "https://hemdag.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://hemdag.readthedocs.io/en/latest/authors.html",
+      "loaded": true,
+      "final": "https://hemdag.readthedocs.io/en/latest/authors.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://anaconda.org/bioconda/r-hemdag",
+      "final": "https://anaconda.org/channels/bioconda/packages/r-hemdag/overview",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://cran.r-project.org/package=HEMDAG",
+      "final": "https://cran.r-project.org/web/packages/HEMDAG/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/marconotaro/hemdag/blob/main/README.md",
+      "final": "https://github.com/marconotaro/hemdag/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://hemdag.readthedocs.io/",
+      "final": "https://hemdag.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://hemdag.readthedocs.io/en/latest/authors.html",
+      "final": "https://hemdag.readthedocs.io/en/latest/authors.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 11934,
+    "output_tokens": 973
+  }
+}

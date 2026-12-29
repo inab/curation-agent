@@ -1,0 +1,77 @@
+{
+  "pair_id": "eoulsan/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository listed in record B (GenomicParisCentre/eoulsan, now GenomiqueENS/eoulsan) contains in its README the exact description text of record A verbatim and links A's website (http://outils.genomique.biologie.ens.fr/eoulsan/) as its reference website, directly documenting that both records describe the Eoulsan project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/GenomiqueENS/eoulsan (README)",
+      "finding": "The repository README reproduces record A's description verbatim ('Eoulsan is a versatile framework based on the Hadoop implementation of the MapReduce algorithm...') and describes RNA-Seq differential expression analysis, matching both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GenomiqueENS/eoulsan (README links)",
+      "finding": "The repository lists 'Reference website' as http://outils.genomique.biologie.ens.fr/eoulsan/ (linked as 'Reference website'), which is exactly record A's Web URL, and its About text ('A pipeline and a framework for NGS analysis (RNA-seq and scRNA-seq)') matches record B's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "finding": "The Bioconda recipe for eoulsan (a source of record B) lists its homepage as http://www.tools.genomique.biologie.ens.fr/eoulsan/ and developer docs at GenomicParisCentre/eoulsan, tying B's distribution record to the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Repository field",
+      "finding": "Record B lists GenomicParisCentre/eoulsan and GenomiqueENS/eoulsan as repositories; the same project maintained by author Laurent Jourdren, consistent with A's biotools record for Eoulsan.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks version and author fields, and its description reflects the Hadoop/MapReduce-era Eoulsan, while B's versions are all v2.x; the shared name, website, and repository link the lineage, though A's exact covered version range is unspecified."
+  ],
+  "seconds": 22.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/GenomicParisCentre/eoulsan",
+      "loaded": true,
+      "final": "https://github.com/GenomiqueENS/eoulsan",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GenomicParisCentre/eoulsan",
+      "final": "https://github.com/GenomiqueENS/eoulsan",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "final": "https://bioconda.github.io/recipes/eoulsan/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11353,
+    "output_tokens": 1091
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "pair_id": "smash/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository amplab/smash (which underlies record B) explicitly points to smash.cs.berkeley.edu as the SMaSH project website — the exact web address listed in record A. Both records describe the same SMaSH variant-calling benchmarking toolkit, so the biotools record and the bioconda/github records refer to the same software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/amplab/smash (README)",
+      "finding": "The README states SMaSH is 'a benchmarking toolkit for variant calling' and directs readers to 'our website at smash.cs.berkeley.edu', linking record B directly to record A's homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes a benchmarking methodology for evaluating germline variant calling algorithms, matching the SMaSH toolkit's purpose in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B's repository and web links point to github.com/amplab/smash, the same project whose README references smash.cs.berkeley.edu.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The smash.cs.berkeley.edu website was not directly accessible, so confirmation relies on the GitHub README's cross-reference.",
+    "Record A lists no authors or version, limiting cross-validation of developer identity."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/amplab/smash",
+      "loaded": true,
+      "final": "https://github.com/amplab/smash",
+      "status": 200
+    },
+    {
+      "requested": "http://smash.cs.berkeley.edu/",
+      "loaded": true,
+      "final": "http://smash.cs.berkeley.edu/",
+      "status": 503
+    },
+    {
+      "requested": "http://smash.cs.berkeley.edu/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/amplab/smash",
+      "final": "https://github.com/amplab/smash",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://smash.cs.berkeley.edu/",
+      "final": "http://smash.cs.berkeley.edu/",
+      "status": 503,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_503",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7975,
+    "output_tokens": 567
+  }
+}

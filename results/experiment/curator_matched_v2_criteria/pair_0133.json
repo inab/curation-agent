@@ -1,0 +1,80 @@
+{
+  "pair_id": "cdi/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the CDC Chronic Disease Indicators surveillance web tool (cdi.cdc.gov, CDC author), while Record B is the Bioconductor R package CDI, a Clustering Deviation Index metric for single-cell RNA-seq clustering developed by Jiyuan Fang, Jichun Xie and colleagues at Duke. They share only the name/acronym \"CDI\" and have entirely different purposes, authors and hosts.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A is a CDC chronic disease surveillance indicator tool at www.cdc.gov/cdi, authored by a CDC author (Kathleen B. Watson).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "finding": "Bioconductor CDI is a Clustering Deviation Index R package for evaluating clustering of single-cell in scRNA-seq, by Jiyuan Fang (Duke), not a CDC surveillance tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "B's authors (Fang, Xie, Chan, Owzar, Wang, Qin, Li) are entirely disjoint from A's CDC author.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No common authors, publications, repositories or overlapping functionality between the two records; the only connection is the shared 'CDI' name."
+  ],
+  "criterion": 1,
+  "seconds": 17.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jichunxie/CDI/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/jichunxie/CDI/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/jichunxie/CDI/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/CDI.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jichunxie/CDI/blob/main/README.md",
+      "final": "https://github.com/jichunxie/CDI/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8486,
+    "output_tokens": 617
+  }
+}

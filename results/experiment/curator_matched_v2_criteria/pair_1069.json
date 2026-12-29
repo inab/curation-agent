@@ -1,0 +1,76 @@
+{
+  "pair_id": "unet/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Yihui He's Keras implementation of the classic U-Net for the Kaggle ultrasound nerve segmentation competition (repo ethanhe42/u-net), while record B is UNet++, a distinct nested U-Net architecture by Zongwei Zhou and colleagues at Arizona State University (repo MrGiovanni/UNetPlusPlus). Different authors, repositories, publications and purposes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A repository field",
+      "finding": "A's repository is https://github.com/ethanhe42/u-net, a Keras U-Net tutorial for Kaggle ultrasound nerve segmentation by Ethan He / Yihui He.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B's web link is https://github.com/MrGiovanni/UNetPlusPlus, a different repository by different authors (Zongwei Zhou et al., Arizona State University).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ethanhe42/u-net",
+      "finding": "The README describes a U-Net-inspired autoencoder for the Kaggle Ultrasound Nerve Segmentation competition, citing Ronneberger's original U-Net paper.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/MrGiovanni/UNetPlusPlus",
+      "finding": "The README describes UNet++ as a nested U-Net architecture addressing limitations of the original U-Net, with papers by Zhou et al. (IEEE TMI, DLMIA 2018) — a separate project, codebase and publication line.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 15.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ethanhe42/u-net",
+      "loaded": true,
+      "final": "https://github.com/ethanhe42/u-net",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/MrGiovanni/UNetPlusPlus",
+      "loaded": true,
+      "final": "https://github.com/MrGiovanni/UNetPlusPlus",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ethanhe42/u-net",
+      "final": "https://github.com/ethanhe42/u-net",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/MrGiovanni/UNetPlusPlus",
+      "final": "https://github.com/MrGiovanni/UNetPlusPlus",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11848,
+    "output_tokens": 658
+  }
+}

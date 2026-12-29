@@ -1,0 +1,98 @@
+{
+  "pair_id": "compalignp/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify \"compalignp\" version 1.0 with matching functionality (computing fractional identity between alignments), one distributed via Bioconda and the other as a Galaxy toolshed wrapper (rnateam/compalignp) — two distribution channels for the same underlying utility from the BRAliBase/RNA-alignment-benchmark context. The match is inferred from the identical name, version, and matched descriptions rather than a directly documented link.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A names compalignp v1.0, computing fractional 'identity' between a trusted and a test alignment, with homepage http://www.biophys.uni-duesseldorf.de/bralibase/ and GPL license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B names compalignp v1.0 ('Fractional identities between alignments'), wrapped in Galaxy toolshed under rnateam/compalignp — the rnateam is the RNA bioinformatics group associated with BRAliBase.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "finding": "Bioconda package compalignp v1.0 with homepage http://www.biophys.uni-duesseldorf.de/bralibase/ and description 'Compute fractional \"identity\" between trusted alignment and test alignment', confirming record A's identifying details.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.biophys.uni-duesseldorf.de/bralibase/",
+      "finding": "The BRAliBase homepage is currently unavailable (page content unavailable), so it cannot corroborate the upstream project directly.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed page (usegalaxy.eu) and the BRAliBase homepage could not be retrieved, so the direct connection between the Galaxy wrapper and the upstream compalignp tool is inferred from name, version, function, and maintainer group rather than documented linkage.",
+    "No repository URL or author metadata is present in either record beyond the Galaxy toolshed owner (rnateam), preventing explicit upstream confirmation."
+  ],
+  "seconds": 35.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.biophys.uni-duesseldorf.de/bralibase/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.biophys.uni-duesseldorf.de/bralibase/"
+    },
+    {
+      "requested": "http://www.biophys.uni-duesseldorf.de/bralibase/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.biophys.uni-duesseldorf.de/bralibase/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.biophys.uni-duesseldorf.de/bralibase/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "final": "https://bioconda.github.io/recipes/compalignp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolsshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fcompalignp%2Fcompalignp%2F1.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolsshed.g2.bx.psu.edu/repos/rnateam/compalignp/compalignp/1.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Fcompalignp%2Fcompalignp%2F1.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 14444,
+    "output_tokens": 1304
+  }
+}

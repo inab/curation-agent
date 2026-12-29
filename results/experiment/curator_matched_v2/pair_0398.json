@@ -1,0 +1,105 @@
+{
+  "pair_id": "haploview/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify Haploview, the Broad Institute's Java haplotype-analysis tool: record A's SourceForge project summary matches the tool's description and its \"HaploView Web Site\" external link is http://www.broad.mit.edu/mpg/haploview/, the direct predecessor of the Broad Institute site referenced by record B, whose bioconda recipe (version 4.2) links to the same bio.tools/DOI record. The identical function descriptions (haplotype analysis with a common interface to common tasks) and MIT license across both records corroborate shared identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/haploview",
+      "finding": "The SourceForge project named HaploView (A's repository) lists its external web site as http://www.broad.mit.edu/mpg/haploview/, the exact web URL given in record A, tying A's SourceForge record to the Broad Haploview homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/haploview/README.html",
+      "finding": "The Bioconda recipe for haploview (source of record B) links to https://www.broadinstitute.org/haploview/haploview and bio.tools: haploview with DOI 10.1093/bioinformatics/bth457, identifying B's tool as the Broad Institute Haploview (broadinstitute.org being the successor of the broad.mit.edu site).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/haploview/README.html",
+      "finding": "The Bioconda recipe description 'Haploview is designed to simplify and expedite the process of haplotype analysis by providing a common interface to several tasks' matches B's description and mirrors A's SourceForge summary of a haplotype-analysis interface.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/haploview",
+      "finding": "SourceForge HaploView is written in Java, carries an MIT license, and describes the same Java haplotype-analysis tool as in both records, consistent with B's MIT license and jar download (Haploview.jar).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original Broad/MIT web pages (www.broad.mit.edu/mpg/haploview/ and the broadinstitute.org Haploview page) were not directly retrievable, so the succession of URLs is inferred from the known Broad Institute renaming of the MIT/Broad genome site."
+  ],
+  "seconds": 22.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://www.broadinstitute.org/haploview/haploview",
+      "loaded": true,
+      "final": "https://www.broadinstitute.org/haploview/haploview",
+      "status": 403
+    },
+    {
+      "requested": "https://www.broadinstitute.org/haploview/haploview",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/haploview/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/haploview/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/haploview",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/haploview",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/haploview",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/haploview/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.broadinstitute.org/haploview/haploview",
+      "final": "https://www.broadinstitute.org/haploview/haploview",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/haploview/README.html",
+      "final": "https://bioconda.github.io/recipes/haploview/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/haploview",
+      "final": "https://sourceforge.net/projects/haploview",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11442,
+    "output_tokens": 1021
+  }
+}

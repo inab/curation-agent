@@ -1,0 +1,94 @@
+{
+  "pair_id": "snostrip/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's Bioconda/GitHub snoStrip is an automatic snoRNA annotation pipeline whose declared homepage is http://snostrip.bioinf.uni-leipzig.de/help.py — the same Leipzig-hosted snoStrip service that record A documents (snostrip.bioinf.uni-leipzig.de), with overlapping Leipzig authors (Engelhardt, Canzler) and matching purpose. The two records are the same underlying software, one a web-server record and the other its source-code/package distribution.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "finding": "Bioconda recipe 'snostrip' lists its homepage as http://snostrip.bioinf.uni-leipzig.de/help.py, the same Leipzig domain linked in record A's documentation field",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Bierinformatik/snoStrip",
+      "finding": "GitHub repo describes snoStrip as 'an automatic snoRNA annotation pipeline', matching record A's description of a snoRNA analysis tool for fungal genomes; contributors include Jan Engelhardt and Sebastian Canzler (Leipzig group)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "Record A points to http://snostrip.bioinf.uni-leipzig.de/documentation.py, the Leipzig snoStrip web server",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original Leipzig web server links (documentation.py, help.py) were not directly verified to be live; the connection relies on the shared domain referenced in both records."
+  ],
+  "criterion": 2,
+  "seconds": 38.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Bierinformatik/snoStrip",
+      "loaded": true,
+      "final": "https://github.com/Bierinformatik/snoStrip",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "final": "https://github.com/Bierinformatik/snoStrip/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "final": "https://bioconda.github.io/recipes/snostrip/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Bierinformatik/snoStrip",
+      "final": "https://github.com/Bierinformatik/snoStrip",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12575,
+    "output_tokens": 787
+  }
+}

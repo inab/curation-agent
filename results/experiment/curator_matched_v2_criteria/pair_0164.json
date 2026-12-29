@@ -1,0 +1,64 @@
+{
+  "pair_id": "clinod/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe clinod, the command-line version of NoD (Nucleolar localization sequence Detector), which predicts nucleolar localization signals in protein sequences; the Bioconda recipe confirms this is the same tool distributed via multiple channels (bioconda, Galaxy toolshed, depot).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/clinod/README.html",
+      "finding": "Bioconda recipe page states clinod is the command line NoD for predicting nucleolar localization sequences, packaged as a Java program with shell wrapper.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's description 'Command lines NoD (clinod), for predicting nucleolar localization sequences' matches the Bioconda recipe for the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/labels",
+      "finding": "B's description 'Find nucleolar localization signals (NoLSs) in protein sequences' and label 'Nucleolar localization sequence Detector (NoD)' identify the same underlying NoD tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B names",
+      "finding": "Both records use the name 'clinod' for the same NoD software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks repository or homepage links, but the description and label match NoD, which record A unambiguously identifies."
+  ],
+  "criterion": 2,
+  "seconds": 13.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/clinod/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/clinod/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/clinod/README.html",
+      "final": "https://bioconda.github.io/recipes/clinod/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5422,
+    "output_tokens": 671
+  }
+}

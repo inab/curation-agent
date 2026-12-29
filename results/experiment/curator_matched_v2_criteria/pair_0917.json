@@ -1,0 +1,82 @@
+{
+  "pair_id": "slimfastq/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same slimfastq tool: a C++ command-line lossless fastq compressor by Josef Ezra. Record B's web link (sf.net/p/slimfastq/) resolves to the same SourceForge project that record A points to, and the GitHub README and SourceForge project page have identical descriptions and the same author.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sf.net/p/slimfastq/",
+      "finding": "B's web link is the same SourceForge project (sf.net is SourceForge shorthand) that record A lists as its repository, and both present the same feature list for a fastq compression CLI in C++.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Infinidat/slimfastq",
+      "finding": "GitHub repository README describes 'slimfastq would efficiently compresses/decompresses fastq files' with the same features (high compression ratio, low CPU/memory, truly lossless) as the SourceForge record.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://slimfastq.sourceforge.io/",
+      "finding": "SourceForge project is maintained by 'jezra' (Josef Ezra), the same author listed in record B (Josef Ezra, jezra@apple.com).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B author Josef Ezra matches the SourceForge project owner 'jezra' and the GitHub contributor 'jjezra (Josef Ezra)'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Infinidat/slimfastq",
+      "loaded": true,
+      "final": "https://github.com/Infinidat/slimfastq",
+      "status": 200
+    },
+    {
+      "requested": "https://slimfastq.sourceforge.io/",
+      "loaded": true,
+      "final": "https://slimfastq.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://slimfastq.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/slimfastq/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Infinidat/slimfastq",
+      "final": "https://github.com/Infinidat/slimfastq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://slimfastq.sourceforge.io/",
+      "final": "https://slimfastq.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12570,
+    "output_tokens": 603
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pair_id": "trimal/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge record A is for the trimAl alignment-trimming tool, and its own project page directs users to the external web site https://github.com/inab/trimal/, which is exactly the repository linked in record B. The same tool (automated removal of poorly aligned regions from MSAs) and shared authors (scapella / Capella-Gutierrez, ndiaz / Nicolás Díaz) confirm these are the same software project hosted/distributed in multiple places.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/trimal",
+      "finding": "SourceForge trimAl project's 'Web Site (external site)' links to https://github.com/inab/trimal/, the same repository linked in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/trimal",
+      "finding": "SourceForge project is maintained by 'ndiaz' and 'scapella', matching record B's authors Salvador Capella-Gutierrez and Nicolás Díaz Roussel.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/inab/trimal",
+      "finding": "GitHub repo describes trimAl as 'A tool for automated alignment trimming in large-scale phylogenetic analyses', matching the description in both records A and B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/inab/trimal",
+      "loaded": true,
+      "final": "https://github.com/inab/trimal",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/trimal",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/trimal",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/trimal",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/trimal/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/inab/trimal",
+      "final": "https://github.com/inab/trimal",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/trimal",
+      "final": "https://sourceforge.net/projects/trimal",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11867,
+    "output_tokens": 524
+  }
+}

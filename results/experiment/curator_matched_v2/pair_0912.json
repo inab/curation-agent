@@ -1,0 +1,77 @@
+{
+  "pair_id": "sip/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies SIP, a Hi-C \"Significant Interaction Peak\" caller by Axel Poulet and M. Jordan Rowley, while record B (confirmed by its GitHub repository and README) is a machine-learning predictor of S-adenosyl methionine-interacting proteins by Wajid Arshad Abbasi et al. — entirely different functionality, authors, and repositories that merely share the \"SIP\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's SIP is a Significant Interaction Peak caller for Hi-C data depending on cooler and cooltools, authored by Axel Poulet and M. Jordan Rowley.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and authors",
+      "finding": "B's SIP is a computational predictor of SAM-interacting proteins, authored by Wajid Arshad Abbasi and colleagues.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wajidarshad/SIP/blob/main/README.md",
+      "finding": "B's repository README confirms it predicts S-Adenosyl methionine (SAM) interacting proteins from primary structures, matching record B's description exactly and sharing nothing with A's Hi-C loop caller.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "https://github.com/PouletAxel/SIP/releases",
+      "finding": "A's repository is PouletAxel/SIP, distinct from B's repository wajidarshad/SIP.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's GitHub releases page was not retrieved, but its distinctive description and author list (Poulet/Rowley, Hi-C peak calling) suffice to distinguish it from B's SAM-interaction predictor."
+  ],
+  "seconds": 64.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/wajidarshad/SIP",
+      "loaded": true,
+      "final": "https://github.com/wajidarshad/SIP",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/wajidarshad/SIP/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/wajidarshad/SIP/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/wajidarshad/SIP",
+      "final": "https://github.com/wajidarshad/SIP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/wajidarshad/SIP/blob/main/README.md",
+      "final": "https://github.com/wajidarshad/SIP/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6419,
+    "output_tokens": 693
+  }
+}

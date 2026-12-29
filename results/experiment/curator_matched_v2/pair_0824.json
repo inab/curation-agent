@@ -1,0 +1,114 @@
+{
+  "pair_id": "ribopicker/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the SourceForge riboPicker project, a tool to identify and remove rRNA(-like) sequences from metagenomic/metatranscriptomic data, confirmed by the SourceForge project page. Record B describes a Galaxy-toolshed \"ribopicker\" (v1.0.0) whose description matches this exact function, so B is a Galaxy wrapper/distribution of the same riboPicker software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "riboPicker, a bioinformatics tool to identify and remove rRNA sequences from metagenomic/metatranscriptomic datasets.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description/labels",
+      "finding": "ribopicker, 'Easy identification and removal of rRNA-like sequences', distributed via Galaxy metadata/toolshed; function matches A's described function.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/ribopicker",
+      "finding": "SourceForge project riboPicker: 'A bioinformatics tool to identify and remove rRNA sequences from metagenomic and metatranscriptomic datasets', maintained by rschmieder, GPL v2, registered 2011; confirms A's identity and distinctive function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The ribopicker.sf.net website (A's Web field) is unreachable, so no explicit upstream-to-Galaxy cross-link could be confirmed.",
+    "Record B lacks a homepage or repository that would explicitly tie the Galaxy toolshed wrapper to the SourceForge project; the link is inferred from matching name and near-identical functional description."
+  ],
+  "seconds": 19.5,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://ribopicker.sf.net/",
+      "loaded": true,
+      "final": "https://ribopicker.sourceforge.net/",
+      "status": 403
+    },
+    {
+      "requested": "http://ribopicker.sf.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ribopicker",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ribopicker",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ribopicker",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/ribopicker/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ribopicker/ribopicker.sf.net",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/ribopicker/ribopicker.sf.net",
+      "status": 403
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ribopicker/ribopicker.sf.net",
+      "method": "plain_http",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/ribopicker/ribopicker.sf.net",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://ribopicker.sf.net/",
+      "final": "https://ribopicker.sourceforge.net/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/ribopicker",
+      "final": "https://sourceforge.net/projects/ribopicker",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/ribopicker/ribopicker.sf.net",
+      "final": "https://sourceforge.net/projects/ribopicker/ribopicker.sf.net",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "plain_http_error:HTTPStatusError",
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10121,
+    "output_tokens": 906
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "pair_id": "saige/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the SAIGE R package for generalized mixed model association tests, and the connection is directly documented: the README of A's repository (weizhouUMICH/SAIGE) announces that the newly released SAIGE version moved to the new repo https://github.com/saigegit/SAIGE, which is exactly the repository B (r-saige) points to, describing \"Development for SAIGE and SAIGE-GENE(+)\". B is the bioconda distribution of the continued SAIGE development.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/weizhouUMICH/SAIGE (README)",
+      "finding": "README of A's repository states a new version 1.0.0 was released and that the program has a new GitHub page at https://github.com/saigegit/SAIGE, maintained by multiple SAIGE developers there.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/saigegit/SAIGE",
+      "finding": "The saigegit/SAIGE repository (B's repository) describes 'Development for SAIGE and SAIGE-GENE(+)', the same software and functionality (single-variant and set-based association tests, generalized mixed models) as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes SAIGE/SAIGE-GENE with SPA saddlepoint approximation, matching the same software content as the saigegit repository (binary/quantitative traits, SKAT/SKAT-O/Burden tests).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/weizhouUMICH/SAIGE (contributors)",
+      "finding": "The weizhouUMICH/SAIGE repo was authored by Wei Zhou; B's author list includes Wei Zhou (weizhouUMICH), linking the same development team.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B's repository URL https://github.com/saigegit/SAIGE is precisely the new program page announced in A's repository README.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A points to the older, apparently archived upstream repository (weizhouUMICH/SAIGE, LGPL-3.0), while B points to the current saigegit/SAIGE repository relicensed under GPL-3.0; this is a documented upstream migration of the same software rather than a different entity."
+  ],
+  "seconds": 19.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/weizhouUMICH/SAIGE",
+      "loaded": true,
+      "final": "https://github.com/weizhouUMICH/SAIGE",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/saigegit/SAIGE",
+      "loaded": true,
+      "final": "https://github.com/saigegit/SAIGE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/weizhouUMICH/SAIGE",
+      "final": "https://github.com/weizhouUMICH/SAIGE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/saigegit/SAIGE",
+      "final": "https://github.com/saigegit/SAIGE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16876,
+    "output_tokens": 1005
+  }
+}

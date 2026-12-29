@@ -1,0 +1,111 @@
+{
+  "pair_id": "pepdistiller/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PepDistiller, a tool for validating peptide identifications from MASCOT search results, and record A's SourceForge project explicitly links to the bprc.ac.cn/pepdistiller download site that record B lists as its web/documentation URL, directly connecting the two records to the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description; Record B description",
+      "finding": "Both records describe PepDistiller, a quality-control/validation tool for MASCOT peptide identification results, with identical functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pepdistiller",
+      "finding": "The SourceForge project (record A's repository) describes PepDistiller, 'A software to validate the peptide identifications of Mascot results', and links to http://www.bprc.ac.cn/pepdistiller as its download site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/documentation fields",
+      "finding": "Record B lists http://www.bprc.ac.cn/PepDistiller/ as its web and documentation URL, matching the bprc.ac.cn PepDistiller download site referenced by record A's SourceForge project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors (Fuchu He, Ning Li, Yunping Zhu)",
+      "finding": "Record B lists specific authors from the Beijing Proteome Research Center; no contradicting author or affiliation evidence was found.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bprc.ac.cn PepDistiller page (record B's web link) is inaccessible, so the direct connection could not be confirmed from that page itself.",
+    "No publication record or author list was retrievable from the SourceForge pages to cross-check the authors named in record B."
+  ],
+  "seconds": 18.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/pepdistiller",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/pepdistiller",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pepdistiller",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pepdistiller/",
+      "status": 200
+    },
+    {
+      "requested": "https://pepdistiller.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pepdistiller.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pepdistiller.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pepdistiller/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bprc.ac.cn/PepDistiller/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.bprc.ac.cn/PepDistiller/"
+    },
+    {
+      "requested": "http://www.bprc.ac.cn/PepDistiller/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/pepdistiller",
+      "final": "https://sourceforge.net/projects/pepdistiller",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://pepdistiller.sourceforge.io/",
+      "final": "https://pepdistiller.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.bprc.ac.cn/PepDistiller/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.bprc.ac.cn/PepDistiller/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15744,
+    "output_tokens": 809
+  }
+}

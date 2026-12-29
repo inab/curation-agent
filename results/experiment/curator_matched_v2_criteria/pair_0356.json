@@ -1,0 +1,76 @@
+{
+  "pair_id": "genex/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's GeneX is an open-source gene expression database system (SourceForge project, last updated 2013), while record B's GenEx is a commercial Windows qPCR data analysis software from MultiD Analyses AB sold via gene-quantification.de. They share only the name \"genex\" but have different purposes, technologies, authors, and distribution channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/genex",
+      "finding": "GeneX is an open-source gene expression database system written in C, Java and Perl, registered on SourceForge in 2000 under LGPL, last updated 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.gene-quantification.de/genex.html",
+      "finding": "GenEx is a commercial qPCR data processing/analysis software for Windows developed by MultiD Analyses AB, sold through bioMCC, with versions 6/7.0 and Standard/Professional/Enterprise packages.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description vs B description",
+      "finding": "A describes a gene expression database system for storing/analyzing/communicating data; B describes qPCR data processing and analysis software.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 15.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/genex",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/genex",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/genex",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/genex/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.gene-quantification.de/genex.html",
+      "loaded": true,
+      "final": "https://www.gene-quantification.de/genex.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/genex",
+      "final": "https://sourceforge.net/projects/genex",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.gene-quantification.de/genex.html",
+      "final": "https://www.gene-quantification.de/genex.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12646,
+    "output_tokens": 520
+  }
+}

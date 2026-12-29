@@ -1,0 +1,92 @@
+{
+  "pair_id": "soapdenovo2/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bioconda recipe soapdenovo2, v2.40) and record B (bio.tools/GitHub aggregation) both point to the same project hosted at github.com/aquaskyline/SOAPdenovo2: the bioconda soapdenovo2 recipe lists aquaskyline/SOAPdenovo2 as its homepage, and B's repository, README and soapdenovo2-prepare recipe likewise point to that same repository. The soapdenovo2-prepare recipe is a companion module of the same codebase, not a separate project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "finding": "The bioconda soapdenovo2 recipe (record A's source) lists aquaskyline/SOAPdenovo2 as homepage and links to bio.tools:soapdenovo2 (doi 10.1093/bioinformatics/btv033), matching record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapdenovo2-prepare/README.html",
+      "finding": "The soapdenovo2-prepare recipe in record B is described as the data-prepare module of SOAPdenovo2 with homepage aquaskyline/SOAPdenovo2, i.e. the same project's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aquaskyline/SOAPdenovo2/blob/master/README.md",
+      "finding": "The GitHub README describes SOAPdenovo as the short-read de novo assembler matching both records' descriptions of SOAPdenovo2.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description ('SOAPdenovo is a novel short-read assembly method...') matches the GitHub README's introduction for the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage link http://soap.genomics.org.cn/soapdenovo.html was the original SOAPdenovo site; it was not accessed here, but the bioconda recipe metadata confirms the GitHub repository as the current home."
+  ],
+  "criterion": 2,
+  "seconds": 28.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/soapdenovo2-prepare/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/soapdenovo2-prepare/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/aquaskyline/SOAPdenovo2/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/aquaskyline/SOAPdenovo2/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "final": "https://bioconda.github.io/recipes/soapdenovo2/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/soapdenovo2-prepare/README.html",
+      "final": "https://bioconda.github.io/recipes/soapdenovo2-prepare/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/aquaskyline/SOAPdenovo2/blob/master/README.md",
+      "final": "https://github.com/aquaskyline/SOAPdenovo2/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 14326,
+    "output_tokens": 1381
+  }
+}

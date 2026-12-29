@@ -1,0 +1,78 @@
+{
+  "pair_id": "spike/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A describes SPIKE, a curated human pathway interaction database hosted at Tel Aviv University, while B describes SpikeScape, a SARS-CoV-2 spike glycoprotein structural analysis tool; their functions, authors, and websites are entirely distinct, and the shared repository name \"spike\" (github.com/stepdasha/spike) is merely a short name coinciding with A's name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A is a database of highly curated human pathway interactions (DNA damage response, cell cycle, apoptosis) at cs.tau.ac.il/~spike with SPIKE Support as author.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web, and repository fields",
+      "finding": "B (SpikeScape) is a tool for analyzing structural diversity of SARS-CoV-2 spike glycoproteins, hosted on a streamlit app with github.com/stepdasha/spike repository and authors Simmerling/Stepanenko.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/stepdasha/spike (README)",
+      "finding": "The B repository's README confirms it 'calculates the distribution of the requested distance between any two atoms across all SARS-CoV-2 spike structures available in the Protein Data Bank' — unrelated to pathway interaction databases.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "SPIKE website (http://www.cs.tau.ac.il/~spike/) was inaccessible, so its content could not be directly confirmed; the decision rests on the record metadata and the confirmed B repository content."
+  ],
+  "seconds": 13.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.cs.tau.ac.il/~spike/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.cs.tau.ac.il/~spike/"
+    },
+    {
+      "requested": "http://www.cs.tau.ac.il/~spike/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/stepdasha/spike",
+      "loaded": true,
+      "final": "https://github.com/stepdasha/spike",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.cs.tau.ac.il/~spike/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.cs.tau.ac.il/~spike/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/stepdasha/spike",
+      "final": "https://github.com/stepdasha/spike",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5628,
+    "output_tokens": 727
+  }
+}

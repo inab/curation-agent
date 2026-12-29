@@ -1,0 +1,52 @@
+{
+  "pair_id": "mapper/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Python pipeline for topological gene co-expression network analysis (Mapper algorithm) from Alice Patania, while record B is a Galaxy tool that maps sequencing reads against a Bowtie index — entirely different purposes, authors, and domains despite the shared name \"mapper\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "finding": "Record A's repository is code to reproduce results of the paper 'Topological gene-expression networks recapitulate brain anatomy and function', using the Mapper topological data analysis algorithm on Allen Human Brain Atlas gene-expression data (Python scripts by Alice Patania et al.).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "Record B is described as 'Mapping using a bowtie index' with label 'Mapping to reference', i.e. a short-read alignment tool for reference mapping in Galaxy.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B has no repository, author or publication links available, but its description unambiguously identifies a Bowtie-based read mapping tool."
+  ],
+  "criterion": 1,
+  "seconds": 9.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "loaded": true,
+      "final": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "final": "https://github.com/alpatania/AHBA_microarray_Mapper/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6183,
+    "output_tokens": 428
+  }
+}

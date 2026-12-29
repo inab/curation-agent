@@ -161,4 +161,5 @@ Section 6 is descriptive and has no pass/fail criterion.
 | Date | Change | Reason |
 |---|---|---|
 | 2026-12-22 | First draft | |
-| 2026-12-29 | Section 0 added: new main run, no pass/fail, updated labels, tests dropped and added | Decisions by the study lead before scoring |
+| 2026-12-29 | Section 0 added: new main run, no pass/fail, updated labels, tests dropped and added | Decisions by the study lead before scoring (commit 5168f3a) |
+| 2026-12-29, **after scoring** | Exploratory additions: agent confidence on `Unclear` and unresolved pairs; results without the 9 pairs in `manual_adjudications.json`. Error rates by criterion removed (the criterion fixes the verdict). Wording, labels and figure layout | The rewrite rule in the prompt follows wording written on 2026-12-23 while reviewing those pairs. No planned measure changed |

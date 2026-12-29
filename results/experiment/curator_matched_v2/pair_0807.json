@@ -1,0 +1,158 @@
+{
+  "pair_id": "readseq/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "A identifies Don Gilbert's original ReadSeq on SourceForge (public domain, maintained by dongilbert, last updated 2014), while B identifies the Ribosomal Database Project's ReadSeq (rdpstaff/ReadSeq, \"rdp-readseq\" on Bioconda), a separately developed GPL-3.0-licensed library written under the edu/msu/cme/rdp/readseq namespace by MSU RDP staff (Qiong Wang, Santosh Kumar G, Jordan Fish). The two records share a name and general domain (Java sequence format reading/conversion) but have different codebases, authors, licenses, and project identities, with no documented connection between the RDP repo and the SourceForge project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://readseq.sourceforge.io/",
+      "finding": "A's project is 'ReadSeq bioinformatics data conversion', brought to you by dongilbert, license Public Domain, last update 2014-08-05, describing conversion of biosequence data between formats.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rdpstaff/ReadSeq",
+      "finding": "B's primary repository is described as 'Sequence reading library developed by the Ribosomal Database Project', GPL-3.0, Java, with RDP-specific utilities (random-sample, reverse-comp, rm-dupseq, select-seqs, split, to-fasta, to-fastq).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rdpstaff/ReadSeq/commit/dd429e380e3f6c7c5e49dcc7e9e7f2e292d6e7b8",
+      "finding": "The initial import by Jordan Fish introduced the RDP codebase with package namespace edu/msu/cme/rdp/readseq (MSU RDP code), not Don Gilbert's codebase; contributors are Qiong Wang and Santosh Kumar G.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/readseq/files/",
+      "finding": "A's distribution is readseq.jar (2004-06-08) hosted under dongilbert's SourceForge project, distinct from B's rdpstaff/ReadSeq GitHub repository and Bioconda packaging.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B lists Don Gilbert, Indiana University, EMBL-EBI and RDP staff together with the retired EBI readseq web service (www.ebi.ac.uk/Tools/sfc/readseq/), indicating B's aggregated record conflates the EBI service wrapping Don Gilbert's ReadSeq with the RDP fork.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B descriptions",
+      "finding": "Both records describe Java-based sequence format conversion/reading, so the records share a name and broad function, but no source in either record links the RDP project to the SourceForge readseq.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The exact historical relationship (e.g., whether RDP staff drew on Don Gilbert's ReadSeq code or merely the concept) is not documented in the sources retrieved; B's metadata explicitly lists Don Gilbert and the EBI/Indiana references alongside the RDP repo, reflecting an aggregation that conflates related entities.",
+    "The EBI readseq tool page (www.ebi.ac.uk/Tools/sfc/readseq/) is retired and redirects to the Job Dispatcher homepage, so it could not be inspected."
+  ],
+  "seconds": 181.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/rdpstaff/ReadSeq",
+      "loaded": true,
+      "final": "https://github.com/rdpstaff/ReadSeq",
+      "status": 200
+    },
+    {
+      "requested": "https://readseq.sourceforge.io/",
+      "loaded": true,
+      "final": "https://readseq.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://readseq.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/readseq/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "loaded": true,
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/readseq/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/readseq/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/readseq/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/readseq/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rdpstaff/ReadSeq/commit/dd429e380e3f6c7c5e49dcc7e9e7f2e292d6e7b8",
+      "loaded": true,
+      "final": "https://github.com/rdpstaff/ReadSeq/commit/dd429e380e3f6c7c5e49dcc7e9e7f2e292d6e7b8",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rdpstaff/ReadSeq",
+      "final": "https://github.com/rdpstaff/ReadSeq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://readseq.sourceforge.io/",
+      "final": "https://readseq.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.ebi.ac.uk/Tools/sfc/readseq/",
+      "final": "https://www.ebi.ac.uk/jdispatcher/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "final": "https://bioconda.github.io/recipes/rdp-readseq/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/readseq/files/",
+      "final": "https://sourceforge.net/projects/readseq/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rdpstaff/ReadSeq/commit/dd429e380e3f6c7c5e49dcc7e9e7f2e292d6e7b8",
+      "final": "https://github.com/rdpstaff/ReadSeq/commit/dd429e380e3f6c7c5e49dcc7e9e7f2e292d6e7b8",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 6,
+    "input_tokens": 68474,
+    "output_tokens": 7632
+  }
+}

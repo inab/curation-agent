@@ -1,0 +1,77 @@
+{
+  "pair_id": "msstats/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records name \"msstats\" and describe the same statistical software for relative protein quantification in mass spectrometry proteomics: record A points to msstats.org, which documents the MSstats R package, and record B's description (\"statistical relative protein significance analysis in DDA, SRM and DIA\") plus its version 4.0.0+galaxy1 indicate the Galaxy Tool Shed wrapper of that same MSstats R package (version 4.0.0).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://msstats.org/",
+      "finding": "The website linked in record A identifies MSstats as an R package for statistical relative quantification of proteins and peptides in mass spectrometry proteomics, maintained by the Vitek Lab.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Vitek-Lab/MSstats/",
+      "finding": "The GitHub README (linked from msstats.org) confirms MSstats is the core package for DDA, SRM, and DIA label-free/label-based experiments, matching both records' descriptions of statistical relative protein significance analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "B's version 4.0.0+galaxy1 follows the Galaxy convention for a wrapper of upstream tool version 4.0.0; MSstats released version 4.x line on Bioconductor, and A's documentation link (msstats-2) also targets the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name field",
+      "finding": "Both records share the exact name 'msstats' with matching functionality descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no website, documentation link, or author information, so the connection relies on name, description, and the Galaxy version convention rather than a direct cross-reference to msstats.org or the Vitek-Lab repository."
+  ],
+  "seconds": 34.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.msstats.org/",
+      "loaded": true,
+      "final": "https://msstats.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Vitek-Lab/MSstats/",
+      "loaded": true,
+      "final": "https://github.com/Vitek-Lab/MSstats/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.msstats.org/",
+      "final": "https://msstats.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Vitek-Lab/MSstats/",
+      "final": "https://github.com/Vitek-Lab/MSstats/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 16806,
+    "output_tokens": 1387
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "pair_id": "cap3/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records refer to CAP3, the DNA sequence assembly program by Xiaoqiu Huang: record A is the Bioconda package of that tool (homepage seq.cs.iastate.edu, author Xiaoqiu Huang), and record B is the Galaxy Tool Shed wrapper with the same name \"cap3\" and the same purpose (\"Sequence Assembly tool\"), a typical packaging/distribution relationship.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda cap3)",
+      "finding": "DNA sequence assembly program with homepage http://seq.cs.iastate.edu/ and author Xiaoqiu Huang, matching the classic CAP3 assembler.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/cap3/README.html",
+      "finding": "Bioconda recipe 'cap3' packages the DNA sequence assembly program, homepage http://seq.cs.iastate.edu/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (Galaxy toolshed cap3)",
+      "finding": "Galaxy wrapper named 'cap3' described as a 'Sequence Assembly tool', i.e. a distribution of the same underlying assembler.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Galaxy record B contains no homepage, repository or author link, so the identity rests on the matching name, purpose and toolshed context; no direct cross-reference between the records was available."
+  ],
+  "criterion": 2,
+  "seconds": 19.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/cap3/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/cap3/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/cap3/README.html",
+      "final": "https://bioconda.github.io/recipes/cap3/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5136,
+    "output_tokens": 945
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pair_id": "chromvar/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools chromVAR) points to the GreenleafLab/chromVAR GitHub repository, which is the R package chromVAR whose recommended installation is via Bioconductor (\"BiocManager::install(\\\"chromVAR\\\")\"), i.e. exactly the Bioconductor package chromVAR distributed in record B. Both describe the same tool by the same authors (Schep, Buenrostro, Greenleaf) with matching descriptions and the same publication (Schep et al. 2017, Nat Methods).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/GreenleafLab/chromVAR",
+      "finding": "The GitHub repo chromVAR is an R package whose README states the recommended installation method is BiocManager::install(\"chromVAR\"), directly linking to the Bioconductor distribution.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.21/bioc/html/chromVAR.html",
+      "finding": "The Bioconductor chromVAR package cites Schep AN et al. 2017 \"chromVAR: inferring transcription-factor-associated accessibility from single-cell epigenomic data\", matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Web = https://github.com/GreenleafLab/chromVAR; B.Repository = https://git.bioconductor.org/packages/chromVAR",
+      "finding": "Both records point to the chromVAR tool from the Greenleaf lab (A to the GitHub repo, B to the Bioconductor package of the same name).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.21/bioc/html/chromVAR.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.21/bioc/html/chromVAR.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/GreenleafLab/chromVAR",
+      "loaded": true,
+      "final": "https://github.com/GreenleafLab/chromVAR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.21/bioc/html/chromVAR.html",
+      "final": "https://bioconductor.org/packages/3.21/bioc/html/chromVAR.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/GreenleafLab/chromVAR",
+      "final": "https://github.com/GreenleafLab/chromVAR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13452,
+    "output_tokens": 669
+  }
+}

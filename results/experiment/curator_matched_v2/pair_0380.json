@@ -1,0 +1,75 @@
+{
+  "pair_id": "grand/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies \"grand\", a Python module for grand canonical Monte Carlo water sampling in OpenMM (github.com/essex-lab/grand), while record B identifies the GRAND gene regulatory network database (github.com/QuackenbushLab/grand). Despite sharing the name \"grand\", these are entirely separate software projects with different repositories, authors, websites, and functionality.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/essex-lab/grand",
+      "finding": "Repository confirms 'grand' is a Python module for GCMC insertions/deletions of water molecules in OpenMM, MIT licensed, maintained by Essex Lab contributors (Samways, Melling, Poole), documentation at grand.readthedocs.io.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/QuackenbushLab/grand",
+      "finding": "Repository confirms GRAND is 'Integrated gene regulatory network database of cell lines, normal tissues, cancer tissues, and small molecules', hosted at grand.networkmedicine.org, maintained by Quackenbush Lab contributors (marouenbg).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web fields",
+      "finding": "A's description (GCMC water sampling in OpenMM) and repository (essex-lab/grand) match the Essex Lab project, unrelated to gene regulatory networks.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository fields",
+      "finding": "B's description (GRAND database of gene regulatory networks), repository (QuackenbushLab/grand), authors (Quackenbush, marouenbg), and website (grand.networkmedicine.org) all describe the network-medicine project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/essex-lab/grand",
+      "loaded": true,
+      "final": "https://github.com/essex-lab/grand",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/QuackenbushLab/grand",
+      "loaded": true,
+      "final": "https://github.com/QuackenbushLab/grand",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/essex-lab/grand",
+      "final": "https://github.com/essex-lab/grand",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/QuackenbushLab/grand",
+      "final": "https://github.com/QuackenbushLab/grand",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10166,
+    "output_tokens": 608
+  }
+}

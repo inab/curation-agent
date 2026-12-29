@@ -1,0 +1,75 @@
+{
+  "pair_id": "pore/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies poRe, an R package for MinION nanopore sequencing data by Mick Watson (mw55309) hosted on SourceForge, while record B identifies porE, a Fortran/Python porosity-analysis code by Kai Trepte and Sebastian Schwalbe on GitHub—entirely different domains, authors, languages, and repositories despite the similar names.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "finding": "poRe is an R package for visualisation of nanopore sequencing data, maintained by mw55309 (Mick Watson), i.e., record A's software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kaitrepte/porE",
+      "finding": "porE (PORosity Evaluation tool) is a Fortran/Python code for deterministic porosity analysis of metal-organic frameworks by Kai Trepte and Sebastian Schwalbe, with release 1.0.3—matching record B exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kaitrepte/porE",
+      "finding": "porE's functionality (HEA/OSA/GPA/PSD porosity, JCC 2021 publication, pip-installable Python/Fortran package) has no overlap with poRe's nanopore sequencing data analysis, and the author sets are disjoint (Trepte/Schwalbe vs Watson).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/kaitrepte/porE",
+      "loaded": true,
+      "final": "https://github.com/kaitrepte/porE",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "loaded": true,
+      "final": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/rpore/wiki/Home/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/kaitrepte/porE",
+      "final": "https://github.com/kaitrepte/porE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "final": "http://sourceforge.net/p/rpore/wiki/Home/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7775,
+    "output_tokens": 529
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "pair_id": "multicrispr/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's bio.tools entry links to the GitLab repo gitlab.gwdg.de/loosolab/software/multicrispr, and the README of the Bioconductor multicrispr codebase (record B, via github.com/bhagwataditya/multicrispr) instructs installing from exactly that GitLab URL, showing they are the same tool. The bio.tools description also matches the Bioconductor package's publication title (\"gRNA design for prime editing and parallel targeting of thousands of targets\", LSA 2020).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/bhagwataditya/multicrispr (README)",
+      "finding": "The multicrispr README says 'remotes::install_git('https://gitlab.gwdg.de/loosolab/software/multicrispr.git')', i.e. the Bioconductor/GitHub codebase installs from the exact GitLab repo linked in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/multicrispr.html",
+      "finding": "The Bioconductor multicrispr package's citation is 'Bhagwat A, ... Looso M (2020). multicrispr: gRNA design for prime editing and parallel targeting of thousands of targets', matching record A's bio.tools description 'GRNA design for prime editing and parallel targeting of thousands of targets'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/multicrispr.html",
+      "finding": "Author list includes Mario Looso, who is the author listed in record A and whose lab (loosolab) hosts the GitLab repository pointed to by record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gitlab.gwdg.de/loosolab/software/multicrispr",
+      "finding": "The GitLab project 'multicrispr' in the loosolab group exists, was created in July 2019, consistent with the timeline of the Bioconductor package (in Bioconductor since BioC 3.12, 2020).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitLab repository's README file content could not be displayed directly (GitLab page rendering errors), so the equivalence rests on the Bioconductor/GitHub README's install instructions and the matching publication."
+  ],
+  "criterion": 2,
+  "seconds": 34.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://gitlab.gwdg.de/loosolab/software/multicrispr",
+      "loaded": true,
+      "final": "https://gitlab.gwdg.de/loosolab/software/multicrispr",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/multicrispr.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/multicrispr.html",
+      "status": 200
+    },
+    {
+      "requested": "https://gitlab.gwdg.de/loosolab/software/multicrispr/-/blob/master/README.md",
+      "loaded": true,
+      "final": "https://gitlab.gwdg.de/loosolab/software/multicrispr/-/blob/master/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bhagwataditya/multicrispr/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/bhagwataditya/multicrispr/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/bhagwataditya/multicrispr/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/bhagwataditya/multicrispr",
+      "loaded": true,
+      "final": "https://github.com/bhagwataditya/multicrispr",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gitlab.gwdg.de/loosolab/software/multicrispr",
+      "final": "https://gitlab.gwdg.de/loosolab/software/multicrispr",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/multicrispr.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/multicrispr.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gitlab.gwdg.de/loosolab/software/multicrispr/-/blob/master/README.md",
+      "final": "https://gitlab.gwdg.de/loosolab/software/multicrispr/-/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bhagwataditya/multicrispr/blob/main/README.md",
+      "final": "https://github.com/bhagwataditya/multicrispr/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/bhagwataditya/multicrispr",
+      "final": "https://github.com/bhagwataditya/multicrispr",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 38720,
+    "output_tokens": 1686
+  }
+}

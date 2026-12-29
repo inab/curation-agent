@@ -1,0 +1,161 @@
+{
+  "pair_id": "cudasim/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe the same Python package \"cuda-sim\" for CUDA-accelerated simulation of (bio)chemical dynamical systems: the SourceForge project is categorised under Bio-Informatics with a matching purpose, and its SVN tags include version v0-09, consistent with the bio.tools record's version 0.08 — the theosysbio homepage confirming the link is dead.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is a Python package for simulation of deterministic and stochastic dynamical systems using CUDA, hosted on SourceForge in the Bio-Informatics category.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a Python package for CUDA GPU accelerated biochemical network simulation (version 0.08), with the same name 'cuda-sim'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/p/cuda-sim/code/",
+      "finding": "The SourceForge SVN repository contains a tagged version v0-09 and examples such as a repressilator model, consistent with the version lineage and biochemical network scope of B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim",
+      "finding": "B's homepage link is dead, so no direct cross-reference between theosysbio and the SourceForge project could be retrieved.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The bio.tools web and documentation URLs (theosysbio.bio.ic.ac.uk) are unreachable, so no explicit statement linking the SourceForge project to the Imperial College page was found.",
+    "The SourceForge maintainer username 'finalstate' could not be connected to the bio.tools record, whose author is listed as unknown."
+  ],
+  "criterion": 2,
+  "seconds": 29.4,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/cuda-sim",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/cuda-sim",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/cuda-sim",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cuda-sim/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim"
+    },
+    {
+      "requested": "http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://cuda-sim.sourceforge.net/",
+      "loaded": true,
+      "final": "chrome-error://chromewebdata/",
+      "status": 200
+    },
+    {
+      "requested": "http://cuda-sim.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://cuda-sim.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://cuda-sim.sourceforge.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim/Documentation/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim/Documentation/"
+    },
+    {
+      "requested": "http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim/Documentation/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/p/cuda-sim/code/",
+      "loaded": true,
+      "final": "https://sourceforge.net/p/cuda-sim/code/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/cuda-sim/code/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/cuda-sim/code/HEAD/tree/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/cuda-sim",
+      "final": "https://sourceforge.net/projects/cuda-sim",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://cuda-sim.sourceforge.net/",
+      "final": "chrome-error://chromewebdata/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": true,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim/Documentation/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.theosysbio.bio.ic.ac.uk/resources/cuda-sim/Documentation/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/p/cuda-sim/code/",
+      "final": "https://sourceforge.net/p/cuda-sim/code/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 16360,
+    "output_tokens": 1218
+  }
+}

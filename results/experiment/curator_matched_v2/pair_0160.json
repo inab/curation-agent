@@ -1,0 +1,81 @@
+{
+  "pair_id": "clam/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the SourceForge \"Closed-Loop Attention Model\" (CLAM), a C++ cortical network/attention simulation by marcdekamps (BSD license), while record B identifies a Java tool for detecting co-regulated gene modules from multi-omics data by Mingfei Han (GPL-3.0, GitHub). The two share only the name \"CLAM\" — functionality, language, license, authors, and repositories all differ.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://clam.sourceforge.io/",
+      "finding": "Record A's project is 'Closed-Loop Attention Model' by marcdekamps, a C++ simulation of a large-scale cortical network modeling attention and working memory, BSD license, last updated 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/free1234hm/CLAM",
+      "finding": "Record B's project is 'Correlation-based Local Approximation of Membership (CLAM)', a Java framework for detecting co-regulated gene modules using multi-omics data, GPL-3.0, developed by Mingfei Han at the National Center for Protein Sciences (Beijing).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A describes a cortical attention/working-memory network model; B describes a gene-module detection framework for multi-omics — entirely different software purposes.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository (sourceforge) vs Record B web/repository (github.com/free1234hm/CLAM)",
+      "finding": "The records point to different, unrelated repositories with different licenses (BSD vs GPL-3.0) and different authors (marcdekamps vs Yunping Zhu/Mingfei Han).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://clam.sourceforge.io/",
+      "loaded": true,
+      "final": "https://clam.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://clam.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/clam/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/free1234hm/CLAM",
+      "loaded": true,
+      "final": "https://github.com/free1234hm/CLAM",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://clam.sourceforge.io/",
+      "final": "https://clam.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/free1234hm/CLAM",
+      "final": "https://github.com/free1234hm/CLAM",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7333,
+    "output_tokens": 563
+  }
+}

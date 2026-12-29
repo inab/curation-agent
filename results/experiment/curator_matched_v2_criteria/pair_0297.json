@@ -1,0 +1,64 @@
+{
+  "pair_id": "expressionview/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe ExpressionView, an R/Bioconductor package by Gabor Csardi for interactive visualization of (overlapping) biclusters in gene expression data, sharing the same name, author, license and topic; the bio.tools record even points its documentation to the Bioconductor ExpressionView manual. The version difference (1.45.0 vs 1.26.0) reflects different Bioconductor releases of the same codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A vs B: authors",
+      "finding": "Both records list Gabor Csardi (csardi.gabor@gmail.com) as author",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B: description",
+      "finding": "Both describe visualization of overlapping biclusters in a gene expression matrix using an R package with interactive viewer (A mentions Flex-based viewer; B mentions interactive environment for biclusters)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B documentation field",
+      "finding": "bio.tools record points its documentation to http://bioconductor.org/packages/release/bioc/html/ExpressionView.html, the Bioconductor ExpressionView package that record A represents",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B: version and license",
+      "finding": "Versions 1.45.0 vs 1.26.0 with GPL license in both; version differences alone do not distinguish software",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools homepage link (UNIL CBG page) was not opened; package was removed from Bioconductor (removed in 3.14), so some links may be stale"
+  ],
+  "criterion": 2,
+  "seconds": 17.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/ExpressionView",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/ExpressionView",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 12009,
+    "output_tokens": 770
+  }
+}

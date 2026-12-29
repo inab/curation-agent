@@ -1,0 +1,40 @@
+{
+  "pair_id": "telescope/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a web application for tracking SGE cluster jobs, while record B is a tool for single-locus resolution of transposable element expression. They share only the name \"telescope\" but have different purposes, authors (Mangul Lab USC vs. Bendall/Iniguez), and different repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a job-tracking web application for Sun Grid Engine schedulers, hosted at github.com/Mangul-Lab-USC/telescope.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is 'Single locus resolution of Transposable ELEment expression', hosted at github.com/mlbendall/telescope with a bioconda recipe.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/authors",
+      "finding": "B's authors are Bendall and Iniguez, with repos like telescope_annotation_db and Telescope_simulations, entirely disjoint from A's SGE job-tracking scope.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 5.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 3279,
+    "output_tokens": 347
+  }
+}

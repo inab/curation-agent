@@ -1,0 +1,80 @@
+{
+  "pair_id": "plasmidfinder/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify CGE's PlasmidFinder: record A points to the official CGE web service and its Bitbucket repository, and record B is a Galaxy wrapper whose version string 2.1.6+galaxy1/2 follows the standard convention for wrapping the upstream PlasmidFinder release series, with matching name and function. This is an inferred connection based on the \"+galaxy\" versioning convention and concordant descriptions, since B provides no upstream URL to verify directly.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "finding": "The repository documents PlasmidFinder, a service identifying plasmids in bacteria, distributed via pip and Docker, with a CGE webserver at cge.food.dtu.dk/services/PlasmidFinder/ — matching record A's web link and description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "B's versions '2.1.6+galaxy1' and '2.1.6+galaxy2' use the Galaxy convention of '<upstream-version>+galaxy<N>', indicating a Galaxy wrapper around PlasmidFinder 2.1.6 — i.e., a distribution of the same upstream tool described in A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B name/description fields",
+      "finding": "Both records use the exact name 'plasmidfinder' and describe plasmid identification in bacterial sequencing data (A: 'identification and typing of Plasmid Replicons in WGS'; B: 'Plasmid identification in bacteria').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The CGE service page https://cge.cbs.dtu.dk/services/PlasmidFinder/ was not retrievable (page content unavailable).",
+    "Record B provides no documentation URL, repository, or upstream link to directly confirm which PlasmidFinder it wraps; the connection relies on the name, matching function, and Galaxy versioning convention.",
+    "No permitted search was available to independently verify that the Galaxy toolshed 'plasmidfinder' 2.1.6+galaxy wrappers target the CGE PlasmidFinder."
+  ],
+  "seconds": 22.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://cge.cbs.dtu.dk/services/PlasmidFinder/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://cge.cbs.dtu.dk/services/PlasmidFinder/"
+    },
+    {
+      "requested": "https://cge.cbs.dtu.dk/services/PlasmidFinder/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "loaded": true,
+      "final": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cge.cbs.dtu.dk/services/PlasmidFinder/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at https://cge.cbs.dtu.dk/services/PlasmidFinder/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "final": "https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6277,
+    "output_tokens": 1172
+  }
+}

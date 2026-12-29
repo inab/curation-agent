@@ -1,0 +1,77 @@
+{
+  "pair_id": "powsc/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe POWSC, an R package for power evaluation and sample size recommendation in scRNA-seq by the same authors (Kenong Su and Hao Wu, Emory). The GitHub README for suke18/POWSC (record A's web link) and the Bioconductor POWSC package page (record B's web link) cite the same 2020 Bioinformatics paper (Su K, Wu H, \"Simulation, power evaluation and sample size recommendation for single-cell RNA-seq\") and share identical authorship and functionality descriptions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "POWSC is an R package for scRNA-seq power evaluation/sample size estimation, copyrighted by Kenong Su (kenong.su@emory.edu) and Dr. Wu's lab (haowulab.org).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/suke18/POWSC",
+      "finding": "GitHub README describes POWSC: parameter estimator, data simulator, and power assessor; cites paper 'Simulation, power evaluation and sample size recommendation for single-cell RNA-seq' (DOI 10.1093/bioinformatics/btaa607) by Kenong Su; copyright attributed to Kenong Su and Hao Wu's lab.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/POWSC",
+      "finding": "Bioconductor POWSC package with the same title ('Simulation, power evaluation, and sample size recommendation for single cell RNA-seq'), authors Kenong Su [aut, cre] and Hao Wu [aut], citing Su K, Wu Z, Wu H (2020) Bioinformatics 36(19) paper — the same paper cited in the GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/POWSC (dependencies)",
+      "finding": "Both POWSC distributions depend on the same core R/Bioconductor ecosystem (MAST, SingleCellExperiment, etc.) and both record descriptions (biotools and bioconductor) match the paper's abstract on power evaluation and sampleize recommendation for scRNA-seq DE analysis.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No direct explicit statement on the Bioconductor page linking it to the suke18/POWSC GitHub repository, but the identical authorship, citation, and functionality provide strong corroboration."
+  ],
+  "seconds": 20.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/POWSC",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/POWSC.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/suke18/POWSC",
+      "loaded": true,
+      "final": "https://github.com/suke18/POWSC",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/POWSC",
+      "final": "https://bioconductor.org/packages/release/bioc/html/POWSC.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/suke18/POWSC",
+      "final": "https://github.com/suke18/POWSC",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 17218,
+    "output_tokens": 898
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pair_id": "plannotate/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe pLannotate: record A's repository (barricklab/pLannotate) is explicitly a fork of the repository in record B (mmcguffi/pLannotate), both link to the same web server (plannotate.barricklab.org), the same bioconda recipe, the same GPL-3.0 license, and share overlapping authors (Jeffrey Barrick, Matt McGuffie of the Barrick lab). The connection is directly documented via GitHub fork relationship and corroborating metadata.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/barricklab/pLannotate",
+      "finding": "barricklab/pLannotate is shown as 'forked from mmcguffi/pLannotate', i.e., record A's repository is a fork of record B's repository, tying both to the same codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Web field: http://plannotate.barricklab.org/ and Record B README",
+      "finding": "Both records reference the same pLannotate web server at plannotate.barricklab.org.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/barricklab/pLannotate README",
+      "finding": "The barricklab fork's README describes the same tool ('pLannotate is web server for automatically annotating engineered plasmids') and notes it was developed/maintained by Matt McGuffie at the Barrick lab, matching record B's authors Matt McGuffie and Jeffrey Barrick.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mmcguffi/pLannotate README",
+      "finding": "The mmcguffi repository README instructs installation via the same bioconda recipe (bioconda.github.io/recipes/plannotate) that record B lists as documentation, and both repos share DOI 10.1093/nar/gkab374, license GPL-3.0, and the plannotate.barricklab.org homepage.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B authors and license",
+      "finding": "Both records list GPL-3.0-family licensing and connect to Jeffrey Barrick / Barrick lab personnel, with Matt McGuffie appearing in both (as maintainer in B, and as the Barrick-lab developer noted in A's repository README).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The two records point to two different GitHub repositories URLs (barricklab/pLannotate vs mmcguffi/pLannotate), but the fork relationship resolves this to a single shared codebase.",
+    "Record B lists version 2.x-era releases up to v2.0.0 while record A has no version, so a specific version-to-version match was not verified."
+  ],
+  "seconds": 19.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/barricklab/pLannotate",
+      "loaded": true,
+      "final": "https://github.com/barricklab/pLannotate",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mmcguffi/pLannotate",
+      "loaded": true,
+      "final": "https://github.com/mmcguffi/pLannotate",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/barricklab/pLannotate",
+      "final": "https://github.com/barricklab/pLannotate",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mmcguffi/pLannotate",
+      "final": "https://github.com/mmcguffi/pLannotate",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15832,
+    "output_tokens": 883
+  }
+}

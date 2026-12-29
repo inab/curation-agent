@@ -1,0 +1,103 @@
+{
+  "pair_id": "ctatlncrna/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Records A and B carry the same distinctive project name (ctat-lncrna vs ctat_lncrna; hyphen/underscore is just a naming-convention difference between Bioconda and Galaxy), and B's description—filtering high-quality lncRNAs from reconstructed RNA-seq—matches the function of the NCIP ctat-lncrna lncRNA discovery/filtering tool confirmed by A's Bioconda metadata. The version difference (1.0.0 vs 1.0.1) alone would not distinguish them, and this connection is inferred from corroborating details rather than a direct cross-reference.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/repository fields",
+      "finding": "Record A identifies ctat-lncrna v1.0.1 from GitHub repo NCIP/ctat-lncrna, a tool using slncky for lncRNA analysis.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "finding": "The Bioconda recipe confirms the package name ctat-lncrna, homepage NCIP/ctat-lncrna, BSD-3-Clause license, and dependency on slncky, matching record A exactly.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/description fields",
+      "finding": "Record B names the software ctat_lncrna (underscore variant of the same name) and describes it as filtering a high-quality set of lncRNAs from reconstructed RNA-seq data, matching ctat-lncrna's documented purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B sources: galaxy_metadata, toolsshed",
+      "finding": "Record B originates from Galaxy toolshed/Galaxy metadata, which conventionally wraps existing command-line tools like the NCIP ctat-lncrna distributed via Bioconda.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub repository https://github.com/NCIP/ctat-lncrna could not be accessed to confirm its description matches record B's text.",
+    "No URL for the Galaxy toolshed entry in record B was supplied, so the toolshed wrapper could not be inspected directly to verify it references the NCIP ctat-lncrna upstream."
+  ],
+  "seconds": 28.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/NCIP/ctat-lncrna",
+      "loaded": true,
+      "final": "https://github.com/NCIP/ctat-lncrna",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/NCIP/ctat-lncrna",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/NCIP/ctat-lncrna",
+      "loaded": true,
+      "final": "https://github.com/NCIP/ctat-lncrna",
+      "status": 404
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/NCIP/ctat-lncrna",
+      "final": "https://github.com/NCIP/ctat-lncrna",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "final": "https://bioconda.github.io/recipes/ctat-lncrna/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/NCIP/ctat-lncrna",
+      "final": "https://github.com/NCIP/ctat-lncrna",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 10450,
+    "output_tokens": 1336
+  }
+}

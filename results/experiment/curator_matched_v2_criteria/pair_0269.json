@@ -1,0 +1,122 @@
+{
+  "pair_id": "effectivet3/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe \"effectivet3\" packages the EffectiveT3 Java tool (TTSS GUI jars from the Vienna EffectiveDB/at-cube group), declares the biotools identifier biotools:effectivet3, and its bioconda README page links directly to the bio.tools EffectiveT3 record that record B comes from — so both records describe the same underlying EffectiveT3 software, just distributed via different channels.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "finding": "The Bioconda recipe page for effectivet3 links to biotools:effectivet3 (https://bio.tools/effectivet3), the same bio.tools record underlying record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/effectivet3/meta.yaml",
+      "finding": "The recipe's source is the TTSS_GUI-1.0.1 jar (originally from effectors.csb.univie.ac.at) and its tests run 'effectivet3' with TTSS_ANIMAL/TTSS_PLANT/TTSS_STD models, i.e. the EffectiveT3 type-III secretion predictor; identifiers include biotools:effectivet3.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.tools/effectivet3",
+      "finding": "bio.tools 'EffectiveT3' (version 2.0.1, from AT-CUBE/Vienna) predicts putative type-III secreted proteins, matching record B's description and homepage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The effectivedb.org homepage is currently unavailable, so the direct tool page could not be inspected",
+    "Record A's description text ('NoD/clinod, nucleolar localization') appears to be an erroneous summary line in the recipe metadata, though the recipe's packaging, tests and identifiers unambiguously point to EffectiveT3"
+  ],
+  "criterion": 2,
+  "seconds": 37.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://www.effectivedb.org/method/effectivet3",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.effectivedb.org/method/effectivet3"
+    },
+    {
+      "requested": "http://www.effectivedb.org/method/effectivet3",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bio.tools/effectivet3",
+      "loaded": true,
+      "final": "https://bio.tools/effectivet3",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/effectivet3",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/effectivet3",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/effectivet3/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/effectivet3/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "final": "https://bioconda.github.io/recipes/effectivet3/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.effectivedb.org/method/effectivet3",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.effectivedb.org/method/effectivet3",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bio.tools/effectivet3",
+      "final": "https://bio.tools/effectivet3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/effectivet3",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/effectivet3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/effectivet3/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/effectivet3/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 29162,
+    "output_tokens": 1457
+  }
+}

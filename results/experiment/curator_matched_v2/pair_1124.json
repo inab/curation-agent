@@ -1,0 +1,121 @@
+{
+  "pair_id": "yara/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Yara, the SeqAn-based exact read aligner. Record A is the bio.tools entry (name yara, v0.9.6, author Enrico Siragusa, seqan.de links), and the Bioconda recipe page for record B explicitly links to bio.tools:yara and gives the identical description, tying the Bioconda package to the same tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/yara/README.html",
+      "finding": "The Bioconda yara recipe page shows the description 'Yara is an exact tool for aligning DNA sequencing reads to reference genomes' — identical to record A's description — and lists a cross-link to 'biotools: yara' (bio.tools) with DOI 10.1093/nar/gkt005.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.tools/yara",
+      "finding": "The bio.tools page matches record A exactly (version 0.9.6, description, author Enrico Siragusa, seqan.de links), confirming A is the bio.tools record for Yara.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/yara/README.html",
+      "finding": "The Bioconda package versions (1.0.5, 1.0.3, 1.0.2, 0.9.10, 0.9.9) are releases of the same Yara source hosted in the seqan/seqan repository (apps/yara), which record B points to.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Repository fields",
+      "finding": "Record B points to the seqan/seqan GitHub repository (apps/yara), the upstream home of the Yara aligner that the seqan.de pages in record A also refer to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The seqan.de pages (record A's Web/Documentation links) returned no content when accessed, so the connection relies on the bio.tools entry and its cross-link to the Bioconda recipe rather than direct page content from seqan.de."
+  ],
+  "seconds": 121.8,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "http://www.seqan.de/yara/",
+      "loaded": true,
+      "final": "https://www.seqan.de/yara/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.seqan.de/yara/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "loaded": true,
+      "final": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/yara/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/yara/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/yara",
+      "loaded": true,
+      "final": "https://bio.tools/yara",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.seqan.de/yara/",
+      "final": "https://www.seqan.de/yara/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "final": "https://github.com/seqan/seqan/blob/develop/apps/yara/README.rst",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/yara/README.html",
+      "final": "https://bioconda.github.io/recipes/yara/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/yara",
+      "final": "https://bio.tools/yara",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 10115,
+    "output_tokens": 896
+  }
+}

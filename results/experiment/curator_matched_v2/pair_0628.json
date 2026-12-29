@@ -1,0 +1,83 @@
+{
+  "pair_id": "ngsep/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge project for NGSEP and record B is the NGSEPcore GitHub repository plus its bioconda/biotools packaging, but both resolve to the same NGSEP software. B's own metadata links directly to A's SourceForge wiki and download host, and the GitHub NGSEPcore README/wikis describe the identical functionality (variants detection, GBS analysis, VCF utilities, genome assembly) under the same \"NGSEP - Next Generation Sequencing Experience Platform\" name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B documentation and web fields",
+      "finding": "Record B lists https://sourceforge.net/p/ngsep/wiki/Home/ (the same wiki linked in record A) as documentation and uses http://ngsep.sf.net/ as web link, tying B to the same SourceForge project as A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B download field",
+      "finding": "B's download URL (https://master.dl.sourceforge.net/project/ngsep/Library/NGSEPcore_4.0.1.jar) points into the sourceforge.net/projects/ngsep project that record A identifies.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NGSEP/NGSEPcore (README)",
+      "finding": "The NGSEPcore GitHub repository README describes 'NGSEP - Next Generation Sequencing Experience Platform' with the same functionality set (variants detection and genotyping, GBS de-novo analysis, VCF downstream analysis, genome assembly) documented on the SourceForge wiki cited by record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/p/ngsep/wiki/Home/",
+      "finding": "The SourceForge wiki describes the same NGSEP framework, including de-novo GBS analysis and long-read assembly, and provides the command-line library download, matching the NGSEPcore repository content.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub repository README lists a future version 5.1.1 dated 05-06-2026 and mentions version numbering not always included, which appears to be an odd/unverified data point but does not affect identity."
+  ],
+  "seconds": 20.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/NGSEP/NGSEPcore",
+      "loaded": true,
+      "final": "https://github.com/NGSEP/NGSEPcore",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/ngsep/wiki/Home/",
+      "loaded": true,
+      "final": "https://sourceforge.net/p/ngsep/wiki/Home/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/p/ngsep/wiki/Home/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/p/ngsep/wiki/Home/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/NGSEP/NGSEPcore",
+      "final": "https://github.com/NGSEP/NGSEPcore",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/p/ngsep/wiki/Home/",
+      "final": "https://sourceforge.net/p/ngsep/wiki/Home/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 18558,
+    "output_tokens": 892
+  }
+}

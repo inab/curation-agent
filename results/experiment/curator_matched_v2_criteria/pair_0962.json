@@ -1,0 +1,64 @@
+{
+  "pair_id": "spollineages/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to SpolLineages, a tool by David Couvin for predicting M. tuberculosis complex families from spoligotyping data, and record B's displayed link points to the same GitHub repository (dcouvin/SpolLineages) listed as the web page in record A. The Galaxy toolshed wrapper and the bio.tools entry describe the same underlying tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web link",
+      "finding": "Record A's web URL is https://github.com/dcouvin/SpolLineages",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B links",
+      "finding": "Record B's displayed link is https://github.com/dcouvin/SpolLineages, the same repository as record A",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dcouvin/SpolLineages",
+      "finding": "The repository README describes SpolLineages as a Java tool for rapid and precise prediction of MTBC spoligotype families from spoligotyping patterns, authored by David Couvin (dcouvin), matching both records' descriptions",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dcouvin/SpolLineages",
+      "finding": "The repo citation matches record A's description reference (Couvin et al., Database 2020, baaa108)",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B has no explicit homepage or documentation link in the metadata itself; the connection was established through the displayed link and matching descriptions"
+  ],
+  "criterion": 2,
+  "seconds": 13.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dcouvin/SpolLineages",
+      "loaded": true,
+      "final": "https://github.com/dcouvin/SpolLineages",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dcouvin/SpolLineages",
+      "final": "https://github.com/dcouvin/SpolLineages",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7660,
+    "output_tokens": 572
+  }
+}

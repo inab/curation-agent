@@ -1,0 +1,69 @@
+{
+  "pair_id": "pssr/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies an R package computing phylogenetic specialization (PSS) in ecological networks, while record B identifies a Python/PyTorch deep-learning tool for point-scanning super-resolution microscopy imaging; distinct repositories, authors, licenses, and functions show they are unrelated software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/cjpardodelahoz/pss",
+      "finding": "A's repository is an R package (100% R) implementing the PSS phylogenetic specialization index (Pardo-De la Hoz et al. 2022, Ecology and Evolution), MIT-licensed, maintained by Carlos J. Pardo De la Hoz.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BPHO-Salk/PSSR",
+      "finding": "B's repository is a Python/Jupyter deep-learning framework for point-scanning super-resolution imaging (Fang et al., Nat Methods 2021), BSD-3-Clause licensed, from BPHO-Salk (Manor Lab).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B (authors, licenses, websites)",
+      "finding": "A lists MIT license with authors Lutzoni, Miadlikowska, Magain, Chagnon (lichen/mycology researchers at Duke); B lists BSD-3-Clause with authors Uri Manor/Manor Lab (Salk Institute) and web 3dem.org; no shared authors, licenses, repositories, or publications.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cjpardodelahoz/pss",
+      "loaded": true,
+      "final": "https://github.com/cjpardodelahoz/pss",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BPHO-Salk/PSSR",
+      "loaded": true,
+      "final": "https://github.com/BPHO-Salk/PSSR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cjpardodelahoz/pss",
+      "final": "https://github.com/cjpardodelahoz/pss",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BPHO-Salk/PSSR",
+      "final": "https://github.com/BPHO-Salk/PSSR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10623,
+    "output_tokens": 497
+  }
+}

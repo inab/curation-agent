@@ -1,0 +1,80 @@
+{
+  "pair_id": "discosnp/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The colibread.inria.fr page (record A's homepage) is the DiscoSnp/DiscoSnp++ project page by Pierre Peterlongo and directly points to https://github.com/GATB/DiscoSnp — record B's repository — as its download/code source, so the two records describe the same tool. Version differences (1.2.5 vs 2.x) do not indicate distinct projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://colibread.inria.fr/software/discosnp/",
+      "finding": "The DiscoSnp page on colibread.inria.fr lists 'github page: https://github.com/GATB/DiscoSnp' as the download/code location, linking record A's homepage directly to record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Both records list Pierre Peterlongo (INRIA) as author, and both describe the same reference-free SNP-calling purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://colibread.inria.fr/software/discosnp/",
+      "finding": "The colibread page recounts DiscoSnp's evolution (major update recoding with the GATB library, becoming DiscoSnp++), explaining the version difference between A (1.2.5) and B (2.x).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Could not open the GitHub README to further confirm the project details; however, the colibread page's direct link to the GATB/DiscoSnp repository is sufficient."
+  ],
+  "criterion": 2,
+  "seconds": 15.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://colibread.inria.fr/software/discosnp/",
+      "loaded": true,
+      "final": "https://colibread.inria.fr/software/discosnp/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/GATB/DiscoSnp/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/GATB/DiscoSnp/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/GATB/DiscoSnp/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://colibread.inria.fr/software/discosnp/",
+      "final": "https://colibread.inria.fr/software/discosnp/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/GATB/DiscoSnp/blob/main/README.md",
+      "final": "https://github.com/GATB/DiscoSnp/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8750,
+    "output_tokens": 703
+  }
+}

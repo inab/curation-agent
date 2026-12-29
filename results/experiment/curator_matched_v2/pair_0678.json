@@ -1,0 +1,120 @@
+{
+  "pair_id": "pcasuite/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify PCASuite, a PCA-based MD trajectory compression suite from the Molecular Modeling and Bioinformatics (MMB) group at IRB Barcelona: record A's website is mmb.pcb.ub.edu/software/pcasuite (MMB group), and record B's repository is under the mmb-irb GitHub organization, with functionality (pcazip/pcaunzip/pczdump, PCA trajectory compression) exactly matching record A's description.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mmb-irb/pcasuite",
+      "finding": "The repository README describes PCAzip, PCAunzip and PCZdump, which compress and analyze MD trajectories using PCA — the same functionality described in record A's biotools entry ('compress MD trajectories using PCA algorithms').",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "finding": "The bioconda pcasuite recipe's homepage is the mmb-irb/pcasuite GitHub repository, confirming record B's origin as the mmb-irb (MMB, IRB Barcelona) organization's PCASuite.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field http://mmb.pcb.ub.edu/software/pcasuite/",
+      "finding": "Record A's PCASuite is hosted by the MMB group (mmb.pcb.ub.edu, IRB Barcelona; author Adam Hospital of IRB Barcelona), the same institutional group that maintains the mmb-irb GitHub organization in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name fields",
+      "finding": "Both records use the identical software name 'pcasuite'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original MMB website (mmb.pcb.ub.edu / mmb.pcb.ub.es) referenced in record A is no longer accessible, so a direct cross-reference between the legacy site and the GitHub repository could not be retrieved.",
+    "Record A lists no version, and the two records list different contact authors (Adam Hospital vs Pau Andrio), though both are consistent with the same IRB Barcelona MMB development team."
+  ],
+  "seconds": 47.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/mmb-irb/pcasuite",
+      "loaded": true,
+      "final": "https://github.com/mmb-irb/pcasuite",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://mmb.pcb.ub.edu/software/pcasuite/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mmb.pcb.ub.edu/software/pcasuite/"
+    },
+    {
+      "requested": "http://mmb.pcb.ub.edu/software/pcasuite/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://mmb.pcb.ub.es/software/pcasuite/pcasuite.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mmb.pcb.ub.es/software/pcasuite/pcasuite.html"
+    },
+    {
+      "requested": "http://mmb.pcb.ub.es/software/pcasuite/pcasuite.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mmb-irb/pcasuite",
+      "final": "https://github.com/mmb-irb/pcasuite",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "final": "https://bioconda.github.io/recipes/pcasuite/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://mmb.pcb.ub.edu/software/pcasuite/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mmb.pcb.ub.edu/software/pcasuite/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://mmb.pcb.ub.es/software/pcasuite/pcasuite.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://mmb.pcb.ub.es/software/pcasuite/pcasuite.html",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 34747,
+    "output_tokens": 1083
+  }
+}

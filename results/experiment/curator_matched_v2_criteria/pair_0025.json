@@ -1,0 +1,106 @@
+{
+  "pair_id": "almost/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe a tool named \"almost\" with essentially identical descriptions (the bio.tools description is a verbatim paraphrase of the SourceForge project summary: \"all atom molecular simulation toolkit... molecular simulation, homology modeling, de novo design and ab-initio calculations\"). This matches Criterion 2: the same tool registered in two metadata sources with different landing pages.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description (sourceforge)",
+      "finding": "Description reads 'almost - all atom molecular simulation toolkit - is a fast and flexible molecular modeling environment that provides powerful and efficient algorithms for molecular simulation, homology modeling, de novo design and ab-initio calculations.'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description (biotools)",
+      "finding": "Description reads 'This modelling environment provides powerful and efficient algorithms for molecular simulation, homology modeling, de novo design and ab-initio calculations' and the tool is named 'almost'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/almost",
+      "finding": "Live SourceForge page confirms the 'almost' project with the exact description text and GPLv2 license, C++ molecular simulation toolkit.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www-mvsoftware.ch.cam.ac.uk/",
+      "finding": "The Cambridge URL now redirects to the Chemistry of Health software server (Vendruscolo group tools); 'almost' is no longer listed there, but this is not evidence of a different tool.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The open-almost.org homepage is unavailable and the Cambridge mvsoftware site no longer lists 'almost', so the original landing page for record B could not be directly verified.",
+    "Record B lists no authors or version, limiting cross-checks."
+  ],
+  "criterion": 2,
+  "seconds": 70.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.open-almost.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.open-almost.org/"
+    },
+    {
+      "requested": "http://www.open-almost.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://www-mvsoftware.ch.cam.ac.uk/",
+      "loaded": true,
+      "final": "https://www-cohsoftware.ch.cam.ac.uk//",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/almost",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/almost",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/almost",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/almost/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.open-almost.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.open-almost.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://www-mvsoftware.ch.cam.ac.uk/",
+      "final": "https://www-cohsoftware.ch.cam.ac.uk//",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/almost",
+      "final": "https://sourceforge.net/projects/almost",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 7322,
+    "output_tokens": 847
+  }
+}

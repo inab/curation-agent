@@ -1,0 +1,59 @@
+{
+  "pair_id": "bmge/cmd__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record B is a Galaxy wrapper for BMGE whose version \"1.12+galaxy0\" follows the Galaxy convention of appending \"+galaxy0\" to the wrapped tool's version, matching exactly the BMGE 1.12 packaged in the Bioconda record A. Both records carry the same name and refer to the same BMGE phylogenetic-alignment-trimming tool distributed via different channels (Bioconda vs Galaxy).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A, name and version",
+      "finding": "Bioconda package 'bmge' version 1.12, BMGE (Block Mapping and Gathering with Entropy)",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B, name and version",
+      "finding": "Galaxy metadata record 'bmge' version '1.12+galaxy0', i.e. Galaxy' convention for a wrapper of upstream tool version 1.12",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bmge/README.html",
+      "finding": "Bioconda bmge package homepage points to https://bioweb.pasteur.fr/packages/pack@BMGE@1.12, confirming BMGE 1.12 from Institut Pasteur",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains minimal metadata (no description, homepage or toolshed link), so the link to the same BMGE project rests on the matching name and Galaxy version convention.",
+    "The Galaxy record provides no repository or author information that could be cross-checked against record A."
+  ],
+  "criterion": 2,
+  "seconds": 14.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/bmge/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bmge/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/bmge/README.html",
+      "final": "https://bioconda.github.io/recipes/bmge/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5542,
+    "output_tokens": 669
+  }
+}

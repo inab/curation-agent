@@ -1,0 +1,125 @@
+{
+  "pair_id": "heinz/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation field points directly to https://github.com/ls-cwi/heinz/blob/master/README.md, which is the repository identified in record B (github.com/ls-cwi/heinz, mirrored in bioconda). The retrieved README and Bioconda recipe page confirm this repo hosts the heinz tool for finding optimal scoring subnetworks, matching A's \"single-species active module discovery\" description, and both records share author Gunnar Klau (CWI).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.documentation",
+      "finding": "A's documentation link is https://github.com/ls-cwi/heinz/blob/master/README.md, the same repository as B's repository field.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B authors",
+      "finding": "A lists Gunnar W. Klau (gunnar.klau@cwi.nl); B's author list includes Gunnar Klau. The repo is under the 'ls-cwi' organization, consistent with CWI authorship.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "finding": "The repository README describes heinz as a compilable tool for solving MWCS/PCST instances (finding optimal scoring subnetworks), matching both records' functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/heinz/README.html",
+      "finding": "The Bioconda package 'heinz' is described as 'the algorithm for identification of the optimal scoring subnetwork' with homepage ls-cwi/heinz, MIT license, and versions 2.0.1 etc., confirming B and its connection to the same repository as A's documentation link.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The CWI software page (https://software.cwi.nl/software/heinz) listed in record A could not be retrieved, so A's link to the GitHub repository relies on the shared documentation URL rather than a direct CWI confirmation."
+  ],
+  "seconds": 26.1,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://software.cwi.nl/software/heinz",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://software.cwi.nl/software/heinz"
+    },
+    {
+      "requested": "https://software.cwi.nl/software/heinz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ls-cwi/heinz/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/ls-cwi/heinz/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/ls-cwi/heinz/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/heinz/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/heinz/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://software.cwi.nl/software/heinz",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://software.cwi.nl/software/heinz",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ls-cwi/heinz/blob/main/README.md",
+      "final": "https://github.com/ls-cwi/heinz/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/heinz/README.html",
+      "final": "https://bioconda.github.io/recipes/heinz/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "final": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/ls-cwi/heinz/main/README.md",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 13024,
+    "output_tokens": 1056
+  }
+}

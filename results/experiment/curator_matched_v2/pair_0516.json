@@ -1,0 +1,110 @@
+{
+  "pair_id": "mango/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The bioconda recipe page (B) links its homepage to bdgenomics/mango and its developer docs to bigdatagenomics/mango (record A's repository), and the bigdatagenomics/mango README identifies the same software (\"A scalable genomics visualization tool\", Apache 2 licensed) with the same documentation site (bdg-mango.readthedocs.io) referenced by B. Both records therefore point to the same software, with B being a bioconda distribution of it.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mango/README.html",
+      "finding": "Bioconda recipe 'mango' lists bdgenomics/mango as homepage, bigdatagenomics/mango as developer docs, and documentation at bdg-mango.readthedocs.io, directly connecting B to A's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bigdatagenomics/mango",
+      "finding": "Repository README describes Mango as a scalable genomics visualization tool built on ADAM, Apache 2 licensed, with Python modules published to PyPI and docs hosted at bdg-mango.readthedocs.io — matching B's description ('A scalable genomic visualization tool') and license.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and record B description",
+      "finding": "Both records use the name 'mango', describe a scalable genomic visualization tool, and carry Apache 2 licensing.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub page for bdgenomics/mango could not be loaded (page content unavailable), so the exact relationship of the bdgenomics/mango repo (e.g., fork/mirror of bigdatagenomics/mango) could not be directly confirmed; the connection is established via the bioconda recipe page that links both repositories and the shared documentation site."
+  ],
+  "seconds": 26.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/bdgenomics/mango",
+      "loaded": true,
+      "final": "https://github.com/bdgenomics/mango",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/bdgenomics/mango",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://github.com/bigdatagenomics/mango",
+      "loaded": true,
+      "final": "https://github.com/bigdatagenomics/mango",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mango/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mango/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bdgenomics/mango",
+      "loaded": true,
+      "final": "https://github.com/bdgenomics/mango",
+      "status": 404
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bdgenomics/mango",
+      "final": "https://github.com/bdgenomics/mango",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://github.com/bigdatagenomics/mango",
+      "final": "https://github.com/bigdatagenomics/mango",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mango/README.html",
+      "final": "https://bioconda.github.io/recipes/mango/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bdgenomics/mango",
+      "final": "https://github.com/bdgenomics/mango",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 33336,
+    "output_tokens": 1183
+  }
+}

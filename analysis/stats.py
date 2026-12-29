@@ -24,7 +24,7 @@ def wilson(k, n, z=1.96):
     p, d = k / n, 1 + z * z / n
     mid = (p + z * z / (2 * n)) / d
     half = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
-    return [round(float(mid - half), 4), round(float(mid + half), 4)]
+    return [max(0.0, round(float(mid - half), 4)), min(1.0, round(float(mid + half), 4))]
 
 
 def share(k, n):

@@ -1,0 +1,75 @@
+{
+  "pair_id": "conifer/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Both records are named \"conifer\", but they describe unrelated software developed independently: record A (biotools) points to LeilaBagha/Conifer, a Python tool for clonal tree inference in tumor heterogeneity, while record B (bioconda/github) points to Ivarz/Conifer, a C program calculating confidence scores from Kraken2 metagenomic output. The two repositories have different authors, functionality, languages, and no overlap in code or history.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/LeilaBagha/Conifer",
+      "finding": "A's repository is a Python tool 'Conifer: Clonal Tree Inference for Tumor Heterogeneity with Single-Cell and Bulk Sequencing Data' using dd-CRP; single contributor LeilaBagha.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Ivarz/Conifer/",
+      "finding": "B's repository is a C program that 'Calculate[s] confidence scores from Kraken2 output' with BSD-2-Clause license, releases v1.0.1/v1.0.2, sole contributor Ivarz (Ivars Silamiķelis).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A describes clone identification and evolutionary relationships from bulk/single-cell tumor sequencing; B describes confidence scoring from Kraken2 output — entirely different functionality.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B author/repository fields",
+      "finding": "A's author is Bahram Goliaei with repo LeilaBagha/Conifer; B's authors are Ivars Silamiķelis and Michael Hall with repo Ivarz/Conifer.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/LeilaBagha/Conifer",
+      "loaded": true,
+      "final": "https://github.com/LeilaBagha/Conifer",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Ivarz/Conifer/",
+      "loaded": true,
+      "final": "https://github.com/Ivarz/Conifer/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LeilaBagha/Conifer",
+      "final": "https://github.com/LeilaBagha/Conifer",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Ivarz/Conifer/",
+      "final": "https://github.com/Ivarz/Conifer/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10085,
+    "output_tokens": 555
+  }
+}

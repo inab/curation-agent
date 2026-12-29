@@ -1,0 +1,77 @@
+{
+  "pair_id": "ksnp/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is kSNP4, the SNP-based phylogenetic tool from SourceForge (Gardner/Hall), while record B is \"KSNP: k-mer based haplotype assembly\" by Qian Zhou and i-xiaohu on GitHub — different authors, repositories, functionality, and purpose. They share only the similar name and the fact that both are k-mer and SNP analysis tools.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A identifies kSNP4, a tool for identifying pan-genome SNPs in microbial genomes and phylogenetic tree reconstruction, distributed via SourceForge, citing Gardner & Hall (2013) PLoS ONE and Gardner, Slezak & Hall (2015) Bioinformatics.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zhouqiansolab/KSNP",
+      "finding": "B's repository is a C/C++ haplotype phasing tool ('KSNP: k-mer based haplotype assembly') by zhouqiansolab (Qian Zhou) and i-xiaohu, released via zenodo with version v1.0.3, unrelated to kSNP4's phylogenetics use case.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ksnp/README.html",
+      "finding": "Bioconda recipe confirms B's package is the zhouqiansolab/KSNP haplotype assembly software, not the Gardner/Hall kSNP4.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository vs Record B repository",
+      "finding": "A points to SourceForge (sourceforge.net/projects/ksnp) while B points to GitHub (github.com/zhouqiansolab/KSNP); no cross-references between them.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A is described from its SourceForge metadata; the kSNP4 project site itself was not inspected, but the two projects' distinct authors and functions are decisive."
+  ],
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/zhouqiansolab/KSNP",
+      "loaded": true,
+      "final": "https://github.com/zhouqiansolab/KSNP",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/ksnp/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ksnp/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zhouqiansolab/KSNP",
+      "final": "https://github.com/zhouqiansolab/KSNP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/ksnp/README.html",
+      "final": "https://bioconda.github.io/recipes/ksnp/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9265,
+    "output_tokens": 664
+  }
+}

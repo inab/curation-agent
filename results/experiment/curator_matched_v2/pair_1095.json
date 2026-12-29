@@ -1,0 +1,77 @@
+{
+  "pair_id": "virgo/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is a gene function prediction tool that propagates Gene Ontology labels across a functional linkage network for yeast and human genes (Virginia Tech), while B is the VIRGO non-redundant vaginal gene catalogue from University of Maryland (Ma et al. 2019). The shared name is coincidental; the functionality, domain, and institutions are entirely unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A describes a Virginia Tech tool (whipple.cs.vt.edu) that predicts gene functions via functional linkage networks and GO label propagation for yeast and human.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ravel-lab/VIRGO",
+      "finding": "The B repository is 'VIRGO is a non-redundant gene catalog for the microbial communities that inhabit the human vagina' by ravel-lab at University of Maryland, used to characterize vaginal metagenomic/metatranscriptomic datasets.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://virgo.igs.umaryland.edu/",
+      "finding": "The B project website confirms VIRGO is a human vaginal non-redundant gene catalog (~0.95 million genes) from the University of Maryland School of Medicine, citing Ma et al. 2019 Nature Communications.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ravel-lab/VIRGO README",
+      "finding": "No connection exists to A's FLN-based gene function prediction or to whipple.cs.vt.edu; the B repository's content (mapping metagenomic reads to a vaginal gene catalog) is unrelated to A's method.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (whipple.cs.vt.edu/virgoperl/welcome.cgi) was not retrieved, but its metadata description is sufficiently distinctive."
+  ],
+  "seconds": 37.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ravel-lab/VIRGO",
+      "loaded": true,
+      "final": "https://github.com/ravel-lab/VIRGO",
+      "status": 200
+    },
+    {
+      "requested": "http://virgo.igs.umaryland.edu/",
+      "loaded": true,
+      "final": "https://virgo.igs.umaryland.edu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ravel-lab/VIRGO",
+      "final": "https://github.com/ravel-lab/VIRGO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://virgo.igs.umaryland.edu/",
+      "final": "https://virgo.igs.umaryland.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9524,
+    "output_tokens": 690
+  }
+}

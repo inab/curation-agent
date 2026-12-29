@@ -1,0 +1,112 @@
+{
+  "pair_id": "snpomatic/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's homepage (snpomatic.sourceforge.net) is the web site of the SourceForge project \"SNP-o-matic\", whose SourceForge page states \"THIS PROJECT HAS MOVED TO GITHUB\" and links to https://github.com/magnusmanske/snpomatic, which is exactly Record B's repository. The descriptions and tool purpose also match.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://snpomatic.sourceforge.net/",
+      "finding": "Record A's homepage describes 'SNP-o-matic', a fast, memory-efficient, stringent read mapping tool with emphasis on genotyping, and is hosted on the snpomatic SourceForge site.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/snpomatic",
+      "finding": "The SourceForge project page is 'SNP-o-matic', brought to you by magnus_manske, and its external web site link points to https://github.com/magnusmanske/snpomatic (Record B's repository).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/snpomatic",
+      "finding": "SourceForge shows the project moved to GitHub, and B's GitHub repo is the continuation of the same SNP-o-matic tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B descriptions",
+      "finding": "Both records describe the same read-mapping/genotyping tool with essentially identical wording ('fast, memory-efficient, stringent read mapping').",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The GitHub README content was inaccessible, so the direct confirmation from the GitHub side is missing; the SourceForge link to the GitHub repository is sufficient."
+  ],
+  "criterion": 2,
+  "seconds": 16.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://snpomatic.sourceforge.net/",
+      "loaded": true,
+      "final": "http://snpomatic.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://snpomatic.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://snpomatic.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/magnusmanske/snpomatic/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/magnusmanske/snpomatic/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/magnusmanske/snpomatic/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://sourceforge.net/projects/snpomatic",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/snpomatic",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/snpomatic",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/snpomatic/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://snpomatic.sourceforge.net/",
+      "final": "http://snpomatic.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/magnusmanske/snpomatic/blob/main/README.md",
+      "final": "https://github.com/magnusmanske/snpomatic/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://sourceforge.net/projects/snpomatic",
+      "final": "https://sourceforge.net/projects/snpomatic",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 9889,
+    "output_tokens": 626
+  }
+}

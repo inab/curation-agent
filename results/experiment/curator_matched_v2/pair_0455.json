@@ -1,0 +1,75 @@
+{
+  "pair_id": "iris/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies Iris by George Kritikos (critichu), an image-processing tool for quantifying microbial colony phenotypes, while record B identifies mkirsche/Iris (\"Implement for Refining Insertion Sequences\"), a structural variant call refinement tool by Melanie Kirsche. The shared name \"Iris\" is the only overlap; authors, repositories, functionality, and distribution channels all differ.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://critichu.github.io/Iris/",
+      "finding": "A's website describes Iris as image-processing software for high-throughput phenotyping of microbial colonies, maintained by critichu (George Kritikos), source at github.com/critichu/Iris.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mkirsche/Iris",
+      "finding": "B's repository is mkirsche/Iris, 'Iris: Implement for Refining Insertion Sequences', a module correcting sequences of structural variant calls, authored by Melanie Kirsche (mkirsche) with Björn Grüning, distributed via bioconda as irissv.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A author field vs Record B author field",
+      "finding": "A's author is George Kritikos; B's authors are Melanie Kirsche and Björn Grüning — no overlap.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A quantifies microbial colony features from images; B improves insertion sequences of structural variant calls — entirely different functionality.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://critichu.github.io/Iris/",
+      "loaded": true,
+      "final": "http://critichu.github.io/Iris/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mkirsche/Iris",
+      "loaded": true,
+      "final": "https://github.com/mkirsche/Iris",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://critichu.github.io/Iris/",
+      "final": "http://critichu.github.io/Iris/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mkirsche/Iris",
+      "final": "https://github.com/mkirsche/Iris",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10540,
+    "output_tokens": 566
+  }
+}

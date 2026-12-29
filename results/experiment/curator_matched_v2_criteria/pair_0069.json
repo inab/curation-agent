@@ -1,0 +1,58 @@
+{
+  "pair_id": "basilisk/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe unrelated projects that merely share the name \"basilisk\": A is Hamelryck's probabilistic model of amino acid side-chain chi angles hosted on SourceForge, while B is Aaron Lun's Bioconductor package for managing self-contained Python/conda environments inside R/Bioconductor packages. Different authors, purposes, repositories and publications.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web links",
+      "finding": "A models chi angles of amino acid side chains in proteins (version 0.1), hosted at sourceforge.net/projects/basilisk-dbn/ with authors from binf.ku.dk (Thomas Hamelryck).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/basilisk",
+      "finding": "Bioconductor 'basilisk' (author/maintainer Aaron Lun, co-author Vince Carey) freezes Python dependencies inside Bioconductor packages by installing a self-contained conda instance; DOI 10.18129/B9.bioc.basilisk, JOSS paper by Lun (2022).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and authors",
+      "finding": "B's repositories (git.bioconductor.org/packages/basilisk, github.com/LTLA/basilisk) and authors (Aaron Lun, LTLA, Wokaty, etc.) share nothing with A's SourceForge project or its authors.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No shared authors, publications, repositories or hyperlinks between the two projects; the only commonality is the software name 'basilisk'."
+  ],
+  "criterion": 1,
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/basilisk",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/basilisk.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/basilisk",
+      "final": "https://bioconductor.org/packages/release/bioc/html/basilisk.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9402,
+    "output_tokens": 594
+  }
+}

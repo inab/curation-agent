@@ -1,0 +1,85 @@
+{
+  "pair_id": "locarna/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation link points directly to the README of the same GitHub repository (s-will/LocARNA) that record B identifies as the software's source, and both records describe the same RNA multiple-structure alignment tool by Sebastian Will under GPL-3.0. Different recorded versions (A: 1.8.9; B: 2.x line) reflect version history, not distinct entities.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field",
+      "finding": "A links to https://github.com/s-will/LocARNA/blob/master/README, the same repository B identifies as LocARNA's source.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/s-will/LocARNA",
+      "finding": "The repository confirms LocARNA is a package for alignment/folding of RNAs (matching A's description 'Structure-based multiple alignment of RNAs' and B's 'Multiple alignment of RNAs'), maintained by Sebastian Will under GPL-3.0, with releases from the 1.x through 2.0.1 lines.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Both records list Sebastian Will as author/maintainer.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B version and license fields",
+      "finding": "A records version 1.8.9 and GPL-3.0; B records versions spanning v1.8.x-era releases through 2.0.1 and GPL-3.0-or-later — consistent version history of one project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The University Freiburg LocARNA page listed in record A was inaccessible, so the connection to A's upstream website could not be directly verified."
+  ],
+  "seconds": 13.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/s-will/LocARNA",
+      "loaded": true,
+      "final": "https://github.com/s-will/LocARNA",
+      "status": 200
+    },
+    {
+      "requested": "http://www.bioinf.uni-freiburg.de/Software/LocARNA/",
+      "loaded": true,
+      "final": "http://www.bioinf.uni-freiburg.de/Software/LocARNA/",
+      "status": 404
+    },
+    {
+      "requested": "http://www.bioinf.uni-freiburg.de/Software/LocARNA/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/s-will/LocARNA",
+      "final": "https://github.com/s-will/LocARNA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://www.bioinf.uni-freiburg.de/Software/LocARNA/",
+      "final": "http://www.bioinf.uni-freiburg.de/Software/LocARNA/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11578,
+    "output_tokens": 648
+  }
+}

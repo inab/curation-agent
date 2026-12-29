@@ -1,0 +1,114 @@
+{
+  "pair_id": "constax/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A identifies CONSTAX v1 (hosted in natalie-vandepol/compare_taxonomy), while record B identifies CONSTAX2/CONSTAXv2, a separately developed, rewritten tool with its own repository, publication, and lead author (Julian Liber). The two are explicitly linked by a documented succession relationship — the v1 repo states \"CONSTAX has been replaced by CONSTAX2\" and points to the CONSTAXv2 repo — but they are distinct codebases, so they are not the same software entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/natalie-vandepol/compare_taxonomy/blob/master/README.md",
+      "finding": "The CONSTAX v1 repository's README (record A's web link) states 'CONSTAX has been replaced by CONSTAX2!' and redirects to the CONSTAXv2 repo and readthedocs — documenting a replacement/successor relationship rather than identical software.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/liberjul/CONSTAXv2",
+      "finding": "The CONSTAXv2 repository describes CONSTAX2 as a tool that 'improves upon v.1' with new features (Python 3, BLAST option, parallelization), developed by Julian Liber and Gian M.N. Benucci, and separately credits CONSTAX v.1 to its original authors (Vande Pol, MacCready, Benucci, Bonito) with a distinct 2017 publication.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://constax.readthedocs.io/en/latest/",
+      "finding": "The CONSTAXv2 documentation cites CONSTAX 2.0.17 as improving upon 1.0.0, lists separate lead developers for v2 (Liber, Benucci) and v1 (MacCready, Benucci, Vande Pol, Bonito), and references two distinct publications (Gdanetz et al. 2017 for v1; Liber et al. 2021 for CONSTAX2).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/liberjul/CONSTAXv2",
+      "finding": "Shared author overlap (Benucci appears as an author in both records) and the same core function (consensus taxonomy of environmental DNA markers) show a common software lineage connecting the two projects.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "CONSTAX2 shares the CONSTAX name and purpose with v1, so a 'same project lineage' interpretation is defensible; the verdict rests on treating the v2 rewrite (separate repository, codebase, publication, and lead developer) as a distinct software entity.",
+    "Record A's biotools metadata lacks version and publication details, so it cannot be tied to a specific CONSTAX v1 release beyond its repository link."
+  ],
+  "seconds": 68.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/natalie-vandepol/compare_taxonomy/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/natalie-vandepol/compare_taxonomy/blob/master/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/liberjul/CONSTAXv2/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/liberjul/CONSTAXv2/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/liberjul/CONSTAXv2/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/liberjul/CONSTAXv2",
+      "loaded": true,
+      "final": "https://github.com/liberjul/CONSTAXv2",
+      "status": 200
+    },
+    {
+      "requested": "https://constax.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://constax.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/natalie-vandepol/compare_taxonomy/blob/master/README.md",
+      "final": "https://github.com/natalie-vandepol/compare_taxonomy/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/liberjul/CONSTAXv2/blob/main/README.md",
+      "final": "https://github.com/liberjul/CONSTAXv2/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/liberjul/CONSTAXv2",
+      "final": "https://github.com/liberjul/CONSTAXv2",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://constax.readthedocs.io/en/latest/",
+      "final": "https://constax.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 19516,
+    "output_tokens": 3360
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "viguno/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify \"viguno\"; the Bioconda recipe's download URLs point to archives of the exact GitHub repository (varfish-org/viguno) that record A documents, and the recipe' versions (v0.2.1, v0.4.0) match tags/releases history in A. The connection is been directly documented via the shared upstream repository, confirming the Bioconda package distributes the same software as A.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "B: download URLs (https://github.com/varfish-org/viguno/archive/v0.2.1.tar.gz, /v0.4.0.tar.gz)",
+      "finding": "The Bioconda recipe's source archives from the same upstream GitHub repository varfish-org/viguno as A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/varfish-org/viguno",
+      "finding": "The repo varfish-org/viguno is 'Versatile Interface for Genetics Utilization of Nice Ontologies' with 13 releases including v0.2.1 and v0.4.0, and is the VarFish HPO/genes/diseases REST API component.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/viguno/README.html",
+      "finding": "Bioconda recipe for viguno versions 0.2.1 and 0.4.0 (matching A's tags) distribute binaries compiled from the same source at varfish-org/viguno.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/varfish-org/viguno/blob/main/README.md",
+      "finding": "README confirms viguno provides HPO phenotypes/diseases/genes functionality, consistent with B's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "B's 'homepage' link to github.com/bihealth/varfish-org appears malformed and is not resolvable to a valid repository page.",
+    "Minor license discrepancy: B lists MIT while A and the GitHub repository indicate Apache-2.0; this does not change identity since both point to the same upstream sources."
+  ],
+  "seconds": 95.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/varfish-org/viguno",
+      "loaded": true,
+      "final": "https://github.com/varfish-org/viguno",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/viguno/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/viguno/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/varfish-org/viguno",
+      "final": "https://github.com/varfish-org/viguno",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/viguno/README.html",
+      "final": "https://bioconda.github.io/recipes/viguno/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12052,
+    "output_tokens": 995
+  }
+}

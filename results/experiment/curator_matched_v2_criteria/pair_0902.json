@@ -1,0 +1,48 @@
+{
+  "pair_id": "shaman/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is SHAMAN, a Shiny metagenomic analysis app from Institut Pasteur, while record B is r-shaman from the Tanay lab, an R package for sampling HiC contact matrices. They share the name \"shaman\" but have different authors, repositories, and entirely different scientific purposes.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.description",
+      "finding": "SHAMAN is a Shiny application for metagenomic analysis based on DESeq2, developed by the Institut Pasteur SHAMAN team",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.description",
+      "finding": "r-shaman is a package for sampling HiC contact matrices for a-parametric normalization",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.repository / B.repository",
+      "finding": "A points to github.com/aghozlane/shaman; B points to github.com/tanaylab/shaman — distinct repositories and maintainers",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.authors / B.authors",
+      "finding": "A's authors are Institut Pasteur staff (Volant, Varet, Lechat, Ghozlane); B's are Weizmann/Tanay lab researchers (Lifshitz, Mendelson)",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The shared 'shaman' name means the two tools could be confused; no direct disambiguation between the projects were found in the records"
+  ],
+  "criterion": 1,
+  "seconds": 6.3,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2466,
+    "output_tokens": 449
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pair_id": "freebayes/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the FreeBayes Bayesian genetic variant detector by Erik Garrison. The Galaxy tool page for record A explicitly links to bio.tools:freebayes and github.com/ekg/freebayes, and its help text is verbatim the same description as record B's; both point to the same upstream project.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "finding": "The Galaxy tool page for record A states 'FreeBayes is a Bayesian genetic variant detector designed to find small polymorphisms, specifically SNPs, indels, MNPs, and complex events...' and says 'See https://github.com/ekg/freebayes for details on FreeBayes', listing freebayes 1.1.0.46 as a requirement.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "finding": "The Galaxy page's External links section links to 'bio.tools: freebayes' (bio.tools/freebayes), the same registry that record B is sourced from.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/freebayes/README.html",
+      "finding": "The Bioconda recipe for freebayes (record B source) lists homepage github.com/freebayes/freebayes and links to bio.tools:freebayes, usegalaxy-eu:freebayes, and DOI 10.48550/arXiv.1207.3907 (Garrison 2012) — the same citation listed on the Galaxy tool page.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/web fields",
+      "finding": "Record B lists repositories https://github.com/ekg/freebayes and https://github.com/freebayes/freebayes; the ekg/freebayes URL is exactly the upstream project URL cited in record A's Galaxy tool help.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's Galaxy wrapper version (1.1.0.46-0) is older than record B's listed versions (1.3.7, 1.3.10), but different versions of the same software do not affect identity.",
+    "The upstream GitHub page itself was not opened directly; the match rests on the mutual cross-references between the Galaxy tool and the bio.tools/bioconda records, which is sufficient."
+  ],
+  "seconds": 20.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/freebayes/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/freebayes/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Ffreebayes%2Ffreebayes%2F1.1.0.46-0",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/freebayes/README.html",
+      "final": "https://bioconda.github.io/recipes/freebayes/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9380,
+    "output_tokens": 928
+  }
+}

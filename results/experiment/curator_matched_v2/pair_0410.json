@@ -1,0 +1,77 @@
+{
+  "pair_id": "hicgan/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records point to distinct GitHub repositories that are independently developed software: A's Hi-cGAN (joachimwolff) predicts Hi-C contact matrices from 1D ChIP-seq chromatin features (a 2020/2021 Freiburg master's thesis, GPLv3, Keras/pix2pix architecture), while B's hicGAN (kimmo1019/Qiao Liu, Rui Jiang, Tsinghua) performs Hi-C super-resolution from low-resolution Hi-C data (Liu et al., Bioinformatics 2019, MIT license). Different authors, functionality, input data, licenses, and publication provenance distinguish them despite the similar names.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/joachimwolff/Hi-cGAN",
+      "finding": "Hi-cGAN by joachimwolff is a conditional GAN that predicts Hi-C contact matrices from one-dimensional chromatin feature data (e.g., ChIP-seq); created 2020/2021 for a master's thesis at Albert-Ludwigs University Freiburg, Germany, licensed GPLv3.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/kimmo1019/hicGAN",
+      "finding": "hicGAN by kimmo1019 (Qiao Liu; Rui Jiang corresponding author) infers high-resolution Hi-C data from low-resolution Hi-C data using GANs, tied to Liu Q, Lv H, Jiang R, Bioinformatics 2019;35(14):i99-i107, MIT license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's web link is github.com/joachimwolff/Hi-cGAN, while Record B's is github.com/kimmo1019/hicGAN — different owners and repositories.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Authors field",
+      "finding": "Record B lists Rui Jiang (Tsinghua) as author, matching the kimmo1019/hicGAN citation; no author overlap with the joachimwolff project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Both projects use the similar names 'Hi-cGAN'/'hicGAN' and both apply GANs to Hi-C data, so name-based searches could conflate them, but the underlying projects are demonstrably distinct."
+  ],
+  "seconds": 16.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/joachimwolff/Hi-cGAN",
+      "loaded": true,
+      "final": "https://github.com/joachimwolff/Hi-cGAN",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/kimmo1019/hicGAN",
+      "loaded": true,
+      "final": "https://github.com/kimmo1019/hicGAN",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/joachimwolff/Hi-cGAN",
+      "final": "https://github.com/joachimwolff/Hi-cGAN",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/kimmo1019/hicGAN",
+      "final": "https://github.com/kimmo1019/hicGAN",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12343,
+    "output_tokens": 828
+  }
+}

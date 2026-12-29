@@ -1,0 +1,42 @@
+{
+  "pair_id": "partition/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a population-genetics program by K.J. Dawson for detecting population subdivision from genotype data, while record B is the USCbiostats 'partition' R package for data reduction. They have different authors, repositories, and purposes despite the similar name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A describes model-based statistical software for identifying population sub-division from genotypes, authored by K.J. Dawson",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description/authors",
+      "finding": "B is an R data-reduction framework from USCbiostats with a different author list (Millstein, Barrett, Queen, etc.) and MIT license",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://uscbiostats.github.io/partition/",
+      "finding": "B's homepage/repository is the USCbiostats GitHub project, unrelated to A's Montpellier genetix hosting",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's Montpellier web page is old and its links were not verified, but the metadata descriptions alone clearly distinguish the two projects"
+  ],
+  "criterion": 1,
+  "seconds": 5.6,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2483,
+    "output_tokens": 366
+  }
+}

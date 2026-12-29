@@ -1,0 +1,72 @@
+{
+  "pair_id": "wgd/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The original wgd repository (arzwa/wgd, record A) explicitly states it is deprecated in favor of https://github.com/heche-psb/wgd (record B), which is \"mainly maintained by Hengchi Chen\" and carries the project forward as wgd v2, while wgd v1 is no longer updated. The heche-psb repo is a GitHub fork of arzwa/wgd with the same purpose and overlapping authors (Zwaenepoel is a contributor to both).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/arzwa/wgd",
+      "finding": "README states: 'A substantially expanded and improved version of wgd is now mainly maintained by Hengchi Chen at https://github.com/heche-psb/wgd... wgd v1 will no longer be updated as of 2023'; repo description adds 'This package is deprecated in favor of https://github.com/heche-psb/wgd'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/heche-psb/wgd",
+      "finding": "Repository is marked 'forked from arzwa/wgd' and is actively developed (473 commits ahead); README describes wgd v2 as a python package upgraded from the original wgd, same purpose (inference and timing of ancient whole-genome duplications), same license GPL-3.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records describe the wgd CLI for whole-genome duplication analysis under GPL-3.0; B is wgd v2 hosted at heche-psb/wgd, A is wgd v1 at arzwa/wgd.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools metadata lists Yves Van de Peer as author while the repository itself is maintained by Arthur Zwaenepoel; this reflects metadata differences, not a difference in software."
+  ],
+  "criterion": 4,
+  "seconds": 18.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/arzwa/wgd",
+      "loaded": true,
+      "final": "https://github.com/arzwa/wgd",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/heche-psb/wgd",
+      "loaded": true,
+      "final": "https://github.com/heche-psb/wgd",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/arzwa/wgd",
+      "final": "https://github.com/arzwa/wgd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/heche-psb/wgd",
+      "final": "https://github.com/heche-psb/wgd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16092,
+    "output_tokens": 790
+  }
+}

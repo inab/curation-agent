@@ -1,0 +1,70 @@
+{
+  "pair_id": "mykrobeparser/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same R script, mykrobe_parser.R, which parses Mykrobe predictor output: the bio.tools record A links directly to the phac-nml/mykrobe-parser repository, and record B is a Galaxy toolshed wrapper of the same script (version 0.1.4.1 base, matching A's 0.1.4.1). The repository explicitly supports Galaxy integration (commit \"align with galaxy tools\", the --version option storing the Galaxy workflow version).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and version",
+      "finding": "mykrobe-parser v0.1.4.1, RScript to parse the results of mykrobe predictor, hosted at github.com/phac-nml/mykrobe-parser",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and version",
+      "finding": "mykrobe_parser v0.1.4.1+galaxy2 from Galaxy toolshed, a Galaxy wrapper of the same base version 0.1.4.1",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/phac-nml/mykrobe-parser",
+      "finding": "README describes Mykrobe Parser as an R script (mykrobe_parser.R) parsing Mykrobe results; repository includes data directory commit 'align with galaxy tools' and a --version option meant to store the Galaxy Workflow version, showing it is wrapped for Galaxy use",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 13.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/phac-nml/mykrobe-parser",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/mykrobe-parser",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/phac-nml/mykrobe-parser/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/phac-nml/mykrobe-parser/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/phac-nml/mykrobe-parser",
+      "final": "https://github.com/phac-nml/mykrobe-parser",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/phac-nml/mykrobe-parser/blob/master/README.md",
+      "final": "https://github.com/phac-nml/mykrobe-parser/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9663,
+    "output_tokens": 612
+  }
+}

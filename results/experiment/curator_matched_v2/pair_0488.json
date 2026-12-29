@@ -1,0 +1,75 @@
+{
+  "pair_id": "leehom/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Gabriel Renaud's leeHom: A's project website (bioinf.eva.mpg.de/leehom) and its documentation link point directly to https://github.com/grenaud/leeHom, which is the same repository identified by B, and A's authors (Gabriel Renaud, Janet Kelso, both at eva.mpg.de) match the project's contacts and the cited Renaud/Stenzel/Kelso publication.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioinf.eva.mpg.de/leehom/",
+      "finding": "A's website links to https://github.com/grenaud/leeHom as the code's home; repository is the same one listed in B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/grenaud/leeHom/blob/master/README.md",
+      "finding": "The README describes leeHom as Bayesian trimming/merging useful for ancient DNA, covering both records' descriptions (A: 'Bayesian reconstruction of ancient DNA'; B: 'Maximum-likelihood adapter trimming and removal'), and shows install via bioconda, matching B's source channels.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioinf.eva.mpg.de/leehom/",
+      "finding": "Contact emails gabriel_renaud@eva.mpg.de and kelso@eva.mpg.de match A's authors and the README's citation authors (Renaud, Stenzel, Kelso).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository fields",
+      "finding": "B lists https://github.com/grenaud/leeHom and https://grenaud.github.io/leeHom/ as its repository/web, consistent with the same Grenaud project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/grenaud/leeHom/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/grenaud/leeHom/blob/master/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://bioinf.eva.mpg.de/leehom/",
+      "loaded": true,
+      "final": "https://bioinf.eva.mpg.de/leehom/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/grenaud/leeHom/blob/master/README.md",
+      "final": "https://github.com/grenaud/leeHom/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioinf.eva.mpg.de/leehom/",
+      "final": "https://bioinf.eva.mpg.de/leehom/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9428,
+    "output_tokens": 646
+  }
+}

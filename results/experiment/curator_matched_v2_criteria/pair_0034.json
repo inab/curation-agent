@@ -1,0 +1,73 @@
+{
+  "pair_id": "animalqtldb/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Animal QTLdb livestock QTL database hosted at animalgenome.org; their web links point to the same site (which is currently under maintenance), and both carry the label \"Animal QTLdb\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/labels",
+      "finding": "Record A is 'animalqtldb', labelled 'Animal QTLdb', described as the Animal QTL Database collecting QTL mapping data for livestock species, hosted at animalgenome.org.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name/labels",
+      "finding": "Record B is 'animal_qtldb', labelled 'Animal QTLdb', described as the Animal QTLdb/CorrDB resource for livestock animal genetics, hosted at animalgenome.org.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.animalgenome.org/cgi-bin/QTLdb/index and https://www.animalgenome.org/QTLdb",
+      "finding": "Both web links resolve to the same animalgenome.org site (currently under maintenance), showing both records point to the same resource location.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The animalgenome.org site is under maintenance, so the detailed QTLdb pages could not be inspected directly.",
+    "The two records list different authors and slightly different descriptions, which may reflect different metadata contributions rather than distinct software."
+  ],
+  "criterion": 2,
+  "seconds": 15.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.animalgenome.org/cgi-bin/QTLdb/index",
+      "loaded": true,
+      "final": "https://www.animalgenome.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://www.animalgenome.org/QTLdb",
+      "loaded": true,
+      "final": "https://www.animalgenome.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.animalgenome.org/cgi-bin/QTLdb/index",
+      "final": "https://www.animalgenome.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.animalgenome.org/QTLdb",
+      "final": "https://www.animalgenome.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4924,
+    "output_tokens": 571
+  }
+}

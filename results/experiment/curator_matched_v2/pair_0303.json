@@ -1,0 +1,77 @@
+{
+  "pair_id": "famseq/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SourceForge FamSeq project (family-based sequencing variant caller from Wenyi Wang's lab at MD Anderson, website odin.mdacc.tmc.edu/~wwang7/FamSeqIndex.html), and Record B is the Bioconda recipe for FamSeq whose download and documentation point to MD Anderson's FamSeq page (bioinformatics.mdanderson.org), which describes the same tool (\"FamSeq is a computational tool for calculating probability of variants in family-based sequencing data\", GPL v3, C++, GitHub wwylab/FamSeq). Both records share the same name, identical functional descriptions (posterior probability of variants given family data, three implementations of the Mendelian genetic model including GPU-parallelized Bayesian network), and MD Anderson / Wenyi Wang authorship, confirming they describe the same software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, name and description fields",
+      "finding": "Both records are named 'famseq' and describe the same family-based sequencing variant caller developed by Wenyi Wang's group (PNAS 2013), with matching feature descriptions (de novo mutations, chrX calling, Bayesian network, Elston-Stewart, MCMC, GPU parallelization).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioinformatics.mdanderson.org/public-software/famseq",
+      "finding": "MD Anderson public software page for FamSeq: C++, GPL v3, current version V1.0.2/V1.0.3, download links FamSeq1.0.3.tar.gz from bioinformatics.mdanderson.org/Software/FamSeq/, GitHub wwylab/FamSeq — matching both record B's download URL and license, and record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/famseq",
+      "finding": "SourceForge FamSeq project page has identical description text to Record A, lists MD Anderson Wenyi Wang lab website (odin.mdacc.tmc.edu/~wwang7/FamSeqIndex.html) as its external site, and maintains bioinformatics category consistent with record B's package.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web page (odin.mdacc.tmc.edu/~wwang7/FamSeqIndex.html) was not directly verified, but the shared descriptions, MD Anderson ownership, matching download URL for FamSeq 1.0.3, and identical functionality suffice for a confident match."
+  ],
+  "seconds": 26.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioinformatics.mdanderson.org/public-software/famseq",
+      "loaded": true,
+      "final": "https://bioinformatics.mdanderson.org/public-software/famseq/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/famseq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/famseq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/famseq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/famseq/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioinformatics.mdanderson.org/public-software/famseq",
+      "final": "https://bioinformatics.mdanderson.org/public-software/famseq/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/famseq",
+      "final": "https://sourceforge.net/projects/famseq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8829,
+    "output_tokens": 895
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "pair_id": "shaman/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the Institut Pasteur SHAMAN metagenomic analysis Shiny app (aghozlane/shaman), while record B identifies the Tanay lab's \"shaman\" R package for Hi-C contact matrix normalization (tanaylab/shaman) — distinct projects with different authors, repositories, and functionality despite the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository field (https://github.com/aghozlane/shaman)",
+      "finding": "A is a Shiny metagenomic analysis app from Institut Pasteur (Volant, Varet, Lechat, Ghozlane) based on DESeq2.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tanaylab/shaman",
+      "finding": "B's repository is tanaylab/shaman, an R package (with C++ backend) for resampling/normalizing Hi-C contact matrices built over the misha genomic database, by Aviezer Lifshitz and Netta Mendelson Cohen et al. (Weizmann Institute/Tanay lab), citable to bioRxiv doi:10.1101/187203.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tanaylab/shaman",
+      "finding": "The repository has no connection to aghozlane/shaman, Institut Pasteur, DESeq2, or metagenomic analysis; contributors are aviezerl and nettam.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs B authors/repositories",
+      "finding": "Disjoint author sets (Pasteur/C3BI vs Weizmann/Tanay lab) and disjoint repositories (aghozlane/shaman vs tanaylab/shaman).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website http://shaman.c3bi.pasteur.fr/ was inaccessible, but the repository and description in record A are sufficient to distinguish it."
+  ],
+  "seconds": 37.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/tanaylab/shaman",
+      "loaded": true,
+      "final": "https://github.com/tanaylab/shaman",
+      "status": 200
+    },
+    {
+      "requested": "http://shaman.c3bi.pasteur.fr/",
+      "loaded": true,
+      "final": "http://shaman.c3bi.pasteur.fr/",
+      "status": 404
+    },
+    {
+      "requested": "http://shaman.c3bi.pasteur.fr/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tanaylab/shaman",
+      "final": "https://github.com/tanaylab/shaman",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://shaman.c3bi.pasteur.fr/",
+      "final": "http://shaman.c3bi.pasteur.fr/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8531,
+    "output_tokens": 614
+  }
+}

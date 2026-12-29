@@ -1,0 +1,56 @@
+{
+  "pair_id": "ngsep/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe NGSEP, the Next Generation Sequencing Experience Platform by the same team. Record A is the SourceForge project page, while record B points to the GitHub repository NGSEP/NGSEPcore whose README describes the same NGSEP framework (same functionality list, same wiki URL, SourceForge download links for NGSEPcore jars). This is one project distributed across SourceForge, GitHub, bio.tools and Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B web/docs fields",
+      "finding": "Record B links to http://ngsep.sf.net/ and to the SourceForge wiki https://sourceforge.net/p/ngsep/wiki/Home/, which is record A's homepage, and its download URL comes from master.dl.sourceforge.net/project/ngsep/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NGSEP/NGSEPcore (README)",
+      "finding": "The GitHub README describes NGSEP - Next Generation Sequencing Experience Platform with the same functionality set (variant detection/genotyping, VCF utilities, genome assembly) matching record A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "Both descriptions describe the same integrated framework for analysis of DNA HTS reads including variant discovery/genotyping and downstream VCF analysis, with matching functionality lists.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 12.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/NGSEP/NGSEPcore",
+      "loaded": true,
+      "final": "https://github.com/NGSEP/NGSEPcore",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/NGSEP/NGSEPcore",
+      "final": "https://github.com/NGSEP/NGSEPcore",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11906,
+    "output_tokens": 544
+  }
+}

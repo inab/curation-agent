@@ -1,0 +1,61 @@
+{
+  "pair_id": "memote/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"memote\", the genome-scale metabolic model test suite, under Apache-2.0, with documentation at memote.readthedocs.io. The opencobra/memote GitHub repository (linked by record A) confirms the latest release is 0.17.0, matching record B's version, and Bioconda's recipe simply packages the same tool for conda distribution.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "memote: testing of metabolic models, Apache-2.0, repository https://github.com/opencobra/memote, docs at https://memote.readthedocs.io/",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "memote: the genome-scale metabolic model test suite, version 0.17.0, Apache-2.0, web https://memote.readthedocs.io/",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/opencobra/memote",
+      "finding": "Repository README describes MEMOTE as 'the genome-scale metabolic model test suite', documentation at memote.readthedocs.io, Apache-2.0 license, and latest release is 0.17.0",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 11.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/opencobra/memote",
+      "loaded": true,
+      "final": "https://github.com/opencobra/memote",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/opencobra/memote",
+      "final": "https://github.com/opencobra/memote",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bioconda.github.io/recipes/memete/README.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9023,
+    "output_tokens": 505
+  }
+}

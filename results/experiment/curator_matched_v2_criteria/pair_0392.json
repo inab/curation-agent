@@ -1,0 +1,72 @@
+{
+  "pair_id": "guideseq/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A points to GNT Guide-Seq, a Snakemake pipeline for GUIDE-Seq off-target analysis by Guillaume Corre and Mario Amendola (now the GENETHOFF repository), while record B is the Bioconductor GUIDEseq R package authored by Lihua Julie Zhu et al. with its own codebase, history and publication; these are entirely independent projects that merely analyze the same type of data.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/gcorre/GNT_GuideSeq",
+      "finding": "Record A's repository is a Snakemake workflow for GUIDE-Seq libraries by Guillaume Corre (with Mario Amendola), now presented under the GENETHOFF name with its own Zenodo DOI and bioRxiv publication.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/GUIDEseq",
+      "finding": "Record B is the Bioconductor R package GUIDEseq, maintained by Lihua Julie Zhu (UMass), in Bioconductor since BioC 3.2, with its own publication (Zhu et al. 2017, BMC Genomics) and its own git repository at git.bioconductor.org.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A authors vs record B authors",
+      "finding": "The author lists are disjoint (Corre/Amendola vs Zhu/Lawrence/Gupta/Pagès/Kucukural/Garber/Wolfe), consistent with separate codebases.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's GitHub URL now redirects to the renamed GENETHOFF repository, but the bio.tools metadata clearly describes the same GNT Guide-Seq pipeline."
+  ],
+  "criterion": 1,
+  "seconds": 15.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/gcorre/GNT_GuideSeq",
+      "loaded": true,
+      "final": "https://github.com/gcorre/GENETHOFF",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/GUIDEseq",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/GUIDEseq.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/gcorre/GNT_GuideSeq",
+      "final": "https://github.com/gcorre/GENETHOFF",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/GUIDEseq",
+      "final": "https://bioconductor.org/packages/release/bioc/html/GUIDEseq.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12449,
+    "output_tokens": 652
+  }
+}

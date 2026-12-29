@@ -1,0 +1,99 @@
+{
+  "pair_id": "protege/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Protégé, the Stanford ontology-editing platform: record A's SourceForge project carries the description \"free, open-source platform that provides a suite of tools to construct domain models and knowledge-based applications with... ontologies\" and hosts files including protege-5.1.0, matching record B's bio.tools entry (protege.stanford.edu, label \"Protege 5.0\") whose near-identical description is the standard Protégé boilerplate. These are the same software, distributed through SourceForge and Stanford's own site.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A summary",
+      "finding": "A's description: 'free, open-source platform that provides a suite of tools to construct domains models and knowledge-based applications with frame-based and Semantic Web ontologies'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://protege.stanford.edu/",
+      "finding": "Stanford site describes Protégé as a free, open-source ontology editor (desktop + WebProtégé) by the Stanford Division of Computational Medicine — the same software family referenced in B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/protege (top searches)",
+      "finding": "The SourceForge Protege project's search context references 'protege-5.1.0', matching B's label 'Protege 5.0' — the same codebase line.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page does not explicitly cross-link to protege.stanford.edu, so the connection rests on the matching name, description and version files rather than an explicit developer statement.",
+    "Record B lists no version or authors, which limits direct confirmation of distribution identity."
+  ],
+  "criterion": 2,
+  "seconds": 29.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/protege",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/protege",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/protege",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/protege/",
+      "status": 200
+    },
+    {
+      "requested": "http://protege.stanford.edu/",
+      "loaded": true,
+      "final": "https://protege.stanford.edu/",
+      "status": 200
+    },
+    {
+      "requested": "https://protege.sourceforge.io/",
+      "loaded": true,
+      "final": "https://protege.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://protege.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/protege/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/protege",
+      "final": "https://sourceforge.net/projects/protege",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://protege.stanford.edu/",
+      "final": "https://protege.stanford.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://protege.sourceforge.io/",
+      "final": "https://protege.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15269,
+    "output_tokens": 1198
+  }
+}

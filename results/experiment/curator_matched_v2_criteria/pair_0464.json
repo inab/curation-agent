@@ -1,0 +1,64 @@
+{
+  "pair_id": "jannovar/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the bio.tools entry for Jannovar, a Charité Java tool/library for exome/variant annotation whose documentation points to jannovar.readthedocs.io; record B is the Bioconda package jannovar-cli built from the github.com/charite/jannovar repository, whose README describes exactly this tool (\"Functional variant files annotations in Java... commands for the annotation of VCF files and also exposes its functionality through a library API\") with the same readthedocs manual. jannovar-cli is simply the command-line executable module of the same Jannovar project, packaged for Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A, Documentation field",
+      "finding": "Both records link the same documentation at jannovovar.readthedocs.io (http://jannovar.readthedocs.io/en/master/)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/charite/jannovar README",
+      "finding": "The GitHub repository states Jannovar is a Java tool for annotating VCF files with a library API, matching record A's description (stand-alone Java application and Java library for exome analysis), and its Bioconda install link points to the jannovar-cli recipe from record B",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/charite/jannovar",
+      "finding": "The repo contains the jannovar-cli subdirectory, showing jannovar-cli is the command-line module of the same Jannovar project; contributors include Charité bioinformatics staff",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B, Repository field",
+      "finding": "Record B's repository is github.com/charite/jannovar, the same project record A's authors (compbio@charite.de) are associated with",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks version information and its original Charité web page was not directly consulted; the identification relies on the shared documentation link and matching descriptions"
+  ],
+  "criterion": 2,
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/charite/jannovar",
+      "loaded": true,
+      "final": "https://github.com/charite/jannovar",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/charite/jannovar",
+      "final": "https://github.com/charite/jannovar",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11610,
+    "output_tokens": 696
+  }
+}

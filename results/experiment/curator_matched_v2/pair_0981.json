@@ -1,0 +1,108 @@
+{
+  "pair_id": "stringmlst/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe stringMLST, an assembly/alignment-free k-mer MLST prediction tool. The GitHub repository named in record B (jordanlab/stringMLST) uses the exact description from record A verbatim and cites the Jordan Lab software page that record A's web/documentation URL points to, directly connecting the two records to one software project.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web URL",
+      "finding": "Record A's description (tool for detecting MLST of an isolate directly from reads, assembly and alignment free) links to the Jordan Lab page for stringmlst.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/jordanlab/stringMLST (README)",
+      "finding": "The README on B's repository (jordanlab/stringMLST) states 'stringMLST is a tool for detecting the MLST of an isolate directly from the genome sequencing reads. stringMLST predicts the ST of an isolate in a completely assembly and alignment free manner' — verbatim matching A's description — and lists 'Reference http://jordan.biology.gatech.edu/page/software/stringmlst/', the same page as A's web link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/stringmlst/README.html",
+      "finding": "The bioconda recipe for stringmlst (cited in B's documentation) has homepage jordanlab/stringMLST and describes the same k-mer MLST tool, confirming B's sources all point to the same project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version, repository, or author details beyond a support contact, so the match relies on the shared name, identical description text, and the B repository citing A's web page.",
+    "The original Jordan Lab software page (record A's web URL) no longer serves the stringmlst page, only the lab homepage redirect could be retrieved."
+  ],
+  "seconds": 21.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://jordan.biology.gatech.edu/page/software/stringmlst/index.html",
+      "loaded": true,
+      "final": "https://jordan.biosci.gatech.edu/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jordanlab/stringMLST/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/jordanlab/stringMLST/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/jordanlab/stringMLST/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/jordanlab/stringMLST",
+      "loaded": true,
+      "final": "https://github.com/jordanlab/stringMLST",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/stringmlst/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/stringmlst/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://jordan.biology.gatech.edu/page/software/stringmlst/index.html",
+      "final": "https://jordan.biosci.gatech.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jordanlab/stringMLST/blob/main/README.md",
+      "final": "https://github.com/jordanlab/stringMLST/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/jordanlab/stringMLST",
+      "final": "https://github.com/jordanlab/stringMLST",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/stringmlst/README.html",
+      "final": "https://bioconda.github.io/recipes/stringmlst/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 16818,
+    "output_tokens": 757
+  }
+}

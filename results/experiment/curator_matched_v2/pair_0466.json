@@ -1,0 +1,63 @@
+{
+  "pair_id": "jvarkitwgscoverageplotter/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the jvarkit WGSCoveragePlotter tool: record A is the bioconda package for that tool, and record B is a Galaxy toolshed wrapper named jvarkit_wgscoverageplotter that tracks the same upstream version (20201223, with the Galaxy-wrapper suffix \"+galaxy0\") and matching functionality. The connection is inferred from corroborating details across the records.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name and version",
+      "finding": "A is the bioconda package jvarkit-wgscoverageplotter, version 20201223, linking to the lindenb/jvarkit WGSCoveragePlotter tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name and version",
+      "finding": "B is a Galaxy toolshed record named jvarkit_wgscoverageplotter with version 20201223+galaxy0, matching A's underlying tool version and the Galaxy wrapper convention of pinning the conda/upstream version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/label",
+      "finding": "B's description 'Plot read coverage across a genomic contig' and label 'BAM Coverage Plots' match the functionality of WGSCoveragePlotter (BAM/CRAM read coverage plotting).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://lindenb.github.io/jvarkit/WGSCoveragePlotter.html",
+      "finding": "The jvarkit page confirms WGSCoveragePlotter is a whole-genome BAM/CRAM coverage plotter (SVG output) that is part of the jvarkit project, MIT licensed, matching both records' identifiers and function.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a direct web or repository link; the connection to the bioconda package and the jvarkit tool is inferred from the name, version alignment, and Galaxy conventions rather than a documented cross-reference."
+  ],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://lindenb.github.io/jvarkit/WGSCoveragePlotter.html",
+      "loaded": true,
+      "final": "http://lindenb.github.io/jvarkit/WGSCoveragePlotter.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://lindenb.github.io/jvarkit/WGSCoveragePlotter.html",
+      "final": "http://lindenb.github.io/jvarkit/WGSCoveragePlotter.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6557,
+    "output_tokens": 941
+  }
+}

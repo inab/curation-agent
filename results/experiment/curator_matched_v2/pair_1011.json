@@ -1,0 +1,89 @@
+{
+  "pair_id": "tax2tree/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the tax2tree software hosted at http://tax2tree.sourceforge.net/ / the SourceForge project https://sourceforge.net/projects/tax2tree: A directly lists these as its web and repository, and B's documentation field points to the same tax2tree.sourceforge.net site, which describes the same tool (\"transferring a taxonomy from one tree to another\", Greengenes collaboration, McDonald et al. 2011 ISME J citation matching B's description). This is a directly documented connection via the shared official website.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://tax2tree.sourceforge.net/",
+      "finding": "The official tax2tree documentation site describes tax2tree as software for decorating/transferring taxonomy onto a phylogenetic trees, developed with Greengenes, citing McDonald et al. 2011 ISME J — matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B field 'Documentation'",
+      "finding": "B's documentation URL is http://tax2tree.sourceforge.net/, the same official website listed in record A ('Web' and 'Repository': sourceforge.net/projects/tax2tree).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/tax2tree",
+      "finding": "SourceForge project 'tax2tree' summary 'Tools for decorating taxonomy information on to a phylogenetic tree' with project website http://tax2tree.sourceforge.net/ — matching record A's repository and record B's name/description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://tax2tree.sourceforge.net/",
+      "finding": "tax2tree official site states the package was developed in collaboration with Greengenes to automate taxonomy decoration, and cites 'An improved Greengenes taxonomy with explicit ranks...' (McDonald et al. 2011) — the exact citation referenced in record B's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists 'Version: 1.0' and record A lists no version; this does not affect identity since both point to the same project site."
+  ],
+  "seconds": 45.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/tax2tree",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/tax2tree",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/tax2tree",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tax2tree/",
+      "status": 200
+    },
+    {
+      "requested": "http://tax2tree.sourceforge.net/",
+      "loaded": true,
+      "final": "http://tax2tree.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://tax2tree.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://tax2tree.sourceforge.net/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/tax2tree",
+      "final": "https://sourceforge.net/projects/tax2tree",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://tax2tree.sourceforge.net/",
+      "final": "http://tax2tree.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5732,
+    "output_tokens": 678
+  }
+}

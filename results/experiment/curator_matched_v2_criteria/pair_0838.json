@@ -1,0 +1,73 @@
+{
+  "pair_id": "rnasnp/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RNAsnp with the identical description and matching versions (1.2 vs 1.2.0), and the Galaxy tool Shed repository (rnateam/rnasnp) is a wrapper around the same RNAsnp tool distributed by RTH (rth.dk).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "'Efficient detection of local RNA secondary structure changes induced by SNPs'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Identical description text and version 1.2.0, tool name rnasnp",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web URL",
+      "finding": "Galaxy Tool Shed repository owned by 'rnateam', i.e. the RNA team behind RNAsnp at RTH",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://rth.dk/resources/rnasnp/software",
+      "finding": "The RTH homepage documents RNAsnp as the tool for detecting local RNA secondary structure changes induced by SNPs, distributed as RNAsnp-1.2.tar.gz, confirming the same software and version as in both records",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy Tool Shed page could not be opened to directly confirm that the wrapper executes the RTH RNAsnp distribution, but the matching name, description and version strongly support shared identity."
+  ],
+  "criterion": 2,
+  "seconds": 14.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://rth.dk/resources/rnasnp/software",
+      "loaded": true,
+      "final": "http://rth.dk/resources/rnasnp/software",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://rth.dk/resources/rnasnp/software",
+      "final": "http://rth.dk/resources/rnasnp/software",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu/repos/rnateam/rnasnp",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Frnateam%2Frnasnp%2Frnasnp%2F1.2.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 3,
+    "input_tokens": 13131,
+    "output_tokens": 786
+  }
+}

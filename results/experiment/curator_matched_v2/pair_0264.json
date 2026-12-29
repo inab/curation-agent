@@ -1,0 +1,111 @@
+{
+  "pair_id": "easycluster/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A identifies the SourceForge EasyCluster, a Java protein-sequence clustering tool by \"ahmed\" (last updated 2013), while B identifies a Python EST/cDNA clustering tool by Ernesto Picardi/ELIXIR-ITA-CNR hosted at an INFN Bari server. The two records differ in programming language, authorship, and functionality, indicating distinct software that happens to share the \"EasyCluster\" name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/easycluster",
+      "finding": "SourceForge project page confirms EasyCluster is a simple protein-sequence clustering tool written in Java, maintained by user 'ahmed', registered 2008-05-01 and last updated 2013-03-22 (record A's entity).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://srv00.recas.ba.infn.it/easycluster/",
+      "finding": "B's web page was inaccessible, but B's metadata states it is a Python program for gene-oriented clustering of ESTs/FL-cDNAs given a genomic sequence, authored by Ernesto Picardi (ELIXIR-ITA-CNR).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (Description, Authors, Web)",
+      "finding": "B's authors (Picardi, ELIXIR-ITA-CNR, University of Bari) and Python implementation for EST clustering conflict with A's Java protein-clustering tool by an unrelated SourceForge user 'ahmed'.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/easycluster",
+      "finding": "The A project has no authors, repository links, or cross-references connecting it to Picardi or the INFN-hosted EasyCluster, and its SourceForge project predates and differs entirely from B's described tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "B's web page (http://srv00.recas.ba.infn.it/easycluster/) could not be retrieved, so its description relies on record B's metadata; however, that metadata already diverges decisively from A's project."
+  ],
+  "seconds": 20.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/easycluster",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/easycluster",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/easycluster",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/easycluster/",
+      "status": 200
+    },
+    {
+      "requested": "http://srv00.recas.ba.infn.it/easycluster/",
+      "loaded": true,
+      "final": "https://rediportal.cloud.ba.infn.it/easycluster/",
+      "status": 404
+    },
+    {
+      "requested": "http://srv00.recas.ba.infn.it/easycluster/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://easycluster.sourceforge.net/",
+      "loaded": true,
+      "final": "http://easycluster.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://easycluster.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/easycluster/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/easycluster",
+      "final": "https://sourceforge.net/projects/easycluster",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://srv00.recas.ba.infn.it/easycluster/",
+      "final": "https://rediportal.cloud.ba.infn.it/easycluster/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://easycluster.sourceforge.net/",
+      "final": "http://easycluster.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 11602,
+    "output_tokens": 961
+  }
+}

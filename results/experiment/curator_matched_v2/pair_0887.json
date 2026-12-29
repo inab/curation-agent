@@ -1,0 +1,75 @@
+{
+  "pair_id": "segtools/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the same Segtools Python package: A's documentation link (hoffmanlab.org/proj/segtools/) and B's website (segtools.hoffmanlab.org/) serve identical project pages describing the same software (same publication citation, same GitHub repository, same version 1.3.0, Bioconda/PyPI installation).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://hoffmanlab.org/proj/segtools/",
+      "finding": "A's documentation link opens the official Segtools project page, a Python package for analyzing genomic segmentations, version 1.3.0, installed via Bioconda and pip.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://segtools.hoffmanlab.org/",
+      "finding": "B's website opens an identical Segtools project page (same content: publication Buske et al. 2011 BMC Bioinformatics 12:415, version 1.3.0, GitHub repository github.com/hoffmangroup/segtools).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B",
+      "finding": "Descriptions match: 'Tools for exploratory analysis of genomic segmentations' (A) vs 'A python package for analyzing genomic segmentations' (B), and both use the name/label segtools.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://segtools.hoffmanlab.org/",
+      "finding": "Both retrieved pages recommend installing via Bioconda ('conda install segtools') and pip ('pip install segtools'), connecting B's bioconda recipe and pypi download to the same project as A's website.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 55.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://hoffmanlab.org/proj/segtools/",
+      "loaded": true,
+      "final": "https://hoffmanlab.org/proj/segtools/",
+      "status": 200
+    },
+    {
+      "requested": "http://segtools.hoffmanlab.org/",
+      "loaded": true,
+      "final": "https://segtools.hoffmanlab.org/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://hoffmanlab.org/proj/segtools/",
+      "final": "https://hoffmanlab.org/proj/segtools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://segtools.hoffmanlab.org/",
+      "final": "https://segtools.hoffmanlab.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8669,
+    "output_tokens": 551
+  }
+}

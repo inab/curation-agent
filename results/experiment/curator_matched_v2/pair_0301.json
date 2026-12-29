@@ -1,0 +1,71 @@
+{
+  "pair_id": "faers/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the FDA FAERS database/data extract files (its web link is the FDA FAERS quarterly data file page, and its description is FDA database documentation), whereas Record B describes the Bioconductor R package \"faers\", an interface to that database built by Yun Peng and colleagues. They share only the \"faers\" name and the underlying FDA data source; the entities identified (FDA data resource vs. R software package) and the author sets are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "finding": "The A record's only web link is the FDA FAERS quarterly data extract files page; the description in A is copied FDA documentation about the database, FOIA requests, and quarterly files, identifying the FDA data resource rather than an R package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/faers/",
+      "finding": "Record B's web page shows 'faers' is a Bioconductor R package titled 'R interface for FDA Adverse Event Reporting System', authored/maintained by Yun Peng with co-authors YuXuan Song, Caipeng Qin, and JiaXing Lin, version 1.10.0, MIT license.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author lists",
+      "finding": "A's authors (Jing Huang, Cui Tao, Yong Chen, associated with UPenn/UTHealth) share no overlap with B's authors (Yun Peng et al.), and A has no repository or version while B points to Bioconductor and GitHub repositories.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The exact nature of the biotools entry in record A (whether it registers the FDA database itself or a related analysis tool by Jing Huang et al.) could not be verified without access to the bio.tools entry; either way it does not match the Bioconductor R package of record B."
+  ],
+  "seconds": 49.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "loaded": true,
+      "final": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/faers/",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/faers.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "final": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/faers/",
+      "final": "https://bioconductor.org/packages/release/bioc/html/faers.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9890,
+    "output_tokens": 2002
+  }
+}

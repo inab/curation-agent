@@ -1,0 +1,114 @@
+{
+  "pair_id": "intervalstats/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "unclear",
+  "confidence": "medium",
+  "why": "Record A is confidently identified as the Princeton IntervalStats tool (similarity between sets of intervals, v1.01, from sonorus.princeton.edu) packaged in bioconda, but record B is a fragmentary Galaxy toolshed entry whose stated function (computing mean/min/max of intervals from (Big)Wig data, v1.0.0) does not match A's described purpose, and B provides no website, repository, or upstream link tying it to the Princeton tool. The functional mismatch suggests they may be distinct software sharing a name, but B's metadata is too incomplete to resolve this.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/intervalstats/meta.yaml",
+      "finding": "Bioconda recipe intervalstats v1.01, downloaded from http://sonorus.princeton.edu/IntervalStats/IntervalStats.tar.gz, summarized as 'Tool for assessing similarity between sets of intervals'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A (bioconda_recipes fields)",
+      "finding": "A's homepage points to the Princeton sonorus site, which is now unavailable, so the original tool's full functionality cannot be inspected.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolshed fields)",
+      "finding": "B describes a Galaxy tool named intervalstats v1.0.0 whose label/description indicate 'Compute mean/min/max of intervals' of data in a (Big)Wig file, with no URL, author, or upstream identifier.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://sonorus.princeton.edu/IntervalStats/",
+      "finding": "The project homepage referenced by both A and (indirectly) the bioconda package is no longer reachable, preventing confirmation of whether the tool also handles (Big)Wig interval statistics.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The original Princeton IntervalStats website is offline and its tarball could not be inspected, so the tool' full functionality (and any (Big)Wig support) is unknown.",
+    "Record B provides no website, repository, or upstream link that would connect it to the Princeton IntervalStats, and no toolshed URL was supplied to inspect the wrapper's underlying tool.",
+    "Search is not permitted in this run, so the Galaxy toolhed repository for B could not be located or examined."
+  ],
+  "seconds": 105.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://sonorus.princeton.edu/IntervalStats/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://sonorus.princeton.edu/IntervalStats/"
+    },
+    {
+      "requested": "http://sonorus.princeton.edu/IntervalStats/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/intervalstats",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/intervalstats",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/intervalstats/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/intervalstats/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "final": "https://bioconda.github.io/recipes/intervalstats/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://sonorus.princeton.edu/IntervalStats/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://sonorus.princeton.edu/IntervalStats/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/intervalstats",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/intervalstats",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/intervalstats/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/intervalstats/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 4,
+    "input_tokens": 23564,
+    "output_tokens": 5263
+  }
+}

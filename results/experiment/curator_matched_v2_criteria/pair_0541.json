@@ -1,0 +1,80 @@
+{
+  "pair_id": "metabase/db",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A (MetaBase) is a community-curated wiki catalogue of biological databases maintained by Dan Bolser, while B (META-BASE) is a Politecnico di Milano repository of homogenized genomic datasets (Encode, TCGA, Roadmap, 1000 Genomes) tied to the GMQL/GeCo project. They have different purposes, authors and homes, sharing only a similar-sounding name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is 'The database of biological databases', a community-curated collection of 2000+ biological databases curated by Dan M. Bolser at metadatabase.org.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is META-BASE, a large repository of genomic datasets (Encode, TCGA, Roadmap, 1000 Genomes) homogenized with the Genomic Data Model format, from ELIXIR-ITA/POLIMI authors.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/DEIB-GECO/Metadata-manager/",
+      "finding": "B's linked repository is the GeCo/GMQL Metadata-Manager tool (Scala, Politecnico di Milano contributors), with no relation to metadatabase.org or Dan Bolser.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's website http://metadatabase.org/wiki/Main_Page was inaccessible, but the record's own description and authors suffice to distinguish the projects."
+  ],
+  "criterion": 1,
+  "seconds": 11.4,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://metadatabase.org/wiki/Main_Page",
+      "loaded": true,
+      "final": "http://metadatabase.org/wiki/Main_Page",
+      "status": 404
+    },
+    {
+      "requested": "http://metadatabase.org/wiki/Main_Page",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "loaded": true,
+      "final": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://metadatabase.org/wiki/Main_Page",
+      "final": "http://metadatabase.org/wiki/Main_Page",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "final": "https://github.com/DEIB-GECO/Metadata-Manager/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6983,
+    "output_tokens": 580
+  }
+}

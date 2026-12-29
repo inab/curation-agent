@@ -1,0 +1,82 @@
+{
+  "pair_id": "lachesis/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (shendurelab/LACHESIS) is a C++ Hi-C-based genome scaffolding tool by Josh Burton, while record B (VerenaK90/LACHESIS on Bioconductor) is an R package by Körber et al. for inferring tumor evolution from whole-genome sequencing — they are unrelated projects sharing only the name \"LACHESIS\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/shendurelab/LACHESIS README",
+      "finding": "A's repository is a C++ tool by Josh Burton (University of Washington, Shendure lab) for scaffolding de novo genome assemblies from Hi-C data, described in Nat Biotechnol 2014.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/VerenaK90/LACHESIS README",
+      "finding": "B's repository is a R/Bioconductor package by Verena Körber et al. for inferring tumor evolution from bulk whole-genome sequencing, citing Körber et al. 2023.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description field",
+      "finding": "A's purpose: exploiting contact probability map (Hi-C) data for chromosome-scale de novo genome assembly.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description field",
+      "finding": "B's purpose: analyzing tumor evolution from whole genome sequencing, timing tumor origin — a completely different scientific domain.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B repository/web fields",
+      "finding": "The two records share no common repository, homepage, authors or publication; no overlap beyond the name LACHESIS.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/shendurelab/LACHESIS",
+      "loaded": true,
+      "final": "https://github.com/shendurelab/LACHESIS",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/VerenaK90/LACHESIS",
+      "loaded": true,
+      "final": "https://github.com/VerenaK90/LACHESIS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/shendurelab/LACHESIS",
+      "final": "https://github.com/shendurelab/LACHESIS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/VerenaK90/LACHESIS",
+      "final": "https://github.com/VerenaK90/LACHESIS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15000,
+    "output_tokens": 619
+  }
+}

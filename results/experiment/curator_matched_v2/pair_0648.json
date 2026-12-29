@@ -1,0 +1,81 @@
+{
+  "pair_id": "openms/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe OpenMS, the open-source C++ framework for LC-MS proteomics/metabolomics. Record A's SourceForge page (\"open-ms\") explicitly states that the project's source live at github.com/OpenMS/OpenMS, which is exactly record B's repository, and both records describe the same toolset (TOPP tools, TOPPView, TOPPAS), matching the shared core functionality. The connection is corroborated by overlapping maintainer identities (e.g., aiche, cbielow) and matching BSD-family licensing.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/open-ms (Summary)",
+      "finding": "The open-ms SourceForge project summary states that its source code and wiki live on GitHub at https://github.com/OpenMS/OpenMS, directly linking record A's project to record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and Record B description",
+      "finding": "Both records describe OpenMS, an open-source C++ library/framework for LC-MS-based proteomics and metabolomics with mass spectrometry data processing; B additionally describes TOPP tools, TOPPAS workflow editor and TOPPView viewer, all part of the same OpenMS project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/OpenMS/OpenMS (README)",
+      "finding": "The GitHub repository README describes OpenMS as an open-source C++ library for LC-MS data analysis with TOPP tools, TOPPView and TOPPAS, under BSD-3-Clause license with homepage www.openms.de, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "SourceForge maintainers vs GitHub contributors",
+      "finding": "SourceForge project administrators (aiche, cbielow, fabianaicheler, grosenberger) appear among the GitHub contributors of OpenMS/OpenMS, confirming project continuity between the two records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/OpenMS/OpenMS",
+      "loaded": true,
+      "final": "https://github.com/OpenMS/OpenMS",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/open-ms",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/open-ms",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/open-ms",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/open-ms/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/OpenMS/OpenMS",
+      "final": "https://github.com/OpenMS/OpenMS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/open-ms",
+      "final": "https://sourceforge.net/projects/open-ms",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 22351,
+    "output_tokens": 682
+  }
+}

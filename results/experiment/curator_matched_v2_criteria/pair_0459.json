@@ -1,0 +1,65 @@
+{
+  "pair_id": "isoem/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A's documentation explicitly points to the mandricigor/isoem2 GitHub repository, and record B is labeled \"IsoEM2\" with a description (inferring isoform and gene expression from RNA-Seq) matching that tool's purpose, so the Galaxy record is a wrapper for the same underlying isoem2 tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A documentation field",
+      "finding": "Record A's documentation link points to the isoem2 GitHub repository (https://github.com/mandricigor/isoem2/blob/master/README.TXT).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels field",
+      "finding": "Record B carries the label 'IsoEM2', indicating the Galaxy tool wraps the isoem2 software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B description fields",
+      "finding": "Both descriptions concern estimation of isoform/expression levels from RNA-Seq data, matching the isoem2 tool' purpose.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "finding": "The isoem2 README describes a tool for estimating isoform expression from aligned RNA-Seq reads, matching both records' descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed record provides no direct repository link, and the uconn.edu homepage in record A was not accessed, so the connection rests on the IsoEM2 label and matching descriptions.",
+    "Record A's name is 'isoem' while the documentation points to isoem2, which could reflect original IsoEM vs. IsoEM2 naming, but both records point to the isoem2 tool."
+  ],
+  "criterion": 2,
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "loaded": true,
+      "final": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "final": "https://github.com/mandricigor/isoem2/blob/master/README.TXT",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5794,
+    "output_tokens": 890
+  }
+}

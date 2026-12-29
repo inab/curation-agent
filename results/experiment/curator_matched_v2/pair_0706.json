@@ -1,0 +1,89 @@
+{
+  "pair_id": "picardbedtointervallist/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records refer to the Picard BedToIntervalList tool: record A documents the Picard tool (via the GATK/Picard documentation page) that converts BED files to interval_list format, while record B is the Galaxy toolshed wrapper (devteam/picard, picard_BedToIntervalList) exposing that same Picard tool, with matching name, function, and Picard version numbers. The match is inferred from corroborating metadata; both linked web pages were inaccessible during verification.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/description",
+      "finding": "Record A identifies the Picard 'BedToIntervalList' tool, which converts BED files to Picard interval_list format, with documentation hosted at the Broad/GATK Picard site.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels and web field",
+      "finding": "Record B is the Galaxy wrapper 'picard_BedToIntervalList' from the devteam/picard toolshed repository, labeled 'BedToIntervalList', converting coordinates to picard interval lists format.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version (1.136.0, 2.7.1.0, 1.122.0, 1.135)",
+      "finding": "The wrapper's version numbers track Picard tool-suite versions (e.g., 2.7.1.0), indicating it wraps the Picard BedToIntervalList command identified in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://gatk.broadinstitute.org/hc/en-us/articles/360036883931-BedToIntervalList-Picard-",
+      "finding": "Page content unavailable; could not directly confirm the GATK documentation article.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The GATK documentation page linked in record A returned no page content.",
+    "The Galaxy toolshed/usegalaxy.eu page for record B could not be opened, so the wrapper's underlying command could not be directly verified."
+  ],
+  "seconds": 26.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://gatk.broadinstitute.org/hc/en-us/articles/360036883931-BedToIntervalList-Picard-",
+      "loaded": true,
+      "final": "https://gatk.broadinstitute.org/hc/en-us/articles/360036883931-BedToIntervalList-Picard-",
+      "status": 403
+    },
+    {
+      "requested": "https://gatk.broadinstitute.org/hc/en-us/articles/360036883931-BedToIntervalList-Picard-",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gatk.broadinstitute.org/hc/en-us/articles/360036883931-BedToIntervalList-Picard-",
+      "final": "https://gatk.broadinstitute.org/hc/en-us/articles/360036883931-BedToIntervalList-Picard-",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "cloudflare_challenge",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_BedToIntervalList%2F2.7.1.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_BedToIntervalList%2F2.7.1.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_BedToIntervalList%2F2.7.1.0",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=toolshed.g2.bx.psu.edu%2Frepos%2Fdevteam%2Fpicard%2Fpicard_BedToIntervalList%2F2.7.1.0",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 5,
+    "input_tokens": 10528,
+    "output_tokens": 1735
+  }
+}

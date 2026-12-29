@@ -1,0 +1,92 @@
+{
+  "pair_id": "metaxa/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A describes Metaxa (version 1) and record B packages Metaxa2 (version 2.2.3), but the authors present Metaxa2 as the direct successor of Metaxa (\"this version of Metaxa has been superseded by Metaxa2\"; the Metaxa2 page calls Metaxa \"the previous version\") — i.e., consecutive versions of the same tool by the same author, distributed via Bioconda under the name \"metaxa\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://microbiology.se/software/metaxa/",
+      "finding": "The Metaxa page states 'this version of Metaxa has been superseded by Metaxa2', linking to the Metaxa2 page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://microbiology.se/software/metaxa2/",
+      "finding": "The Metaxa2 page says 'Looking for the previous version of Metaxa? It is still available', and its version history starts at 2.0 following Metaxa 1.x, with the same author (Johan Bengtsson[-Palme]) and same purpose (HMM-based rRNA classification).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/metaxa/README.html",
+      "finding": "The Bioconda 'metaxa' recipe packages Metaxa2 2.2.3 from http://microbiology.se/software/metaxa2/, matching record B, and its links page points to bio.tools 'metaxa' (record A).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records share the name 'metaxa', the GPL-3.0 license, the same author site (microbiology.se), and the same SSU/LSU rRNA classification purpose described in the records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "No explicit source code repository is given in either record, so identity is inferred from the authors' cross-referencing pages rather than from a shared repository."
+  ],
+  "criterion": 3,
+  "seconds": 34.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/metaxa/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/metaxa/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://microbiology.se/software/metaxa/",
+      "loaded": true,
+      "final": "https://microbiology.se/software/metaxa/",
+      "status": 200
+    },
+    {
+      "requested": "http://microbiology.se/software/metaxa2/",
+      "loaded": true,
+      "final": "https://microbiology.se/software/metaxa2/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/metaxa/README.html",
+      "final": "https://bioconda.github.io/recipes/metaxa/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://microbiology.se/software/metaxa/",
+      "final": "https://microbiology.se/software/metaxa/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://microbiology.se/software/metaxa2/",
+      "final": "https://microbiology.se/software/metaxa2/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 21105,
+    "output_tokens": 1826
+  }
+}

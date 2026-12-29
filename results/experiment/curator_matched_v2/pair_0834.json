@@ -1,0 +1,120 @@
+{
+  "pair_id": "rnaseqc/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is the original RNA-SeQC v1.1.8 (Java, Broad CGA, DeLuca et al. 2012), and record B is RNA-SeQC 2 (C++, broadinstitute/getzlab rnaseqc, Graubert et al. 2021). The getzlab README documents that RNA-SeQC 2 is the continuation of the same tool: its --legacy flag reproduces RNA-SeQC 1.1.9 counting rules exactly, showing a continuous version lineage (1.x → 2.x) under the same Broad Institute/Getz group, and the Bioconda recipe for record B explicitly links to the bio.tools \"rna-seqc\" entry that record A comes from. The match is inferred from this documented version-lineage continuity rather than direct overlap in versions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields (biotools source, version 1.1.8, Broad CGA website, DOI 10.1093/bioinformatics/bts196)",
+      "finding": "Record A identifies the original RNA-SeQC v1.1.8 from the Broad Institute's Cancer Genome Analysis group.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (bioconda_recipes/github sources, repositories broadinstitute/rnaseqc and getzlab/rnaseqc, version list starting at v2.0.0)",
+      "finding": "Record B identifies RNA-SeQC 2, distributed via Bioconda and GitHub (Broad Institute / Getz lab).",
+      "supports": "neither"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/getzlab/rnaseqc README (legacy mode differences section)",
+      "finding": "RNA-SeQC 2's --legacy flag 'enables compatibility with RNASeQC 1.1.9' and reproduces its exon/gene readcounts exactly, documenting that version 2 continues the RNA-SeQC 1.x lineage of the same tool.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/rna-seqc/README.html",
+      "finding": "The Bioconda recipe for record B links to 'biotools: rna-seqc', the same bio.tools entry that record A is drawn from, connecting the two records to one registered tool identity.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/getzlab/rnaseqc README and publication citation",
+      "finding": "RNA-SeQC 2 is authored by Graubert, Aguet, Ravi, Ardlie and Getz at the Broad Institute, the same institution (and senior author Gad Getz) as the original RNA-SeQC, indicating a continuation project rather than an unrelated namesake.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The two records describe different major versions (1.1.8 vs 2.x) and partially different author teams; the connection rests on the documented --legacy compatibility with RNA-SeQC 1.1.9 and shared Broad/Getz-group provenance rather than an explicit statement that RNA-SeQC 2 is the same software entity.",
+    "The original Broad CGA website links in record A could not be accessed to verify their current content."
+  ],
+  "seconds": 48.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/broadinstitute/rnaseqc/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/getzlab/rnaseqc/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/broadinstitute/rnaseqc/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/rna-seqc/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/rna-seqc/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/rna-seqc",
+      "loaded": true,
+      "final": "https://bio.tools/rna-seqc",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/getzlab/rnaseqc",
+      "loaded": true,
+      "final": "https://github.com/getzlab/rnaseqc",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/broadinstitute/rnaseqc/blob/main/README.md",
+      "final": "https://github.com/getzlab/rnaseqc/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/rna-seqc/README.html",
+      "final": "https://bioconda.github.io/recipes/rna-seqc/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/rna-seqc",
+      "final": "https://bio.tools/rna-seqc",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/getzlab/rnaseqc",
+      "final": "https://github.com/getzlab/rnaseqc",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 17936,
+    "output_tokens": 2366
+  }
+}

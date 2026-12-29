@@ -1,0 +1,83 @@
+{
+  "pair_id": "rbpred/web",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the RB-Pred rice blast severity prediction web server hosted at webs.iiitd.edu.in/raghava/rbpred in Gajendra P.S. Raghava's group; record B's URL is simply the http variant of the same site A points to, and the live pages confirm the same SVM-based weather-driven rice leaf blast forecasting tool. This is a direct documentation match, not just a name match.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A field Web: https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+      "finding": "Record A identifies the RB-Pred web server under Raghava's IIITD site, described as forecasting leaf blast severity from weather variables.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B field Web: http://webs.iiitd.edu.in/raghava/rbpred/",
+      "finding": "Record B's web link is the http variant of the exact same server path (raghava/rbpred) as record A's https link.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://webs.iiitd.edu.in/raghava/rbpred/",
+      "finding": "The server landing page links directly to https://webs.iiitd.edu.in/raghava/rbpred/home.html (the 'WEATHER based RB-Pred SERVER site'), confirming A's and B's URLs are the same server; it cites Kaundal, Kapoor & Raghava, BMC Bioinformatics 2006, 7:485.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+      "finding": "The home page describes RB-Pred predicting rice leaf blast severity (%) from weather parameters using SVM/SVR, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Authors: Dr Gajendra P.S. Raghava; B Authors: Dr. G.P.S. Raghava",
+      "finding": "Both records list the same corresponding author/maintainer, G.P.S. Raghava.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B's alternate documentation URL (crdd.osdd.net/raghava/rbpred/home.html) was not checked as the page content above already establishes identity; it is presumably an older mirror of the same server."
+  ],
+  "seconds": 14.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+      "loaded": true,
+      "final": "https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+      "status": 200
+    },
+    {
+      "requested": "http://webs.iiitd.edu.in/raghava/rbpred/",
+      "loaded": true,
+      "final": "https://webs.iiitd.edu.in/raghava/rbpred/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+      "final": "https://webs.iiitd.edu.in/raghava/rbpred/home.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://webs.iiitd.edu.in/raghava/rbpred/",
+      "final": "https://webs.iiitd.edu.in/raghava/rbpred/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4466,
+    "output_tokens": 740
+  }
+}

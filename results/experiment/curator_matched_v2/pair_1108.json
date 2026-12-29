@@ -1,0 +1,100 @@
+{
+  "pair_id": "wattos/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's SourceForge project explicitly redirects to the Google Code project (https://code.google.com/p/wattos/) that record B points to, and the Google Code archive hosts a \"wattos\" project with the identical verbatim description of Java programs for Structural Biology and NMR Spectroscopy. The two records describe the same software hosted on different forges over time.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/wattos (via http://wattos.sourceforge.net/)",
+      "finding": "The SourceForge page for Wattos states 'As of 2008-05-15, this project can be found here' and links to http://code.google.com/p/wattos/, i.e., the same project's code home referenced by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/wattos/",
+      "finding": "The Google Code archive page for wattos carries the identical description of a collection of mostly Java programs for Structural Biology and NMR Spectroscopy analyzing/annotating/parsing/archiving/disseminating PDB and BMRB NMR data, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B 'Name' and 'Description' fields",
+      "finding": "Both records share the name 'wattos' and nearly identical descriptions of the same Java program collection for structural biology/NMR spectroscopy.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The live Google Code page (https://code.google.com/p/wattos/) is no longer accessible; the archived copy was used instead.",
+    "Record B lists 'Authors: Unknown (Person)', so no author cross-check (e.g., jurgenfd) was possible from the records alone."
+  ],
+  "seconds": 51.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://wattos.sourceforge.net/",
+      "loaded": true,
+      "final": "http://wattos.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://wattos.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/wattos/",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/p/wattos/",
+      "loaded": true,
+      "final": "https://code.google.com/p/wattos/",
+      "status": 500
+    },
+    {
+      "requested": "https://code.google.com/p/wattos/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://code.google.com/archive/p/wattos/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/wattos/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://wattos.sourceforge.net/",
+      "final": "http://wattos.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/p/wattos/",
+      "final": "https://code.google.com/p/wattos/",
+      "status": 500,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_500",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://code.google.com/archive/p/wattos/",
+      "final": "https://code.google.com/archive/p/wattos/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10240,
+    "output_tokens": 778
+  }
+}

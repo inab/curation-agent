@@ -1,0 +1,77 @@
+{
+  "pair_id": "debreak/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe DeBreak, the same long-read structural variant caller: A's repository (Maggi-Chen/DeBreak) is the original, and B's repository (ChongLab/DeBreak) is an explicit fork of it with identical README, code files, MIT license, and shared authors (Maggi Chen/Yu Chen, czc = Zechen Chong). This is a directly documented connection via the fork relationship and matching content.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ChongLab/DeBreak",
+      "finding": "ChongLab/DeBreak is labeled 'forked from Maggi-Chen/DeBreak', and its README, file list, and commit history are identical to the Maggi-Chen repository plus one commit ('add new file: bsalign') — connecting record B's repository to record A's web URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Maggi-Chen/DeBreak (README)",
+      "finding": "Both repositories carry the same README ('A SV caller for long-read single-molecular sequencing data', author Maggi Chen, install via 'conda install -c bioconda debreak'), matching both records' descriptions and distribution channel.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author fields",
+      "finding": "Overlapping author sets: A lists Yu Chen, Amy Wang, Zechen Chong; B lists Maggi Chen, Yu Chen, czc (Zechen Chong). Shared MIT license in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ChongLab/DeBreak releases/tags",
+      "finding": "ChongLab/DeBreak has release tag v1.3 (matching B's version v1.3), while Maggi-Chen/DeBreak's latest release is v1.2 — a version-channel difference that does not affect entity identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B's GitHub repository is a fork one commit ahead of the upstream; while this confirms shared software identity, the bioconda recipe version (1.3) tracks the fork rather than the original repo."
+  ],
+  "seconds": 15.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Maggi-Chen/DeBreak",
+      "loaded": true,
+      "final": "https://github.com/Maggi-Chen/DeBreak",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ChongLab/DeBreak",
+      "loaded": true,
+      "final": "https://github.com/ChongLab/DeBreak",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Maggi-Chen/DeBreak",
+      "final": "https://github.com/Maggi-Chen/DeBreak",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ChongLab/DeBreak",
+      "final": "https://github.com/ChongLab/DeBreak",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13061,
+    "output_tokens": 723
+  }
+}

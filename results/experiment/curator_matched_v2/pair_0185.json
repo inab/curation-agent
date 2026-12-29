@@ -1,0 +1,57 @@
+{
+  "pair_id": "contrafold/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify CONTRAfold version 2.02 hosted at contra.stanford.edu/contrafold/; the project site (retrieved) matches the descriptions in both records (conditional log-linear models / \"CONditional TRAining for RNA Secondary Structure Prediction\") and lists the same author contact (Chuong Do).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, version field",
+      "finding": "Both records specify version 2.02.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, web/documentation fields",
+      "finding": "Both records point to the same project website, contra.stanford.edu/contrafold/ (A via faq.html, B via the site root).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://contra.stanford.edu/contrafold/",
+      "finding": "The retrieved project homepage contains B's description verbatim ('CONditional TRAining for RNA Secondary Structure Prediction', conditional log-linear models generalizing on SCFGs) and credits Chuong Do, matching B's author contact chuongdo@cs.stanford.edu.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The download and documentation links (tar.gz, bioconda recipes, raf manual) were not retrieved, but identity is already established by the shared website, version, and matching description."
+  ],
+  "seconds": 11.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://contra.stanford.edu/contrafold/",
+      "loaded": true,
+      "final": "https://contra.stanford.edu/contrafold/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://contra.stanford.edu/contrafold/",
+      "final": "https://contra.stanford.edu/contrafold/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3796,
+    "output_tokens": 418
+  }
+}

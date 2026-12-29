@@ -1,0 +1,77 @@
+{
+  "pair_id": "heatplus/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the WHO Health Equity Assessment Toolkit Plus (HEAT Plus), a WHO software application for assessing health inequalities, while record B is Heatplus, an R/Bioconductor package by Alexander Ploner providing annotated heatmaps. Despite similar names, the descriptions, authors, repositories, and functionality are entirely distinct.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/WHOequity/HEAT-Plus",
+      "finding": "A's web link resolves to WHO's HEAT-Plus repository, described as the WHO Health Equity Assessment Toolkit upload-database edition for exploring health inequalities.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioconductor.org/packages/release/bioc/html/Heatplus.html",
+      "finding": "B's web link resolves to the Bioconductor Heatplus package page: 'Heatmaps with row and/or column covariates and colored clusters', author/maintainer Alexander Ploner, version 3.22.0, source repository https://github.com/alexploner/Heatplus.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description / authors",
+      "finding": "A is 'Health Equity Assessment Toolkit Plus' by Ahmad Reza Hosseinpoor (WHO), linked to WHOequity GitHub repositories.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description / authors / repositories",
+      "finding": "B is an annotated-heatmap R package maintained by Alexander Ploner, hosted on github.com/alexploner/Heatplus and Bioconductor.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's documentation link https://github.com/WHOequity/HEATPlus-1.0 was not inspected, but the main HEAT-Plus repository page fully establishes A's identity, so the comparison is resolved."
+  ],
+  "seconds": 15.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/WHOequity/HEAT-Plus",
+      "loaded": true,
+      "final": "https://github.com/WHOequity/HEAT-Plus",
+      "status": 200
+    },
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/Heatplus.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/Heatplus.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/WHOequity/HEAT-Plus",
+      "final": "https://github.com/WHOequity/HEAT-Plus",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/Heatplus.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/Heatplus.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14298,
+    "output_tokens": 581
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "pair_id": "ma/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the e-Mouse Atlas (eMAP), a web resource for visualising mouse embryo development and gene expression, while record B describes MA \"The Modular Aligner,\" a MIT-licensed sequence alignment tool from ITBE-Lab distributed via Bioconda. The two records share only the short name \"ma\" but differ in functionality, developers, and distribution channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link (http://www.emouseatlas.org/emap/home.html)",
+      "finding": "A identifies a mouse embryo atlas / gene expression visualisation resource at emouseatlas.org.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository, and bioconda recipe",
+      "finding": "B identifies MA - The Modular Aligner, hosted at github.com/ITBE-Lab/MA and distributed via Bioconda.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ma/README.html",
+      "finding": "Bioconda package 'ma' is MA - The Modular Aligner with homepage ITBE-Lab/MA, versions 2.0.2 through 1.1.1, matching record B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B authors/developers",
+      "finding": "A lists BioCatalogue as source organization; B lists Markus Schmidt, ITBE-Lab, and Arne Kutzner — no authorial overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The emouseatlas.org links from record A were not individually opened, but the descriptions and project homes are plainly distinct."
+  ],
+  "seconds": 11.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ma/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ma/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ma/README.html",
+      "final": "https://bioconda.github.io/recipes/ma/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5727,
+    "output_tokens": 570
+  }
+}

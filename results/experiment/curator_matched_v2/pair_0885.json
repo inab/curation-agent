@@ -1,0 +1,47 @@
+{
+  "pair_id": "seer/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a survival-analysis/prognosis tool built on NCI SEER cancer registry data (seer.cancer.gov), while record B is a kmer/sequence-element enrichment analysis tool hosted at github.com/johnlees/seer and distributed via Bioconda. Their functions, websites, authors, and distribution channels are entirely distinct;",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is a prognostic tool using SEER program data and random survival forest models for retinoblastoma mortality.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description and repository",
+      "finding": "B is a sequence element (kmer) enrichment analysis tool hosted at github.com/johnlees/seer with GPL-2 license and Bioconda distribution.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web field vs B web field",
+      "finding": "A points to https://seer.cancer.gov/ (the NCI SEER program site), while B's web and repository point to John Lees's GitHub project — no shared website, author, or codebase.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B authors",
+      "finding": "A lists Xinmei Wang; B lists John Lees, Étienne Mollier, and Nilesh Patra — no authorial overlap.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Only the name 'seer' is shared; no lookups were needed since the metadata alone distinguishes the two entities."
+  ],
+  "seconds": 24.5,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1809,
+    "output_tokens": 444
+  }
+}

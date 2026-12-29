@@ -1,0 +1,42 @@
+{
+  "pair_id": "ucscblat/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records package the same UCSC BLAT standalone command-line tool (bioconda distributes it from the official UCSC download site, and both descriptions match the same \"standalone blat sequence search command line tool\"), just through different distribution channels (bioconda vs Galaxy Tool Shed).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A is the standalone UCSC BLAT fast sequence search command line tool, with license pointing to genome.ucsc.edu",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "B is a Galaxy wrapper of the standalone UCSC BLAT sequence search command line tool",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "A's upstream source https://hgdownload.cse.ucsc.edu/admin/exe/ is UCSC's official executable download site, the origin of the underlying BLAT tool both records wrap",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The exact relationship of the Galaxy wrapper's version 1.2 to the bioconda package version 445 is not documented, but version are not evidence of difference"
+  ],
+  "criterion": 2,
+  "seconds": 7.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1803,
+    "output_tokens": 460
+  }
+}

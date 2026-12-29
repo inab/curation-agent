@@ -1,0 +1,58 @@
+{
+  "pair_id": "searchgui/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is a Galaxy tool wrapper that the usegalaxy.eu page explicitly says \"Runs multiple searches on any number of MGF peak lists using the SearchGUI\" with a dependency \"searchgui (Version 3.2.13)\" — i.e., it wraps the very SearchGUI software described by record B (compomics/searchgui, bioconda/bio.tools). The Galaxy tool is a distribution/interface of the same underlying SearchGUI software, matching on name, function, and version history (3.2.13.3 sits within SearchGUI's 2.x–4.x range).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "finding": "Galaxy tool help state 'Runs multiple searches on any number of MGF peak lists using the SearchGUI' and list a requirement 'searchgui (Version 3.2.13)', tying record A's tool directly to the SearchGUI software described in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "finding": "Tool cites Vaudel et al. 2015 PeptideShaker paper (doi:10.1038/nbt.3109), consistent with the SearchGUI/PeptideShaker CompOmics ecosystem referenced by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions",
+      "finding": "A's description ('Perform protein identification using various search engines') matches B's SearchGUI function ('Graphical user interface for proteomics identification search engines'); A's version 3.2.13.3 falls between B's listed versions 2.2.2 and 4.3.6, consistent with the same version lineage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A is a Galaxy wrapper/interface around SearchGUI rather than the upstream SearchGUI codebase itself; the connection is documented via the tool help page.",
+    "A's specific version 3.2.13.3 is not among B's listed versions, but this is expected for different versions/distributions."
+  ],
+  "seconds": 50.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Fpeptideshaker%2Fsearch_gui%2F3.2.13.3",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8565,
+    "output_tokens": 1712
+  }
+}

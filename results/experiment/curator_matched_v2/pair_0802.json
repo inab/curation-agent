@@ -1,0 +1,97 @@
+{
+  "pair_id": "rcas/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B explicitly lists A's GitHub repository (BIMSBbioinfo/RCAS) as its documentation, and the GitHub README describes the same R/Bioconductor package RCAS (RNA Centric Annotation System) with matching authors, matching functionality, and cross-references to Bioconductor, Bioconda (bioconductor-rcas), and release 1.5.4 which appears in both version lists.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B, Documentation field",
+      "finding": "B lists https://github.com/BIMSBbioinfo/RCAS — A's repository — as general documentation, directly linking the two records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BIMSBbioinfo/RCAS",
+      "finding": "The GitHub repo (A) is the R/Bioconductor 'RNA Centric Annotation System' package; its README says it can be installed from Bioconductor, from GitHub, via Bioconda (conda install bioconductor-rcas), and via Guix, matching B's distribution channels (bioconductor, bioconda, galaxy).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "finding": "Bioconductor's RCAS package page (B's primary web source) gives the same description ('RNA Centric Annotation System', reporting tool for functional analysis of transcriptome-wide regions of interest) and the same authors as B (Bora Uyar, Dilmurat Yusuf, Ricardo Wurmus, Altuna Akalin), which are also the developers listed in A's GitHub README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A version list; GitHub releases",
+      "finding": "A lists version 1.5.4, which is also the latest GitHub release tag, and B lists 1.5.4 among its versions; both records also cite the same gkx120 NAR publication.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 20.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/BIMSBbioinfo/RCAS/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/BIMSBbioinfo/RCAS/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/BIMSBbioinfo/RCAS/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/BIMSBbioinfo/RCAS",
+      "loaded": true,
+      "final": "https://github.com/BIMSBbioinfo/RCAS",
+      "status": 200
+    },
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/BIMSBbioinfo/RCAS/blob/main/README.md",
+      "final": "https://github.com/BIMSBbioinfo/RCAS/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/BIMSBbioinfo/RCAS",
+      "final": "https://github.com/BIMSBbioinfo/RCAS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 18749,
+    "output_tokens": 786
+  }
+}

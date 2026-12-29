@@ -1,0 +1,90 @@
+{
+  "pair_id": "cpdb/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (verified via its SourceForge project page) is a PostgreSQL-based relational database and parser for storing and querying full bacterial genomes, developed under the Corynebacterium pseudotuberculosis pangenome project. Record B describes a database of human (Homo sapiens) interaction networks (protein-protein, genetic, metabolic, signaling, drug-target) hosted at cpdb.molgen.mpg.de — an entirely different entity that merely shares the lowercase name \"cpdb\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/cpdb",
+      "finding": "Confirms record A's identity: CpDB, a PostgreSQL relational schema and C/PL-SQL tools for bacterial genome annotation, associated with the Corynebacterium pseudotuberculosis pangenome project and Pannotator.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is tied to SourceForge project cpdb (cpdb.sourceforge.io), authored via Anderson Santos's PhD thesis on the Cp pangenome.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and Web field",
+      "finding": "B describes Homo sapiens interaction networks (protein-protein, genetic, metabolic, signaling, gene regulatory, drug-target, biochemical pathways) at http://cpdb.molgen.mpg.de/ — functionality and organism wholly inconsistent with record A's bacterial genome database.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://cpdb.molgen.mpg.de/",
+      "finding": "The B website page content was unavailable, so no additional confirmation of B's site could be retrieved.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B's website (http://cpdb.molgen.mpg.de/) could not be opened, so B's content was assessed from its record description alone."
+  ],
+  "seconds": 15.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://cpdb.molgen.mpg.de/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cpdb.molgen.mpg.de/"
+    },
+    {
+      "requested": "http://cpdb.molgen.mpg.de/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://cpdb.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cpdb.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cpdb.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cpdb/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://cpdb.molgen.mpg.de/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://cpdb.molgen.mpg.de/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://cpdb.sourceforge.io/",
+      "final": "https://cpdb.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8154,
+    "output_tokens": 733
+  }
+}

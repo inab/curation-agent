@@ -1,0 +1,139 @@
+{
+  "pair_id": "diseaseontology/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Disease Ontology project for human disease terms: A's description (import files, DOID, subsets, the Disease Ontology website) and B's description (standardized ontology for human disease) refer to the same resource, and both point to the same site (www.disease-ontology.org / disease-ontology.org), with A's label matching B's name \"disease_ontology\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A field 'Web'",
+      "finding": "A's URL http://www.disease-ontology.org/ is the same host as B's http://disease-ontology.org/ (only the www prefix differs).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Description'",
+      "finding": "A describes Disease Ontology workflow expansion (import files, DOID, DO subsets, Disease Ontology website), i.e. the Disease Ontology project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B 'Description'",
+      "finding": "B describes the Disease Ontology (DO), a standardized ontology for human disease terms — the same resource as in A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A 'Labels'",
+      "finding": "A's label 'disease-ontology' matches B's name 'disease_ontology'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "All listed web links (www.disease-ontology.org, disease-ontology.org, /about/, /tutorial/) were unreachable, so the websites could not be directly inspected."
+  ],
+  "criterion": 2,
+  "seconds": 59.8,
+  "page_failures": 4,
+  "visits": [
+    {
+      "requested": "http://www.disease-ontology.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.disease-ontology.org/"
+    },
+    {
+      "requested": "http://www.disease-ontology.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://disease-ontology.org/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/"
+    },
+    {
+      "requested": "http://disease-ontology.org/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://disease-ontology.org/about/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/about/"
+    },
+    {
+      "requested": "http://disease-ontology.org/about/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://disease-ontology.org/tutorial/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/tutorial/"
+    },
+    {
+      "requested": "http://disease-ontology.org/tutorial/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.disease-ontology.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://www.disease-ontology.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://disease-ontology.org/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://disease-ontology.org/about/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/about/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://disease-ontology.org/tutorial/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://disease-ontology.org/tutorial/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://disease-ontology.org/",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 8616,
+    "output_tokens": 708
+  }
+}

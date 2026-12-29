@@ -1,0 +1,79 @@
+{
+  "pair_id": "sniploid/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records are named \"sniploid\"/\"SNiPloid\" and describe the same function: A describes SNP analysis in polyploid accessions within the SNiPlay suite, and B's Galaxy wrapper performs \"Comparison of SNP between a Tetraploid and its Parental Genomes\", which is SNiPloid's documented purpose. This is the same tool distributed via a web service (SNiPlay) and a Galaxy wrapper.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name and label fields",
+      "finding": "Both records use the name 'sniploid' and the label 'SNiPloid'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "SNiPloid handles SNP analysis for diploid/polyploid samples preprocessed separately, part of the SNiPlay web-based suite",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "Galaxy tool for 'Comparison of SNP between a Tetraploid and its Parental Genomes', matching SNiPloid's polyploid SNP comparison function",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://sniplay.southgreen.fr/",
+      "finding": "Record A's link redirects to the current SNiPlay site (https://sniplay4.ird.fr/), confirming the SNiPlay/SNiPloid web resource exists as described",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Could not directly inspect the Galaxy ToolShed record or its underlying source code to confirm the wrapper invokes the same SNiPloid codebase",
+    "The SNiPlay homepage retrieved contains minimal descriptive content, so the SNiPloid description in record A could not be independently verified from the live site"
+  ],
+  "criterion": 2,
+  "seconds": 28.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sniplay.southgreen.fr/",
+      "loaded": true,
+      "final": "https://sniplay4.ird.fr/",
+      "status": 200
+    },
+    {
+      "requested": "https://sniplay4.ird.fr/",
+      "loaded": true,
+      "final": "https://sniplay4.ird.fr/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sniplay.southgreen.fr/",
+      "final": "https://sniplay4.ird.fr/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sniplay4.ird.fr/",
+      "final": "https://sniplay4.ird.fr/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 6235,
+    "output_tokens": 1440
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pair_id": "heinz/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's documentation link points directly to the README of the GitHub repository ls-cwi/heinz, which is exactly the repository, package recipe and Galaxy wrapper source cited in record B; both describe the same \"heinz\" tool by Gunnar Klau for single-species active module discovery.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A documentation field",
+      "finding": "Record A's documentation link is https://github.com/ls-cwi/heinz/blob/master/README.md, the same repository referenced throughout record B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "finding": "The README describes compiling 'heinz' from the ls-cwi/heinz repository, confirming it is the tool's main repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B name/description fields",
+      "finding": "Both records are named 'heinz' and describe single-species active module discovery, with Gunnar W. Klau as a shared author.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The CWI software page (https://software.cwi.nl/software/heinz) was not retrievable, but the shared GitHub repository documentation link provides sufficient evidence."
+  ],
+  "criterion": 2,
+  "seconds": 10.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://software.cwi.nl/software/heinz",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://software.cwi.nl/software/heinz"
+    },
+    {
+      "requested": "https://software.cwi.nl/software/heinz",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "loaded": true,
+      "final": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://software.cwi.nl/software/heinz",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://software.cwi.nl/software/heinz",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "final": "https://github.com/ls-cwi/heinz/blob/master/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6491,
+    "output_tokens": 547
+  }
+}

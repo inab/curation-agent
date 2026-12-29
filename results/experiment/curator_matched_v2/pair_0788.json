@@ -1,0 +1,69 @@
+{
+  "pair_id": "qualityfilter/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the Galaxy \"quality_filter\" tool from the devteam repository: the GitHub page linked in record A's Web field contains the very artifacts whose metadata record B reproduces, and record A's tool-devtree URL is the canonical source for this toolshed repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/quality_filter.xml",
+      "finding": "The quality_filter.xml file declares tool id \"qualityFilter\", name \"Filter nucleotides\", version \"1.0.1\", and description \"based on quality scores\", exactly matching record B's version (1.0.1), description (\"Based on quality scores\"), and label (\"Filter nucleotides\"), and matching record A's label \"qualityFilter\".",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A field: Web",
+      "finding": "Record A links directly to the tools-devteam/tools/quality_filter directory in the Galaxy devteam GitHub repository, the same tool whose XML was inspected.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B descriptions/labels",
+      "finding": "Record A's description \"Quality score based filtering of nucleotides\" and label \"qualityFilter\" align with the tool-devteam quality_filter tool's functionality and id; record B's fields match the same tool's XML metadata verbatim.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/quality_filter.xml",
+      "loaded": true,
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/quality_filter.xml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "final": "https://github.com/galaxyproject/tools-devteam/tree/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/quality_filter.xml",
+      "final": "https://github.com/galaxyproject/tools-devteam/blob/4066016ffafd7918ba9826db4f3c6fb41315e942/tools/quality_filter/quality_filter.xml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10787,
+    "output_tokens": 775
+  }
+}

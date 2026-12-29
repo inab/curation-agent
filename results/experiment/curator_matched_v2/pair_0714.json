@@ -1,0 +1,75 @@
+{
+  "pair_id": "pisces/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Both records share the name \"pisces\" but describe entirely different software: A is a protein sequence culling server (PISCES) by Xu and Dunbrack at Fox Chase Cancer Center, while B is Illumina's C# variant caller for amplicon sequencing. The shared name is coincidental homonymy.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://dunbrack.fccc.edu/pisces/",
+      "finding": "A's web page confirms it is 'PISCES: A Protein Sequence Culling Server' from the Dunbrack lab (Fox Chase Cancer Center), maintained by Qifang Xu and Roland Dunbrack.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Illumina/Pisces",
+      "finding": "B's repository is Illumina's Pisces, a somatic/germline variant caller written in C#, with contributors tamsen, gwennberry, eallen-illumina, rizkg.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs Record B description",
+      "finding": "A's function (culling protein sequences from the PDB by structure quality/sequence identity) is unrelated to B's function (variant calling from BAM files for amplicon/tumor-only workflows).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "A's authors are Qifang Xu and Roland Dunbrack; B's authors are Tamsen Dunn, Gwenn Berry, and Illumina-affiliated developers — disjoint author sets.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 12.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://dunbrack.fccc.edu/pisces/",
+      "loaded": true,
+      "final": "https://dunbrack.fccc.edu/pisces/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Illumina/Pisces",
+      "loaded": true,
+      "final": "https://github.com/Illumina/Pisces",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://dunbrack.fccc.edu/pisces/",
+      "final": "https://dunbrack.fccc.edu/pisces/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Illumina/Pisces",
+      "final": "https://github.com/Illumina/Pisces",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9986,
+    "output_tokens": 521
+  }
+}

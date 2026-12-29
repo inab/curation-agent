@@ -1,0 +1,76 @@
+{
+  "pair_id": "spatialproteomics/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records point to distinct repositories with unrelated authors, codebases and publications: A is sagar87/spatialproteomics, a pure-Python xarray-based analysis package by Meyer-Bender et al. (EMBL, Nature Methods 2026), while B is BioDepot/SpatialProteomics, a Bwb/QuPath workflow in Groovy/Jupyter by Hung, Yeung and Fukuda (UW, Gigabyte 2026).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/sagar87/spatialproteomics",
+      "finding": "A's repository is a Python package (100% Python) by contributors including MeyerBender and sagar87, citing Meyer-Bender et al. 2026 Nature Methods.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BioDepot/SpatialProteomics",
+      "finding": "B's repository is a Bwb graphical workflow using QuPath, Groovy scripts and Jupyter notebooks, authored by kaayeeyeung and BryceNoFuBryce, citing Singh et al. 2026 Gigabyte.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sagar87/spatialproteomics README",
+      "finding": "A installs via pip and is built on xarray, with no mention of QuPath or the Bwb platform.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BioDepot/SpatialProteomics README",
+      "finding": "B's workflow runs on the BioDepot-workflow-builder platform, uses QuPath for segmentation, and shares no code or authors with A's project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 17.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sagar87/spatialproteomics",
+      "loaded": true,
+      "final": "https://github.com/sagar87/spatialproteomics",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BioDepot/SpatialProteomics",
+      "loaded": true,
+      "final": "https://github.com/BioDepot/SpatialProteomics",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sagar87/spatialproteomics",
+      "final": "https://github.com/sagar87/spatialproteomics",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BioDepot/SpatialProteomics",
+      "final": "https://github.com/BioDepot/SpatialProteomics",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14191,
+    "output_tokens": 644
+  }
+}

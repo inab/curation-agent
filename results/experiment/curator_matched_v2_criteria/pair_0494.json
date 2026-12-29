@@ -1,0 +1,76 @@
+{
+  "pair_id": "lisica/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"lisica\" (LiSiCA), a ligand-based virtual screening tool: record A is the SourceForge project for the software, and record B is a Galaxy Tool Shed wrapper of the same underlying tool (same name and same purpose, \"Ligand-Based Virtual Screening\"). This is one software distributed/hosted in different places (project repo vs Galaxy wrapper).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A.Description",
+      "finding": "A: 'software for 2D and 3D ligand-based virtual screening using a fast maximum clique algorithm', named lisica.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Description / B.Labels",
+      "finding": "B: 'A Software for Ligand-Based Virtual Screening', named lisica, labelled LiSiCA — same tool name and purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 16.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://lisica.sourceforge.io/",
+      "loaded": true,
+      "final": "https://lisica.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://lisica.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lisica",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/lisica",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/lisica",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/directory/bio-informatics/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://lisica.sourceforge.io/",
+      "final": "https://lisica.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/lisica",
+      "final": "https://sourceforge.net/projects/lisica",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14712,
+    "output_tokens": 501
+  }
+}

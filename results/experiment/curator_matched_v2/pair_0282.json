@@ -1,0 +1,92 @@
+{
+  "pair_id": "esco/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's GitHub URL (JINJINT/SplatterESCO) redirects to github.com/JINJINT/ESCO, whose content matches record A's Bioconductor ESCO in name, GPL license, splatter-derived single-cell RNA-seq simulation with gene co-expression, and author Jinjin Tian (JINJINT). The repo even contains \"prepare to submit to bioconductor\" commits, tying the GitHub repo to the Bioconductor package.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/JINJINT/SplatterESCO (redirected to https://github.com/JINJINT/ESCO)",
+      "finding": "Record B's web link resolves to JINJINT's ESCO repository, identifying B's software as that repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/JINJINT/ESCO README",
+      "finding": "ESCO is an R package for simulating single-cell RNA-seq data with gene co-expression, built on the splatter infrastructure, GPL-3.0 licensed — matching record A's description and license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/JINJINT/ESCO commit history and contributor",
+      "finding": "The repository is authored by Jinjin Tian (JINJINT), matching record A's author, and contains commits 'prepare to submit to bioconductor', establishing the GitHub repo as the source of the Bioconductor ESCO package.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A and B share the name ESCO, GPL-3 license, and the distinctive description of single-cell RNA-seq simulation with gene co-expression built on splatter.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor ESCO landing page and git repository were no longer accessible (package removed), so A's identity relies on the supplied metadata corroborated by the GitHub repository.",
+    "Record B lists Kathryn Roeder as author rather than Jinjin Tian; this is likely the supervising PI and does not contradict the match, but the author overlap itself is imperfect."
+  ],
+  "seconds": 26.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/ESCO",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/JINJINT/SplatterESCO",
+      "loaded": true,
+      "final": "https://github.com/JINJINT/ESCO",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/ESCO",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/ESCO",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/ESCO",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/JINJINT/SplatterESCO",
+      "final": "https://github.com/JINJINT/ESCO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/ESCO",
+      "final": "https://git.bioconductor.org/packages/ESCO",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 26551,
+    "output_tokens": 1087
+  }
+}

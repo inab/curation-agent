@@ -1,0 +1,86 @@
+{
+  "pair_id": "feems/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same tool \"feems\" (Fast Estimation of Effective Migration Surfaces): identical descriptions, overlapping author lists (jhmarcus, haywse, jnovembre appear in both), and the active NovembreLab/feems repository README credits the FEEMS method and software to Joe Marcus, Wooseok Ha, Rina Foygel Barber and John Novembre — exactly the authors listed in record A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/NovembreLab/feems",
+      "finding": "The README states FEEMS was developed by Joe Marcus and Wooseok Ha, advised by Rina Foygel Barber and John Novembre, matching record A's author list; the repo implements the same 'Fast Estimation of Effective Migration Surfaces' method with the same description as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors field",
+      "finding": "Record A's authors (Joseph H. Marcus, Wooseok Ha, Rina Foygel Barber, John Novembre) all correspond to the FEEMS developers credited in the NovembreLab repository, and @jhmarcus and @haywse appear in both records' author lists.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B description fields",
+      "finding": "Both records use essentially the same description: 'a python package implementing a statistical method for inferring and visualizing gene-flow in spatial population genetic data'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/NovembreLab/feems",
+      "finding": "@jhmarcus is listed among the contributors of the NovembreLab/feems repository, indicating continuity with the original jhmarcus-hosted project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original repository link https://github.com/jhmarcus/feems could not be opened, so the exact relationship (e.g., transfer vs. re-hosting) between the two GitHub locations could not be directly confirmed."
+  ],
+  "criterion": 2,
+  "seconds": 20.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/jhmarcus/feems",
+      "loaded": true,
+      "final": "https://github.com/jhmarcus/feems",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/jhmarcus/feems",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://github.com/NovembreLab/feems",
+      "loaded": true,
+      "final": "https://github.com/NovembreLab/feems",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jhmarcus/feems",
+      "final": "https://github.com/jhmarcus/feems",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://github.com/NovembreLab/feems",
+      "final": "https://github.com/NovembreLab/feems",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11500,
+    "output_tokens": 1021
+  }
+}

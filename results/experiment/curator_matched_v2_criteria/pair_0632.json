@@ -1,0 +1,70 @@
+{
+  "pair_id": "oases/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe (A) and the bio.tools/GitHub record (B) describe the same Oases transcriptome assembler: the Bioconda recipe page lists dzerbino/oases as homepage and documentation, links to biotools:oases, and both records carry the same version 0.2.09, GPL-3.0 license, and identical description (\"De novo transcriptome assembler for short reads\").",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/oases/README.html",
+      "finding": "Bioconda 'oases' recipe lists dzerbino/oases as its homepage and documentation, and links to biotools:oases and doi 10.1093/bioinformatics/bts094",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A / Record B version fields",
+      "finding": "Both records list version 0.2.09",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dzerbino/oases README",
+      "finding": "GitHub repo is 'Oases', de novo transcriptome assembler based on Velvet, with description matching both records, GPL-3.0 license, version 0.2.09, authors Daniel Zerbino and Marcel Schulz",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 20.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/oases/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/oases/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/dzerbino/oases",
+      "loaded": true,
+      "final": "https://github.com/dzerbino/oases",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/oases/README.html",
+      "final": "https://bioconda.github.io/recipes/oases/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/dzerbino/oases",
+      "final": "https://github.com/dzerbino/oases",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11946,
+    "output_tokens": 520
+  }
+}

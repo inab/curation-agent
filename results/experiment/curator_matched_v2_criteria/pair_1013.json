@@ -1,0 +1,56 @@
+{
+  "pair_id": "taxor/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) links directly to the Bioconda recipe for taxor, and record B is that same Bioconda recipe/GitHub repository (JensUweUlrich/Taxor). The GitHub README confirms the same tool, purpose (taxonomic classification of long reads with hierarchical interleaved XOR filters and an EM algorithm), and authors (Jens-Uwe Ulrich, Bernhard Y. Renard).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "Record A's web link is the Bioconda recipe page for taxor, which is the same package described in record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B authors",
+      "finding": "Both records list Jens-Uwe Ulrich as author, and both describe taxonomic classification of long reads using hierarchical interleaved XOR filters and an EM algorithm.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/JensUweUlrich/Taxor",
+      "finding": "The GitHub repository is Taxor by Jens-Uwe Ulrich, describing fast and space-efficient taxonomic classification of long reads with HIXF index and EM-based reassignment, matching both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/JensUweUlrich/Taxor",
+      "loaded": true,
+      "final": "https://github.com/JensUweUlrich/Taxor",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/JensUweUlrich/Taxor",
+      "final": "https://github.com/JensUweUlrich/Taxor",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11641,
+    "output_tokens": 548
+  }
+}

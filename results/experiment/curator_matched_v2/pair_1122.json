@@ -1,0 +1,98 @@
+{
+  "pair_id": "xs/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe XS, the FASTQ read simulator by Diogo Pratas (pratas@ua.pt): record B explicitly points to the GitHub repo pratas/xs, whose README matches record A's description, author, and project homepage domain (bioinformatics.ua.pt), and cites the XS FASTQ-simulator publication by Pratas. The bioconda distribution name \"xs-sim\" is just a renamed package channel of the same upstream software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/pratas/xs (README)",
+      "finding": "GitHub repo pratas/xs is 'XS', a FASTQ read simulation tool by Pratas, citing 'Pratas, D., Pinho, A. J., & Rodrigues, J. M. R. (2014). XS: a FASTQ read simulator. BMC research notes, 7(1), 40.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/xs-sim/README.html",
+      "finding": "The bioconda recipe 'xs-sim' has homepage pratas/xs and describes 'XS ... FASTQ read simulation tool', directly linking the xs-sim distribution to the pratas/xs repository referenced by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field vs Record B authors field",
+      "finding": "Record A lists author 'Diogo Pratas (pratas@ua.pt)'; record B's repo contributor/maintainer is pratas (Diogo Pratas), matching the tool author of the upstream software.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs GitHub README",
+      "finding": "Record A's description 'FASTQ read simulator' matches the GitHub repo 'XS is a skilled FASTQ read simulation tool'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The record A website http://bioinformatics.ua.pt/software/xs/ is unavailable, so the direct link between the biotools entry and the GitHub repo could not be confirmed from that page; identity is inferred from the shared author, description, and publication."
+  ],
+  "seconds": 50.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/pratas/xs",
+      "loaded": true,
+      "final": "https://github.com/pratas/xs",
+      "status": 200
+    },
+    {
+      "requested": "http://bioinformatics.ua.pt/software/xs/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://bioinformatics.ua.pt/software/xs/"
+    },
+    {
+      "requested": "http://bioinformatics.ua.pt/software/xs/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/xs-sim/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/xs-sim/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/pratas/xs",
+      "final": "https://github.com/pratas/xs",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://bioinformatics.ua.pt/software/xs/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://bioinformatics.ua.pt/software/xs/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/xs-sim/README.html",
+      "final": "https://bioconda.github.io/recipes/xs-sim/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 15271,
+    "output_tokens": 1034
+  }
+}

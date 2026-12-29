@@ -1,0 +1,77 @@
+{
+  "pair_id": "ideal/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the IDEAL database of intrinsically disordered proteins (Nagoya University, Satoshi Fukuchi), while record B is the Bioconductor R package \"ideal\" (Interactive Differential Expression AnaLysis, Federico Marini) — same name, entirely different software, authors, functionality, and distribution. Verified websites confirm each record's identity with no overlap.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.ideal-db.org/",
+      "finding": "The website for record A's web link (http://www.ideal.force.cs.is.nagoya-u.ac.jp/IDEAL/) redirects to a database 'IDEAL: Intrinsically Disordered proteins with Extensive Annotations and Literature', a curated IDP/IDR knowledgebase, matching record A's description.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/ideal.html",
+      "finding": "The Bioconductor 'ideal' package is 'Interactive Differential Expression AnaLysis' of RNA-seq data, authored/maintained by Federico Marini (ORCID 0000-0003-3252-7758), with GitHub repo federicomarini/ideal — exactly matching record B.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Record A lists Satoshi Fukuchi (Nagoya University); record B lists Federico Marini and Bioconductor maintainers — no shared authors or affiliations.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link vs Record B web links",
+      "finding": "Record A's site is a protein database hosted at Nagoya University; record B's sites are bioconductor.org, github.com/federicomarini/ideal, and federicomarini.github.io/ideal — no overlap in URLs, repositories, or distributions.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools entry lists no version, and its original Nagoya URL now redirects to ideal-db.org, but both records' core identifying attributes (name aside) are fully disjoint; no cross-connections were found."
+  ],
+  "seconds": 26.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.ideal.force.cs.is.nagoya-u.ac.jp/IDEAL/",
+      "loaded": true,
+      "final": "https://www.ideal-db.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/ideal.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/ideal.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.ideal.force.cs.is.nagoya-u.ac.jp/IDEAL/",
+      "final": "https://www.ideal-db.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/ideal.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/ideal.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10883,
+    "output_tokens": 703
+  }
+}

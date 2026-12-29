@@ -1,0 +1,81 @@
+{
+  "pair_id": "scbio/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same R package scBio by Amit Frishberg: record A is the CRAN package (via bio.tools) whose documentation links to the GitHub repo github.com/amitfrish/scBio, and that same repo is the repository/homepage for record B's bioconda recipe r-scbio. The shared GitHub repo, matching author, and matching descriptions (README text with the same \"pacakge\" typo appears in A's package) directly connect them; versions 0.1.5 (CRAN) and 0.1.4 (conda) are just different release snapshots.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation field",
+      "finding": "A's general documentation and README URL points to github.com/amitfrish/scBio, the same repository identified in B's repository/homepage field",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/amitfrish/scBio",
+      "finding": "GitHub repo README reads 'scBio is a R pacakge containing a repository of methods...' matching A's description verbatim, including the CPM deconvolution method described in B",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/r-scbio/README.html",
+      "finding": "Bioconda recipe r-scbio homepage is amitfrish/scBio, with license GPL-2 and DOI 10.1038/s41592-019-0355-5, tying record B to the same project",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B Authors fields",
+      "finding": "Both records list Amit Frishberg (amfrishberg@gmail.com / github user amitfrish) as author/maintainer",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/amitfrish/scBio",
+      "finding": "The repo contains standard R package structure (DESCRIPTION, NAMESPACE, R/, man/) with version tags up to 0.1.5, consistent with both records being the same R package",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/r-scbio/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/r-scbio/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/amitfrish/scBio",
+      "loaded": true,
+      "final": "https://github.com/amitfrish/scBio",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/r-scbio/README.html",
+      "final": "https://bioconda.github.io/recipes/r-scbio/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/amitfrish/scBio",
+      "final": "https://github.com/amitfrish/scBio",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8849,
+    "output_tokens": 712
+  }
+}

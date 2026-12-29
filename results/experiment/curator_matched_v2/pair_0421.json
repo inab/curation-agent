@@ -1,0 +1,77 @@
+{
+  "pair_id": "hrm/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "A is the Huygens Remote Manager, a multi-user web interface for microscopy image deconvolution, while B is HRM (Hybrid Regulatory Models), Andrea Ocone's statistical inference framework for stochastic transcription-translation networks. Despite the identical name \"hrm\", the two records describe entirely different software, authors, and functions.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/repo",
+      "finding": "A is the Huygens Remote Manager, an open-source web interface to Huygens deconvolution software (SVI), hosted on SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/web",
+      "finding": "B (HRM, Hybrid Regulatory Models) is a general statistical inference framework for stochastic transcription-translation networks by Andrea Ocone, hosted at Edinburgh Informatics.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://homepages.inf.ed.ac.uk/gsanguin/software.html",
+      "finding": "Sanguinetti's software page lists 'Hybrid Regulatory Models developed by Andrea Ocone' with download hrm.zip, confirming B's identity as Hybrid Regulatory Models.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://huygens-rm.org/",
+      "finding": "A's website (huygens-rm.org) currently resolves to unrelated spam content; it provides no connection to B and no evidence of shared identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's project website (huygens-rm.org) now serves unrelated content, so its description was relied on from the record metadata itself."
+  ],
+  "seconds": 20.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://huygens-rm.org/",
+      "loaded": true,
+      "final": "https://www.huygens-rm.org/",
+      "status": 200
+    },
+    {
+      "requested": "http://homepages.inf.ed.ac.uk/gsanguin/software.html",
+      "loaded": true,
+      "final": "https://homepages.inf.ed.ac.uk/gsanguin/software.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://huygens-rm.org/",
+      "final": "https://www.huygens-rm.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://homepages.inf.ed.ac.uk/gsanguin/software.html",
+      "final": "https://homepages.inf.ed.ac.uk/gsanguin/software.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5042,
+    "output_tokens": 590
+  }
+}

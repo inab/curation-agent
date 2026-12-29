@@ -1,0 +1,78 @@
+{
+  "pair_id": "cellppdmod/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's name and label say \"cellppd-mod\" but its description, homepage and publication all point to PhageTB, a phage–host interaction prediction tool, while record B is genuinely CellPPD-Mod, a modified cell-penetrating peptide predictor hosted at a different URL with its own publications. The two records describe clearly distinct software projects despite the shared name confusion and the shared author (Raghava's lab).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A describes PhageTB, a method for predicting bacteriophage–pathogen host interactions, hosted at https://webs.iiitd.edu.in/raghava/phagetb/.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B describes CellPPD-Mod, a method for predicting modified cell penetrating peptides, hosted at http://webs.iiitd.edu.in/raghava/cellppdmod/.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "finding": "The PhageTB homepage confirms it is a phage-host prediction tool, citing Aggarwal et al. 2023, Front. Microbiol.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "finding": "The CellPPD-MOD homepage confirms it is a modified cell-penetrating peptide prediction server, citing Kumar et al. 2018/2021.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's biotools entry appears to have mismatched metadata (name 'cellppd-mod' with a PhageTB description); the underlying project it describes is PhageTB, not CellPPD-Mod."
+  ],
+  "criterion": 1,
+  "seconds": 17.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "loaded": true,
+      "final": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "status": 200
+    },
+    {
+      "requested": "http://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "loaded": true,
+      "final": "https://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "final": "https://webs.iiitd.edu.in/raghava/phagetb/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "final": "https://webs.iiitd.edu.in/raghava/cellppdmod/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5391,
+    "output_tokens": 718
+  }
+}

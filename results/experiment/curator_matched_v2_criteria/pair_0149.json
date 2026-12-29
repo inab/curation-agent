@@ -1,0 +1,64 @@
+{
+  "pair_id": "chipcluster/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the \"CHIP Spatial/Temporal Cluster Generator\", a Java SourceForge tool that generates spatio-temporal epidemic cluster data to evaluate outbreak detection software, while record B (\"chip-cluster\") is a Galaxy/Tool Shed tool for merging ChIP-seq experiments and aligning peaks to Multi Transcription Factor Loci. The similar names are coincidental (ChIP-seq vs. epidemic clustering) and the purposes, platforms and domains are entirely unrelated.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and SourceForge page",
+      "finding": "A is 'CHIP Spatial/Temporal Cluster Generator', a Java tool generating spatio-temporal cluster data to evaluate epidemic detection software (bio-informatics/GIS categories, last updated 2014).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and labels",
+      "finding": "B is 'chip-cluster', a Galaxy toolshed wrapper for merging ChIP-seq experiments, aligning peaks to MTLs (Multi Transcription Factor Loci) and optionally incorporating expression.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/chipcluster",
+      "finding": "SourceForge project page confirms A's purpose (spatio-temporal epidemic cluster data for evaluating detection algorithms) with no connection to ChIP-seq peak merging.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No repository link or homepage for record B was available to double-check, but the purpose descriptions are decisive and entirely disjoint."
+  ],
+  "criterion": 1,
+  "seconds": 13.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/chipcluster",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/chipcluster",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/chipcluster",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/chipcluster/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/chipcluster",
+      "final": "https://sourceforge.net/projects/chipcluster",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6352,
+    "output_tokens": 678
+  }
+}

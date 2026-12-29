@@ -1,0 +1,64 @@
+{
+  "pair_id": "ucscpslpostarget/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the UCSC Genome Browser utility pslPosTarget: record A is the Bioconda package for the UCSC kent-tools utility, and record B is the Galaxy ToolShed wrapper of the same UCSC utility. Their descriptions are identical (\"Flip psl strands so target is positive and implicit\") and the names are separator variants of the same tool name, with B's label \"UCSC pslPosTarget\" tying it to the same upstream tool as A's bioconda package ucsc-pslpostarget.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name and description",
+      "finding": "A's package name is ucsc-pslpostarget with description 'Flip psl strands so target is positive and implicit'; the bioconda README confirms it packages the UCSC kent tools pslPosTarget utility.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B name, description and label",
+      "finding": "B's name ucsc_pslpostarget with the identical description 'Flip psl strands so target is positive and implicit' and label 'UCSC pslPosTarget', matching A's tool and description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/ucsc-pslpostarget/README.html",
+      "finding": "The bioconda recipe page confirms ucsc-pslpostarget packages the UCSC utility pslPosTarget from the kent source tree (ucscGenomeBrowser/kent), the same upstream software B's Galaxy wrapper exposes.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Web/Download links",
+      "finding": "A points to http://hgdownload.cse.ucsc.edu/admin/exe/ and userApps.v377.src.tgz, i.e., the official UCSC utilities distribution, anchoring both records to the UCSC pslPosTarget utility.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Version numbers differ (A: 377 from the UCSC userApps release; B: 1.1 as the Galaxy tool version), which is expected across different distribution channels and does not affect identity.",
+    "No direct cross-reference between the bioconda package and the Galaxy ToolShed wrapper was retrieved; identity is inferred from identical names, identical descriptions, and matching upstream UCSC provenance."
+  ],
+  "seconds": 218.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/ucsc-pslpostarget/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/ucsc-pslpostarget/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/ucsc-pslpostarget/README.html",
+      "final": "https://bioconda.github.io/recipes/ucsc-pslpostarget/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11304,
+    "output_tokens": 1682
+  }
+}

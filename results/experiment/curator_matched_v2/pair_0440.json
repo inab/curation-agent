@@ -1,0 +1,109 @@
+{
+  "pair_id": "imas/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a SourceForge-hosted visual analytics system for microbial genome sequence analysis (IMAS), while record B identifies the Bioconductor R package IMAS for integrative multi-omics alternative-splicing analysis; the two share only the \"IMAS\" name and differ in functionality, distribution channel, repository, and authorship.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a Visual Analytics system for discovery of knowledge in genomic (microbial) sequence data, hosted on SourceForge and integrating tools like Glimmer, Blast, Clustal-W, Primer3.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is the Bioconductor package bioconductor-imas, described as 'Integrative analysis of Multi-omics data for Alternative splicing', authored by Seonggyun Han with versions like 1.30.0.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/IMAS.html",
+      "finding": "The Bioconductor IMAS page confirms B is an R package for alternative splicing/RNA-seq analysis (biocViews: AlternativeSplicing, RNASeq, SNP), maintainer Seonggyun Han, repository git.bioconductor.org/packages/IMAS — no connection to the SourceForge microbial-genome visualization project.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A repository vs Record B repository",
+      "finding": "A's repository is SourceForge (https://sourceforge.net/projects/imas); B's repository is Bioconductor git (https://git.bioconductor.org/packages/IMAS) — entirely disjoint infrastructure with no documented relationship.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge IMAS website (http://imas.sourceforge.net/) was not accessible, but its record description sufficiently characterizes A as a microbial-genome visualization system distinct from the Bioconductor package."
+  ],
+  "seconds": 15.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/IMAS.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/IMAS.html",
+      "status": 200
+    },
+    {
+      "requested": "http://imas.sourceforge.net/",
+      "loaded": true,
+      "final": "http://imas.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://imas.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://imas.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "https://imas.sourceforge.net/banner.htm",
+      "method": "plain_http",
+      "final": "https://imas.sourceforge.net/banner.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://imas.sourceforge.net/contents.htm",
+      "method": "plain_http",
+      "final": "https://imas.sourceforge.net/contents.htm",
+      "status": 200
+    },
+    {
+      "requested": "https://imas.sourceforge.net/intro.htm",
+      "method": "plain_http",
+      "final": "https://imas.sourceforge.net/intro.htm",
+      "status": 200
+    },
+    {
+      "requested": "http://imas.sourceforge.net/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/IMAS.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/IMAS.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://imas.sourceforge.net/",
+      "final": "http://imas.sourceforge.net/",
+      "status": 200,
+      "served": "unavailable",
+      "plain_http": true,
+      "problems": [
+        "empty_page",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8362,
+    "output_tokens": 700
+  }
+}

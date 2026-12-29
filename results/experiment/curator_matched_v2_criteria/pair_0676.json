@@ -1,0 +1,42 @@
+{
+  "pair_id": "pbgcpp/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the same tool pbgcpp (GenomicConsensus in C++): record A is the Bioconda package of Pacific Biosciences' gcpp, and record B is a Galaxy Tool Shed wrapper exposing that tool, with matching base version 2.0.2 and a description (compute genomic consensus and call variants with PacBio reads) that matches gcpp's purpose.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A: name, version, download URL",
+      "finding": "Bioconda package pbgcpp 2.0.2, downloads from PacificBiosciences/gcpp release 2.0.2",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: name, version",
+      "finding": "Galaxy wrapper pbgcpp version 2.0.2+galaxy0 — the '+galaxy0' suffix is the standard convention for Galaxy wrappers of bioconda tools, and the base version match",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B: description",
+      "finding": "Description 'Compute genomic consensus and call variants using PacBio reads' matches gcpp/GenomicConsensus's purpose as stated in A",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a homepage/repository link that explicitly ties the Galaxy wrapper to the gcpp project; the link is inferred from matching name, version and purpose."
+  ],
+  "criterion": 2,
+  "seconds": 8.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 1932,
+    "output_tokens": 529
+  }
+}

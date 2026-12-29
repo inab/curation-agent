@@ -1,0 +1,83 @@
+{
+  "pair_id": "deconstructsigs/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the CRAN R package deconstructSigs and record B is the bioconda recipe r-deconstructsigs built from the GitHub repo raerose01/deconstructSigs, which is the source repository of that same CRAN package (it contains R package structure with DESCRIPTION, NAMESPACE, cran-comments.md for CRAN submission, and version tags 1.8.0/1.9.0 matching). Both records share the same verbatim description, author Rachel Rosenthal, and GPL-2 license.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/raerose01/deconstructSigs",
+      "finding": "The repo is an R package source for deconstructSigs with DESCRIPTION, NAMESPACE, cran-comments.md (CRAN release), NEWS, and tags/releases v1.8.0 and v1.9.0, i.e., the upstream of both the CRAN package (A) and the bioconda recipe (B).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B description fields",
+      "finding": "Both records carry the identical description of reconstructing mutational profiles from 96 trinucleotide contexts using weighted published signatures.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A Authors; B Authors",
+      "finding": "Rachel Rosenthal is the listed author of the CRAN package (A) and the original author/contributor of the GitHub repo referenced in B.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/raerose01/deconstructSigs/releases",
+      "finding": "GitHub releases v1.9.0 (latest, plus 2 earlier) match B's version list (v1.8.0, v1.9.0, 1.9.0) and overlap A's version 1.8.0.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://cran.r-project.org/web/packages/deconstructSigs/index.html",
+      "finding": "The CRAN page (A's web link) confirms the package deconstructSigs existed on CRAN (archived 2024-05-14), consistent with B's repo's cran-comments.md being CRAN release notes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The CRAN package was archived on 2024-05-14, so its current page contains no metadata beyond the archive notice; the connection relies on the GitHub repo's package structure and matching versions/authors."
+  ],
+  "seconds": 17.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cran.r-project.org/web/packages/deconstructSigs/index.html",
+      "loaded": true,
+      "final": "https://cran.r-project.org/web/packages/deconstructSigs/index.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/raerose01/deconstructSigs",
+      "loaded": true,
+      "final": "https://github.com/raerose01/deconstructSigs",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cran.r-project.org/web/packages/deconstructSigs/index.html",
+      "final": "https://cran.r-project.org/web/packages/deconstructSigs/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/raerose01/deconstructSigs",
+      "final": "https://github.com/raerose01/deconstructSigs",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8973,
+    "output_tokens": 872
+  }
+}

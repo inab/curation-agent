@@ -1,0 +1,77 @@
+{
+  "pair_id": "immucellaimouse/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub README for lydiaMyr/ImmuCellAI-mouse (B's repository) explicitly identifies it as \"ImmuCellAI-mouse (Immune Cell Abundance Identifier for mouse)\" citing the same publication and authors listed in record A (Miao, Xia, Luo, Guo et al., Bioinformatics 2021), so the repository in B is the source code of the ImmuCellAI-mouse tool described in A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/lydiaMyr/ImmuCellAI-mouse/blob/main/README.md",
+      "finding": "README names the software 'ImmuCellAI-mouse (Immune Cell Abundance Identifier for mouse)' and cites the paper 'ImmuCellAI-mouse: a tool for comprehensive prediction of mouse immune cell abundance and immune microenvironment depiction' by Ya-Ru Miao, Mengxuan Xia, Mei Luo, Tao Luo, Mei Yang, An-Yuan Guo — matching record A's name, description, and author list.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/lydiaMyr/ImmuCellAI-mouse/blob/main/README.md",
+      "finding": "The repo's GitHub author is lydiaMyr, which record B lists as Ya-ru Miao — the same person listed as an author in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/r-immucellaimouse/README.html",
+      "finding": "The Bioconda recipe for B's package links the same GitHub repository lydiaMyr/ImmuCellAI-mouse and carries the identical description ('estimate the abundance of 36 immune cells...'), connecting B directly to the tool's upstream source.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's web link bioinfo.life.hust.edu.cn/ImmuCellAI-mouse/ is the ImmuCellAI-mouse web server from the same Guo lab (now guolab.wchscu.cn), consistent with the same software project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's web page (bioinfo.life.hust.edu.cn) could not be opened to directly confirm it points to the same tool, but the GitHub README's citation, author overlap, and matching descriptions provide sufficient corroboration."
+  ],
+  "seconds": 18.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/lydiaMyr/ImmuCellAI-mouse/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/lydiaMyr/ImmuCellAI-mouse/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/r-immucellaimouse/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/r-immucellaimouse/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/lydiaMyr/ImmuCellAI-mouse/blob/main/README.md",
+      "final": "https://github.com/lydiaMyr/ImmuCellAI-mouse/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/r-immucellaimouse/README.html",
+      "final": "https://bioconda.github.io/recipes/r-immucellaimouse/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6853,
+    "output_tokens": 900
+  }
+}

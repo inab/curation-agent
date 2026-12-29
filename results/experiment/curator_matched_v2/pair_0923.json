@@ -1,0 +1,150 @@
+{
+  "pair_id": "smash/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub README of record B's repository (github.com/amplab/smash) explicitly states it is \"SMaSH, a benchmarking toolkit for variant calling\" and directs readers to the project website at smash.cs.berkeley.edu — exactly the website record A identifies. Both records also match on function (benchmarking variant callers), the SMaSH name/label, and overlapping contributor communities (UC Berkeley / amplab).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/amplab/smash (README)",
+      "finding": "README titled 'SMaSH, A benchmarking toolkit for variant calling' states: 'For a full description of the SMaSH toolkit, including our datasets, results, and instructions for running SMaSH on EC2, see our website at smash.cs.berkeley.edu.'",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/amplab/smash",
+      "finding": "Repository contains the smashbenchmarking package directory (B's PyPI name), linking record B's package name to the SMaSH toolkit repo.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/smashbenchmarking/README.html",
+      "finding": "Bioconda recipe for smashbenchmarking lists its homepage as amplab/smash, confirming the distribution in record B belongs to this repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records describe benchmarking/evaluating variant calling (A: 'evaluating germline variant calling algorithms'; B repo: 'benchmarking toolkit for variant calling' / 'Check the accuracy of one VCF callset against another'), and A's label 'SMaSH' matches the toolkit name in B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/amplab/smash",
+      "finding": "Contributors include kwestbrooks, jn80842, cassiedoll, and chapmanb, matching the authors listed in record B.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SMaSH project website (smash.cs.berkeley.edu and its guide.html) is currently inaccessible, so its content could not be inspected directly; the connection rests on the GitHub README's cross-reference to that site.",
+    "The name of A's software ('smash') alone is generic, but the README's explicit reference to smash.cs.berkeley.edu bridges this."
+  ],
+  "seconds": 101.8,
+  "page_failures": 3,
+  "visits": [
+    {
+      "requested": "http://smash.cs.berkeley.edu/",
+      "loaded": true,
+      "final": "http://smash.cs.berkeley.edu/",
+      "status": 503
+    },
+    {
+      "requested": "http://smash.cs.berkeley.edu/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/amplab/smash/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/amplab/smash/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/amplab/smash/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/smashbenchmarking/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/smashbenchmarking/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/amplab/smash",
+      "loaded": true,
+      "final": "https://github.com/amplab/smash",
+      "status": 200
+    },
+    {
+      "requested": "http://smash.cs.berkeley.edu/guide.html",
+      "loaded": true,
+      "final": "http://smash.cs.berkeley.edu/guide.html",
+      "status": 503
+    },
+    {
+      "requested": "http://smash.cs.berkeley.edu/guide.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://smash.cs.berkeley.edu/",
+      "final": "http://smash.cs.berkeley.edu/",
+      "status": 503,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_503",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/amplab/smash/blob/main/README.md",
+      "final": "https://github.com/amplab/smash/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/smashbenchmarking/README.html",
+      "final": "https://bioconda.github.io/recipes/smashbenchmarking/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/amplab/smash",
+      "final": "https://github.com/amplab/smash",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://smash.cs.berkeley.edu/guide.html",
+      "final": "http://smash.cs.berkeley.edu/guide.html",
+      "status": 503,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_503",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 5,
+    "input_tokens": 13897,
+    "output_tokens": 925
+  }
+}

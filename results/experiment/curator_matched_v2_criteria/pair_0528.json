@@ -1,0 +1,100 @@
+{
+  "pair_id": "mcross/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The Bioconda recipe for mcross 0.9.5 downloads its source tarball directly from the zhixingfeng/mCross repository (record A's repo), and both records describe the same tool (\"script to detect RNA-protein cross linking sites\") at the same version, with overlapping authors (Zhixing Feng and Huijuan Feng/huijfeng are contributors to the zhixingfeng/mCross repo). The huijfeng/mCross homepage URL is merely an alternate account/fork of the same codebase used for the recipe homepage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record B Download field",
+      "finding": "Bioconda recipe mcross 0.9.5 downloads source from https://github.com/zhixingfeng/mCross/archive/refs/tags/0.9.5.tar.gz, the exact repository of record A",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zhixingfeng/mCross",
+      "finding": "Repo contributors include both zhixingfeng (Zhixing Feng) and huijfeng (Huijuan Feng), matching the authors listed in record A",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mcross/README.html",
+      "finding": "Bioconda mcross package description 'The script to detect RNA-protein cross linking sites' with version 0.9.5, matching record A's tool mCross",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zhixingfeng/mCross",
+      "finding": "Repo has releases up to mCross_0.9.5 and Perl/R scripts for cross-linking site detection",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The huijfeng/mCross repository page could not be opened (content unavailable), so its exact relationship to zhixingfeng/mCross could not be directly confirmed"
+  ],
+  "criterion": 2,
+  "seconds": 20.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/huijfeng/mCross",
+      "loaded": true,
+      "final": "https://github.com/huijfeng/mCross",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/huijfeng/mCross",
+      "method": "github_adapter",
+      "error": "HTTPStatusError"
+    },
+    {
+      "requested": "https://github.com/zhixingfeng/mCross",
+      "loaded": true,
+      "final": "https://github.com/zhixingfeng/mCross",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mcross/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mcross/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/huijfeng/mCross",
+      "final": "https://github.com/huijfeng/mCross",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "adapter_error:HTTPStatusError"
+      ]
+    },
+    {
+      "url": "https://github.com/zhixingfeng/mCross",
+      "final": "https://github.com/zhixingfeng/mCross",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mcross/README.html",
+      "final": "https://bioconda.github.io/recipes/mcross/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 12030,
+    "output_tokens": 975
+  }
+}

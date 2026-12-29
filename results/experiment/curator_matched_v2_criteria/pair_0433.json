@@ -1,0 +1,107 @@
+{
+  "pair_id": "ica/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's BIODICA homepage (sysbio-curie.github.io/biodica-environment) is the project website linked from the LabBandSB/BIODICA repository listed in record B; the repo README states \"Here is the web-site of BIODICA with tutorials and GUI\" pointing to A's URL, and the shared author Andrei Zinovyev appears in both records. Both records therefore describe the same BIODICA software, even though B conflates it with other related tools (DeconICA, review materials).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sysbio-curie.github.io/biodica-environment/",
+      "finding": "A's homepage is the BIODICA project site, describing an ICA computational environment for omics data.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LabBandSB/BIODICA",
+      "finding": "The LabBandSB/BIODICA repository (record B) links its homepage to https://sysbio-curie.github.io/biodica-environment/, tying B's BIODICA repo to A's website.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "Record B lists https://github.com/LabBandSB/BIODICA as a repository, the same BIODICA project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B authors",
+      "finding": "Andrei Zinovyev is listed as an author in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Record B conflates BIODICA with DeconICA and ICA review materials (distinct tools), but its BIODICA component matches record A.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B is a conflated record mixing several distinct tools (BIODICA, DeconICA, ICA-in-Cancer-research materials); the 'same' verdict applies to the BIODICA component it shares with A.",
+    "No version information is given in either record."
+  ],
+  "criterion": 2,
+  "seconds": 28.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sysbio-curie.github.io/biodica-environment/",
+      "loaded": true,
+      "final": "https://sysbio-curie.github.io/biodica-environment/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/LabBandSB/BIODICA",
+      "loaded": true,
+      "final": "https://github.com/LabBandSB/BIODICA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sysbio-curie.github.io/biodica-environment/",
+      "final": "https://sysbio-curie.github.io/biodica-environment/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "final": "https://github.com/LabBandSB/BIODICA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/LabBandSB/BIODICA",
+      "final": "https://github.com/LabBandSB/BIODICA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 14072,
+    "output_tokens": 1450
+  }
+}

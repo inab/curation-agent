@@ -1,0 +1,58 @@
+{
+  "pair_id": "fseq/cmd__pair_2",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's name (\"fseq\"), description (\"A Feature Density Estimator for High-Throughput Sequence Tags\") and version (\"F-Seq: 1.85\") match the F-seq repository that record A pointsss to (github.com/aboyle/F-seq), whose README shows \"F-Seq Version 1.85\" and the same tagline. Record B is a Galaxy wrapper of the same underlying tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aboyle/F-seq",
+      "finding": "The repository README shows the tool 'F-Seq Version 1.85' with the tagline 'A Feature Density Estimator for High-Throughput Sequence Tags', the same text and version string as record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "Record A (f-seq) links to github.com/aboyle/F-seq and the fureylab F-seq documentation; the bio.tools description matches the repository's purpose (tag sequence density estimation).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "Record B's name 'fseq', description 'A Feature Density Estimator for High-Throughput Sequence Tags' and version 'F-Seq: 1.85' match the F-seq project in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy toolshed metadata in record B provides no direct link back to the F-seq repository; the identification rests on the matching name, description and version string."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aboyle/F-seq",
+      "loaded": true,
+      "final": "https://github.com/aboyle/F-seq",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aboyle/F-seq",
+      "final": "https://github.com/aboyle/F-seq",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6717,
+    "output_tokens": 663
+  }
+}

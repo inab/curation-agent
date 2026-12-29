@@ -1,0 +1,57 @@
+{
+  "pair_id": "mea/cmd__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the MEA methylomic/epigenomic allele-specific analysis pipeline (confirmed by its GitHub repository), while record B identifies an \"mea\" tool for predicting RNA structures—entirely different functionality and version lineage. Both are named \"mea\" but describe distinct software.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/julienrichardalbert/MEA",
+      "finding": "Confirms record A's software: MEA, a Java pipeline for allele-specific analysis of ChIP-seq, RNA-seq and DNA methylation data, successor to ALEA, by Julien Richard Albert et al.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes allele-specific methylomic/epigenomic analysis; B's description is 'Predict MEA structures and compare structures of RNAs' at version 0.6.4.1 — no overlap in functionality, version, or domain with the epigenomics pipeline.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B (galaxy_metadata, toolsshed)",
+      "finding": "B is a Galaxy Tool Shed wrapper for RNA structure prediction (MEA structures), with no repository or documentation links tying it to the MEA epigenomics pipeline.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a repository URL or author information that would positively identify the RNA structure 'mea' tool, but its description unambiguously points to a different domain (RNA structure prediction)."
+  ],
+  "seconds": 17.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/julienrichardalbert/MEA",
+      "loaded": true,
+      "final": "https://github.com/julienrichardalbert/MEA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/julienrichardalbert/MEA",
+      "final": "https://github.com/julienrichardalbert/MEA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5580,
+    "output_tokens": 659
+  }
+}

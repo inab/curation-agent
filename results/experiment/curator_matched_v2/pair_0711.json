@@ -1,0 +1,57 @@
+{
+  "pair_id": "pipet/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository named in record A (igg-molecular-biology-lab/pipe-t) is the source of the Galaxy Main Tool Shed distribution that record B describes: its README describes installing PIPE-T from the Main Tool Shed under the owner davidecangelosi, matching A's listed author Davide Cangelosi, and the functionality (parsing, filtering, normalizing, imputing and analyzing RT-qPCR expression data) is identical to both records' descriptions.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/igg-molecular-biology-lab/pipe-t README",
+      "finding": "The repo describes PIPE-T as a Galaxy tool for analyzing RT-qPCR data, distributed via the Galaxy Main Tool Shed (davidecangelosi/pipe_t) and Docker (davidecangelosi/galaxy-pipe-t), connecting A's GitHub source to B's Galaxy/toolshed record.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors field",
+      "finding": "Record A lists Davide Cangelosi as an author, matching the Tool Shed owner 'davidecangelosi' under which PIPE-T is published per the README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description 'A tool for analyzing RTqPCR expression data' matches the functionality described in A and in the GitHub README for the Tool Shed-distributed PIPE-T tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lacks a direct repository URL or author names, so the link is established via the GitHub README's Tool Shed distribution instructions rather than a direct cross-reference in B."
+  ],
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/igg-molecular-biology-lab/pipe-t",
+      "loaded": true,
+      "final": "https://github.com/igg-molecular-biology-lab/pipe-t",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/igg-molecular-biology-lab/pipe-t",
+      "final": "https://github.com/igg-molecular-biology-lab/pipe-t",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8724,
+    "output_tokens": 633
+  }
+}

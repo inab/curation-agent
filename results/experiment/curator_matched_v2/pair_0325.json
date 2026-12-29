@@ -1,0 +1,85 @@
+{
+  "pair_id": "foundinpd/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the Bioconductor \"proteomics\" R workflow maintained by Laurent Gatto, while record B is the Proteomics repository of the FOUNDIN-PD Parkinson's disease data initiative; they share only a proteomics topic label and have entirely different authors, descriptions, and repositories.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A fields",
+      "finding": "A identifies a Bioconductor workflow package on R/Bioconductor proteomics infrastructure, authored by Laurent Gatto, hosted at git.bioconductor.org/packages/proteomics.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields",
+      "finding": "B identifies the Proteomics repository within the FOUNDIN-PD GitHub organization, a Parkinson's disease foundational data initiative with a distinct author list (Finkbeiner, Cookson, etc.) and website foundinpd.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/FOUNDINPD",
+      "finding": "The FOUNDINPD GitHub organization is described as the 'Foundational Data Initiative for Parkinson's Disease (FOUNDIN-PD) data and code portal' with 13 repositories for different omics (scRNA, WGS, HiC, QTL, proteomics), none related to Bioconductor workflow infrastructure.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A's description covers open community-driven formats, peptide-spectrum matching packages, and Bioconductor data processing — distinct purpose from FOUNDIN-PD's disease-focused data initiative.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The FOUNDIN-PD Proteomics repository README and annotations.txt content were not directly retrievable (README page unavailable), but the surrounding organizational evidence is decisive."
+  ],
+  "seconds": 14.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/FOUNDINPD/Proteomics/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/FOUNDINPD/Proteomics/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/FOUNDINPD/Proteomics/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/FOUNDINPD",
+      "loaded": true,
+      "final": "https://github.com/FOUNDINPD",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/FOUNDINPD/Proteomics/blob/main/README.md",
+      "final": "https://github.com/FOUNDINPD/Proteomics/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/FOUNDINPD",
+      "final": "https://github.com/FOUNDINPD",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 8074,
+    "output_tokens": 636
+  }
+}

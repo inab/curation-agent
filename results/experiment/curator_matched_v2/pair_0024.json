@@ -1,0 +1,101 @@
+{
+  "pair_id": "allegro/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe deCODE's Allegro linkage/haplotype analysis software: A is a bioconda package that builds the deCODE \"allegro2\" source (homepage https://www.decode.com/software/allegro), and B is a Galaxy ToolShed record for a tool named allegro with the matching description \"Linkage and Haplotype analysis\" and versions 2.0/2.1 consistent with the Allegro 2 software line. The connection is inferred from the identical, distinctive name and function plus A's documented upstream origin.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A's description ('A fast linkage and haplotype analysis utility making use of MTBDD') and homepage (https://www.decode.com/software/allegro) identify it as deCODE's Allegro software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/allegro/README.html",
+      "finding": "The bioconda recipe README confirms the package's homepage is https://www.decode.com/software/allegro and its summary matches A's description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/allegro/meta.yaml",
+      "finding": "The recipe's meta.yaml packages Allegro 2 (source tarball allegro2-2017-10-11.tar.gz from BioTool-Tek/packages) with home https://www.decode.com/software/allegro.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, name, and versions",
+      "finding": "B's record names 'allegro' with description 'Linkage and Haplotype analysis' and versions 2.0/2.1, matching the deCODE Allegro 2 software line that A distributes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no website or repository URL, so the link to the deCODE Allegro software rests on the matching name, description, and Allegro-2-compatible version numbers rather than a directly documented connection.",
+    "The deCODE software page and the Galaxy ToolShed entry for B could not be inspected because no URLs were displayed for B."
+  ],
+  "seconds": 51.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/allegro/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/allegro/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/allegro",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/allegro",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/allegro/meta.yaml",
+      "loaded": true,
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/allegro/meta.yaml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/allegro/README.html",
+      "final": "https://bioconda.github.io/recipes/allegro/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/allegro",
+      "final": "https://github.com/bioconda/bioconda-recipes/tree/master/recipes/allegro",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/allegro/meta.yaml",
+      "final": "https://github.com/bioconda/bioconda-recipes/blob/master/recipes/allegro/meta.yaml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/BioTool-Tek/packages",
+      "offset": 0
+    },
+    {
+      "url": "https://github.com/BioTool-Tek/packages",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 5,
+    "input_tokens": 26182,
+    "output_tokens": 2575
+  }
+}

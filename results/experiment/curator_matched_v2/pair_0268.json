@@ -1,0 +1,58 @@
+{
+  "pair_id": "edgepro/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records identify EDGE-pro, the prokaryotic RNA-seq gene-expression software from Johns Hopkins. A's description and contact address match the official CCB/JHU page (Bowtie2 alignment, prokaryotic gene expression, edge.comments@gmail.com), and B's Galaxy ToolShed wrapper is labeled \"EDGE-pro\" with the matching description \"Gene expression in Prokaryotes\" — i.e., B is a Galaxy distribution of the same underlying tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://ccb.jhu.edu/software/EDGE-pro/index.shtml",
+      "finding": "Official page describes EDGE-pro (Estimated Degree of Gene Expression in PROkaryotes), which uses Bowtie2 for alignment and estimates gene expression in prokaryotic genomes; contact edge.comments@gmail.com, matching record A's web link, contact, and description.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels/description",
+      "finding": "B is labeled 'EDGE-pro' and described as 'Gene expression in Prokaryotes', matching the official EDGE-pro name and purpose; its galaxy_metadata/toolshed source indicates a Galaxy wrapper of this tool.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B version fields",
+      "finding": "A lists no version; B lists 1.0.2, while the upstream page shows v1.3.1 — version differences alone do not distinguish software identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The Galaxy ToolShed wrapper URL for record B was not supplied or retrieved, so the exact wrapped upstream version could not be independently confirmed.",
+    "Record B provides no author, license, or publication to corroborate identity directly."
+  ],
+  "seconds": 15.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ccb.jhu.edu/software/EDGE-pro/index.shtml",
+      "loaded": true,
+      "final": "https://ccb.jhu.edu/software/EDGE-pro/index.shtml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ccb.jhu.edu/software/EDGE-pro/index.shtml",
+      "final": "https://ccb.jhu.edu/software/EDGE-pro/index.shtml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3480,
+    "output_tokens": 862
+  }
+}

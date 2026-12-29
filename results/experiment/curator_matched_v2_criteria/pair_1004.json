@@ -1,0 +1,73 @@
+{
+  "pair_id": "tagdust/*__pair_1",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A is the original TagDust (FDR-based artifact-sequence identification tool by Timo Lassmann), while record B is TagDust2, a separate tool by the same author with a rewritten codebase, a different HMM-based method, and its own publication (Lassmann 2015, BMC Bioinformatics) and repository. TagDust2 is a new implementation released as a distinct tool rather than a new version of the same codebase.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "A describes TagDust as identifying artifactual sequences with a user-defined FDR cutoff, matching the original TagDust tool",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "finding": "README describes TagDust2 with a hidden Markov model read-architecture approach and cites its own publication: Lassmann, 'TagDust2: a generic method to extract reads from sequencing data', BMC Bioinformatics 2015",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/aradar46/tagdust",
+      "finding": "Repo is a fork of TimoLassmann/tagdust (TagDust2), distinct from the original TagDust distributed via RIKEN in record A",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (RIKEN URL) is dead and could not be consulted to directly confirm the original TagDust identity",
+    "The bio.tools record A does not list a version, so we cannot rule out it being a broader concept entry for the tool family"
+  ],
+  "criterion": 6,
+  "seconds": 20.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/aradar46/tagdust",
+      "loaded": true,
+      "final": "https://github.com/aradar46/tagdust",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "final": "https://github.com/aradar46/tagdust/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/aradar46/tagdust",
+      "final": "https://github.com/aradar46/tagdust",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9775,
+    "output_tokens": 1037
+  }
+}

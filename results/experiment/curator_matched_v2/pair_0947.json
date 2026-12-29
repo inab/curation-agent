@@ -1,0 +1,81 @@
+{
+  "pair_id": "sparrow/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies SPArrOW, a Python spatial transcriptomics pipeline by the Saeys lab (github.com/saeyslab/napari-SPArrOW), while record B identifies the R/Bioconductor package 'sparrow' for gene set enrichment analysis by Steve Lianoglou (github.com/lianos/sparrow, Bioconductor). They are unrelated projects that share only the name \"sparrow\".",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/saeyslab/napari-SPArrOW",
+      "finding": "A's linked repository is 'napari-sparrow', described as 'SPArrOW: A library for Spatial Transcriptomics Data Analysis', written in Python, with a citation to the 2024 SPArrOW bioRxiv preprint by Pollaris et al. This confirms record A's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/lianos/sparrow",
+      "finding": "B's linked repository is the R/Bioconductor package 'sparrow' for gene set enrichment analysis (GSEA) in high-throughput genomics, maintained by lianos (Steve Lianoglou), formerly named multiGSEA. This confirms record B's identity.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "Record A describes a spatial transcriptomics data processing pipeline (cell segmentation, visual quality checks, multiple spatial platforms) hosted at the saeyslab repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository, downloads, authors",
+      "finding": "Record B describes an R/Bioconductor set enrichment analysis package with Bioconductor tarball downloads (versions 1.8.0–1.17.0) and authors Steve Lianoglou et al.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/saeyslab/napari-SPArrOW vs https://github.com/lianos/sparrow",
+      "finding": "The two repositories have different owners (saeyslab vs lianos), different languages (Python 99.8% vs R 98.1%), and entirely different functionality and research domains; neither references the other.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 17.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/saeyslab/napari-SPArrOW",
+      "loaded": true,
+      "final": "https://github.com/saeyslab/napari-SPArrOW",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/lianos/sparrow",
+      "loaded": true,
+      "final": "https://github.com/lianos/sparrow",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/saeyslab/napari-SPArrOW",
+      "final": "https://github.com/saeyslab/napari-SPArrOW",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/lianos/sparrow",
+      "final": "https://github.com/lianos/sparrow",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 14794,
+    "output_tokens": 757
+  }
+}

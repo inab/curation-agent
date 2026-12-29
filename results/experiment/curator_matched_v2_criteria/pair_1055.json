@@ -1,0 +1,73 @@
+{
+  "pair_id": "uchime/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records package the same drive5 UCHIME tool for detecting chimeric sequences: the Bioconda recipe wraps the drive5 uchime 4.2 public-domain source (confirmed by its homepage and the drive5 download page), and the Galaxy/tools-shed record \"uchime\" is a wrapper of the same drive5 UCHIME program with matching purpose and name. The version difference (4.2 vs 1.0.0) is just wrapper/packaging versioning.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A (bioconda uchime)",
+      "finding": "Bioconda package 'uchime' v4.2 wraps the drive5 UCHIME source tarball (uchime4.2.40_src.tar.gz) with MIT license.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://drive5.com/uchime/uchime_download.html",
+      "finding": "drive5 page confirms UCHIME is the public-domain chimera detection tool with source frozen at v4.2, matching record A's download link.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B (galaxy_metadata/toolsshed uchime)",
+      "finding": "Galaxy record 'uchime' v1.0.0 describes 'Detecting chimeric sequences', matching the name and purpose of drive5's UCHIME tool; version 1.0.0 is the Galaxy wrapper's own version.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no homepage, repository or author link tying it directly to drive5's UCHIME; the identification rests on matching name and purpose of a tool known to be wrapped by Galaxy.",
+    "Galaxy toolshed page not directly accessible from record B's displayed links to confirm the wrapped executable."
+  ],
+  "criterion": 2,
+  "seconds": 20.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://drive5.com/uchime/uchime_download.html",
+      "loaded": true,
+      "final": "https://drive5.com/uchime/uchime_download.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/uchime/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/uchime/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://drive5.com/uchime/uchime_download.html",
+      "final": "https://drive5.com/uchime/uchime_download.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/uchime/README.html",
+      "final": "https://bioconda.github.io/recipes/uchime/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6289,
+    "output_tokens": 899
+  }
+}

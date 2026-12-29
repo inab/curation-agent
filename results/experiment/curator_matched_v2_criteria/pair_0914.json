@@ -1,0 +1,62 @@
+{
+  "pair_id": "sirius/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the SIRIUS GitHub repository (sirius-ms/sirius, documented under boecker-lab/sirius) for de-novo metabolite identification by tandem MS, and record B is the bio.tools entry for SIRIUS whose homepage redirects to the Boecker lab software page, which in turn points to the boecker-lab/sirius GitHub README — the same underlying software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A",
+      "finding": "GitHub record for SIRIUS, 'de-novo identification of metabolites using tandem mass spectrometry', repository sirius-ms/sirius with documentation links to boecker-lab/sirius",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B",
+      "finding": "bio.tools record for SIRIUS, 'Tool for metabolite identification using mass spectrometry', homepage bio.informatik.uni-jena.de/sirius",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.informatik.uni-jena.de/software/sirius/",
+      "finding": "The bio.tools homepage URL resolves to the Boecker lab SIRIUS page, which links to 'Documentation (README) on GitHub: boecker-lab/sirius', matching record A's documentation links",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B authors",
+      "finding": "Record A's authors (Fleischauer, Dührkop, etc.) are from the Jena/Bright Giant team, and record B's author Sebastian Boecker heads the same Jena bioinformatics chair, consistent with the same project",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 14.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://bio.informatik.uni-jena.de/sirius",
+      "loaded": true,
+      "final": "https://bio.informatik.uni-jena.de/software/sirius/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bio.informatik.uni-jena.de/sirius",
+      "final": "https://bio.informatik.uni-jena.de/software/sirius/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8620,
+    "output_tokens": 839
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "pair_id": "pbccs/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe PacBio's ccs tool for generating consensus sequences from subreads: record A is the Bioconda package pbccs (PacificBiosciences/unanimity, ccs.how), and record B is a Galaxy wrapper named pbccs described as \"Generate accurate consensus sequence from subreads\" with label CCS — the same tool wrapped for Galaxy.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A",
+      "finding": "pbccs is the PacBio ccs tool: bioconda package, repo PacificBiosciences/unanimity, homepage ccs.how, description 'Generate Highly Accurate Single-Molecule Consensus Reads (HiFi Reads)'",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record B",
+      "finding": "Galaxy toolshed record named pbccs, described as 'Generate accurate consensus sequence from subreads', labelled CCS",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://ccs.how/",
+      "finding": "ccs combines multiple subreads of the same SMRTbell molecule to produce a highly accurate consensus sequence; installable via bioconda package pbccs",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no homepage, repository or version link to the underlying ccs release, so the match rests on name, description and CCS label alone",
+    "Version 0.1.0 in record B likely refers to the Galaxy wrapper version rather than the ccs version"
+  ],
+  "criterion": 2,
+  "seconds": 19.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://ccs.how/",
+      "loaded": true,
+      "final": "https://ccs.how/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pbccs/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pbccs/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ccs.how/",
+      "final": "https://ccs.how/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pbccs/README.html",
+      "final": "https://bioconda.github.io/recipes/pbccs/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6486,
+    "output_tokens": 723
+  }
+}

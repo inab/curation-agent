@@ -1,0 +1,72 @@
+{
+  "pair_id": "diting/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The original xuechunxu/DiTing README explicitly points users to the fork (SilentGene/DiTing) for the new v2.0 Snakemake version, and the fork's v2 pipeline is what is packaged on Bioconda under the same name, license, citation and purpose; the fork continues the original project by the same team.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/xuechunxu/DiTing",
+      "finding": "The original repo's README describes DiTing (biogeochemical pathways from metagenomic data), cites the same Front Microbiol paper, and states for v2.0: 'Check out the new version in this fork', linking to https://github.com/SilentGene/DiTing.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/SilentGene/DiTing",
+      "finding": "SilentGene/DiTing is a GitHub fork of xuechunxu/DiTing carrying DiTing v2.x (Snakemake rewrite), with the same citation, logo, etymology, contact list, GPL-3.0 license and purpose as the original.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records describe DiTing, a tool for relative abundance of metabolic/biogeochemical functional pathways in metagenomic data, GPL-3.0, with shared authors (xuechunxu / chunxu xue) and overlapping contact details (xuechunxu@outlook.com appears in both READMEs).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists only Xiao-Hua Zhang as author and links to the original repo (xuechunxu/DiTing), whose latest release is v0.95; however the original repository itself points to the v2.0 fork, resolving the version/repository discrepancy."
+  ],
+  "criterion": 4,
+  "seconds": 17.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/xuechunxu/DiTing",
+      "loaded": true,
+      "final": "https://github.com/xuechunxu/DiTing",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/SilentGene/DiTing",
+      "loaded": true,
+      "final": "https://github.com/SilentGene/DiTing",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/xuechunxu/DiTing",
+      "final": "https://github.com/xuechunxu/DiTing",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/SilentGene/DiTing",
+      "final": "https://github.com/SilentGene/DiTing",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 15504,
+    "output_tokens": 836
+  }
+}

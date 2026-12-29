@@ -1,0 +1,100 @@
+{
+  "pair_id": "pathoscope/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools, SourceForge) describes PathoScope, a Bayesian/EM-based strain attribution tool by Changjin Hong and W. Evan Johnson at Boston University, with documentation named \"pathoscope2.0_v0.02_tutorial.pdf\". Record B (Bioconda/GitHub) is PathoScope 2.0, whose README names the same authors (Changjin Hong, W. Evan Johnson) and lab, and cites the same PathoScope 2.0 publication — the same software, now hosted on GitHub and distributed via Bioconda.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "Changjin Hong and William Evan Johnson are listed as authors, and the documentation is the PathoScope 2.0 tutorial",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/PathoScope/PathoScope",
+      "finding": "README lists developers including Changjin Hong (Johnson Lab) and W. Evan Johnson, and cites 'PathoScope 2.0 ... a complete computational framework for strain identification' (Hong et al., Microbiome 2014, PMID 25225611)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/pathoscope/README.html",
+      "finding": "Bioconda package 'pathoscope' links its homepage to the same GitHub repository PathoScope/PathoScope",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A/B descriptions",
+      "finding": "Both describe species identification/strain attribution from unassembled sequencing reads, matching the shared publication title",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's SourceForge link was not opened to directly confirm it redirects to the GitHub repository, but shared authors, version naming and description make the identity clear"
+  ],
+  "criterion": 2,
+  "seconds": 19.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/PathoScope/PathoScope/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/PathoScope/PathoScope/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/PathoScope/PathoScope/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/PathoScope/PathoScope",
+      "loaded": true,
+      "final": "https://github.com/PathoScope/PathoScope",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/pathoscope/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/pathoscope/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/PathoScope/PathoScope/blob/main/README.md",
+      "final": "https://github.com/PathoScope/PathoScope/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/PathoScope/PathoScope",
+      "final": "https://github.com/PathoScope/PathoScope",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/pathoscope/README.html",
+      "final": "https://bioconda.github.io/recipes/pathoscope/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13103,
+    "output_tokens": 821
+  }
+}

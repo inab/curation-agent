@@ -1,0 +1,77 @@
+{
+  "pair_id": "proteomiqonproteininference/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records wrap the same ProteomIQon ProteinInference tool: the bioconda recipe (A) explicitly points to the ProteomIQon project website/repo and NuGet package ProteomIQon.ProteinInference v0.0.7, and the official project site confirms ProteinInference as a tool in the ProteomIQon suite. Record B uses the same tool name (only hyphen/underscore differs), the same version 0.0.7, and describes the same protein-inference function, so it is the same software distributed through the Galaxy ToolShed.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/repository fields",
+      "finding": "A identifies ProteomIQon ProteinInference, linking to https://csbiology.github.io/ProteomIQon/, https://github.com/CSBiology/ProteomIQon, and NuGet package ProteomIQon.ProteinInference 0.0.7",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B name/version/labels",
+      "finding": "B identifies 'proteomiqon_proteininference' with label 'ProteomIQon ProteinInference' at version 0.0.7, matching A's tool name and version",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://csbiology.github.io/ProteomIQon/tools/",
+      "finding": "The ProteomIQon project website lists ProteinInference as one of its 18 tools in the directory, matching both records' tool identity",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://csbiology.github.io/ProteomIQon/",
+      "finding": "ProteomIQon is a set of command-line .NET tools for mass-spectrometry proteomics including protein inference, consistent with both records' descriptions",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no upstream URL or repository link; the match relies on matching name, version, and function, corroborated by the official ProteomIQon documentation"
+  ],
+  "seconds": 16.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200
+    },
+    {
+      "requested": "https://csbiology.github.io/ProteomIQon/tools/",
+      "loaded": true,
+      "final": "https://csbiology.github.io/ProteomIQon/tools/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/",
+      "final": "https://csbiology.github.io/ProteomIQon/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://csbiology.github.io/ProteomIQon/tools/",
+      "final": "https://csbiology.github.io/ProteomIQon/tools/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 7688,
+    "output_tokens": 735
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "pair_id": "cassis/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A's CASSIS (sbi.hki-jena.de, Shelest) predicts secondary metabolite gene clusters, while record B's Cassis (bioconda, pbil.univ-lyon1.fr, Lemaitre et al. 2008) detects genomic rearrangement breakpoints — different purposes, authors, and homepages despite the shared name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "record A description/webpage",
+      "finding": "A is a tool for predicting secondary metabolite (SM) gene clusters around an anchor gene, hosted at sbi.hki-jena.de/cassis/ by E. Shelest (Leibniz-HKI).",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/cassis/README.html",
+      "finding": "The bioconda 'cassis' recipe packages Cassis for 'Detection of genomic rearrangement breakpoints' (Lemaitre et al., 2008), homepage pbil.univ-lyon1.fr/software/Cassis/.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage (https://sbi.hki-jena.de/cassis/) was unavailable, but its bio.tools metadata description is sufficient to establish the difference."
+  ],
+  "criterion": 1,
+  "seconds": 11.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/cassis/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/cassis/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sbi.hki-jena.de/cassis/",
+      "loaded": true,
+      "final": "https://sbi.hki-jena.de/cassis/",
+      "status": 403
+    },
+    {
+      "requested": "https://sbi.hki-jena.de/cassis/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/cassis/README.html",
+      "final": "https://bioconda.github.io/recipes/cassis/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sbi.hki-jena.de/cassis/",
+      "final": "https://sbi.hki-jena.de/cassis/",
+      "status": 403,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_403",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5550,
+    "output_tokens": 508
+  }
+}

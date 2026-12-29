@@ -1,0 +1,77 @@
+{
+  "pair_id": "minia/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Minia, the short-read de Bruijn assembler by Rayan Chikhi (and Guillaume Rizk), and the GATB/INRIA project pages (record B's websites) use the identical tagline as record A (\"capable of assembling a human genome on a desktop computer in a day\") and link directly to minia.genouest.org (record A's website and manual) for documentation. A's version 1.6906 and CECILL license reflect an earlier point in the same project's history (Minia 1 → 2 → 3 as documented in B's README), which does not distinguish the entities.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://gatb.inria.fr/software/minia",
+      "finding": "GATB project page for Minia repeats record A's exact description ('short-read assembler based on a de Bruijn graph, capable of assembling a human genome on a desktop computer in a day') and links to minia.genouest.org and its manual minia.pdf, which are record A's website and documentation links, connecting B's identity to A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/GATB/minia (README)",
+      "finding": "GitHub README describes the same software with the same tagline and documents the project's version history (Minia 1 with Bloom filter, Minia 2 integrating GATB, Minia 3), showing A's v1.6906 and B's v3.x are releases of the same project.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / Record B authors",
+      "finding": "Rayan Chikhi appears in both records (chikhi@psu.edu in A; rchikhi/rayan.chikhi addresses in B), and B's contributor list include rchikhi and rizkg (Guillaume Rizk, A's co-author).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A license/version vs Record B license/version",
+      "finding": "A lists CECILL-2.0 and version 1.6906; B lists AGPL-3.0 and versions v0.0.102–v3.2.6, consistent with the license and version evolving across the project's history rather than distinct software.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's genouest website (minia.genouest.org) could not be inspected directly to confirm the link back to the GATB project; identity was established via the GATB page's own cross-references to genouest resources."
+  ],
+  "seconds": 22.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/GATB/minia",
+      "loaded": true,
+      "final": "https://github.com/GATB/minia",
+      "status": 200
+    },
+    {
+      "requested": "https://gatb.inria.fr/software/minia",
+      "loaded": true,
+      "final": "https://gatb.inria.fr/software/minia/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/GATB/minia",
+      "final": "https://github.com/GATB/minia",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://gatb.inria.fr/software/minia",
+      "final": "https://gatb.inria.fr/software/minia/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9034,
+    "output_tokens": 1254
+  }
+}

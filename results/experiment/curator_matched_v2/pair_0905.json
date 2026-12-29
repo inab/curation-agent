@@ -1,0 +1,69 @@
+{
+  "pair_id": "sidr/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SIDR, and A's documentation URL resolves to pages hosted from the exact GitHub repository given in B (damurdock/SIDR), with an identical description (\"filter NGS data... BLAST... Decision Tree\") and shared contributor Janna Fierst. The connection is directly documented.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sidr.readthedocs.io/en/latest/",
+      "finding": "A's documentation link is SIDR's official docs, whose 'Edit on GitHub' points to github.com/damurdock/SIDR and whose content (copyright Duncan Murdock, revision 37d56e54) matches A's description verbatim, tying A to B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/damurdock/SIDR",
+      "finding": "The B repository README describes SIDR (Sequence Identification with Decision tRees) with identical functionality, homepage sidr.readthedocs.io, MIT license, and a merged pull request from contributor jannafierst (Janna Fierst, A's listed author).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records share the name sidr/SIDR, the readthedocs documentation site, and overlapping descriptions of the same NGS-filtering, decision-tree tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 86.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sidr.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://sidr.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/damurdock/SIDR",
+      "loaded": true,
+      "final": "https://github.com/damurdock/SIDR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sidr.readthedocs.io/en/latest/",
+      "final": "https://sidr.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/damurdock/SIDR",
+      "final": "https://github.com/damurdock/SIDR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7260,
+    "output_tokens": 614
+  }
+}

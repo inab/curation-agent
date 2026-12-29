@@ -1,0 +1,75 @@
+{
+  "pair_id": "panda/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies PANDA (Passing Attributes between Networks for Data Assimilation), a gene regulatory network inference method from the Glass/Quackenbush groups, while record B identifies PANDA, a distinct tool by Wajid Arshad Abbasi for predicting changes in protein binding affinity upon mutations — same acronym, unrelated software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A's PANDA is a message-passing model integrating PPI, gene expression, and motif data to reconstruct regulatory networks in yeast, hosted on Kimberly Glass's Harvard site.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/tools/panda",
+      "finding": "A's PANDA is 'Passing Attributes between Networks for Data Assimilation', a gene regulatory network inference method with C++, MATLAB, Python (PyPanda), and R (pandaR) implementations; no connection to binding-affinity prediction or Abbasi's repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors, repository, and web field",
+      "finding": "B is authored by Wajid Arshad Abbasi et al., hosted at github.com/wajidarshad/panda and pandaaffinity.pythonanywhere.com, and predicts change in protein binding affinity upon mutations.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/wajidarshad/panda",
+      "finding": "The repository README describes PANDA as a tool 'To predict change in protein binding affinity upon mutations' with a sklearn-based trained model and cites the 2021 JBCB paper by Abbasi, Abbas, and Andleeb — unrelated to network inference or Yuan/Glass.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/wajidarshad/panda",
+      "loaded": true,
+      "final": "https://github.com/wajidarshad/panda",
+      "status": 200
+    },
+    {
+      "requested": "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/tools/panda",
+      "loaded": true,
+      "final": "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/tools/panda",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/wajidarshad/panda",
+      "final": "https://github.com/wajidarshad/panda",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/tools/panda",
+      "final": "https://sites.google.com/a/channing.harvard.edu/kimberlyglass/tools/panda",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10370,
+    "output_tokens": 622
+  }
+}

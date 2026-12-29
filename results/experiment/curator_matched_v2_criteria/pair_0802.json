@@ -1,0 +1,64 @@
+{
+  "pair_id": "rcas/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the GitHub repository for the RCAS R package (RNA Centric Annotation System), and record B is the Bioconductor distribution of the same RCAS package: the Bioconductor page lists the same title/description, authors (Bora Uyar, Dilmurat Yusuf, Altuna Akalin et al.), matching versions (e.g. 1.5.4), and record B's documentation explicitly points to A's GitHub repository.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/description",
+      "finding": "A is the GitHub repo 'RCAS', described as 'R package for the RNA Centric Annotation System (RCAS)' at https://github.com/BIMSBbioinfo/RCAS.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B documentation field",
+      "finding": "B's documentation includes https://github.com/BIMSBbioinfo/RCAS, linking the Bioconductor/Galaxy/bioconda records directly to A's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "finding": "Bioconductor RCAS is 'RNA Centric Annotation System' by Bora Uyar et al., with description matching record B, same tool purpose, and versions overlapping A's (e.g. 1.5.4).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B versions",
+      "finding": "Both records list version 1.5.4, and B's description matches RCAS's published purpose (Uyar et al. 2017, NAR).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A lists GitHub-based versions (up to 1.5.4) while B contains Bioconductor release versions (1.28.2, 1.37.0, etc.), but this reflects different distribution channels of the same package rather than different software."
+  ],
+  "criterion": 2,
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "final": "https://bioconductor.org/packages/release/bioc/html/RCAS.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11034,
+    "output_tokens": 801
+  }
+}

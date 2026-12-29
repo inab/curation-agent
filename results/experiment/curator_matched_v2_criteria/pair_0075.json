@@ -1,0 +1,64 @@
+{
+  "pair_id": "bedops/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools BEDOPS) links to https://bedops.readthedocs.io/en/latest/, which is the official BEDOPS documentation site (and B's repository link https://github.com/bedops/bedops). Both records describe the same genomic data operations toolkit by the same authors (Shane Neph, M. Scott Kuehn, Alex Reynolds).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A's web link is https://bedops.readthedocs.io/en/latest/, the official BEDOPS documentation site, which is the same documentation resource as B's.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bedops.readthedocs.io/en/latest/",
+      "finding": "The BEDOPS documentation identifies BEDOPS as an open-source command-line toolkit for Boolean/set operations on genomic data, with GitHub repository https://github.com/bedops/bedops, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B authors",
+      "finding": "A's description (open-source command-line toolkit for efficient and scalable Boolean and other set operations on genomic data) matches the readthedocs documentation, and the citation authors (Shane Neph, M. Scott Kuehn, Alex P. Reynolds) match B's listed authors.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository field",
+      "finding": "B's repository and download links point to github.com/bedops/bedops, the same BEDOPS project documented on the readthedocs site A links to.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository URL directly, but the shared readthedocs documentation site and matching authors/description resolve the relationship."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bedops.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://bedops.readthedocs.io/en/latest/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bedops.readthedocs.io/en/latest/",
+      "final": "https://bedops.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 14963,
+    "output_tokens": 585
+  }
+}

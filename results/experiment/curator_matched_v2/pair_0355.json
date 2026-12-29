@@ -1,0 +1,91 @@
+{
+  "pair_id": "geneview/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies a Java GenBank sequence visualization tool hosted at Bielefeld (BIBISERV) and distributed on SourceForge, while record B identifies a webserver at HU Berlin (bc3.informatik.hu-berlin.de) for searching scientific articles with biological entity recognition — distinct tools that merely share the name \"geneview\". The SourceForge page confirms A's identity as the visualization tool, and B's described functionality, host institution, and authors match nothing in A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/geneview",
+      "finding": "SourceForge project 'Geneview - Genbank Visualisation Tool' is a Java data-visualization tool for genetic sequences from GenBank, maintained by krunte and mhoehl, with web site at bibiserv.techfak.uni-bielefeld.de — confirming record A identifies this visualization tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description/web field",
+      "finding": "Record B describes a webserver at http://bc3.informatik.hu-berlin.de/ for searching scientific articles by keywords and identifiers, with recognition of biological entities like genes and SNPs — entirely different functionality from sequence visualization.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "Record B's authors are a GeneView Team with hu-berlin.de email addresses (leser, thomas, starling), with no overlap with the SourceForge maintainers (krunte, mhoehl) of record A's tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "Record A's tool is hosted at the Bielefeld BIBISERV site, whereas record B's tool is hosted at a Humboldt-Universität zu Berlin domain — different institutional homes.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The bc3.informatik.hu-berlin.de website (record B's primary link) could not be retrieved, so B's identity rests solely on its bio.tools metadata.",
+    "No publication or version information for B was available to cross-check against A."
+  ],
+  "seconds": 30.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/geneview",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/geneview",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/geneview",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/geneview/",
+      "status": 200
+    },
+    {
+      "requested": "http://bc3.informatik.hu-berlin.de/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bc3.informatik.hu-berlin.de/"
+    },
+    {
+      "requested": "http://bc3.informatik.hu-berlin.de/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/geneview",
+      "final": "https://sourceforge.net/projects/geneview",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://bc3.informatik.hu-berlin.de/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bc3.informatik.hu-berlin.de/",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6127,
+    "output_tokens": 1009
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "pair_id": "beat/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the SourceForge BEAT (Bio-Ontology Enrichment and Alignment Toolkit), an ontology alignment/Semantic Web framework under LGPLv2 (confirmed by the live SourceForge project page), while record B is the Bioconductor R package BEAT for model-based analysis of single-cell methylation data under GPL-3.0. They are unrelated software that merely share the name \"BEAT\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and repository fields",
+      "finding": "A identifies 'Beat: Bio-Ontology Enrichment and Alignment Toolkit', a framework for persistence, alignment, queries and reasoning on bio-ontologies, hosted at sourceforge.net/projects/beat.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://sourceforge.net/apps/mediawiki/beat",
+      "finding": "The live SourceForge page confirms A's project: BEAT, Bio-Informatics category, license LGPL v2.0, last update 2015-11-12, maintained by user 'sgtp', with related projects being ontology-alignment tools.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, repository, versions",
+      "finding": "B is a Bioconductor package (repositories at git.bioconductor.org/packages/BEAT and Bioconda/bioconductor-beat) for 'model-based analysis of single-cell methylation data', versions 1.12.0–1.49.0, author Kemal Akman, licensed GPL-3.0.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/release/bioc/html/BEAT.html (Record B web field)",
+      "finding": "B's Bioconductor distribution is entirely absent from A's SourceForge project, and A's SourceForge repository is absent from B's metadata; the two share only the name 'BEAT'.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor page could not be opened directly, but B's metadata (biotools/bioconda/bioconductor sources) is internally consistent about its identity and function."
+  ],
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://sourceforge.net/apps/mediawiki/beat",
+      "loaded": true,
+      "final": "http://sourceforge.net/apps/mediawiki/beat",
+      "status": 200
+    },
+    {
+      "requested": "http://sourceforge.net/apps/mediawiki/beat",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/beat/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://sourceforge.net/apps/mediawiki/beat",
+      "final": "http://sourceforge.net/apps/mediawiki/beat",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bioconductor.org/packages/release/bioc/html/BEAT.html",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10026,
+    "output_tokens": 801
+  }
+}

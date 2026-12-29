@@ -1,0 +1,75 @@
+{
+  "pair_id": "source/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes SOURCE, a Stanford/Princeton genomics web database pooling clone, GenBank, and gene data for human/mouse/rat, whereas record B describes SOURCE (fairease-source), a Python package for reprocessing and calibrating ocean in situ observations and OGCM model data. They are unrelated tools sharing only the acronym/name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://source-search.princeton.edu/",
+      "finding": "Record A's documentation site confirms SOURCE was a Stanford-written (hosted at Princeton) genomics database for gene/clone/GenBank data from human, mouse, and rat, retired in 2024.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/fair-ease/Source",
+      "finding": "Record B's repository confirms it is the Sea Observations Utility for Reprocessing, Calibration and Evaluation, a Python 3 package from INGV for ocean observation quality control and OGCM model evaluation.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors and web",
+      "finding": "Record A is a Stanford web resource with no version, no repository, and support contact at Princeton/Stanford.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and bioconda recipe",
+      "finding": "Record B is versioned Python software (v1.4.x) on GitHub under fair-ease with authors Marie Jossé and geofrizz, distributed via bioconda.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/fair-ease/Source",
+      "loaded": true,
+      "final": "https://github.com/fair-ease/Source",
+      "status": 200
+    },
+    {
+      "requested": "http://source.stanford.edu/",
+      "loaded": true,
+      "final": "http://source-search.princeton.edu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/fair-ease/Source",
+      "final": "https://github.com/fair-ease/Source",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://source.stanford.edu/",
+      "final": "http://source-search.princeton.edu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10091,
+    "output_tokens": 496
+  }
+}

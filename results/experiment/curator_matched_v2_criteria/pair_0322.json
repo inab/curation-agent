@@ -1,0 +1,78 @@
+{
+  "pair_id": "foldcomp/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools Foldcomp) and record B (the GitHub/bioconda Foldcomp) describe the same tool: identical purpose (compressing protein structures with torsion angles, FCZ format), same publication by the Foldcomp authors, and the same name \"foldcomp\". The bio.tools record's description matches the publication cited in the GitHub repository, and the license difference (GPL-3 vs MIT) reflects a license change over the project history, not distinct projects.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/steineggerlab/foldcomp",
+      "finding": "GitHub README describes Foldcomp as compressing protein with torsion angles, citing Hyunbin Kim, Milot Mirdita, Martin Steinegger, 'Foldcomp: a library and format for compressing and indexing large protein structure sets', Bioinformatics, 2023 — the same description and publication underlying the bio.tools record.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records describe the same functionality: a library and format for compressing/indexing protein structure sets using torsion angles.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors / GitHub contributors",
+      "finding": "bio.tools lists Martin Steinegger, while the GitHub repo is in the steineggerlab organization with Martin Steinegger among the contributors, consistent with the same project's team.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/steineggerlab/foldcomp/commits/master/",
+      "finding": "Commit history shows the license was updated from GPL to MIT ('Update license to MIT and add third-party software notices'), explaining the GPL-3.0/MIT license discrepancy between records as a change over time.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools web link https://foldcomp.foldseek.com/ could not be directly verified to link to the GitHub repository, but the shared publication, name and functionality make the identity clear."
+  ],
+  "criterion": 2,
+  "seconds": 17.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/steineggerlab/foldcomp",
+      "loaded": true,
+      "final": "https://github.com/steineggerlab/foldcomp",
+      "status": 200
+    },
+    {
+      "requested": "https://foldcomp.foldseek.com/",
+      "loaded": true,
+      "final": "https://github.com/steineggerlab/foldcomp",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/steineggerlab/foldcomp",
+      "final": "https://github.com/steineggerlab/foldcomp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://foldcomp.foldseek.com/",
+      "final": "https://github.com/steineggerlab/foldcomp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 16143,
+    "output_tokens": 680
+  }
+}

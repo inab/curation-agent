@@ -1,0 +1,73 @@
+{
+  "pair_id": "mpa/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies \"Multiple Peak Alignment\" by Stefano Toppo (University of Padova), while record B identifies the \"MoBiDiC Prioritization Algorithm\" (mobidic-mpa), a French genetics variant-prioritization tool from the mobidic/MPA GitHub repository; they share only the \"MPA\" acronym but have different descriptions, authors, and websites.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description/website",
+      "finding": "A is 'Multiple Peak Alignment' hosted at univerity of Padova (medcomp.medicina.unipd.it/stefano/mpa/), authored by Stefano Toppo / ELIXIR-ITA-PADOVA.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/mobidic-mpa/README.html",
+      "finding": "B's bioconda recipe page confirms it is 'MPA: MoBiDiC Prioritization Algorithm' with homepage neuro-2.iurc.montp.inserm.fr/mpaweb/, repo mobidic/MPA, MIT license, and DOI 10.1016/j.jmoldx.2018.03.009 — distinct software, authors and hosting from A.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A's website (medcomp.medicina.unipd.it) was not directly inspected, but its metadata alone clearly identifies a different tool, author, and institution."
+  ],
+  "seconds": 15.5,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/mobidic-mpa/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/mobidic-mpa/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "final": "https://github.com/mobidic/MPA/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/mobidic-mpa/README.html",
+      "final": "https://bioconda.github.io/recipes/mobidic-mpa/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6079,
+    "output_tokens": 675
+  }
+}

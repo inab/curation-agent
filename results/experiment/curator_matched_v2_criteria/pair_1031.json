@@ -1,0 +1,81 @@
+{
+  "pair_id": "totem/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes a variant calling pipeline optimization tool hosted at totem.software, while record B (Bioconductor/GitHub Totem) is a single-cell trajectory inference package from the Elo lab; they share only a similar name, with distinct purposes, authors, and repositories. B's own metadata even flags the bio.tools/totem record as a similar-but-different publication.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A is 'Variant calling pipeline optimization' hosted at totem.software (a login-protected web platform), authored by Nikola Tom.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/elolab/Totem README",
+      "finding": "B's project (elolab/Totem) is an R package for inferring tree-shaped trajectories from single-cell data, associated with the Bioinformatics 2023 btad515 publication by Smolander, Junttila and Elo.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B's own metadata notes 'NAME (Totem) SIMILAR TO (PUB. DIFFERENT) bio.tools/totem (ToTem)', i.e., the curators themselves distinguish the two.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The totem.software page content was unavailable (login-protected), so A's tool could only be assessed from its metadata description.",
+    "No shared authors, publications, or repository links between the two records were found."
+  ],
+  "criterion": 1,
+  "seconds": 16.0,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://totem.software/login/?backlink=iplpf&_fid=t22e",
+      "loaded": true,
+      "final": "https://www.totem.software/login?backlink=iplpf&_fid=t22e",
+      "status": 404
+    },
+    {
+      "requested": "https://totem.software/login/?backlink=iplpf&_fid=t22e",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/elolab/Totem",
+      "loaded": true,
+      "final": "https://github.com/elolab/Totem",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://totem.software/login/?backlink=iplpf&_fid=t22e",
+      "final": "https://www.totem.software/login?backlink=iplpf&_fid=t22e",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/elolab/Totem",
+      "final": "https://github.com/elolab/Totem",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7083,
+    "output_tokens": 675
+  }
+}

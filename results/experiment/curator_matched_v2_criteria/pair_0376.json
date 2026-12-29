@@ -1,0 +1,122 @@
+{
+  "pair_id": "godmd/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GOdMD, a conformational-transition pathway tool from the MMB group at IRB Barcelona; record A (bio.tools web portal) and record B (GitHub/Bioconda codebase) share an identical name, identical authors including Adam Hospital, and matching descriptions of the method. The underlying tool is the same, distributed via different channels (web portal, GitHub, Bioconda).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Bio.tools describes GOdMD as a web portal for determining pathways for conformational transitions in macromolecules, from IRB Barcelona (Adam Hospital).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repo",
+      "finding": "Record B is the GitHub repository mmb-irb/godmd packaged in Bioconda, authored by Genís Bayarri, Rubén Chaves and Adam Hospital at IRB Barcelona.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mmb-irb/godmd",
+      "finding": "GitHub repo mmb-irb/godmd contains the GOdMD codebase (Fortran) with contributors Adam Hospital, Genís Bayarri and Rubén Chaves, matching record A's author and institute.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/godmd/README.html",
+      "finding": "The Bioconda recipe 'godmd' states 'GOdMD Conformational Transitions with discrete Molecular Dynamics' with the same method description as record A, and its homepage is the mmb-irb/godmd repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools web portal (mmb.irbbarcelona.org/GOdMD) could not be opened directly, so the direct cross-reference between the portal and the GitHub repository is inferred from matching name, authors, institute and description."
+  ],
+  "criterion": 2,
+  "seconds": 19.9,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://github.com/mmb-irb/godmd/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/mmb-irb/godmd/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/mmb-irb/godmd/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://mmb.irbbarcelona.org/GOdMD/index.php?id=about",
+      "loaded": true,
+      "final": "https://mmb.irbbarcelona.org/GOdMD/index.php?id=about",
+      "status": 404
+    },
+    {
+      "requested": "http://mmb.irbbarcelona.org/GOdMD/index.php?id=about",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/mmb-irb/godmd",
+      "loaded": true,
+      "final": "https://github.com/mmb-irb/godmd",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/godmd/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/godmd/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mmb-irb/godmd/blob/main/README.md",
+      "final": "https://github.com/mmb-irb/godmd/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://mmb.irbbarcelona.org/GOdMD/index.php?id=about",
+      "final": "https://mmb.irbbarcelona.org/GOdMD/index.php?id=about",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/mmb-irb/godmd",
+      "final": "https://github.com/mmb-irb/godmd",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/godmd/README.html",
+      "final": "https://bioconda.github.io/recipes/godmd/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 4,
+    "input_tokens": 11953,
+    "output_tokens": 762
+  }
+}

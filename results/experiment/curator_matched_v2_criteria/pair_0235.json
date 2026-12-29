@@ -1,0 +1,70 @@
+{
+  "pair_id": "delve/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is DELVE, a Python feature-selection tool for single-cell trajectory data (jranek/delve, Stanley/Purvis lab), while record B is delve-bio, a Rust SNP variant caller for mixed malaria infections (berndbohmeier/delve). Different codebases, authors, and purposes — they share only the name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jranek/delve",
+      "finding": "DELVE: feature selection for preserving biological trajectories in single-cell data; Python package associated with Ranek et al., Nature Communications 2024.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/berndbohmeier/delve/blob/main/README.md",
+      "finding": "delve-bio is a SNP variant caller for mixed infections (Malaria/P. falciparum), written in Rust using rust-htslib, installed as bioconda package delve-bio.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "authors field",
+      "finding": "Record A authors are Stanley and Purvis (UNC); record B author is Bernd Bohmeier (MPIIB Berlin) with unrelated repository and description.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "criterion": 1,
+  "seconds": 12.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/jranek/delve",
+      "loaded": true,
+      "final": "https://github.com/jranek/delve",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/berndbohmeier/delve/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/berndbohmeier/delve/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/jranek/delve",
+      "final": "https://github.com/jranek/delve",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/berndbohmeier/delve/blob/main/README.md",
+      "final": "https://github.com/berndbohmeier/delve/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8734,
+    "output_tokens": 442
+  }
+}

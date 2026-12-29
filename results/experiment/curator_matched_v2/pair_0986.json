@@ -1,0 +1,83 @@
+{
+  "pair_id": "superhirn/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same software: the LC-MS label-free quantitation tool SuperHirn developed by Prof. Ruedi Aebersold's group at ETH Zurich. The SourceForge project is maintained by \"lukasnmueller\" (Lukas N. Mueller), who is the listed developer on the proteomecenter wiki page, and both pages carry the same distinctive description of the tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. Record B description",
+      "finding": "Both records describe SuperHirn, a tool for quantitative label-free analysis of (multi-dimensional) LC-MS data from the Aebersold group at ETH Zurich.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://tools.proteomecenter.org/wiki/index.php?title=Software:SuperHirn",
+      "finding": "The wiki page (record B's web/documentation link) states SuperHirn is maintained by the group of Prof. Ruedi Aebersold, Institute of Molecular Systems Biology, ETH Zurich, lists Lukas N. Mueller as developer, is programmed in C++, and references the Mueller et al. SuperHirn publication.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/superhirn",
+      "finding": "The SourceForge project (record A's repository) is administered by user 'lukasnmueller', matching the wiki's developer Lukas N. Mueller, and its summary text matches record A's description verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://tools.proteomecenter.org/wiki/index.php?title=Software:SuperHirn",
+      "finding": "The wiki describes SuperHirn v0.3, consistent with record B's version 0.03, indicating the same versioned software lineage.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B lists 'Authors: Unknown' in its metadata, so the author connection relies on the wiki page and the SourceForge maintainer username rather than a direct cross-reference between the two records."
+  ],
+  "seconds": 16.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://superhirn.sourceforge.io/",
+      "loaded": true,
+      "final": "https://superhirn.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://superhirn.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/superhirn/",
+      "status": 200
+    },
+    {
+      "requested": "http://tools.proteomecenter.org/wiki/index.php?title=Software:SuperHirn",
+      "loaded": true,
+      "final": "http://tools.proteomecenter.org/wiki/software_superhirn.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://superhirn.sourceforge.io/",
+      "final": "https://superhirn.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://tools.proteomecenter.org/wiki/index.php?title=Software:SuperHirn",
+      "final": "http://tools.proteomecenter.org/wiki/software_superhirn.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 9620,
+    "output_tokens": 650
+  }
+}

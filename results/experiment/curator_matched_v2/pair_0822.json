@@ -1,0 +1,75 @@
+{
+  "pair_id": "ribodipa/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A identifies the RiboDiPA GitHub project (jipingw/RiboDiPA), whose README explicitly states the package is released as part of Bioconductor and installs via BiocManager::install(\"RiboDiPA\")—exactly the Bioconductor/bioconda package described in record B. Matching maintainer (Ji-Ping Wang, jzwang@northwestern.edu) and identical functionality descriptions confirm the shared identity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/jipingw/RiboDiPA (README)",
+      "finding": "The GitHub repo listed in record A is maintained by Ji-Ping Wang (jzwang@northwestern.edu), cites the RiboDiPA Nucleic Acids Research paper, and states the package 'is released as an R package ... released as part of the Bioconductor suite of tools', installed via BiocManager::install(\"RiboDiPA\").",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/RiboDiPA",
+      "finding": "Bioconductor page for RiboDiPA (record B) has maintainer Ji-Ping Wang <jzwang at northwestern.edu>, the same package name and Ribo-seq differential pattern analysis functionality as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "Both records describe RiboDiPA as a tool for differential pattern analysis in Ribo-seq data; both name Ji-Ping Wang and Xiaozhong Wang among the authors.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Record B's author list (Ji-Ping Wang, Keren Li, Matt Hope, Xiaozhong Wang) overlaps record A's (Xiaozhong Wang, Ji-Ping Wang), consistent with the same project team.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/RiboDiPA",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/release/bioc/html/RiboDiPA.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/jipingw/RiboDiPA",
+      "loaded": true,
+      "final": "https://github.com/jipingw/RiboDiPA",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/RiboDiPA",
+      "final": "https://bioconductor.org/packages/release/bioc/html/RiboDiPA.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/jipingw/RiboDiPA",
+      "final": "https://github.com/jipingw/RiboDiPA",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13733,
+    "output_tokens": 621
+  }
+}

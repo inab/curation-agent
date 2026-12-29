@@ -1,0 +1,97 @@
+{
+  "pair_id": "vsolassobag/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe VSOLassoBag, the same R software distributed through Bioconductor (record A) and via CRAN/GitHub with a seqworld.com documentation site (record B). The seqworld page linked from record B shows the package's session info \"VSOLassoBag_0.99.0\" exactly matching record A's version, and its citation authors (Liang, Wang, Zhang, Zhao) match the overlapping author lists in both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://seqworld.com/VSOLassoBag/#session-info",
+      "finding": "Session info lists 'other attached packages: VSOLassoBag_0.99.0', the same version as record A (Bioconductor package record).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://seqworld.com/VSOLassoBag/",
+      "finding": "The seqworld page (B's web link) describes 'VSOLassoBag: a variable-selection oriented LASSO bagging algorithm for biomarker discovery in omic-based translational research', the title/description matching B's description text and the JGG citation by Liang, Wang, Zhang, Xie, Zeng, Li, Zuo, Ren, Zhao.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://seqworld.com/VSOLassoBag/",
+      "finding": "The seqworld page describes installation via CRAN install.packages('VSOLassoBag') and GitHub likelet/VSOLassoBag, with bagging-LASSO cut-off methods CEP and PST matching record A and B functionality descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B author lists",
+      "finding": "Both records include Qi Zhao (zhaoqi@sysucc.org.cn), Jiaqi Liang, and Chaoye Wang; B additionally lists Di Zhang. All are co-authors of the VSOLassoBag publication cited on the seqworld page.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B license and label",
+      "finding": "Both records specify GPL-3 license and label 'VSOLassoBag'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Bioconductor package URL returned either a redirect to a removed-packages page or a non-rendering git endpoint, so the Bioconductor page could not be directly inspected; the connection relies on version, authors, and functionality corroborated by B's linked seqworld page."
+  ],
+  "seconds": 60.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://seqworld.com/VSOLassoBag/",
+      "loaded": true,
+      "final": "https://seqworld.com/VSOLassoBag/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/VSOLassoBag",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    },
+    {
+      "requested": "https://git.bioconductor.org/packages/VSOLassoBag",
+      "loaded": true,
+      "final": "https://git.bioconductor.org/packages/VSOLassoBag",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://seqworld.com/VSOLassoBag/",
+      "final": "https://seqworld.com/VSOLassoBag/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/VSOLassoBag",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://git.bioconductor.org/packages/VSOLassoBag",
+      "final": "https://git.bioconductor.org/packages/VSOLassoBag",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 29645,
+    "output_tokens": 1420
+  }
+}

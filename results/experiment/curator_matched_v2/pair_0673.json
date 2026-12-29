@@ -1,0 +1,104 @@
+{
+  "pair_id": "pathema/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Both records describe \"Pathema\", an NIAID Bioinformatics Resource Center covering six Category A-C pathogens: record A's SourceForge project summary matches this in near-identical wording, and record B's site pathema.jcvi.org (a JCVI subdomain, now redirecting to jcvi.org) fits the historical JCVI/TIGR resource. The shared distinctive description and the JCVI affiliation corroborate a direct connection.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pathema",
+      "finding": "SourceForge project 'pathema' is a Perl web-based Bio-Informatics project whose summary describes it as an NIAID Bioinformatics Resource Center with curatorial analysis of six target organisms from NIAID category A-C pathogens — the same resource B describes (record A).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://pathema.jcvi.org/",
+      "finding": "Record B's web address pathema.jcvi.org redirects to the J. Craig Venter Institute homepage, confirming Pathema was hosted at JCVI, consistent with the Pathema BRC resource (record B).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B's description ('six target NIAID Category A-C pathogens', clade-specific web resources) matches A's summary ('six target organisms from the list of NIAID category A-C pathogens') nearly verbatim.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/pathema",
+      "finding": "The SourceForge project is administered by users 'erinbeck' and 'rmontgom', plausibly JCVI/TIGR-affiliated staff, consistent with the Pathema resource's institutional home (record A).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The original pathema.jcvi.org site is no longer accessible (redirects to JCVI homepage), so no direct statement linking the SourceForge repository to the JCVI-hosted Pathema site could be retrieved.",
+    "No publication, DOI, or explicit cross-reference between the SourceForge project and the bio.tools record was found."
+  ],
+  "seconds": 28.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://pathema.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pathema.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pathema.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pathema/",
+      "status": 200
+    },
+    {
+      "requested": "http://pathema.jcvi.org/",
+      "loaded": true,
+      "final": "https://www.jcvi.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pathema",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/pathema",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/pathema",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pathema/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pathema.sourceforge.io/",
+      "final": "https://pathema.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://pathema.jcvi.org/",
+      "final": "https://www.jcvi.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/pathema",
+      "final": "https://sourceforge.net/projects/pathema",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 9800,
+    "output_tokens": 1171
+  }
+}

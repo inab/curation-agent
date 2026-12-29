@@ -1,0 +1,134 @@
+{
+  "pair_id": "swalign/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A's Google Code project is a Smith-Waterman implementation written in C under an MIT license, while record B (mbreese/swalign, mirrored in Bioconda) is a pure-Python Smith-Waterman aligner under a BSD license — two separate codebases implementing the same idea under the same name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://code.google.com/archive/p/swalign/",
+      "finding": "The Google Code project swalign is described as 'A simple Smith-Waterman alignment implementation in C' under an MIT license.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/mbreese/swalign",
+      "finding": "The GitHub repository mbreese/swalign is 100% Python, authored by Marcus Breese and Joseph Nelson, describing a Smith-Waterman style local alignment algorithm.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://compgen.io/projects/swalign/",
+      "finding": "The project homepage for the mbreese Python swalign makes no mention of a C version or the Google Code C project.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/swalign/README.html",
+      "finding": "The Bioconda recipe identifies swalign as the mbreese/swalign Python package with versions 0.3.3–0.3.7.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The author(s) of the archived Google Code C project could not be identified, so it is not possible to confirm whether the two implementations were by different authors or the same author rewriting the tool in another language."
+  ],
+  "criterion": 6,
+  "seconds": 49.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/mbreese/swalign",
+      "loaded": true,
+      "final": "https://github.com/mbreese/swalign",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/swalign/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/swalign/README.html",
+      "status": 200
+    },
+    {
+      "requested": "http://code.google.com/p/swalign/",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/swalign/",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/archive/p/swalign/source",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/swalign/source",
+      "status": 200
+    },
+    {
+      "requested": "https://code.google.com/archive/p/swalign/source/default/source",
+      "loaded": true,
+      "final": "https://code.google.com/archive/p/swalign/source/default/source",
+      "status": 200
+    },
+    {
+      "requested": "https://compgen.io/projects/swalign",
+      "loaded": true,
+      "final": "https://compgen.io/projects/swalign/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/mbreese/swalign",
+      "final": "https://github.com/mbreese/swalign",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/swalign/README.html",
+      "final": "https://bioconda.github.io/recipes/swalign/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://code.google.com/p/swalign/",
+      "final": "https://code.google.com/archive/p/swalign/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/archive/p/swalign/source",
+      "final": "https://code.google.com/archive/p/swalign/source",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://code.google.com/archive/p/swalign/source/default/source",
+      "final": "https://code.google.com/archive/p/swalign/source/default/source",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://compgen.io/projects/swalign",
+      "final": "https://compgen.io/projects/swalign/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 6,
+    "tool_calls": 6,
+    "input_tokens": 38276,
+    "output_tokens": 2190
+  }
+}

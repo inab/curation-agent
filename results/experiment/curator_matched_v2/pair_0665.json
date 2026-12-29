@@ -1,0 +1,107 @@
+{
+  "pair_id": "pars/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Java/Python desktop tool on SourceForge for analyzing cis-regulatory DNA sequences, while record B is a web server (bioinf.uab.cat, author Xavier Daura) predicting allosteric/regulatory sites on protein structures — entirely different software sharing only the name/alias PARS.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://pars.sourceforge.io/",
+      "finding": "PARS - Regulatory sequence analysis tool: Java/Python tool for cis-regulatory DNA sequence analysis with a GUI, maintained by 'blobbybirdman' on SourceForge, last updated 2014-05-22.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes a SourceForge project for cis-binding site prediction in DNA sequences with a visualization GUI.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B describes a server predicting allosteric and regulatory sites on protein structures by querying protein dynamics and structural conservation, authored by Xavier Daura (UAB).",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The bioinf.uab.cat web and documentation pages for record B were inaccessible, so B's server could not be inspected directly."
+  ],
+  "seconds": 14.4,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://pars.sourceforge.io/",
+      "loaded": true,
+      "final": "https://pars.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://pars.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/pars/",
+      "status": 200
+    },
+    {
+      "requested": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "loaded": true,
+      "final": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "status": 401
+    },
+    {
+      "requested": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://bioinf.uab.cat/pars-www/documentation_pars/documentation_pars.html#sec:tutorial",
+      "loaded": true,
+      "final": "http://bioinf.uab.cat/pars-www/documentation_pars/documentation_pars.html#sec:tutorial",
+      "status": 401
+    },
+    {
+      "requested": "http://bioinf.uab.cat/pars-www/documentation_pars/documentation_pars.html#sec:tutorial",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pars.sourceforge.io/",
+      "final": "https://pars.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "final": "http://bioinf.uab.cat/cgi-bin/pars-cgi/pars.pl",
+      "status": 401,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_401",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://bioinf.uab.cat/pars-www/documentation_pars/documentation_pars.html#sec:tutorial",
+      "final": "http://bioinf.uab.cat/pars-www/documentation_pars/documentation_pars.html#sec:tutorial",
+      "status": 401,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_401",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 10311,
+    "output_tokens": 597
+  }
+}

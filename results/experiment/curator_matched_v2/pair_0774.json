@@ -1,0 +1,67 @@
+{
+  "pair_id": "pybel/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe PyBEL, the Python package for parsing Biological Expression Language (BEL): record A's web links point to https://github.com/pybel/pybel, which is record B's repository; both share the same name, description, Apache/MIT-compatible license, lead author Charles Tapley Hoyt, and overlapping version sets (v0.15.3 appears in both).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field; Record B Repository field",
+      "finding": "Record A's web link (https://github.com/pybel/) and record B's repository (https://github.com/pybel/pybel) point to the same GitHub project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/pybel/pybel",
+      "finding": "The GitHub repository (opened from record B's repository link) confirms PyBEL is a Python package for parsing/handling biological networks encoded in BEL, matching both records' descriptions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B Authors fields",
+      "finding": "Both records list Charles Tapley Hoyt (cthoyt@gmail.com) as author, and the GitHub repo's contributor list includes cthoyt (the primary maintainer).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Version field; Record B Version list",
+      "finding": "Version v0.15.3 appears in both records' version lists, and the GitHub repo's latest release v0.15.5 matches record B's most recent version.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Documentation/links; Record B Documentation/links",
+      "finding": "Both records link to pybel.readthedocs.io documentation and the CONTRIBUTING guide in the pybel/pybel repository.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/pybel/pybel",
+      "loaded": true,
+      "final": "https://github.com/pybel/pybel",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/pybel/pybel",
+      "final": "https://github.com/pybel/pybel",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 12381,
+    "output_tokens": 612
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "pair_id": "tmb/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the TMB Library of Nucleosome Simulations (a molecular dynamics simulation library for nucleosomes, hosted at Louisiana Tech and managed via iBIOMES Lite), while record B describes the Institut Curie Tumor Mutational Burden (pyTMB) tool for calculating TMB scores from VCF files — entirely different software sharing only the \"tmb\" acronym.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is the TMB Library of Nucleosome Simulations: all-atom molecular dynamics simulations of nucleosomes, referenced by iBIOMES Lite, hosted at dna.engr.latech.edu/~tmbshare/",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/bioinfo-pf-curie/TMB",
+      "finding": "Record B's repository is a Python tool from Institut Curie that calculates a Tumor Mutational Burden score from VCF files (pyTMB), with authors Servant, Gutman, Homer, Hagenson — no connection to nucleosome simulations or Louisiana Tech",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B labels and links",
+      "finding": "B's labels (pyTMB, TMB), bioconda/GitHub distribution and versions (v1.x) tie it to the Curie pyTMB cancer-genomics tool, distinct from A's simulation-library domain",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The website in record A (http://dna.engr.latech.edu/~tmbshare/) was not independently verified, but A's domain (nucleosome MD simulations) is distinct from B's cancer-genomics domain on its face"
+  ],
+  "seconds": 16.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/bioinfo-pf-curie/TMB",
+      "loaded": true,
+      "final": "https://github.com/bioinfo-pf-curie/TMB",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/bioinfo-pf-curie/TMB",
+      "final": "https://github.com/bioinfo-pf-curie/TMB",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11266,
+    "output_tokens": 573
+  }
+}

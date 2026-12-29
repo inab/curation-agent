@@ -1,0 +1,64 @@
+{
+  "pair_id": "fastuniq/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B is a Galaxy toolshed wrapper whose labels explicitly name \"FastUniq\" and \"Remove DNA duplicates\", matching record A's FastUniq (a de novo duplicate removal tool for paired short DNA sequences, version 1.1) — the same underlying tool distributed through bioconda and wrapped for Galaxy.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A name/version",
+      "finding": "Record A is FastUniq version 1.1, 'A Fast De Novo Duplicates Removal Tool for Paired Short Reads'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B labels/version",
+      "finding": "Record B's labels are 'Remove DNA duplicates, FastUniq' with version 1.1, matching the tool name, purpose and exact version of record A.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/fastuniq",
+      "finding": "The FastUniq SourceForge project is described as 'an ultrafast de novo duplicates removal tool for paired short DNA sequences', consistent with B's 'Remove DNA duplicates' label.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B contains no homepage, repository or publication links, so the link between the Galaxy wrapper and the FastUniq project is inferred from name, purpose and version rather than an explicit cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 16.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/fastuniq",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/fastuniq",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/fastuniq",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/fastuniq/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/fastuniq",
+      "final": "https://sourceforge.net/projects/fastuniq",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5257,
+    "output_tokens": 771
+  }
+}

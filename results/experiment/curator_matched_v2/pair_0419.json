@@ -1,0 +1,87 @@
+{
+  "pair_id": "hops/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the R package HOPS (HOrizontal Pleiotropy Score) by Ron Do at github.com/rondolab/HOPS, while record B identifies a Java ancient-metagenomics pipeline at github.com/rhuebler/HOPS by Huebler, Key, and others — two unrelated software projects that happen to share the acronym \"HOPS\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A Web field",
+      "finding": "A points to https://github.com/rondolab/HOPS, an R package computing the horizontal pleiotropy score with a shiny app on UK Biobank summary statistics.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B Web/Repository fields",
+      "finding": "B points to https://github.com/rhuebler/HOPS, a Java pipeline screening MALT data for pathogen species in ancient metagenomics.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rondolab/HOPS",
+      "finding": "rondolab/HOPS is an R package (100% R) citing Jordan, Verbanck, Do, Genome Biology 2019, doi:10.1186/s13059-019-1844-7.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/rhuebler/HOPS",
+      "finding": "rhuebler/HOPS is a Java pipeline using MALT/MaltExtract, citing Hübler, Key, Warinner et al., Genome Biol 20, 280 (2019), doi:10.1186/s13059-019-1903-0.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Authors vs Record B Authors",
+      "finding": "A lists Ron Do (ron.do@mssm.edu); B lists Felix M. Key, Alexander Herbig, Ron Huebler and others — completely disjoint author sets.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A Description vs Record B Description",
+      "finding": "A computes a pleiotropy score from genetic summary statistics; B is a Java tool for ancient metagenomics — distinct functionality.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/rondolab/HOPS",
+      "loaded": true,
+      "final": "https://github.com/rondolab/HOPS",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/rhuebler/HOPS",
+      "loaded": true,
+      "final": "https://github.com/rhuebler/HOPS",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/rondolab/HOPS",
+      "final": "https://github.com/rondolab/HOPS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/rhuebler/HOPS",
+      "final": "https://github.com/rhuebler/HOPS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 13506,
+    "output_tokens": 649
+  }
+}

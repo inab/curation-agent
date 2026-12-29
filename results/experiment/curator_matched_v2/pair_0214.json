@@ -1,0 +1,75 @@
+{
+  "pair_id": "cvanmf/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "A's documentation site (https://cvanmf.readthedocs.io/) describes the same software as B's repository (https://github.com/apduncan/cvanmf): identical name, near-identical description of bi-cross-validation for NMF rank and signature analysis, same installation channels (bioconda and pip), and shared author Anthony Duncan. The GitHub repo even builds this readthedocs documentation (.readthedocs.yaml in repo), directly connecting the two.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://cvanmf.readthedocs.io/en/latest/",
+      "finding": "A's linked documentation site describes cvanmf: bicrossvalidation for NMF rank selection with analysis/visualisation, installable via bioconda and pip; copyright Anthony Duncan.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/apduncan/cvanmf",
+      "finding": "B's repository is the same software: same README text as the readthedocs page (bicrossvalidation for NMF, signatures, bioconda/pip install), includes .readthedocs.yaml and a readthedocs link to cvanmf.readthedocs.io, version 1.0.0, GPL-2.0.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors vs Record B authors",
+      "finding": "Both records list Anthony Duncan as an author, corroborating shared provenance.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description / Record B description",
+      "finding": "A's description (NMF decomposition of compositional biological data capturing 'signatures' gradients) matches B's 'Bi-cross validation of NMF and signature generation and analysis'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 15.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cvanmf.readthedocs.io/",
+      "loaded": true,
+      "final": "https://cvanmf.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/apduncan/cvanmf",
+      "loaded": true,
+      "final": "https://github.com/apduncan/cvanmf",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cvanmf.readthedocs.io/",
+      "final": "https://cvanmf.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/apduncan/cvanmf",
+      "final": "https://github.com/apduncan/cvanmf",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 12126,
+    "output_tokens": 641
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pair_id": "tailor/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records share only the name \"tailor\": A is a Java/Python library for pattern matching in protein structures on SourceForge, while B is an R package for Gaussian mixture modeling of flow cytometry data on GitHub by Matei Ionita. The verified websites confirm unrelated projects with different functionality, authors, languages, and hosting.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/tailor",
+      "finding": "Record A's project is a Java/Python bioinformatics library for searching patterns in protein structures, maintained by SourceForge user 'gilleain', last updated 2013.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.github.com/matei-ionita/Tailor",
+      "finding": "Record B's project is an R package (100% R) by Matei Ionita for clustering flow cytometry data via Gaussian Mixture Modeling, hosted at github.com/matei-ionita/Tailor.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "Both records are named 'tailor'/'Tailor' but have no overlap in author, language, platform, or function beyond the shared name.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 13.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://tailor.sourceforge.net/",
+      "loaded": true,
+      "final": "http://tailor.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://tailor.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/tailor/",
+      "status": 200
+    },
+    {
+      "requested": "http://www.github.com/matei-ionita/Tailor",
+      "loaded": true,
+      "final": "https://github.com/matei-ionita/Tailor",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://tailor.sourceforge.net/",
+      "final": "http://tailor.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://www.github.com/matei-ionita/Tailor",
+      "final": "https://github.com/matei-ionita/Tailor",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7580,
+    "output_tokens": 460
+  }
+}

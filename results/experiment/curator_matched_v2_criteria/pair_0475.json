@@ -1,0 +1,58 @@
+{
+  "pair_id": "kmc/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (bio.tools) points to the REFRESH Bioinformatics Group project page (sun.aei.polsl.pl/REFRESH) for the k-mer counting utility KMC; record B's GitHub README (refresh-bio/kmc) explicitly identifies the project as part of the REFRESH Bioinformatics Group and links back to http://sun.aei.polsl.pl/REFRESH/, with shared authors (Sebastian Deorowicz, Marek Kokot) and identical purpose and publication history.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/refresh-bio/kmc (README)",
+      "finding": "README states 'KMC is one of many projects developed by REFRESH Bioinformatics Group' and links to http://sun.aei.polsl.pl/REFRESH/, the same lab page referenced by record A's Web URL.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/refresh-bio/kmc (Citing section)",
+      "finding": "Publications listed (KMC 3, KMC 2, original 2013 paper) authored by Marek Kokot, Maciej Długosz and Sebastian Deorowicz, matching A's author field (sebastian.deorowicz@polsl.pl).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A description and B description",
+      "finding": "Both records describe KMC as a k-mer counting tool for genome sequencing reads.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's homepage link (sun.aei.polsl.pl/REFRESH) was not opened directly, but the GitHub README independently confirms the REFRESH group connection."
+  ],
+  "criterion": 2,
+  "seconds": 12.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/refresh-bio/kmc",
+      "loaded": true,
+      "final": "https://github.com/refresh-bio/kmc",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/refresh-bio/kmc",
+      "final": "https://github.com/refresh-bio/kmc",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11390,
+    "output_tokens": 620
+  }
+}

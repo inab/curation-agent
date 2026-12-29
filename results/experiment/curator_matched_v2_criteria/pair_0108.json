@@ -1,0 +1,100 @@
+{
+  "pair_id": "braker/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A is the BRAKER1 pipeline (v1.9, from the same Greifswald/GeneMark–AUGUSTUS group and the same augustus homepage) and record B is the BRAKER project hosted at Gaius-Augustus/BRAKER. The project's own README states that BRAKER1, BRAKER2 and BRAKER3 are all referred to simply as BRAKER because they are executed by the same script (braker.pl) — i.e., a single codebase of which the versions in record B are later releases.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/Gaius-Augustus/BRAKER (README)",
+      "finding": "\"BRAKER2 is an extension of BRAKER1\" and \"we will refer to BRAKER1, BRAKER2, and BRAKER3 simply as BRAKER because they are executed by the same script (braker.pl)\" — the same project/codebase spanning versions 1.x–3.x.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Gaius-Augustus/BRAKER (README)",
+      "finding": "The repository hosts braker.pl, filtersGenemark.pl, helpMod_braker.pm etc., matching the BRAKER1 component structure of record A; contacts are the same Greifswald group (Katharina Hoff, Mario Stanke) tied to the augustus homepage listed in record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B license/description fields",
+      "finding": "Both records use the Artistic License and describe genome annotation with GeneMark and AUGUSTUS, consistent with the same BRAKER pipeline series.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Gaius-Augustus/BRAKER (README)",
+      "finding": "The README notes \"BRAKER is deprecated. Try BRAKER4\", showing BRAKER3 is the continuation of the same BRAKER software, not a divergent project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bioconda 'braker' README page does not directly link to the GitHub repository, so the connection rests on the shared name, purpose, license, authors and the BRAKER project's own documentation describing BRAKER1–3 as one pipeline executed by braker.pl."
+  ],
+  "criterion": 3,
+  "seconds": 44.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/Gaius-Augustus/BRAKER/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Gaius-Augustus/BRAKER/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Gaius-Augustus/BRAKER/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/braker/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/braker/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Gaius-Augustus/BRAKER",
+      "loaded": true,
+      "final": "https://github.com/Gaius-Augustus/BRAKER",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Gaius-Augustus/BRAKER/blob/main/README.md",
+      "final": "https://github.com/Gaius-Augustus/BRAKER/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/braker/README.html",
+      "final": "https://bioconda.github.io/recipes/braker/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Gaius-Augustus/BRAKER",
+      "final": "https://github.com/Gaius-Augustus/BRAKER",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 19995,
+    "output_tokens": 2163
+  }
+}

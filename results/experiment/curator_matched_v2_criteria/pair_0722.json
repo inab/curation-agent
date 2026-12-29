@@ -1,0 +1,58 @@
+{
+  "pair_id": "planttribesgenefamilyphylogenybuilder/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records refer to the PlantTribes GeneFamilyPhylogenyBuilder pipeline: record A is the Bioconda package for that pipeline, and record B is a Galaxy wrapper of the same-named pipeline. The upstream GitHub repository (github.com/dePamphilis/PlantTribes) confirms that GeneFamilyPhylogenyBuilder is one of its pipelines and is distributed via Bioconda and containers with the exact version tags (e.g., v1.0.4, matching record A's version).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "The PlantTribes repository lists a 'GeneFamilyPhylogenyBuilder pipeline' whose command is 'PlantTribes/pipelines/GeneFamilyPhylogenyBuilder', matching the tool name in both records.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/dePamphilis/PlantTribes",
+      "finding": "The README documents bioconda installation of the PlantTribes modules (e.g., 'plant_tribes_gene_family_phylogeny_builder:1.0.4'), linking the bioconda package (record A) to this repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A vs Record B",
+      "finding": "Record A's description ('Gene families phylogeny builder pipeline') and record B's description ('Builds phylogenetic trees of aligned orthologous gene families clusters') match the GeneFamilyPhylogenyBuilder pipeline's function; version numbers (1.0.4 vs 1.0.3.0) reflect different packaging versions of the same codebase.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (Galaxy/toolsshed) provides no direct repository or homepage link, so the connection relies on matching name, description, and the upstream repository's documentation of the pipeline and its distributions."
+  ],
+  "criterion": 2,
+  "seconds": 11.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/dePamphilis/PlantTribes",
+      "loaded": true,
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/dePamphilis/PlantTribes",
+      "final": "https://github.com/dePamphilis/PlantTribes",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9570,
+    "output_tokens": 688
+  }
+}

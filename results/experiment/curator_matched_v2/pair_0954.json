@@ -1,0 +1,70 @@
+{
+  "pair_id": "spectacle/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records only share the name \"Spectacle\": record A describes an interactive ocular single-cell RNA-seq analysis resource from the University of Iowa Institute for Vision Research, while record B describes a spectral learning tool for annot chromatin labels and epigenomes (github.com/jiminsong/Spectacle) by Jimin Song and B. Arman Aksoy. Authors, function, and web presence are entirely disjoint.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is an interactive resource for ocular single-cell RNA sequencing data analysis from the University of Iowa Institute for Vision Research.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is 'Spectral learning for Annotating Chromatin Labels and Epigenomes' hosted at github.com/jiminsong/Spectacle.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A authors",
+      "finding": "A's author is Todd E. Scheetz (University of Iowa); B's authors are Jimin Song and B. Arman Aksoy — no author overlap.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository and download links",
+      "finding": "B's repository and distribution channel (bioconda) point exclusively to github.com/jiminsong/Spectacle, unrelated to A's website oculargeneexpression.org.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "A's website (oculargeneexpression.org/singlecell) was inaccessible, so it could not be inspected; however the record metadata alone is decisive."
+  ],
+  "seconds": 10.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://oculargeneexpression.org/singlecell",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at http://oculargeneexpression.org/singlecell"
+    },
+    {
+      "requested": "http://oculargeneexpression.org/singlecell",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://oculargeneexpression.org/singlecell",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_CERT_DATE_INVALID at http://oculargeneexpression.org/singlecell",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 3959,
+    "output_tokens": 541
+  }
+}

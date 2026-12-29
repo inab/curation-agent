@@ -1,0 +1,57 @@
+{
+  "pair_id": "opentargets/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the Open Targets partnership/platform (the consortium itself, described on opentargets.org under CC-BY-SA-4.0), while Record B describes opentargets-py, a Python client library for the Open Targets REST API (Apache-2.0, versioned 3.1.16, hosted at github.com/opentargets/opentargets-py). The client is a wrapper for the platform's API, not the same software entity.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "Record A describes the Open Targets public-private partnership and its platform (opentargets.org), licensed CC-BY-SA-4.0, with no version; it identifies the consortium/platform rather than a specific tool.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository link",
+      "finding": "Record B explicitly identifies itself as a 'Client for Open Targets REST API at targetvalidation.org', version 3.1.16, Apache-2.0, with repository github.com/opentargets/opentargets-py.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/opentargets/opentargets-py",
+      "finding": "The GitHub repository confirms opentargets-py is a Python client library for the Open Targets REST API (platform-api.opentargets.io), a wrapper around the platform's API rather than the platform itself.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B's GitHub repository has been archived (moved to opentargets-archive), but this does not affect the identity comparison."
+  ],
+  "seconds": 11.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/opentargets/opentargets-py",
+      "loaded": true,
+      "final": "https://github.com/opentargets-archive/opentargets-py",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/opentargets/opentargets-py",
+      "final": "https://github.com/opentargets-archive/opentargets-py",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7512,
+    "output_tokens": 560
+  }
+}

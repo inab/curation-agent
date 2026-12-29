@@ -1,0 +1,42 @@
+{
+  "pair_id": "grape/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the GRAPE web server for abstracted protein structure visualization, while record B is GRAPE 2.0, an RNA-Seq analysis pipeline from the Guigó lab. They share only the acronym and differ in purpose, authors, and hosting.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Web server for exploring abstracted representations of proteins (GRAPE), hosted at grape.uwbacter.org",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "GRAPE 2.0 is a pipeline for RNA-Seq analyses hosted at github.com/grape-pipeline/grape",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors",
+      "finding": "Authors are Emilio Palumbo and the Guigó Group at CRG, with no overlap with record A",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record A has no listed authors or publication, but the clearly distinct purposes and codebases are sufficient to distinguish the two tools."
+  ],
+  "criterion": 1,
+  "seconds": 7.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2180,
+    "output_tokens": 444
+  }
+}

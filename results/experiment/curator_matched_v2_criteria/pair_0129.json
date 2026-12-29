@@ -1,0 +1,70 @@
+{
+  "pair_id": "cats/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A (\"cats-\", SourceForge, by raytomes) is a planned tool for time series manipulation and cycles analysis aimed at the financial/investment audience, whereas record B (CATS from IPK Gatersleben / Bioconductor / GitHub) is a suite of sequence analysis tools for plant genomes. They only share a similar name and are otherwise unrelated projects.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes a software package for time series manipulation and cycles analysis, linked to cyclesresearchinstitute.org",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://cats-.sourceforge.io/",
+      "finding": "The SourceForge project 'Cycles Analysis and Time series analysis' is maintained by raytomes, categorized under Investment Management, with last update 2015-07-05",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B (CATS) is a unification of IPK Gatersleben sequence-analysis tools: web BLAST, Kmasker plants, MISA web, BRIDGE, BARLEX",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors/repository",
+      "finding": "B's authors are IPK Gatersleben / guldenolgun (Gulden Olgun et al.), with repositories at github.com/guldenolgun/CATS and Bioconductor",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No evidence of any overlap between the two projects; the SourceForge page was confirmed but the B repositories were not opened as the descriptions alone were decisive."
+  ],
+  "criterion": 1,
+  "seconds": 13.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://cats-.sourceforge.io/",
+      "loaded": true,
+      "final": "https://cats-.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://cats-.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/cats-/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cats-.sourceforge.io/",
+      "final": "https://cats-.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7162,
+    "output_tokens": 610
+  }
+}

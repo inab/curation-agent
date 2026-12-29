@@ -1,0 +1,64 @@
+{
+  "pair_id": "multimir/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the multiMiR R package: record A's documentation link and record B's GitHub repository and Bioconductor pages point to the same KechrisLab/multiMiR GitHub repository, which the README confirms is the development repo for the Bioconductor multiMiR R package that queries the multiMiR web database. The descriptions in both records (collection of predicted/validated miRNA-target interactions and their associations with diseases and drugs) matches.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A documentation field",
+      "finding": "Record A's general documentation link is https://github.com/KechrisLab/multiMiR, the same repository used by record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository field",
+      "finding": "Record B lists both https://github.com/KechrisLab/multiMiR and the Bioconductor git mirror as the multiMiR R package repository.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/KechrisLab/multiMiR",
+      "finding": "The GitHub README states the repo is the development repository for the multiMiR R package, with releases available via Bioconductor, and describes it as an R API for the multiMiR database of miRNA-target interactions.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B descriptions",
+      "finding": "Both records describe a collection of predicted and validated miRNA-target interactions with disease and drug associations.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists only one author (Dan Theodorescu) while record B lists several KechrisLab and Bioconductor contributors; this reflects differing metadata recording practices, not a difference in identity."
+  ],
+  "criterion": 2,
+  "seconds": 17.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/KechrisLab/multiMiR",
+      "loaded": true,
+      "final": "https://github.com/KechrisLab/multiMiR",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/KechrisLab/multiMiR",
+      "final": "https://github.com/KechrisLab/multiMiR",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 9596,
+    "output_tokens": 864
+  }
+}

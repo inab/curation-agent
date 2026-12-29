@@ -1,0 +1,94 @@
+{
+  "pair_id": "celltypesanalysis/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the ebi-gene-expression-group cell-types-analysis script suite: record A's biotools entry link leads to the Galaxy wrapper directory whose .shed.yml explicitly references https://github.com/ebi-gene-expression-group/cell-types-analysis — record B's exact repository — and both records' descriptions match the wrapper's and the repository's README verbatim. The wrapper tools (ct_build_cell_ontology_dict.xml, ct_check_labels.xml, ct_combine_tool_outputs.xml, etc.) correspond one-to-one to the R scripts in B's repository, confirming a documented connection between the two records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "finding": "The .shed.yml of the directory linked from record A states the suite wraps 'cell-types-analysis' scripts and points to https://github.com/ebi-gene-expression-group/cell-types-analysis, which is exactly record B's repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description vs. Record B repository README",
+      "finding": "Record A and B share the same description, 'A suite of scripts for analysis of scRNA-seq cell type classification tool outputs...', matching the README at B's repository and the .shed.yml long_description.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/tree/main/tools/tertiary-analysis/cell-types-analysis",
+      "finding": "The Galaxy wrapper tools in A's linked directory (ct_build_cell_ontology_dict.xml, ct_check_labels.xml, ct_combine_tool_outputs.xml, ct_downsample_cells.xml, ct_get_consensus_outputs.xml, ct_get_empirical_dist.xml, ct_get_tool_perf_table.xml, ct_get_tool_pvals.xml) map directly to the R scripts in B's repository (build_cell_ontology_dict.R, check_labels.R, combine_tool_outputs.R, downsample_cells.R, get_consensus_output.R, get_empirical_dist.R, get_tool_performance_table.R, get_tool_pvals.R).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/ebi-gene-expression-group/cell-types-analysis",
+      "finding": "Both repositories are under the same organization (ebi-gene-expression-group), and B's repository lists authors (Andrey Solovyev, Jonathan Manning) who also commit to A's linked container repository (asolovyev12, pcm32).",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "seconds": 44.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis",
+      "loaded": true,
+      "final": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/tree/main/tools/tertiary-analysis/cell-types-analysis",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ebi-gene-expression-group/cell-types-analysis",
+      "loaded": true,
+      "final": "https://github.com/ebi-gene-expression-group/cell-types-analysis",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "loaded": true,
+      "final": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis",
+      "final": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/tree/main/tools/tertiary-analysis/cell-types-analysis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ebi-gene-expression-group/cell-types-analysis",
+      "final": "https://github.com/ebi-gene-expression-group/cell-types-analysis",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "final": "https://github.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/blob/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://raw.githubusercontent.com/ebi-gene-expression-group/container-galaxy-sc-tertiary/main/tools/tertiary-analysis/cell-types-analysis/.shed.yml",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 42212,
+    "output_tokens": 2308
+  }
+}

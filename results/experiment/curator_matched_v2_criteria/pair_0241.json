@@ -1,0 +1,58 @@
+{
+  "pair_id": "dice/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes DICE, a Monte Carlo molecular simulation code from the University of São Paulo, while record B is DICE (Distance-based Inference of Copy-number Evolution), a Python tool for reconstructing cell lineage trees from single-cell copy number data by Weiner and Bansal at UConn. They are unrelated tools that share the short name \"dice\".",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is a Monte Carlo molecular simulation code (configurational bias Monte Carlo method), hosted at portal.if.usp.br/dice",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/samsonweiner/DICE/blob/main/README.md",
+      "finding": "B's README describes DICE as methods for reconstructing cell lineage trees from single-cell copy number aberration data, citing Weiner & Bansal, Life Science Alliance 2025, installed via bioconda 'dice'",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/samsonweiner/DICE/blob/main/README.md",
+      "finding": "Authors are Samson Weiner and Mukul Bansal at UConn, with no connection to Monte Carlo molecular simulation or the USP portal",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The USP DICE portal page (https://portal.if.usp.br/dice) was not opened, but the descriptions are already decisively distinct"
+  ],
+  "criterion": 1,
+  "seconds": 9.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/samsonweiner/DICE/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/samsonweiner/DICE/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/samsonweiner/DICE/blob/main/README.md",
+      "final": "https://github.com/samsonweiner/DICE/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6748,
+    "output_tokens": 488
+  }
+}

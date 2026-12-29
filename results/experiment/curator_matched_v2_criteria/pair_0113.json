@@ -1,0 +1,86 @@
+{
+  "pair_id": "btrim/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is Yong Kong's Btrim, a fast adapter- and quality-trimming tool for NGS reads (Yale), while record B is Antoine Limasset's BTRIM, a de Bruijn graph trimming tool hosted at github.com/Malfoy/BTRIM. Different authors, purposes and codebases; only the shared name is similar.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A",
+      "finding": "btrim by Yong Kong (yong.kong@yale.edu), 'Fast and lightweight software to trim adapters and low quality regions in reads', hosted at http://graphics.med.yale.edu/trim/",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://graphics.med.yale.edu/trim/readme",
+      "finding": "Btrim trims adapters and low-quality regions from NGS reads; cites Kong, Y (2011) Genomics 98:152-153; author is Yong Kong, Yale University",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B",
+      "finding": "btrim is a 'De Bruijn graph TRIMming tool' by 'Malfoy' (Antoine Limasset), repository https://github.com/Malfoy/BTRIM, distributed via bioconda",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors vs Record A authors",
+      "finding": "Authors differ: Yong Kong (Yale) vs Antoine Limasset (Malfoy); no shared repository, homepage or publication between the records",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The GitHub README at https://github.com/Malfoy/BTRIM/blob/main/README.md and the bioconda recipe page could not be retrieved; however, the record metadata clearly distinguishes the two tools."
+  ],
+  "criterion": 1,
+  "seconds": 12.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/Malfoy/BTRIM/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Malfoy/BTRIM/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/Malfoy/BTRIM/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://graphics.med.yale.edu/trim/readme",
+      "loaded": true,
+      "final": "http://graphics.med.yale.edu/trim/readme",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Malfoy/BTRIM/blob/main/README.md",
+      "final": "https://github.com/Malfoy/BTRIM/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://graphics.med.yale.edu/trim/readme",
+      "final": "http://graphics.med.yale.edu/trim/readme",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5851,
+    "output_tokens": 636
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "pair_id": "allegro/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "medium",
+  "why": "Record A is a Bioconda recipe for deCODE genetics' Allegro linkage/haplotype analysis package (its homepage, decode.com/software/allegro, confirms \"Allegro is a complete linkage analysis package\", current version 2.0), and record B is a Galaxy Tool Shed wrapper named \"allegro\" for \"Linkage and Haplotype analysis\" with versions 2.0/2.1, matching the same tool's purpose and version line. Both records describe the same underlying software, just distributed through different channels.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and homepage",
+      "finding": "A describes Allegro as a fast linkage and haplotype analysis utility using MTBDD, with homepage https://www.decode.com/software/allegro and a download of allegro2 sources.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://www.decode.com/software/allegro",
+      "finding": "The deCODE page confirms 'Allegro is a complete linkage analysis package' with current version 2.0 (Allegro version 2, Gudbjartsson et al. 2005).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and versions",
+      "finding": "B is a Galaxy wrapper for 'allegro' described as 'Linkage and Haplotype analysis' with versions 2.0 and 2.1, matching the deCODE Allegro 2.x tool's purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B (Galaxy metadata) contains no homepage, repository or author information to directly tie it to the deCODE Allegro package; the match rests on the identical name and matching purpose/version.",
+    "No Galaxy tool shed page was available among the displayed links to confirm which Allegro binary the wrapper invokes."
+  ],
+  "criterion": 2,
+  "seconds": 18.9,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.decode.com/software/allegro",
+      "loaded": true,
+      "final": "https://www.decode.com/software/allegro/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.decode.com/software/allegro",
+      "final": "https://www.decode.com/software/allegro/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5657,
+    "output_tokens": 964
+  }
+}

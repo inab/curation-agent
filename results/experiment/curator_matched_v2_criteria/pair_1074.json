@@ -1,0 +1,78 @@
+{
+  "pair_id": "unitas/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe \"unitas\", a Perl tool for annotation of small non-coding RNA NGS datasets. The SourceForge project hosts unitas_1.x.pl scripts (including 1.6.1), the exact version and filename the Bioconda recipe packages, and both records share the same name, purpose and version lineage.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/unitas/files/",
+      "finding": "SourceForge hosts unitas_1.0.0.pl through unitas_1.7.1.pl, a family of Perl scripts matching the Bioconda-packaged version 1.6.1.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/unitas/README.html",
+      "finding": "Bioconda recipe 'unitas' packages the small RNA annotation tool with homepage http://www.smallrnagroup.uni-mainz.de/software.html and version 1.6.1, same name and purpose as record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "record A description / record B description",
+      "finding": "Both records describe annotation of small RNA (non-coding) datasets from Next Generation Sequencing under the name 'unitas'.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lacks version and links directly to SourceForge, while record B links to the author homepage; the connection is inferred from matching name, purpose, version numbers and filenames rather than an explicit cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 15.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/unitas/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/unitas/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/unitas/files/",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/unitas/files/",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/unitas/files/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/unitas/files/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/unitas/README.html",
+      "final": "https://bioconda.github.io/recipes/unitas/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/unitas/files/",
+      "final": "https://sourceforge.net/projects/unitas/files/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8647,
+    "output_tokens": 569
+  }
+}

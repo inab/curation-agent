@@ -1,0 +1,55 @@
+{
+  "pair_id": "matlab/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is MathWorks' MATLAB programming environment itself, while Record B (cgds-cancer-genomics-toolbox) is a third-party MATLAB toolbox providing access to cBioPortal cancer genomics data; B runs within the MATLAB environment but is not the MATLAB platform. B's GitHub repository confirms it is the cBioPortal CGDS Matlab Toolbox, dependent on rather than identical to MATLAB.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A name/web fields",
+      "finding": "Record A identifies MathWorks' MATLAB, a general-purpose scientific computing environment, with vendor product and help pages.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and version",
+      "finding": "Record B is a toolbox providing cBioPortal cancer genomics data access from within the MATLAB environment (version 1.07), i.e., software that uses MATLAB rather than being MATLAB.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/cBioPortal/matlab",
+      "finding": "The repository README describes the 'cBio Cancer Genomics Data Server (CGDS) Matlab Toolbox v1.07', with change log and tutorial files, implemented by Erik Larsson at MSKCC—distinct software written in the MATLAB language.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 10.8,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/cBioPortal/matlab",
+      "loaded": true,
+      "final": "https://github.com/cBioPortal/matlab",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/cBioPortal/matlab",
+      "final": "https://github.com/cBioPortal/matlab",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 5517,
+    "output_tokens": 469
+  }
+}

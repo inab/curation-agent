@@ -1,0 +1,80 @@
+{
+  "pair_id": "amica/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes \"amica\", a web application from the AMICa Team (bioalgo.iit.cnr.it, CNR Italy) for microarray gene-expression clustering, while record B is \"amica-proteomics\", a proteomics analysis Shiny platform by Didusch/Ahel hosted at bioapps.maxperutzlabs.ac.at with the GitHub repo tbaccata/amica. They share only the name; purpose, authors, and hosting are entirely different.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web link",
+      "finding": "A is a web app for microarray gene-expression data clustering, hosted at http://bioalgo.iit.cnr.it/amica, authored by the 'AMICa Team'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, web link and repository",
+      "finding": "B is 'amica-proteomics', an interactive web-based platform for proteomics QC/differential analysis, hosted at https://bioapps.maxperutzlabs.ac.at/app/amica, repository github.com/tbaccata/amica, authors Didusch and Ahel.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/tbaccata/amica",
+      "finding": "The tbaccata/amica repository is an R/Shiny proteomics analysis application ('Analysis and visualization tool for quantitative MS'), completely unrelated in function to microarray clustering.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The A homepage (bioalgo.iit.cnr.it/amica) was not retrieved; the relationship is established from metadata descriptions, authors, and hosting domains alone, though these are decisive."
+  ],
+  "criterion": 1,
+  "seconds": 40.3,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/tbaccata/amica/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/tbaccata/amica/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/tbaccata/amica/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/tbaccata/amica",
+      "loaded": true,
+      "final": "https://github.com/tbaccata/amica",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/tbaccata/amica/blob/main/README.md",
+      "final": "https://github.com/tbaccata/amica/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/tbaccata/amica",
+      "final": "https://github.com/tbaccata/amica",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 11706,
+    "output_tokens": 643
+  }
+}

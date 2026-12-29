@@ -1,0 +1,62 @@
+{
+  "pair_id": "varscan/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe VarScan, Dan Koboldt's variant-detection tool for next-generation sequencing data; the SourceForge project (record A) is maintained by dkoboldt and explicitly states that the latest version is available on GitHub, which is the GitHub repository (github.com/dkoboldt/varscan) underlying record B.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/varscan",
+      "finding": "SourceForge VarScan project is 'Brought to you by: dkoboldt' and states 'THE LATEST VERSION IS AVAILABLE ON GITHUB', matching record B's GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A.Description",
+      "finding": "Both records describe the same purpose: variant detection in massively parallel sequencing, SNP/indel calling and somatic/germline/LOH classification in tumor-normal pairs.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B.Repository",
+      "finding": "Record B's repository is https://github.com/dkoboldt/varscan, whose owner dkoboldt is the same maintainer as the SourceForge project in record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 9.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/varscan",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/varscan",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/varscan",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/varscan/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/varscan",
+      "final": "https://sourceforge.net/projects/varscan",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8843,
+    "output_tokens": 450
+  }
+}

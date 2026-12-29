@@ -1,0 +1,83 @@
+{
+  "pair_id": "presto/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is pRESTO (presto.readthedocs.io), a Python toolkit for processing lymphocyte repertoire sequencing reads maintained by the Kleinstein Lab, whereas record B's core identity is r-presto, an R package (github.com/immunogenomics/presto) implementing a fast Wilcoxon rank-sum test and auROC for single-cell marker discovery — entirely different software. B additionally lists immcantation/presto and bitbucket.org/kleinstein/presto, which are actually A's pRESTO repositories, showing record B conflates two distinct \"presto\" projects rather than matching A.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "http://presto.readthedocs.io/en/latest/",
+      "finding": "The site for record A is 'pRESTO - The REpertoire Sequencing TOolkit', a toolkit for processing raw reads from high-throughput sequencing of B cell/T cell repertoires, copyright Kleinstein Lab, Yale University, with GitHub repo github.com/immcantation/presto and PyPI package 'presto'.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/immunogenomics/presto",
+      "finding": "Record B's primary repository immunogenogenomics/presto is an R package ('Fast differential expression and marker discovery for single-cell data') built around wilcoxauc(), with R/C++ code, by contributors slowkow, AustinHartman, ilyakorsunsky, igordot, innesbre — matching B's author list and description of Seurat/SingleCellExperiment interfaces.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B",
+      "finding": "A is described as platform-independent Python modules for processing raw high-throughput sequencing reads of lymphocyte repertoires; B is described as a scalable Wilcoxon rank-sum/auROC implementation interfacing with Seurat and SingleCellExperiment. The functionality, language (Python vs R), authors, and licenses share nothing beyond the name 'presto'.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web/repository fields",
+      "finding": "B also links to https://github.com/immcantation/presto and https://bitbucket.org/kleinstein/presto, which per the readthedocs page are the repositories of record A's pRESTO — indicating record B aggregates two distinct presto projects (r-presto and pRESTO) into one record.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B conflates r-presto (immunogenomics/presto) with pRESTO (immcantation/presto, bitbucket.org/kleinstein/presto) in a single record; the overlap in B's links is spurious for identity purposes.",
+    "The bitbucket.org/kleinstein/presto page was not opened directly, but the readthedocs site for A confirms the immcantation/presto repository and Kleinstein Lab attribution."
+  ],
+  "seconds": 31.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://presto.readthedocs.io/en/latest/",
+      "loaded": true,
+      "final": "https://presto.readthedocs.io/en/latest/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/immunogenomics/presto",
+      "loaded": true,
+      "final": "https://github.com/immunogenomics/presto",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://presto.readthedocs.io/en/latest/",
+      "final": "https://presto.readthedocs.io/en/latest/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/immunogenomics/presto",
+      "final": "https://github.com/immunogenomics/presto",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/immunantation/presto",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 3,
+    "input_tokens": 11755,
+    "output_tokens": 1683
+  }
+}

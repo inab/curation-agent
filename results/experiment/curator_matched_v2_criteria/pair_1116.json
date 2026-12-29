@@ -1,0 +1,65 @@
+{
+  "pair_id": "whokaryote/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe Whokaryote, the tool by Lotte Pronk (with Marnix Medema) for classifying metagenomic contigs as eukaryotic or prokaryotic; record A's WUR GitLab repository is the original hosting of the same project now mirrored on GitHub in record B, as the GitHub README itself references the WUR git clone URL and the same Pronk & Medema publication.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description vs B description",
+      "finding": "Both describe the same purpose: distinguishing/classifying eukaryotic vs prokaryotic metagenomic contigs; A's description matches the publication title cited in B's README.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A authors",
+      "finding": "Record A lists Lotte Pronk and Marnix Medema as authors; the GitHub repo (B) is by LottePronk and cites Pronk & Medema 2022 (Microbial Genomics).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LottePronk/whokaryote (README)",
+      "finding": "README states 'Clone Whokaryote with this command: git clone https://git.wur.nl/lotte.pronk/whokaryote.git (or git clone https://github.com/LottePronk/whokaryote.git)', showing the GitHub repo and the WUR GitLab repo (record A's link) are two hosts for the same codebase.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/LottePronk/whokaryote",
+      "finding": "GitHub repo cites the publication 'Whokaryote: distinguishing eukaryotic and prokaryotic contigs in metagenomes based on gene structure', matching record A's description and authors.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The git.wageningenur.nl link in record A could not be opened directly, but the GitHub README's mutual reference to both clone URLs resolves this.",
+    "Minor metadata discrepancies (GPL-3.0 in A vs AGPL-3.0 in B; no version in A) do not affect identity."
+  ],
+  "criterion": 2,
+  "seconds": 14.2,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/LottePronk/whokaryote",
+      "loaded": true,
+      "final": "https://github.com/LottePronk/whokaryote",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/LottePronk/whokaryote",
+      "final": "https://github.com/LottePronk/whokaryote",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8836,
+    "output_tokens": 798
+  }
+}

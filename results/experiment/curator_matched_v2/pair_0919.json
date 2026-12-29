@@ -1,0 +1,57 @@
+{
+  "pair_id": "smalt/*__pair_1",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify the SMALT read-mapping tool from the Sanger Institute (Hannes Ponstingl / Zemin Ning): record A is the upstream SMALT (version 0.7.6, matching the Sanger project page and SourceForge download), and record B is a Galaxy wrapper distribution of the same tool (version 0.7.6+galaxy1) whose description (\"map query reads onto reference sequences\") matches SMALT's documented function. The \"+galaxy1\" suffix reflects the distribution channel, not a different tool.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.sanger.ac.uk/tool/smalt",
+      "finding": "Sanger page describes SMALT as aligning DNA sequencing reads with a reference genome, version 0.7.6 tarball from sourceforge, GPL-3 license, authors Hannes Ponstingl and Zemin Ning — confirming record A's identity and matching its description, version, license, and download URL.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B version field",
+      "finding": "Version 0.7.6+galaxy1 indicates a Galaxy toolshed wrapper packaging of SMALT 0.7.6, the same base version as record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "\"Map query reads (FASTA/FASTQ) format onto the reference sequences\" corresponds to SMALT's documented read-mapping functionality described in both records.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record B provides no upstream URL, author, or repository to directly corroborate that the Galaxy wrapper targets Sanger's SMALT; the connection relies on matching name, function, and base version 0.7.6."
+  ],
+  "seconds": 38.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://www.sanger.ac.uk/tool/smalt",
+      "loaded": true,
+      "final": "https://www.sanger.ac.uk/tool/smalt/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.sanger.ac.uk/tool/smalt",
+      "final": "https://www.sanger.ac.uk/tool/smalt/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 4603,
+    "output_tokens": 672
+  }
+}

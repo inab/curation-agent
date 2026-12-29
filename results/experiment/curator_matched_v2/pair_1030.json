@@ -1,0 +1,75 @@
+{
+  "pair_id": "topas/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes TOPAS (Topas Monte Carlo), a proprietary proton Monte Carlo particle simulation platform for radiotherapy research, tied to topasmc.org and Joseph Perl, with documentation at topas.readthedocs.io. Record B describes \"TOPAS - TOolkit for Processing and Annotating Sequence data,\" a Java bioinformatics toolkit on GitHub (subwaystation/TOPAS) for FASTA/FASTQ/GFF/VCF processing, distributed via bioconda. The two share only the name/label \"TOPAS\"; their functionality, licenses, authors, and infrastructure are entirely distinct, so they are different software entities that happen to share a name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, web, and documentation fields",
+      "finding": "A is the proton Monte Carlo platform TOPAS with web http://www.topasmc.org/home and docs at topas.readthedocs.io, authored by Joseph Perl, proprietary license.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/subwaystation/TOPAS",
+      "finding": "The GitHub repository behind record B is 'TOPAS - TOolkit for Processing and Annotating Sequence data', a Java toolkit (100% Java) for FASTA/FASTQ/GFF/VCF sequence data manipulation, CC-BY licensed, by Simon Heumos and Alexander Peltzer.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://topas.readthedocs.io/en/latest/index.html",
+      "finding": "A's documentation is about Monte Carlo simulation (materials, particle sources, physics, scoring, brachytherapy, variance reduction), confirming A is the radiotherapy simulation tool TOPAS MC.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B fields (bioconda_recipes, github)",
+      "finding": "Record B is distributed as a jar via GitHub releases and bioconda, versions v1.0.0/v1.0.1, with authors Simon Heumos and Alexander Peltzer — completely different from A's authorship and distribution.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 37.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/subwaystation/TOPAS",
+      "loaded": true,
+      "final": "https://github.com/subwaystation/TOPAS",
+      "status": 200
+    },
+    {
+      "requested": "https://topas.readthedocs.io/en/latest/index.html",
+      "loaded": true,
+      "final": "https://topas.readthedocs.io/en/latest/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/subwaystation/TOPAS",
+      "final": "https://github.com/subwaystation/TOPAS",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://topas.readthedocs.io/en/latest/index.html",
+      "final": "https://topas.readthedocs.io/en/latest/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8460,
+    "output_tokens": 651
+  }
+}

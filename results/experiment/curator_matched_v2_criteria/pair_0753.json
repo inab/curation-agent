@@ -1,0 +1,42 @@
+{
+  "pair_id": "proteomiqonjoinquantpepionswithproteins/cmd",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the same underlying ProteomIQon tool JoinQuantPepsIonsWithProteins: A is the Bioconda recipe and B is the Galaxy/ToolShed wrapper, with matching names and descriptions (combining PSMBasedQuantification results with ProteinInference protein information).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A/B name fields",
+      "finding": "Records have the identical tool name proteomiqon-joinquantpepionswithproteins / proteomiqon_joinquantpepionwithproteins, one in bioconda, one in galaxy ToolShed.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B description fields",
+      "finding": "B's short description 'Combines the results from ProteinInference and PSMBasedQuantification' is a condensed form of A's full description of joining peptide quantification with protein inference results.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web field",
+      "finding": "A points to the ProteomIQon project site and NuGet package ProteomIQon.JoinQuantPepIonsWithProteins, establishing the source tool both records wrap.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The Galaxy record provides no repository or homepage link to confirm the exact tool version it wraps; version numbers differ (0.0.2 vs 0.0.1), which under criterion 3 does not indicate a different tool."
+  ],
+  "criterion": 2,
+  "seconds": 8.2,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2177,
+    "output_tokens": 498
+  }
+}

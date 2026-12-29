@@ -1,0 +1,78 @@
+{
+  "pair_id": "rtrm/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The SourceForge project is titled \"rTRM\", owned by user \"ddiez\" (Diego Diez), with a description identical in substance to the Bioconductor/GitHub rTRM package (\"Identification of transcriptional regulatory modules (TRMs)\", combining ChIP-seq evidence, TF binding sites predictions and PPI data). Both records describe the same R package by the same author, just hosted in different places (SourceForge vs Bioconductor/GitHub).",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/rtrm",
+      "finding": "SourceForge project titled 'rTRM', brought to you by user 'ddiez', with summary text matching record A's description (identify TRMs from a single ChIP-seq experiment using predicted TF binding sites, gene expression and PPI data).",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/rTRM.html",
+      "finding": "Bioconductor rTRM is authored and maintained by Diego Diez and identifies transcriptional regulatory modules from PPI networks; the identical author (ddiez/Diego Diez) and identical purpose tie the two records together.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A's description (rtrm, R package for identifying TRMs from ChIP-seq, TF binding sites, gene expression and PPI data) matches the SourceForge 'rTRM' project and the Bioconductor rTRM package's purpose.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project was last updated in 2015, so the SourceForge page does not explicitly link to the Bioconductor/GitHub repository; the identification rests on matching name, author and function rather than an explicit cross-reference."
+  ],
+  "criterion": 2,
+  "seconds": 15.5,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/rtrm",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/rtrm",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/rtrm",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/rtrm/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/rTRM.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/rTRM.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/rtrm",
+      "final": "https://sourceforge.net/projects/rtrm",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/rTRM.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/rTRM.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11476,
+    "output_tokens": 708
+  }
+}

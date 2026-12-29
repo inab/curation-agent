@@ -1,0 +1,58 @@
+{
+  "pair_id": "hicexplorer/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe HiCExplorer, the same Hi-C analysis toolset: the Galaxy EU instance hosts HiCExplorer subcommands (hicBuildMatrix, hicCorrelate, etc.) matching the deeptools/HiCExplorer GitHub repository, and author Joachim Wolff (with Björn Grüning's group context) appears across both records.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://hicexplorer.usegalaxy.eu/",
+      "finding": "The Galaxy server hosts HiCExplorer tools (hicBuildMatrix, hicCorrectMatrix, hicCorrelate, etc.), confirming the web link in record A serves the same tool suite as record B.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A/B author fields",
+      "finding": "Joachim Wolff is listed as an author in both records; record B additionally lists Björn Grüning and other deeptools members.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "https://github.com/deeptools/HiCExplorer (record B)",
+      "finding": "Record B's repository is the official deeptools/HiCExplorer codebase whose description ('process, analyze and visualize Hi-C and capture Hi-C data') matches record A's description.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists no version or repository link, but the Galaxy web link and shared author overlap make the identity unambiguous."
+  ],
+  "criterion": 2,
+  "seconds": 12.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://hicexplorer.usegalaxy.eu/",
+      "loaded": true,
+      "final": "https://hicexplorer.usegalaxy.eu/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://hicexplorer.usegalaxy.eu/",
+      "final": "https://hicexplorer.usegalaxy.eu/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 7318,
+    "output_tokens": 499
+  }
+}

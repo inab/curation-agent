@@ -1,0 +1,79 @@
+{
+  "pair_id": "pinet/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes PiNET, a proteomics web platform for peptide-to-protein mapping by Jarek Meller, while record B's GitHub repository confirms PI-Net is a deep learning tool for extracting topological persistence images from image and time-series data. The names are similar but the two records describe entirely different software with different functionality, authors, and domains.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description, web, authors",
+      "finding": "Record A identifies 'PiNET', a web platform for downstream analysis and visualization of proteomics data with peptide-to-protein mapping, hosted at pinet-server.org and authored by Jarek Meller.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/anirudhsom/PI-Net",
+      "finding": "The GitHub repository for record B's 'PI-Net' contains code to compute persistence images (PIs) from data using deep learning, built with tensorflow/keras, MIT licensed, and associated with the CVPRW 2020 paper by Som et al. This matches record B's description.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/anirudhsom/PI-Net",
+      "finding": "PI-Net is developed by Anirudh Som et al. for topological data analysis, with no connection to proteomics or the pinet-server.org platform.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The pinet-server.org link for record A was inaccessible, so its content could not be independently verified; however, the record's own metadata sufficiently distinguishes the two entities."
+  ],
+  "seconds": 14.8,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://www.pinet-server.org/pinet/peptideToProtein",
+      "loaded": true,
+      "final": "http://www.pinet-server.org/pinet/peptideToProtein",
+      "status": 404
+    },
+    {
+      "requested": "http://www.pinet-server.org/pinet/peptideToProtein",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/anirudhsom/PI-Net",
+      "loaded": true,
+      "final": "https://github.com/anirudhsom/PI-Net",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.pinet-server.org/pinet/peptideToProtein",
+      "final": "http://www.pinet-server.org/pinet/peptideToProtein",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/anirudhsom/PI-Net",
+      "final": "https://github.com/anirudhsom/PI-Net",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 5598,
+    "output_tokens": 464
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "pair_id": "simupop/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A (SourceForge project \"simupop\") and Record B (GitHub BoPeng/simuPOP) describe the same software, simuPOP: identical names, near-identical descriptions (\"general-purpose individual-based/forward-time population genetics simulation environment\"), same GPL-2.0 license, same C++/Python implementation, and the SourceForge project is maintained by \"bpeng2000\" (Bo Peng), the lead author listed in Record B's GitHub repository.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/simupop",
+      "finding": "SourceForge project simuPOP is 'A general-purpose individual-based forward-time population genetics simulation environment', GPLv2, C++/Python, brought to the community by bpeng2000 (Bo Peng's SourceForge account); its registered website is simupop.sourceforge.net.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/BoPeng/simuPOP",
+      "finding": "GitHub repository BoPeng/simuPOP is described as 'A general-purpose forward-time population genetics simulation environment', GPL-2.0 license, C++/Python/SWIG, owned by Bo Peng (bpeng2000), with release history matching versions listed in Record B (1.1.9, 1.1.10, 1.1.12 among others).",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Name and Description fields",
+      "finding": "Both records use the name 'simupop'/'simuPOP' and near-identical descriptions of a forward-time population genetics simulation environment, and Record B lists Bo Peng as lead author, matching the SourceForge maintainer bpeng2000 in Record A's project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project page links to a website (simupop.sourceforge.net) that now redirects to the SourceForge project page, so no direct historical link between the SourceForge project and the GitHub repository was retrieved; identity is inferred from matching name, description, license, languages, and maintainer identity (bpeng2000/Bo Peng)."
+  ],
+  "seconds": 97.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/simupop",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/simupop",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/simupop",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/simupop/",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/BoPeng/simuPOP",
+      "loaded": true,
+      "final": "https://github.com/BoPeng/simuPOP",
+      "status": 200
+    },
+    {
+      "requested": "http://simupop.sourceforge.net/",
+      "loaded": true,
+      "final": "http://simupop.sourceforge.net/",
+      "status": 200
+    },
+    {
+      "requested": "http://simupop.sourceforge.net/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/simupop/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/simupop",
+      "final": "https://sourceforge.net/projects/simupop",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/BoPeng/simuPOP",
+      "final": "https://github.com/BoPeng/simuPOP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://simupop.sourceforge.net/",
+      "final": "http://simupop.sourceforge.net/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 24722,
+    "output_tokens": 941
+  }
+}

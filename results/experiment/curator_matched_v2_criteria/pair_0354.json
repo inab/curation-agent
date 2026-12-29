@@ -1,0 +1,87 @@
+{
+  "pair_id": "geneontologybrowser/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a standalone C desktop viewer for browsing .obo GO files locally (SourceForge project by malcolmmclean, registered 2013), whereas record B is a web-based MD Anderson tool for mapping microarray gene expression data onto the GO DAG. They share a similar name but have different authors, purposes, and platforms.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://geneontologybrowser.sourceforge.io/",
+      "finding": "SourceForge project 'Gene Ontology Browser' by malcolmmclean, written in C using the Baby X toolkit, for viewing GO .obo files locally on Linux/Windows; registered 2013, last updated 2014.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "GOBrowser is described as an interactive tool for mapping microarray gene expression data onto the Gene Ontology DAG, hosted at bioinformatics.mdanderson.org.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://bioinformatics.mdanderson.org/main/MicroarrayGOBrowser:Overview",
+      "finding": "The MD Anderson page for record B was unreachable, but the record itself identifies it as an MD Anderson microarray analysis tool.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The MD Anderson GOBrowser homepage is no longer accessible, so only the bio.tools metadata description is available for record B.",
+    "No author information is available for record B to fully rule out any connection to record A's author."
+  ],
+  "criterion": 1,
+  "seconds": 16.7,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://geneontologybrowser.sourceforge.io/",
+      "loaded": true,
+      "final": "https://geneontologybrowser.sourceforge.io/",
+      "status": 200
+    },
+    {
+      "requested": "https://geneontologybrowser.sourceforge.io/",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/geneontologybrowser/",
+      "status": 200
+    },
+    {
+      "requested": "http://bioinformatics.mdanderson.org/main/MicroarrayGOBrowser:Overview",
+      "loaded": true,
+      "final": "https://bioinformatics.mdanderson.org/main/MicroarrayGOBrowser:Overview",
+      "status": 404
+    },
+    {
+      "requested": "http://bioinformatics.mdanderson.org/main/MicroarrayGOBrowser:Overview",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://geneontologybrowser.sourceforge.io/",
+      "final": "https://geneontologybrowser.sourceforge.io/",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://bioinformatics.mdanderson.org/main/MicroarrayGOBrowser:Overview",
+      "final": "https://bioinformatics.mdanderson.org/main/MicroarrayGOBrowser:Overview",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 6340,
+    "output_tokens": 513
+  }
+}

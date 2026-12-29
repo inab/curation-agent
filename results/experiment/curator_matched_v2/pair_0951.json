@@ -1,0 +1,77 @@
+{
+  "pair_id": "spatialde/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A identifies the original Python SpatialDE library (Teichlab/SpatialDE, author Valentine Svensson), while record B identifies the Bioconductor R package spatialDE (sales-lab/spatialDE), which its README explicitly describes as an R wrapper around the original Python SpatialDE library. A wrapper package and the wrapped library are distinct software entities, related but not identical.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web field",
+      "finding": "A points to github.com/Teichlab/SpatialDE, the original SpatialDE repository by Valentine Svensson.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sales-lab/spatialDE",
+      "finding": "The sales-lab/spatialDE README states 'The spatialDE package provides an R wrapper for the Python SpatialDE library, using reticulate and basilisk' and cites Svensson et al. 2018, linking to github.com/Teichlab/SpatialDE as 'SpatialDE' — confirming B's package wraps, but does not contain, the software identified by A.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/web fields",
+      "finding": "B's primary identifiers are Bioconductor package spatialDE, bioconda recipe bioconductor-spatialde, and github.com/sales-lab/spatialDE — an R package with versions 1.8.0/1.13.0/1.17.0, distinct from A's Python package and repository.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B authors field",
+      "finding": "B's author list (Corso, Malfait, Moses, Sales, Bioconductor maintainers) contains none of A's authors (Svensson), consistent with an independently developed R wrapper.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "Record B aggregates multiple sources, including links to the original PMBio/SpatialDE repository and a 'spatialde2-paper' repository, but its decisive identifiers (Bioconductor package, sales-lab repo, bioconda recipe) all resolve to the R wrapper package."
+  ],
+  "seconds": 23.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sales-lab/spatialDE",
+      "loaded": true,
+      "final": "https://github.com/sales-lab/spatialDE",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Teichlab/SpatialDE",
+      "loaded": true,
+      "final": "https://github.com/Teichlab/SpatialDE",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sales-lab/spatialDE",
+      "final": "https://github.com/sales-lab/spatialDE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Teichlab/SpatialDE",
+      "final": "https://github.com/Teichlab/SpatialDE",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 18425,
+    "output_tokens": 1022
+  }
+}

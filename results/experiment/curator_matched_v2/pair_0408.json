@@ -1,0 +1,83 @@
+{
+  "pair_id": "hgc/lib",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record A's website is the GitHub repo XuegongLab/HGC, and record B is the Bioconductor distribution of the same package: B's description explicitly points users to the GitHub repo (XuegongLab/HGC and its HGC4oldRVersion branch) for older R versions, and the GitHub README in turn confirms the package is published on Bioconductor. Both records describe the same HGC software, just distributed through different channels (GitHub source vs. Bioconductor/bioconda builds).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A field 'Web'",
+      "finding": "A points to https://www.github.com/XuegongLab/HGC, the upstream repository of the HGC R package.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/XuegongLab/HGC README",
+      "finding": "The GitHub README states 'HGC has been published on bioconductor' with installation via BiocManager::install(\"HGC\") and links to https://bioconductor.org/packages/HGC/.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "finding": "The Bioconductor HGC page's description matches record B verbatim, including the reference to the XuegongLab/HGC HGC4oldRVersion branch on GitHub, and lists authors Zou Ziheng, Hua Kui, and XGlab as maintainer.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/XuegongLab/HGC README 'Quick Start'",
+      "finding": "The GitHub README describes the same functionality as record A's description: graphs saved as dgCMatrix supported by the R package Matrix, fed to HGC.dendrogram for hierarchical clustering of single-cell data.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/XuegongLab/HGC contributors",
+      "finding": "GitHub contributors include zouzh14 (Zou Ziheng) and stevenhuakui (Kui Hua), matching record B's authors.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists author 'zhangxg@tsinghua.edu.cn' (unknown person) rather than the actual package authors; this is an incomplete/mismatched metadata field but does not affect the identity determination."
+  ],
+  "seconds": 18.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "status": 200
+    },
+    {
+      "requested": "https://www.github.com/XuegongLab/HGC",
+      "loaded": true,
+      "final": "https://github.com/XuegongLab/HGC",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/HGC.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://www.github.com/XuegongLab/HGC",
+      "final": "https://github.com/XuegongLab/HGC",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 15371,
+    "output_tokens": 818
+  }
+}

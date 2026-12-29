@@ -1,0 +1,78 @@
+{
+  "pair_id": "soapsplice/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe SOAPsplice, an RNA-Seq splice junction detection tool, share the same homepage (soap.genomics.org.cn/soapsplice.html), and the bioconda recipe explicitly cross-references the bio.tools SOAPsplice entry (the source of record A), confirming shared identity through documented connection.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "finding": "Bioconda soapsplice recipe homepage is http://soap.genomics.org.cn/soapsplice.html, the same URL listed as documentation/web in record A, and its Links section points to biotools:SOAPsplice (https://bio.tools/SOAPsplice), explicitly connecting the bioconda recipe record to the bio.tools-sourced record A.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B description fields",
+      "finding": "Both descriptions describe the same tool for genome-wide ab initio detection of splice junction sites from RNA-Seq, using near-identical wording.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "finding": "The recipe links to DOI 10.3389/fgene.2011.00046 and bio.tools/SOAPsplice, matching A's biotools provenance; B lists version 1.10 of the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The SOAPsplice project homepage (soap.genomics.org.cn) could not be opened directly; identity was established via the bioconda recipe's explicit cross-reference and matching URLs/descriptions."
+  ],
+  "seconds": 23.2,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://soap.genomics.org.cn/soapsplice.html",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://soap.genomics.org.cn/soapsplice.html"
+    },
+    {
+      "requested": "http://soap.genomics.org.cn/soapsplice.html",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://soap.genomics.org.cn/soapsplice.html",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://soap.genomics.org.cn/soapsplice.html",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "final": "https://bioconda.github.io/recipes/soapsplice/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 4736,
+    "output_tokens": 514
+  }
+}

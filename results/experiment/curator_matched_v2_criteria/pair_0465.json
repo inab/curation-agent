@@ -1,0 +1,94 @@
+{
+  "pair_id": "jbrowse/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe GMOD's JBrowse genome browser: record A describes it as the GMOD project's AJAX genome browser and successor to GBrowse, while record B is the JBrowse 1 distribution hosted at github.com/GMOD/jbrowse — the same project under the GMOD umbrella, just distributed/recorded through different channels (bio.tools, Galaxy, Bioconda, GitHub).",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A description",
+      "finding": "Record A describes JBrowse as a genome browser developed by the GMOD project as successor to GBrowse, with an AJAX interface.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B repository/description",
+      "finding": "Record B is JBrowse 1, hosted at github.com/GMOD/jbrowse under the GMOD organization, described as a full-featured genome browser built with JavaScript and HTML5.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A web link",
+      "finding": "Record A's web link (gmod.org/wiki/JBrowse) is the GMOD wiki page for JBrowse, the same project documented in GMOD's GitHub repository.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "B description",
+      "finding": "Record B explicitly distinguishes JBrowse 2 as a separate repository (jbrowse-components), confirming that both records refer to JBrowse 1.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The gmod.org wiki page and GitHub README could not be opened to directly confirm the link between the bio.tools record and the GMOD/jbrowse repository."
+  ],
+  "criterion": 2,
+  "seconds": 13.2,
+  "page_failures": 2,
+  "visits": [
+    {
+      "requested": "https://gmod.org/wiki/JBrowse",
+      "loaded": true,
+      "final": "https://gmod.org/wiki/JBrowse/",
+      "status": 404
+    },
+    {
+      "requested": "https://gmod.org/wiki/JBrowse",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/GMOD/jbrowse/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/GMOD/jbrowse/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/GMOD/jbrowse/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://gmod.org/wiki/JBrowse",
+      "final": "https://gmod.org/wiki/JBrowse/",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/GMOD/jbrowse/blob/main/README.md",
+      "final": "https://github.com/GMOD/jbrowse/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 10047,
+    "output_tokens": 674
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "bioutils/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is a Java library on SourceForge (\"BioUtils\" by akerner, BSD license, last updated 2012, general bioinformatics classes), while record B is the biocommons Python package \"bioutils\" (Apache-2.0), a set of utilities supporting the hgvs and uta packages. They share only a name.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/bioutils",
+      "finding": "SourceForge project BioUtils is written in Java, BSD licensed, maintained by 'akerner', registered 2009, last updated 2012; described as a collection of classes for biological/bioinformatical topics.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description and repository",
+      "finding": "Record B is the biocommons Python package bioutils, Apache-2.0, providing common tools and lookup tables used by the hgvs and uta packages, with authors like Reece Hart and Alex Wagner.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "A vs B metadata",
+      "finding": "No shared authors, repositories, licenses (BSD vs Apache-2.0), or programming languages between the two records; the only commonality is the name 'bioutils'.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "The SourceForge project's homepage (bioutils.sourceforge.net) was not opened separately; the SourceForge project page already provided sufficient evidence."
+  ],
+  "criterion": 1,
+  "seconds": 10.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://sourceforge.net/projects/bioutils",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/bioutils",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/bioutils",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/bioutils/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sourceforge.net/projects/bioutils",
+      "final": "https://sourceforge.net/projects/bioutils",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 8045,
+    "output_tokens": 510
+  }
+}

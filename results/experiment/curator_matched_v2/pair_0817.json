@@ -1,0 +1,119 @@
+{
+  "pair_id": "repeatscout/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe RepeatScout, the de novo repeat-family discovery tool by Price, Jones and Pevzner. The Dfam-consortium/RepeatScout repository (linked as B's homepage and documentation) explicitly lists both record A's URL (bix.ucsd.edu/repeatscout/) and record B's URL (repeatscout.bioprojects.org/) as original code/links, and the bioconda recipe cross-references bio.tools:RepeatScout. This is a corroborated match inferred from linked upstream documentation.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description and web field",
+      "finding": "A identifies RepeatScout, 'a tool to discover repetitive substrings in DNA', hosted at the original UCSD site http://bix.ucsd.edu/repeatscout/.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description, version, download",
+      "finding": "B is a bioconda package 'repeatscout' for 'De novo identification of repeat families in large genomes', version 1.0.6, downloaded from repeatmasker.org — matching the original RepeatScout publication title and distribution channel.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "finding": "The bioconda recipe for B links to the Dfam-consortium/RepeatScout repository and to bio.tools:RepeatScout (record A's registry), tying both records to the same upstream project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Dfam-consortium/RepeatScout",
+      "finding": "The Dfam-maintained RepeatScout README (by Robert Hubley) describes 'de novo identification of repetitive element families in DNA sequences' citing Price, Jones & Pevzner 2005, and lists both http://bix.ucsd.edu/repeatscout/ (A's URL) and http://repeatscout.bioprojects.org/ (B's URL) as original code links, confirming both URLs belong to the same software.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://repeatscout.bioprojects.org/",
+      "finding": "B's homepage domain has expired (parked page), so B cannot be independently confirmed there; identity is instead corroborated via the Dfam repository.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record A's website http://bix.ucsd.edu/repeatscout/ returns no content, so A was not directly verified against its primary source.",
+    "Record B's homepage http://repeatscout.bioprojects.org/ has expired and could not be inspected."
+  ],
+  "seconds": 24.9,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "http://bix.ucsd.edu/repeatscout/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bix.ucsd.edu/repeatscout/"
+    },
+    {
+      "requested": "http://bix.ucsd.edu/repeatscout/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "http://repeatscout.bioprojects.org/",
+      "loaded": true,
+      "final": "http://repeatscout.bioprojects.org/",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/Dfam-consortium/RepeatScout",
+      "loaded": true,
+      "final": "https://github.com/Dfam-consortium/RepeatScout",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://bix.ucsd.edu/repeatscout/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://bix.ucsd.edu/repeatscout/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "http://repeatscout.bioprojects.org/",
+      "final": "http://repeatscout.bioprojects.org/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "final": "https://bioconda.github.io/recipes/repeatscout/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/Dfam-consortium/RepeatScout",
+      "final": "https://github.com/Dfam-consortium/RepeatScout",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 4,
+    "tool_calls": 4,
+    "input_tokens": 14606,
+    "output_tokens": 1070
+  }
+}

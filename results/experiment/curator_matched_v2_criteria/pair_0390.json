@@ -1,0 +1,77 @@
+{
+  "pair_id": "gtftools/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Record B's GitHub repository (RacconC/gtftools) packages GTFtools v0.9.0 with the exact same MIT license, version, command-line options and purpose as the original GTFtools by Hong-Dong Li on genemine.org, and the README explicitly directs users to contact \"my tutor, Hongdong Li, hongdong@csu.edu.cn\" — the original author — showing it is the same tool repackaged for PyPI/Bioconda.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://www.genemine.org/gtftools.php",
+      "finding": "Original GTFtools v0.9.0 by Hongdong Li; Python command-line tool with options -m, -d, -l, -r, -p, -f, -s, -q, -e, -i, -b, -k, -u, -t, -w, -c, -v",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/RacconC/gtftools",
+      "finding": "README describes GTFtools v0.9.0 with identical command-line options and purpose, and says to contact 'my tutor at: Hongdong Li, hongdong@csu.edu.cn' — the original author listed in record A",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "records A and B",
+      "finding": "Both records list MIT license, name gtftools, and description 'various features of gene models'; both version 0.9.0 in the genemine download and the bioconda/PyPI package",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists additional authors (Cui-Xiang Lin, Jiantao Zheng) not present in record B, but this reflects different metadata sources and does not contradict the shared identity"
+  ],
+  "criterion": 2,
+  "seconds": 19.7,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.genemine.org/gtftools.php",
+      "loaded": true,
+      "final": "https://www.genemine.org/gtftools.php",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/RacconC/gtftools",
+      "loaded": true,
+      "final": "https://github.com/RacconC/gtftools",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.genemine.org/gtftools.php",
+      "final": "https://www.genemine.org/gtftools.php",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/RacconC/gtftools",
+      "final": "https://github.com/RacconC/gtftools",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://github.com/RacconC/gtftool",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 13186,
+    "output_tokens": 1044
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "pair_id": "atac/cmd",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records identify \"atac,\" the comparative genome-mapping tool from the k-mer Tools project: A's web/download URLs point to sourceforge.net/projects/kmer (with ATAC-r2008), and B's web/docs URLs (kmer.sourceforge.net wiki) resolve to the same SourceForge \"Informatics Research k-mer Tools\" project, whose maintainers (brianwalenz, florea) match B's authors. The identical descriptions and matching project/authors corroborate shared identity directly.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A web/download fields",
+      "finding": "A points to the k-mer SourceForge project and downloads ATAC-r2008.tar.bz2 from it, identifying the ATAC tool distributed by k-mer Tools.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://kmer.sourceforge.net/wiki/index.php/Main_Page",
+      "finding": "B's wiki URL resolves to the SourceForge project 'Informatics Research k-mer Tools' (sourceforge.net/projects/kmer), the same project A references.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://kmer.sourceforge.net/wiki/index.php/Main_Page",
+      "finding": "Project is 'Brought to you by: brianwalenz, florea', matching B's listed authors Brian Walenz and Liliana Florea.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A and B description fields",
+      "finding": "Both records describe ATAC identically as a computational process for comparative mapping between two genome assemblies or two different genomes.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "A lists GPL-3.0-or-later while the k-mer SourceForge project page shows GPLv2; this license discrepancy may reflect the ATAC distribution's own licensing and does not override the project/author linkage.",
+    "The retrieved pages did not include the ATAC-specific wiki content, but the project-level linkage (URLs, authors, name, function) is sufficient."
+  ],
+  "seconds": 16.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://kmer.sourceforge.net/wiki/index.php/Getting_Started_with_ATAC",
+      "loaded": true,
+      "final": "http://kmer.sourceforge.net/wiki/index.php/Getting_Started_with_ATAC",
+      "status": 200
+    },
+    {
+      "requested": "http://kmer.sourceforge.net/wiki/index.php/Getting_Started_with_ATAC",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/kmer/",
+      "status": 200
+    },
+    {
+      "requested": "http://kmer.sourceforge.net/wiki/index.php/Main_Page",
+      "loaded": true,
+      "final": "http://kmer.sourceforge.net/wiki/index.php/Main_Page",
+      "status": 200
+    },
+    {
+      "requested": "http://kmer.sourceforge.net/wiki/index.php/Main_Page",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/kmer/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://kmer.sourceforge.net/wiki/index.php/Getting_Started_with_ATAC",
+      "final": "http://kmer.sourceforge.net/wiki/index.php/Getting_Started_with_ATAC",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    },
+    {
+      "url": "http://kmer.sourceforge.net/wiki/index.php/Main_Page",
+      "final": "http://kmer.sourceforge.net/wiki/index.php/Main_Page",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8920,
+    "output_tokens": 772
+  }
+}

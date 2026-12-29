@@ -1,0 +1,69 @@
+{
+  "pair_id": "stepwisecm/*",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the Bioconductor R package stepwiseCM: identical package name, identical author (Askar Obulkasim, askar703@gmail.com), near-identical description, and both link to the same Bioconductor package pages (B's riken.jp URL is a Bioconductor mirror of the same package). The version difference (1.25.0 vs 1.20.0) alone does not distinguish the software.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Authors field",
+      "finding": "Both list Askar Obulkasim (askar703@gmail.com) as author",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Description field",
+      "finding": "Descriptions are essentially identical (stepwise classification of cancer samples using two heterogeneous data sets)",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/about/removed-packageslist (retrieved via bioconductor.org/about/removed-packages/)",
+      "finding": "Bioconductor removed-packages list confirms 'stepwisecm' was a Bioconductor software package (removed with Bioconductor 3.7), corroborating that both records refer to the same package archive",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B web link https://bioconductor.riken.jp/packages/3.1/bioc/html/StepwiseCM.html",
+      "finding": "B's web URL is a Bioconductor mirror page for the same package name StepwiseCM, connecting B to the same Bioconductor package identified in A's web link",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Records A and B, Version field",
+      "finding": "Versions differ (1.25.0 vs 1.20.0), consistent with different releases of the same package over time, which is not a distinguishing factor",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The package landing pages (e.g. https://bioconductor.org/packages/stepwiseCM) redirect to the removed-packages index, so direct package metadata could not be inspected; identity is inferred from matching name, author email, description, and mirrored Bioconductor URLs."
+  ],
+  "seconds": 16.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/stepwiseCM",
+      "loaded": true,
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/stepwiseCM",
+      "final": "https://bioconductor.org/about/removed-packages/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 11318,
+    "output_tokens": 837
+  }
+}

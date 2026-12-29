@@ -1,0 +1,81 @@
+{
+  "pair_id": "finder/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "The two records describe entirely different software tools despite sharing the name \"finder\": A is TROLL, a C++ tandem-repeat (SSR) finder on SourceForge, while B is FINDER, a Python/CWL RNA-Seq gene annotation pipeline on GitHub. Their functionality, languages, licenses, hosts, and authors share nothing beyond the name.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A describes TROLL, a lightweight SSR (simple sequence repeat) finder based on a modification of the Aho-Corasick algorithm, hosted at SourceForge.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://sourceforge.net/projects/finder",
+      "finding": "SourceForge project 'finder' is the Tandem Repeat Occurrence Locator, a C++ (GPLv2) bioinformatics tool by maintainer 'castelo', last updated 2013-03-07.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sagnikbanerjee15/Finder",
+      "finding": "The GitHub repository 'Finder' is FINDER, a gene annotation pipeline for RNA-Seq data using BRAKER2, PsiCLASS, changepoint detection; Python/CWL; MIT license; authors Sagnik Banerjee et al., cited paper in BMC Bioinformatics.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/sagnikbanerjee15/Finder",
+      "finding": "No mention of tandem repeats/SSR finding; different functionality, license, programming language, and hosting from the SourceForge TROLL project.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [],
+  "seconds": 25.0,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/sagnikbanerjee15/Finder",
+      "loaded": true,
+      "final": "https://github.com/sagnikbanerjee15/Finder",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/finder",
+      "loaded": true,
+      "final": "https://sourceforge.net/projects/finder",
+      "status": 200
+    },
+    {
+      "requested": "https://sourceforge.net/projects/finder",
+      "method": "plain_http",
+      "final": "https://sourceforge.net/projects/finder/",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/sagnikbanerjee15/Finder",
+      "final": "https://github.com/sagnikbanerjee15/Finder",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://sourceforge.net/projects/finder",
+      "final": "https://sourceforge.net/projects/finder",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 11223,
+    "output_tokens": 506
+  }
+}

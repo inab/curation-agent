@@ -1,0 +1,72 @@
+{
+  "pair_id": "interaccircos/lib",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "The GitHub repository mrcuizhe/interacCircos (record A) is the development repository of the Bioconductor package interacCircos (record B): its README provides Bioconductor installation instructions, links to the Bioconductor package page, and describes exactly the same R package for interactive Circos plots with identical wording to the Bioconductor description. This is one project distributed via GitHub and Bioconductor/Bioconda.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/mrcuizhe/interacCircos",
+      "finding": "README includes 'By Bioconductor: BiocManager::install(\"interacCircos\")' and links Bioconductor status to bioconductor.org/packages/release/bioc/html/interacCircos.html, plus identical description of integrating circosJS/BioCircos.js/NG-Circos modules into an R package on htmlwidgets.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.20/bioc/html/interacCircos.html",
+      "finding": "Bioconductor package 'interacCircos' with author/maintainer Zhe Cui (mrcuizhe@gmail.com), matching the GitHub owner 'mrcuizhe' (Zhe Cui) and description 'inspired by circosJS, BioCircos.js and NG-Circos... based on htmlwidgets framework'.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "A and B name/description fields",
+      "finding": "Both records describe an R package named interacCircos for interactive Circos plot generation; B's bioconda/bioconductor record is a distribution channel of the same tool.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A lists Tianyi Zang and Yadong Wang as authors while Bioconductor lists Zhe Cui as author/maintainer; this reflects differing metadata conventions and does not affect the identity decision."
+  ],
+  "criterion": 2,
+  "seconds": 17.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconductor.org/packages/3.20/bioc/html/interacCircos.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/interacCircos.html",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/mrcuizhe/interacCircos",
+      "loaded": true,
+      "final": "https://github.com/mrcuizhe/interacCircos",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconductor.org/packages/3.20/bioc/html/interacCircos.html",
+      "final": "https://bioconductor.org/packages/3.20/bioc/html/interacCircos.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/mrcuizhe/interacCircos",
+      "final": "https://github.com/mrcuizhe/interacCircos",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 2,
+    "input_tokens": 17769,
+    "output_tokens": 767
+  }
+}

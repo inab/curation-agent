@@ -1,0 +1,98 @@
+{
+  "pair_id": "seas/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is the UAB AI.MED Lab tool \"Statistical Enrichment Analysis of Samples\" for identifying enriched clinical/metadata clinotypes in sample cohorts (R/Shiny + web), while record B is a bacterial pathway-enrichment tool against the SEED database from the UGA CSBL group (xizeng). Same acronym \"SEAS\" but entirely different software, functionality, and author groups.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://github.com/aimed-uab/SEAS/blob/main/README.md",
+      "finding": "Record A's software identifies SEAS as a sample-metadata enrichment tool (cohort vs. background clinotypes, TCGA-GBM validation, Nguyen/Bharti/Chen 2021 Front. Big Data), MIT-licensed, maintained by Jake Y. Chen at UAB.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://aimed-lab.github.io/SEAS/",
+      "finding": "Record A's project website confirms SEAS is a tool to find which clinical (metadata) attributes are enriched within a sample subset, with a Shiny web app hosted by AI.MED Lab.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "Record B describes a pathway enrichment tool mapping gene sets to SEED subsystems in bacteria, by xizeng at csbl.bmb.uga.edu — a different function, database, and institution than record A.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+      "finding": "Record B's website is inaccessible (page content unavailable), so its content could not be directly inspected.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "Record B's website (csbl.bmb.uga.edu/~xizeng/research/seas/) was inaccessible; the distinguishing evidence relies on the biotools description and author/contact details, which unambiguously differ from record A's documented project."
+  ],
+  "seconds": 100.1,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://aimed-lab.github.io/SEAS/",
+      "loaded": true,
+      "final": "https://aimed-lab.github.io/SEAS/",
+      "status": 200
+    },
+    {
+      "requested": "http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+      "loaded": false,
+      "error": "Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://csbl.bmb.uga.edu/~xizeng/research/seas/"
+    },
+    {
+      "requested": "http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    },
+    {
+      "requested": "https://github.com/aimed-uab/SEAS/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/aimed-lab/SEAS/blob/main/README.md",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://aimed-lab.github.io/SEAS/",
+      "final": "https://aimed-lab.github.io/SEAS/",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+      "final": null,
+      "status": null,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "browser_error:Page.goto: net::ERR_SOCKS_CONNECTION_FAILED at http://csbl.bmb.uga.edu/~xizeng/research/seas/",
+        "no_adapter"
+      ]
+    },
+    {
+      "url": "https://github.com/aimed-uab/SEAS/blob/main/README.md",
+      "final": "https://github.com/aimed-lab/SEAS/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 3,
+    "tool_calls": 3,
+    "input_tokens": 8822,
+    "output_tokens": 865
+  }
+}

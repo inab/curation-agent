@@ -1,0 +1,78 @@
+{
+  "pair_id": "mspc/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe MSPC (Multiple Sample Peak Calling), the ChIP-seq replicate peak-combining tool by Vahid Jalili and colleagues. The Genometric/MSPC GitHub project explicitly distributes MSPC \"as a cross-platform console application, a .NET library, and a Bioconductor R package\", so the bio.tools mspc record and the bioconductor-rmspc/GitHub records are the same software distributed in different forms.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "Record A (bio.tools 'mspc') describes the tool for combining p-values of overlapping enriched regions across replicate ChIP-seq samples, authored by Vahid Jalili.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/Genometric/MSPC/blob/main/README.md",
+      "finding": "The README states 'MSPC is distributed as a cross-platform console application, a .NET library, and a Bioconductor R package' and links the Bioconductor rmspc package as part of the MSPC project.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "finding": "The Bioconductor rmspc package runs the MSPC software, has the same description of the method, is authored by Vahid Jalili et al., and points to the Genometric/MSPC repository and website as its homepage/bug tracker.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository/web links",
+      "finding": "Record B links to https://github.com/Genometric/MSPC and https://genometric.github.io/MSPC/, which are the current home of the MSPC tool from Record A.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "Record A's polimi.it homepage links could not be checked to confirm they still resolve to the MSPC project; however, the description, author and tool name align fully."
+  ],
+  "criterion": 2,
+  "seconds": 22.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://github.com/Genometric/MSPC/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/Genometric/MSPC/blob/main/README.md",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "loaded": true,
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/Genometric/MSPC/blob/main/README.md",
+      "final": "https://github.com/Genometric/MSPC/blob/main/README.md",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "final": "https://bioconductor.org/packages/3.18/bioc/html/rmspc.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 10769,
+    "output_tokens": 1106
+  }
+}

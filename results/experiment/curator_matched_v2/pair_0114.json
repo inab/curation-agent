@@ -1,0 +1,78 @@
+{
+  "pair_id": "bumbershoot/*",
+  "condition": "curator_matched_v2",
+  "decision": "different",
+  "confidence": "medium",
+  "why": "Record A describes the ProteoWizard Library (sourceforge project \"proteowizard\"), while record B describes the Bumbershoot tool — a separate shotgun-proteomics tool suite distributed as its own Bioconda/Bio.tools entry. Bumbershoot is derived from the same ProteoWizard source tree (same homepage, pwiz-src tarballs), but it is a distinct component, not the same software entity as the ProteoWizard Library.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "finding": "The Bioconda recipe 'bumbershoot' is described as 'The Bumbershoot tool suite for analyzing shotgun proteomic data', a separate package with its own versions, distinct from the 'proteowizard' package.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "finding": "The Bioconda recipe 'proteowizard' is described separately as 'Tools for dealing with mass spectrometry files (e.g., mzML, mzXML, mzIdentML, MGF)', linked to bio.tools:proteowizard and doi 10.1038/nbt.2377 — the entity record A points to.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B downloads (teamcity.labkey.org / mc-tca-01.s3 tarballs named pwiz-src-... and bumbershoot-src-...)",
+      "finding": "Bumbershoot packages are built from the same ProteoWizard source (pwiz-src) and share the proteowizard.sourceforge.net homepage, showing a shared upstream project but a distinct distribution/tool suite.",
+      "supports": "neither"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A name/repo vs Record B labels",
+      "finding": "Record B carries labels 'bumbershoot' and 'proteowizard' and cross-references the proteowizard website, indicating an intentional, documented component relationship rather than identity.",
+      "supports": "neither"
+    }
+  ],
+  "limitations": [
+    "The exact scope of the 'Bumbershoot' suite relative to the full ProteoWizard distribution was not documented in an authoritative upstream page beyond the Bioconda/Bio.tools metadata consulted.",
+    "No upstream release notes or repository page were retrieved that state explicitly whether Bumbershoot is bundled in or separate from the main ProteoWizard distribution."
+  ],
+  "seconds": 47.1,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "status": 200
+    },
+    {
+      "requested": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "loaded": true,
+      "final": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "final": "https://bioconda.github.io/recipes/bumbershoot/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "final": "https://bioconda.github.io/recipes/proteowizard/README.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 7743,
+    "output_tokens": 2470
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "pair_id": "transtermhp/*__pair_2",
+  "condition": "curator_matched_v2",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe TransTermHP, and the Galaxy tool page explicitly links to the same bio.tools entry (bio.tools/transtermhp) with matching description, publication (Kingsford, Ayanbule & Salzberg 2007), authors, and upstream website (transterm.cbcb.umd.edu), and its requirement of tranTermHP version 2.09 matches the upstream bio.tools source-code download (transterm_hp_v2.09.zip). The Galaxy record is a distribution/interface wrapping the identical underlying software (version 2.09), so both records refer to the same software entity.",
+  "evidence": [
+    {
+      "source": "web",
+      "reference": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "finding": "Galaxy tool 'TransTermHP' (v2.09.1) cites the Kingsford/Ayanbule/Salzberg 2007 reference, requires the transtermhp package version 2.09, and provides external links to bio.tools and OpenEBench for transtermhp, matching record A's biotools entry.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.tools/transtermhp",
+      "finding": "bio.tools entry for transtermhp (record A) shows description 'finds rho-independent transcription terminators in bacterial genomes...', authors Kingsford, Salzberg, Ayanbule, website transterm.cbcb.umd.edu, and source code version 2.09 — identical to the Galaxy wrapper's underlying package and citation.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "https://bio.tools/transtermhp",
+      "finding": "Both records' descriptions are essentially identical ('finds rho-independent transcription terminators in bacterial genomes...'), and both connect to the same publication DOI 10.1186/gb-2007-8-2-r22.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The upstream website http://transterm.cbcb.umd.edu/ was not directly opened; the identification instead relies on the bio.tools registry entry, which matches record A exactly."
+  ],
+  "seconds": 87.4,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "loaded": true,
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "status": 200
+    },
+    {
+      "requested": "https://bio.tools/transtermhp",
+      "loaded": true,
+      "final": "https://bio.tools/transtermhp",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "final": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fiuc%2Ftranstermhp%2Ftranstermhp%2F2.09.1",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://bio.tools/transtermhp",
+      "final": "https://bio.tools/transtermhp",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tool%2Ftranstermhp",
+      "offset": 0
+    },
+    {
+      "url": "https://usegalaxy.eu/root?tools_id=tool%2Ftranstermhp%2F2.09.1",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "tool_calls": 4,
+    "input_tokens": 15966,
+    "output_tokens": 1227
+  }
+}

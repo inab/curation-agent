@@ -1,0 +1,80 @@
+{
+  "pair_id": "ksnp/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A is kSNP4 (Gardner & Hall, hosted on SourceForge), a tool for pan-genome SNP discovery and phylogenetic tree construction from microbial genomes, whereas record B is a C/C++ tool by Qian Zhou and i-xiaohu for k-mer based haplotype assembly and variant phasing, with no shared authors, purpose or codebase linkage.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is kSNP4 by Gardner and Hall: identifies pan-genome SNPs in microbial genomes and estimates phylogenetic trees, published in PLoS ONE 2013 and Bioinformatics 2015.",
+      "supports": "different"
+    },
+    {
+      "source": "web",
+      "reference": "https://github.com/zhouqiansolab/KSNP",
+      "finding": "B's repository is a haplotype phasing tool ('KSNP: k-mer based haplotype assembly') taking BAM/FASTA/VCF inputs for phasing heterozygous variants, written in C/C++, with contributors i-xiaohu and zhouqiansolab (Qian Zhou).",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record A web link https://ksnp.sourceforge.io/ vs Record B web link https://github.com/zhouqiansolab/KSNP",
+      "finding": "The two records point to entirely different hosting sites, authors and development communities with no cross-references.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "No publication or author overlap was needed beyond the observed distinct purposes, authors, and repositories; the A-side SourceForge page was not opened since the GitHub README already decisively distinguished the tools."
+  ],
+  "criterion": 1,
+  "seconds": 12.6,
+  "page_failures": 1,
+  "visits": [
+    {
+      "requested": "https://github.com/zhouqiansolab/KSNP",
+      "loaded": true,
+      "final": "https://github.com/zhouqiansolab/KSNP",
+      "status": 200
+    },
+    {
+      "requested": "https://github.com/zhouqiansolab/KSNP/blob/main/README.md",
+      "loaded": true,
+      "final": "https://github.com/zhouqiansolab/KSNP/blob/main/README.md",
+      "status": 404
+    },
+    {
+      "requested": "https://github.com/zhouqiansolab/KSNP/blob/main/README.md",
+      "method": "adapter",
+      "error": "No adapter for this page"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://github.com/zhouqiansolab/KSNP",
+      "final": "https://github.com/zhouqiansolab/KSNP",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    },
+    {
+      "url": "https://github.com/zhouqiansolab/KSNP/blob/main/README.md",
+      "final": "https://github.com/zhouqiansolab/KSNP/blob/main/README.md",
+      "status": 404,
+      "served": "unavailable",
+      "plain_http": false,
+      "problems": [
+        "http_404",
+        "no_adapter"
+      ]
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8731,
+    "output_tokens": 594
+  }
+}

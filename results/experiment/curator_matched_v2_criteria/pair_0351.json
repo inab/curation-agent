@@ -1,0 +1,42 @@
+{
+  "pair_id": "genbank/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "different",
+  "confidence": "high",
+  "why": "Record A describes the GenBank nucleotide sequence database hosted by NCBI, while record B is a Python library for parsing/working with GenBank files. They share the name \"genbank\" but are fundamentally different entities: a database resource versus a software tool.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "A is the GenBank database: 'a comprehensive database of public nucleotide sequences', authored by NCBI, with NCBI website as its web link.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "B is a tool: 'Code to work with Genbank files', a Python package (bioconda/github, deprekate/genbank, version 0.110) by Katelyn McNair.",
+      "supports": "different"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B repository link",
+      "finding": "B's repository is https://github.com/deprekate/genbank, an independent codebase unrelated to the NCBI database.",
+      "supports": "different"
+    }
+  ],
+  "limitations": [
+    "None material; the descriptions, authors, and hosting clearly separate the two records."
+  ],
+  "criterion": 1,
+  "seconds": 5.0,
+  "page_failures": 0,
+  "visits": [],
+  "pages": [],
+  "rejected_links": [],
+  "usage": {
+    "requests": 1,
+    "tool_calls": 0,
+    "input_tokens": 2286,
+    "output_tokens": 319
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "pair_id": "decgpu/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe DecGPU, a parallel distributed error correction algorithm for short reads by Yongchao Liu, and record B's web link (decgpu.sourceforge.net) resolves to the SourceForge project page of record A, with matching description, author and purpose.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "A web URL / B web link",
+      "finding": "Both records point to decgpu.sourceforge.net, and B's URL http://decgpu.sourceforge.net/homepage.htm#latest resolves to the project's own homepage, which links back to the SourceForge project page.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://decgpu.sourceforge.net/homepage.htm#latest",
+      "finding": "The homepage describes DecGPU (Distributed short read Error Correction on GPUs) using CUDA and MPI, authored/contacted via Yongchao Liu, with a SourceForge project page link, matching both records' descriptions.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [],
+  "criterion": 2,
+  "seconds": 7.3,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://decgpu.sourceforge.net/homepage.htm#latest",
+      "loaded": true,
+      "final": "http://decgpu.sourceforge.net/homepage.htm#latest",
+      "status": 200
+    },
+    {
+      "requested": "http://decgpu.sourceforge.net/homepage.htm",
+      "method": "plain_http",
+      "final": "https://decgpu.sourceforge.net/homepage.htm",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://decgpu.sourceforge.net/homepage.htm#latest",
+      "final": "http://decgpu.sourceforge.net/homepage.htm#latest",
+      "status": 200,
+      "served": "page",
+      "plain_http": true,
+      "problems": []
+    }
+  ],
+  "rejected_links": [],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 1,
+    "input_tokens": 6448,
+    "output_tokens": 350
+  }
+}

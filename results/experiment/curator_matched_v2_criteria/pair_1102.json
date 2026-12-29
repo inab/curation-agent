@@ -1,0 +1,69 @@
+{
+  "pair_id": "vplg/*",
+  "condition": "curator_matched_v2_criteria",
+  "decision": "same",
+  "confidence": "high",
+  "why": "Both records describe the VPLG software, and the project's own homepage (linked from record B) states that PTGLgraphComputation \"was formerly labeled VPLG or PLCC\" and directs users to the PTGLtools GitHub repository that record A's SourceForge project points to after the move. Thus the SourceForge VPLG and the bio.tools VPLG records refer to the same underlying software, now hosted at github.com/MolBIFFM/PTGLtools.",
+  "evidence": [
+    {
+      "source": "metadata",
+      "reference": "Record A description",
+      "finding": "The SourceForge VPLG project states it has moved to https://github.com/MolBIFFM/PTGLtools and describes computation of protein graphs from PDB coordinates and DSSP assignments.",
+      "supports": "same"
+    },
+    {
+      "source": "metadata",
+      "reference": "Record B description",
+      "finding": "The bio.tools VPLG record describes a graph-based model of protein structure computed from PDB atomic coordinates and DSSP secondary structure assignments — the same functionality.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.bioinformatik.uni-frankfurt.de/tools/vplg/index.html",
+      "finding": "The old VPLG homepage (linked from record B) now shows PTGLgraphComputation, stating it is 'formerly labeled VPLG or PLCC', maintained by the Molecular Bioinformatics group of Ina Koch, and links to the same GitHub repository https://github.com/MolbiFFM/PTGLtools.",
+      "supports": "same"
+    },
+    {
+      "source": "web",
+      "reference": "http://www.bioinformatik.uni-frankfurt.de/tools/PTGLgraphComputation/index.html (links section)",
+      "finding": "The PTGLgraphComputation page links to http://sourceforge.net/p/vplg/wiki/Home/ for documentation and to the PTGLtools GitHub repository, tying the SourceForge project, the university homepage, and the GitHub repo together as one project.",
+      "supports": "same"
+    }
+  ],
+  "limitations": [
+    "The bio.tools record's links point to the retired VPLG homepage, and version/author metadata is incomplete, but the redirected homepage content resolves the relationship clearly."
+  ],
+  "criterion": 2,
+  "seconds": 22.6,
+  "page_failures": 0,
+  "visits": [
+    {
+      "requested": "http://www.bioinformatik.uni-frankfurt.de/tools/vplg/index.html",
+      "loaded": true,
+      "final": "https://www.bioinformatik.uni-frankfurt.de/tools/PTGLgraphComputation/index.html",
+      "status": 200
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.bioinformatik.uni-frankfurt.de/tools/vplg/index.html",
+      "final": "https://www.bioinformatik.uni-frankfurt.de/tools/PTGLgraphComputation/index.html",
+      "status": 200,
+      "served": "page",
+      "plain_http": false,
+      "problems": []
+    }
+  ],
+  "rejected_links": [
+    {
+      "url": "https://bio.tools/vplg",
+      "offset": 0
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "tool_calls": 2,
+    "input_tokens": 8440,
+    "output_tokens": 1311
+  }
+}
